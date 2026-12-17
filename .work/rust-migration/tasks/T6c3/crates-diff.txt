@@ -1,0 +1,42 @@
+11d10
+< bc206847a190bca5bfcb2a80ede1d6f51e3e8ff5531714eef538495ad8f67ca6  crates/yiyin-core/src/config/typed_models.rs
+12a12
+> bc206847a190bca5bfcb2a80ede1d6f51e3e8ff5531714eef538495ad8f67ca6  crates/yiyin-core/src/config/typed_models.rs
+15d14
+< d8fb53a3ba021ccdcd4cf13ba716871c9cc1ef13cded125e8313a2cbb6c60671  crates/yiyin-core/src/exif/format_rules.rs
+16a16
+> d8fb53a3ba021ccdcd4cf13ba716871c9cc1ef13cded125e8313a2cbb6c60671  crates/yiyin-core/src/exif/format_rules.rs
+25d24
+< e4cdf8b229599e0e0370ec572f69b5aae081f5ac8e644f95b008fc84dff8b40f  crates/yiyin-core/src/font/book_tests.rs
+26a26
+> e4cdf8b229599e0e0370ec572f69b5aae081f5ac8e644f95b008fc84dff8b40f  crates/yiyin-core/src/font/book_tests.rs
+29d28
+< 88a3eb37ccaf2ee30c76dc75d670baac80a98e29e4ce27e24a848bb1e65c822e  crates/yiyin-core/src/font/resolve_tests.rs
+30a30
+> 88a3eb37ccaf2ee30c76dc75d670baac80a98e29e4ce27e24a848bb1e65c822e  crates/yiyin-core/src/font/resolve_tests.rs
+55,58c55,57
+< 706af772e63782be76e3289f2783efd861f3ddba1cfc87d5a0fa684eddeeec40  crates/yiyin-core/src/text/raster/glyph.rs
+< 79dc68cff2bcf780c8a0d16a3dfb96eaf36ee581b68ecf1a8dddd0ebc1cc5980  crates/yiyin-core/src/text/raster/glyph/bold.rs
+< e985c13e69fbf874ee4f3c469ffee22c4cdb85cbbd2d3c14a12e78506e7c08b0  crates/yiyin-core/src/text/raster/glyph/fallback.rs
+< 38eb36fbdd0f0bec02cad35f705fd30c33ffe2fc0862c71db71ab1fc2c6f1858  crates/yiyin-core/src/text/raster/icon_tests.rs
+---
+> ecd9d676a4b3469246b5952e561992828f705e3739456722ed45d00a9f091ee8  crates/yiyin-core/src/text/raster/glyph.rs
+> 0e1a5b461c5ab28c1542540cc000cddca07e3a8b0887d7af97d3dbc92d0d8c94  crates/yiyin-core/src/text/raster/glyph/bold.rs
+> f204d67f44acc260e01286dcb14b4d36fbcee698d4dfa38dfd1caf0e2b061cb7  crates/yiyin-core/src/text/raster/glyph/fallback.rs
+59a59
+> 38eb36fbdd0f0bec02cad35f705fd30c33ffe2fc0862c71db71ab1fc2c6f1858  crates/yiyin-core/src/text/raster/icon_tests.rs
+63a64,65
+> d8fe5e956de89aefbf14205a04801a9b8c30fa5511913a63c2cedb0b9be23f1b  crates/yiyin-core/tests/common/mod.rs
+> 226003f249479af4d86ee5bf3447081e63ae84dedfeebbb165541eabd2d39c19  crates/yiyin-core/tests/common/text_raster.rs
+81,82c83,84
+< 64701715be8d48b816d5e4c06b7104dab5ab5b0fa28633b09d40d6c4b4241509  crates/yiyin-core/tests/text_geometry_units.rs
+< dbb68b2acdc4f9df4d923907abc2148f09054a78271eb7ba68501f746f7df33e  crates/yiyin-core/tests/text_raster_parity.rs
+---
+> 3f6669ea13a00fb9f7f2e29b3ce748aea0d372e60349d9aee941313bd61a3e70  crates/yiyin-core/tests/text_geometry_units.rs
+> 24adeeb584ce2e7e9a1e21858303d906dac7dd95ef01647be79d49dab8696e69  crates/yiyin-core/tests/text_raster_parity.rs
+83a86
+> 5b9ff7a5b49f38fe64f004ab54115de6a2b94e3f3ede201e60b097cba43bcbeb  crates/yiyin-core/tests/text_segment_units.rs
+85a89
+> fee7154fc20c577604556a82bf90615302ece2f06489e72171211ac93585b7f1  crates/yiyin-platform/src/macos.rs
+88d91
+< fee7154fc20c577604556a82bf90615302ece2f06489e72171211ac93585b7f1  crates/yiyin-platform/src/macos.rs

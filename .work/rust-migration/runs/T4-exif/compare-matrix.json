@@ -1,0 +1,966 @@
+[
+  {
+    "source": "legacy-matrix",
+    "fixture": "date-blank",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/date-blank.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "date-dateonly",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/date-dateonly.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "date-subsec",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/date-subsec.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "date-tz",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/date-tz.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "date-zero",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/date-zero.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "dens-u1-100",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/dens-u1-100.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "dens-u1-2",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/dens-u1-2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "dens-u1-300",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/dens-u1-300.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "dens-u1-x1",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/dens-u1-x1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "dens-u1-y1",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/dens-u1-y1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "dens-u2-300_4",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/dens-u2-300_4.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "dens-u2-72_5",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/dens-u2-72_5.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "dens-u3-100",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/dens-u3-100.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "dens-u3-300",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/dens-u3-300.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "dens-xy",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/dens-xy.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "dens-yx",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/dens-yx.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec-0",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/ec-0.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec-m0",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/ec-m0.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec-m0_3",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/ec-m0_3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec-m1",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/ec-m1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec-m1_7",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/ec-m1_7.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec-m2",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/ec-m2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec-p0_3",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/ec-p0_3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec-p1",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/ec-p1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec-p1_7",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/ec-p1_7.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec-p2",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/ec-p2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "eprog-0",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/eprog-0.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "eprog-1",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/eprog-1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "eprog-2",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/eprog-2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "eprog-3",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/eprog-3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "eprog-4",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/eprog-4.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "eprog-5",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/eprog-5.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "eprog-6",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/eprog-6.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "eprog-7",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/eprog-7.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "eprog-8",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/eprog-8.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "eprog-9",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/eprog-9.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et-0_3",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/et-0_3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et-1",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/et-1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et-1_250",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/et-1_250.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et-1_60",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/et-1_60.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et-1_8000",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/et-1_8000.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et-2_5",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/et-2_5.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et-30",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/et-30.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fl-105_5",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/fl-105_5.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fl-12",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/fl-12.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fl-12_5",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/fl-12_5.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fl35-0",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/fl35-0.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fl35-36",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/fl35-36.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fl35-absent",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/fl35-absent.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fn-11",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/fn-11.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fn-16",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/fn-16.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fn-1_2",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/fn-1_2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fn-1_8",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/fn-1_8.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fn-2_8",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/fn-2_8.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fn-4",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/fn-4.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "iso-100",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/iso-100.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "iso-6400",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/iso-6400.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "iso-absent",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/iso-absent.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "lens-absent",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/lens-absent.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "lens-make-only",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/lens-make-only.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "lens-model-only",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/lens-model-only.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "make-apple",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/make-apple.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "make-canon",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/make-canon.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "make-dji",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/make-dji.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "make-fuji",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/make-fuji.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "make-nikon",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/make-nikon.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "make-nikon-d850",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/make-nikon-d850.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "make-sony",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/make-sony.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "make-sony-a9m3",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/make-sony-a9m3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-canon-0",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-canon-0.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-canon-1",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-canon-1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-canon-2",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-canon-2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": [
+      {
+        "key": "MeteringMode",
+        "golden": "",
+        "rust": "中央重点测光",
+        "reason": "遗留的 switch 少写一个分支，exiftool 打印的 Center-weighted average 被置成空串；Rust 版按代码意图译出（T4 行为规格第 10 条）"
+      }
+    ]
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-canon-3",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-canon-3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-canon-4",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-canon-4.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-canon-5",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-canon-5.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-canon-6",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-canon-6.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-canon-7",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-canon-7.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-fuji-0",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-fuji-0.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-fuji-1",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-fuji-1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-fuji-2",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-fuji-2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": [
+      {
+        "key": "MeteringMode",
+        "golden": "",
+        "rust": "中央重点测光",
+        "reason": "遗留的 switch 少写一个分支，exiftool 打印的 Center-weighted average 被置成空串；Rust 版按代码意图译出（T4 行为规格第 10 条）"
+      }
+    ]
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-fuji-3",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-fuji-3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-fuji-4",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-fuji-4.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-fuji-5",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-fuji-5.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-fuji-6",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-fuji-6.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-fuji-7",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-fuji-7.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-nikon-0",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-nikon-0.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-nikon-1",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-nikon-1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-nikon-2",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-nikon-2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": [
+      {
+        "key": "MeteringMode",
+        "golden": "",
+        "rust": "中央重点测光",
+        "reason": "遗留的 switch 少写一个分支，exiftool 打印的 Center-weighted average 被置成空串；Rust 版按代码意图译出（T4 行为规格第 10 条）"
+      }
+    ]
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-nikon-3",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-nikon-3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-nikon-4",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-nikon-4.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-nikon-5",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-nikon-5.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-nikon-6",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-nikon-6.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-nikon-7",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-nikon-7.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-sony-0",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-sony-0.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-sony-1",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-sony-1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-sony-2",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-sony-2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": [
+      {
+        "key": "MeteringMode",
+        "golden": "",
+        "rust": "中央重点测光",
+        "reason": "遗留的 switch 少写一个分支，exiftool 打印的 Center-weighted average 被置成空串；Rust 版按代码意图译出（T4 行为规格第 10 条）"
+      }
+    ]
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-sony-3",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-sony-3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-sony-4",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-sony-4.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-sony-5",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-sony-5.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-sony-6",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-sony-6.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-sony-7",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/meter-sony-7.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "noexif",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/noexif.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ori-1",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/ori-1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ori-2",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/ori-2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ori-3",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/ori-3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ori-4",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/ori-4.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ori-5",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/ori-5.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ori-6",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/ori-6.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ori-7",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/ori-7.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ori-8",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/ori-8.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "res-300",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/res-300.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "res-absent",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/res-absent.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "unit-1",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/unit-1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "unit-3",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/unit-3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "wb-0",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/wb-0.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "wb-1",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/wb-1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "wb-2",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T4/matrix/wb-2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  }
+]

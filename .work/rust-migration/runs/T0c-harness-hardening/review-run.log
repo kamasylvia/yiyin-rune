@@ -1,0 +1,51 @@
+== yarn build ==
+BUILD_EXIT=0
+== run 1 ==
+RUN1_EXIT=0
+RUN1_FILES=70
+== timing.json ==
+{
+  "tasks": [
+    7818,
+    3856,
+    698,
+    1104,
+    321,
+    2181,
+    2229,
+    2505,
+    5647,
+    1727,
+    1158,
+    537
+  ],
+  "total": 24577,
+  "peakWorkingSetKb": 2476992,
+  "processCountAtPeak": 4
+}
+== effective-config.json head ==
+{
+  "version": "1.7.1",
+  "dir": "/tmp/yiyin-batch-out/userdata/config.json",
+  "output": "/tmp/yiyin-batch-out/output",
+  "cacheDir": "/tmp/yiyin-batch-out/.cache",
+EFFECTIVE_JSON_VALID keys=11 two_space_indent=True
+TIMING_HAS_PEAK=True peakKb=2476992 processCount=4 tasks=12
+== run 2 ==
+RUN2_EXIT=0
+OUTPUT_DUMP_IDENTICAL
+EFFECTIVE_IDENTICAL
+== non-default options job ==
+CUSTOM_EXIT=0
+EFFECTIVE_OPTIONS bg_rate_show=True bg_rate={'w': 1, 'h': 1} solid_bg=True
+GEOMETRY nikon_z62_landscape bg=6720x6720 square=True overlay(solid→null)=True
+GEOMETRY canon_r5_square_dark bg=3576x3576 square=True overlay(solid→null)=True
+CUSTOM_CONFIG_EFFECTIVE=True
+== same-name inputs job ==
+DUP_EXIT=1
+输入文件名冲突（去扩展名后同名）: same
+error Command failed with exit code 1.
+info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
+DUP_OUT_CREATED=no
+USERDATA_UNCHANGED
+REVIEW_DONE

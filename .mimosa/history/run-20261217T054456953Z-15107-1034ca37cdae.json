@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "mimosa-finding-history/v1",
+  "runId": "20261217T054456953Z-15107-1034ca37cdae",
+  "runStatus": "inconclusive",
+  "errors": [
+    "bash-discovery:.work/rust-migration/tools/review-t8.sh: bash_discovery_incomplete: project enumeration exceeded 5000 reviewable files",
+    "baseline:.: baseline_partial: baseline capture had enumeration or snapshot errors",
+    "scan:.work/rust-migration/tools/compare-text-geometry.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/runs/t6b-prep/coretext-timing.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/runs/t6b-prep/coretext-tables-timing.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/runs/t6b-prep/coretext-exit-timing.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/runs/t6b-prep/verify-known.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/review-t6b.sh: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/compare-text-layers.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/review-t6c.sh: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/selftest-compare.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/runs/t6c-prep/q14-data-font-timing.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+  ],
+  "target": ".",
+  "revision": "f8de57a9b04885c3619d18843a89bd504b3e585a",
+  "diffHash": "5bfad330e05b8c808ba146bf8b783414fb3cdc88ce91286956aff33748e698d9",
+  "rulesVersion": "unavailable",
+  "recordedAt": "2026-12-17T05:44:56.953Z",
+  "timing": {
+    "startedAt": "2026-12-17T05:44:42.595Z",
+    "completedAt": "2026-12-17T05:44:56.953Z",
+    "durationMs": 14358
+  },
+  "tokens": {
+    "input": 0,
+    "output": 0,
+    "total": 0,
+    "modelCalls": 0,
+    "measurement": "known-zero"
+  },
+  "findings": {
+    "total": 0,
+    "bySeverity": {},
+    "byStatus": {}
+  },
+  "coverage": {
+    "status": "partial",
+    "reasonCounts": {
+      "bash_discovery_incomplete": 1,
+      "baseline_partial": 1,
+      "scanner_failed": 10,
+      "project_check_failed": 12
+    }
+  },
+  "evidenceBoundary": "static_only",
+  "immutableReport": ".mimosa/reports/task-review-sess_cd4a18ed-595b-47d3-a639-2d7284f922ec-20261217T054456953Z-15107-1034ca37cdae.json"
+}

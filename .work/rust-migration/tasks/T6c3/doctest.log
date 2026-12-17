@@ -1,0 +1,102 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 49.55s
+   Doc-tests yiyin_core
+
+running 88 tests
+test crates/yiyin-core/src/config/model.rs - config::model::ConfigPaths::new (line 30) ... ok
+test crates/yiyin-core/src/exif/date.rs - exif::date::parse_strict (line 29) ... ok
+test crates/yiyin-core/src/config/model.rs - config::model::Config::default_for (line 210) ... ok
+test crates/yiyin-core/src/config/normalize.rs - config::normalize::cp_obj (line 7) ... ok
+test crates/yiyin-core/src/config/typed.rs - config::typed::Config::from_value (line 147) ... ok
+test crates/yiyin-core/src/exif/date.rs - exif::date::format_date (line 105) ... ok
+test crates/yiyin-core/src/config/normalize.rs - config::normalize::normalize (line 121) ... ok
+test crates/yiyin-core/src/config/serialize.rs - config::serialize::Config::to_json_value (line 274) ... ok
+test crates/yiyin-core/src/config/serialize.rs - config::serialize::Config::to_json_string (line 287) ... ok
+test crates/yiyin-core/src/config/mod.rs - config::parse_config (line 29) ... ok
+test crates/yiyin-core/src/exif/image_meta.rs - exif::image_meta::read (line 31) ... ok
+test crates/yiyin-core/src/exif/model.rs - exif::model::Exif::get (line 126) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat::from_exif (line 192) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::to_roman (line 37) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat::display (line 287) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat::format_field (line 232) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat (line 117) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat::format_all (line 265) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat::new (line 147) ... ok
+test crates/yiyin-core/src/exif/model.rs - exif::model::Exif::is_empty (line 43) ... ok
+test crates/yiyin-core/src/exif/model.rs - exif::model::Exif::to_json_string (line 77) ... ok
+test crates/yiyin-core/src/exif/normalize/mod.rs - exif::normalize::normalize (line 264) ... ok
+test crates/yiyin-core/src/exif/normalize/mod.rs - exif::normalize::format_record (line 154) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::print_date_time (line 258) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::exposure_program_name (line 24) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::print_exposure_compensation (line 165) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::print_exposure_time (line 132) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::metering_mode_name (line 47) ... ok
+test crates/yiyin-core/src/exif/normalize/mod.rs - exif::normalize::print_tags (line 100) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::print_focal_length (line 99) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::print_f_number (line 69) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::print_focal_length_35mm (line 119) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::white_balance_name (line 10) ... ok
+test crates/yiyin-core/src/fields.rs - fields::FieldType::as_str (line 17) ... ok
+test crates/yiyin-core/src/fields.rs - fields::FieldItem::default_option (line 147) ... ok
+test crates/yiyin-core/src/exif/parse.rs - exif::parse::read (line 48) ... ok
+test crates/yiyin-core/src/fields.rs - fields::CaseType::as_str (line 53) ... ok
+test crates/yiyin-core/src/fields.rs - fields::CaseType::parse (line 66) ... ok
+test crates/yiyin-core/src/geom/content.rs - geom::content::content_height (line 23) ... ok
+test crates/yiyin-core/src/geom/layout.rs - geom::layout::layout (line 28) ... ok
+test crates/yiyin-core/src/geom/place.rs - geom::place::place_texts (line 38) ... ok
+test crates/yiyin-core/src/geom/bg.rs - geom::bg::bg_size (line 22) ... ok
+test crates/yiyin-core/src/geom/reset.rs - geom::reset::reset_size (line 18) ... ok
+test crates/yiyin-core/src/fields.rs - fields::default_fields (line 194) ... ok
+test crates/yiyin-core/src/font/resolve.rs - font::resolve::parse_font (line 66) ... ok
+test crates/yiyin-core/src/fields.rs - fields::FieldType::parse (line 29) ... ok
+test crates/yiyin-core/src/geom/place.rs - geom::place::place_main (line 14) ... ok
+test crates/yiyin-core/src/jsnum.rs - jsnum::math_round (line 89) ... ok
+test crates/yiyin-core/src/geom/mask.rs - geom::mask::mask_geometry (line 24) ... ok
+test crates/yiyin-core/src/naming.rs - naming::output_file_name (line 49) ... ok
+test crates/yiyin-core/src/template/field_info.rs - template::field_info::get_text_temp_list (line 96) ... ok
+test crates/yiyin-core/src/jsnum.rs - jsnum::number_to_string (line 12) ... ok
+test crates/yiyin-core/src/template/field_info.rs - template::field_info::get_field_temp_info (line 25) ... ok
+test crates/yiyin-core/src/template/model.rs - template::model::builtin_templates (line 139) ... ok
+test crates/yiyin-core/src/jsnum.rs - jsnum::unary_plus (line 112) ... ok
+test crates/yiyin-core/src/template/model.rs - template::model::get_def_temp (line 99) ... ok
+test crates/yiyin-core/src/jsnum.rs - jsnum::round_decimal_places (line 198) ... ok
+test crates/yiyin-core/src/naming.rs - naming::format_ext (line 11) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::char_to_number_char (line 314) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::match_any_str_fields (line 131) ... ok
+test crates/yiyin-core/src/text/font_param.rs - text::font_param::merge_font_param (line 73) ... ok
+test crates/yiyin-core/src/text/icon.rs - text::icon::svg_natural_size (line 143) ... ok
+test crates/yiyin-core/src/text/layers.rs - text::layers::build_layers (line 38) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::match_fields_with (line 200) ... ok
+test crates/yiyin-core/src/text/font_param.rs - text::font_param::get_max_font_param (line 126) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::match_fields (line 91) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::char_to_number_char_units (line 264) ... ok
+test crates/yiyin-core/src/text/layers.rs - text::layers::build_layers_with_canvas (line 82) ... ok
+test crates/yiyin-core/src/text/font_param.rs - text::font_param::get_font (line 21) ... ok
+test crates/yiyin-core/src/text/layout.rs - text::layout::SegmentType::as_str (line 28) ... ok
+test crates/yiyin-core/src/text/layout.rs - text::layout::create_text_img (line 130) ... ok
+test crates/yiyin-core/src/text/measure.rs - text::measure::measure (line 149) ... ok
+test crates/yiyin-core/src/text/mod.rs - text::js_trim (line 39) ... ok
+test crates/yiyin-core/src/text/raster/canvas.rs - text::raster::canvas::encode_png (line 148) ... ok
+test crates/yiyin-core/src/text/raster/canvas.rs - text::raster::canvas::Canvas::new (line 16) ... ok
+test crates/yiyin-core/src/text/raster/gamma.rs - text::raster::gamma::parse_color (line 114) ... ok
+test crates/yiyin-core/src/text/raster/canvas.rs - text::raster::canvas::Canvas::to_rgba (line 104) ... ok
+test crates/yiyin-core/src/text/raster/canvas.rs - text::raster::canvas::Canvas::composite (line 51) ... ok
+test crates/yiyin-core/src/text/raster/gamma.rs - text::raster::gamma::select_table (line 94) ... ok
+test crates/yiyin-core/src/text/raster/glyph.rs - text::raster::glyph::baseline (line 36) ... ok
+test crates/yiyin-core/src/text/raster/gamma.rs - text::raster::gamma::table (line 82) ... ok
+test crates/yiyin-core/src/text/raster/icon.rs - text::raster::icon::Mapping::meet (line 42) ... ok
+test crates/yiyin-core/src/text/raster/glyph.rs - text::raster::glyph::phase (line 18) ... ok
+test crates/yiyin-core/src/text/raster/mod.rs - text::raster::Rasterizer<'a>::render_layer (line 65) ... ok
+test crates/yiyin-core/src/text/segment.rs - text::segment::gen_text_img (line 55) ... ok
+test crates/yiyin-core/src/text/raster/icon.rs - text::raster::icon::Mapping::stretch (line 25) ... ok
+test crates/yiyin-core/src/text/raster/icon.rs - text::raster::icon::clip_fractions (line 88) ... ok
+test crates/yiyin-core/src/text/raster/mod.rs - text::raster::RasterImage::encode_png (line 32) ... ok
+
+test result: ok. 88 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+all doctests ran in 90.74s; merged doctests compilation took 89.46s
+   Doc-tests yiyin_platform
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

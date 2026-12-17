@@ -1,0 +1,257 @@
+{
+  "input": {
+    "width": 3000,
+    "height": 3000,
+    "orientation": 1,
+    "density": 72,
+    "orientedWidth": 3000,
+    "orientedHeight": 3000
+  },
+  "reset": {
+    "resetW": 3000,
+    "resetH": 3000
+  },
+  "bg": {
+    "w": 3680,
+    "h": 3680
+  },
+  "contentHeight": 3680,
+  "main": {
+    "left": 340,
+    "top": 180,
+    "w": 3000,
+    "h": 3000
+  },
+  "texts": [
+    {
+      "left": 1309,
+      "top": 3271,
+      "w": 1063,
+      "h": 120,
+      "segments": [
+        {
+          "type": "img",
+          "value": "",
+          "src": "file:///Volumes/UNITEK/Documents/Development/yiyin/dist-electron/web/logo/canon-w.svg",
+          "x": 30,
+          "y": 25.69,
+          "w": 347,
+          "h": 73,
+          "font": "bold 100.02px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": " ",
+          "x": 377,
+          "y": 96.5,
+          "w": 33.30665588378906,
+          "h": 0,
+          "font": "bold 100.02px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "canon eos r5",
+          "x": 410.30665588378906,
+          "y": 96.5,
+          "w": 622.824462890625,
+          "h": 73,
+          "font": "bold 100.02px PingFang SC, PingFang SC",
+          "color": "#fff"
+        }
+      ]
+    },
+    {
+      "left": 1339,
+      "top": 3391,
+      "w": 1002,
+      "h": 95,
+      "segments": [
+        {
+          "type": "text",
+          "value": "50",
+          "x": 30,
+          "y": 78,
+          "w": 88.00799560546875,
+          "h": 55,
+          "font": "bold 73.34800000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "mm f/",
+          "x": 118.00799560546875,
+          "y": 78,
+          "w": 218.4798126220703,
+          "h": 68,
+          "font": "bold 73.34800000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "2.8",
+          "x": 336.48780822753906,
+          "y": 78,
+          "w": 108.17648315429688,
+          "h": 55,
+          "font": "bold 73.34800000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": " ",
+          "x": 444.66429138183594,
+          "y": 78,
+          "w": 24.422210693359375,
+          "h": 0,
+          "font": "bold 73.34800000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "1/125",
+          "x": 469.0865020751953,
+          "y": 78,
+          "w": 184.81678771972656,
+          "h": 68,
+          "font": "bold 73.34800000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "s ISO",
+          "x": 653.9032897949219,
+          "y": 78,
+          "w": 186.3568878173828,
+          "h": 55,
+          "font": "bold 73.34800000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "400",
+          "x": 840.2601776123047,
+          "y": 78,
+          "w": 132.01199340820312,
+          "h": 55,
+          "font": "bold 73.34800000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        }
+      ]
+    },
+    {
+      "left": 1056,
+      "top": 3486,
+      "w": 1568,
+      "h": 194.018,
+      "segments": [
+        {
+          "type": "text",
+          "value": "2024/01/02 03:04:05",
+          "x": 30,
+          "y": 86.5,
+          "w": 838.6676635742188,
+          "h": 77,
+          "font": "83.35000000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": " ",
+          "x": 868.6676635742188,
+          "y": 86.5,
+          "w": 27.755538940429688,
+          "h": 0,
+          "font": "83.35000000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "M",
+          "x": 896.4232025146484,
+          "y": 86.5,
+          "w": 73.51467895507812,
+          "h": 60,
+          "font": "83.35000000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": " ",
+          "x": 969.9378814697266,
+          "y": 86.5,
+          "w": 27.755538940429688,
+          "h": 0,
+          "font": "83.35000000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "评价测光",
+          "x": 997.6934204101562,
+          "y": 86.5,
+          "w": 333.39996337890625,
+          "h": 77,
+          "font": "83.35000000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": " ",
+          "x": 1331.0933837890625,
+          "y": 86.5,
+          "w": 27.755538940429688,
+          "h": 0,
+          "font": "83.35000000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "Auto",
+          "x": 1358.8489227294922,
+          "y": 86.5,
+          "w": 179.8692626953125,
+          "h": 61,
+          "font": "83.35000000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        }
+      ]
+    }
+  ],
+  "mask": {
+    "canvasWidth": 3680,
+    "canvasHeight": 3680,
+    "rate": 1,
+    "rectX": 341,
+    "rectY": 180,
+    "rectWidth": 2998,
+    "rectHeight": 2998,
+    "cornerRadius": 63.00000000000001,
+    "blur": 180,
+    "overlayColor": "rgba(180, 180, 180, 0.2)",
+    "averageBrightness": 8.350657490548205
+  },
+  "exif": {
+    "Make": "Canon",
+    "Model": "Canon EOS R5",
+    "LensMake": "Canon",
+    "LensModel": "RF50mm F1.2 L USM",
+    "FNumber": "2.8",
+    "ISO": "400",
+    "FocalLength": "50",
+    "FocalLengthIn35mmFormat": "50",
+    "ExposureTime": "1/125",
+    "DateTimeOriginal": "2024/01/02 03:04:05",
+    "ExposureCompensation": "0",
+    "WhiteBalance": "Auto",
+    "ExposureProgram": "M",
+    "MeteringMode": "评价测光"
+  },
+  "composite": {
+    "width": 3680,
+    "height": 3680,
+    "format": "jpeg",
+    "quality": 100
+  }
+}

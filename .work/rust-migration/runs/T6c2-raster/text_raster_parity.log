@@ -1,0 +1,22 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 11.90s
+────────────
+ Nextest run ID 15a00fe2-bf5b-4e86-9f79-ccbb75cd0f53 with nextest profile: default
+    Starting 1 test across 24 binaries (185 tests skipped)
+        SLOW [> 60.000s] (───) yiyin-core::text_raster_parity text_raster_parity
+        SLOW [>120.000s] (───) yiyin-core::text_raster_parity text_raster_parity
+        SLOW [>180.000s] (───) yiyin-core::text_raster_parity text_raster_parity
+        SLOW [>240.000s] (───) yiyin-core::text_raster_parity text_raster_parity
+        PASS [ 246.816s] (1/1) yiyin-core::text_raster_parity text_raster_parity
+  stdout ───
+
+    running 1 test
+    test text_raster_parity has been running for over 60 seconds
+    比较了 205 个夹具、353 个图层：PingFang 纯文字 168 层（IoU 最低 1.0000，平均差最大 0.000，逐像素全同 168）；含合成粗体 15 层（IoU 最低 0.9499，平均差最大 6.902，逐像素全同 0）；含图标 153 层（IoU 最低 0.9879，平均差最大 0.759，逐像素全同 39）；混合 16 层（图标区 IoU 最低 0.9978，平均差最大 0.311；文字区 IoU 最低 0.9670，平均差最大 4.025）
+    T6b 已知偏差层单独报告：font-fredericka/dji_fc3582_small_dark3 text_1 尺寸：黄金 323×27（geometry w=323），Rust 324×27，IoU 0.8258，平均差 12.179
+    test text_raster_parity ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 246.80s
+
+
+────────────
+     Summary [ 246.816s] 1 test run: 1 passed (1 slow), 185 skipped

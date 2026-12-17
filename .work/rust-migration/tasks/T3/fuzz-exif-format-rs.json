@@ -1,0 +1,784 @@
+{
+  "seed": 1,
+  "rounds": 1,
+  "cases": 400,
+  "passed": 191,
+  "failed": 209,
+  "missing": [],
+  "mismatches": [
+    {
+      "fn": "formatField",
+      "args": [
+        true,
+        "a"
+      ],
+      "expected": {
+        "error": "Cannot create property 'Make' on boolean 'true'",
+        "error_type": "TypeError"
+      },
+      "actual": {
+        "ok": {
+          "$undefined": true
+        }
+      }
+    },
+    {
+      "fn": "formatField",
+      "args": [
+        true,
+        "ns:key.path"
+      ],
+      "expected": {
+        "error": "Cannot create property 'Make' on boolean 'true'",
+        "error_type": "TypeError"
+      },
+      "actual": {
+        "ok": {
+          "$undefined": true
+        }
+      }
+    },
+    {
+      "fn": "formatField",
+      "args": [
+        true,
+        "a:b:c"
+      ],
+      "expected": {
+        "error": "Cannot create property 'Make' on boolean 'true'",
+        "error_type": "TypeError"
+      },
+      "actual": {
+        "ok": {
+          "$undefined": true
+        }
+      }
+    },
+    {
+      "fn": "formatField",
+      "args": [
+        true,
+        "straße"
+      ],
+      "expected": {
+        "error": "Cannot create property 'Make' on boolean 'true'",
+        "error_type": "TypeError"
+      },
+      "actual": {
+        "ok": {
+          "$undefined": true
+        }
+      }
+    },
+    {
+      "fn": "formatField",
+      "args": [
+        "x",
+        "aba.b.c"
+      ],
+      "expected": {
+        "error": "Cannot create property 'Make' on string 'x'",
+        "error_type": "TypeError"
+      },
+      "actual": {
+        "ok": {
+          "$undefined": true
+        }
+      }
+    },
+    {
+      "fn": "formatField",
+      "args": [
+        "OUNT} I",
+        "{name} has {count} items"
+      ],
+      "expected": {
+        "error": "Cannot create property 'Make' on string 'OUNT} I'",
+        "error_type": "TypeError"
+      },
+      "actual": {
+        "ok": {
+          "$undefined": true
+        }
+      }
+    },
+    {
+      "fn": "formatField",
+      "args": [
+        "x",
+        "日本語のテキスト"
+      ],
+      "expected": {
+        "error": "Cannot create property 'Make' on string 'x'",
+        "error_type": "TypeError"
+      },
+      "actual": {
+        "ok": {
+          "$undefined": true
+        }
+      }
+    },
+    {
+      "fn": "formatField",
+      "args": [
+        "x",
+        "emoji 👍🏽 mix"
+      ],
+      "expected": {
+        "error": "Cannot create property 'Make' on string 'x'",
+        "error_type": "TypeError"
+      },
+      "actual": {
+        "ok": {
+          "$undefined": true
+        }
+      }
+    },
+    {
+      "fn": "formatField",
+      "args": [
+        "c",
+        "abc"
+      ],
+      "expected": {
+        "error": "Cannot create property 'Make' on string 'c'",
+        "error_type": "TypeError"
+      },
+      "actual": {
+        "ok": {
+          "$undefined": true
+        }
+      }
+    },
+    {
+      "fn": "formatAll",
+      "args": [
+        {}
+      ],
+      "expected": {
+        "ok": {
+          "Make": "",
+          "Model": "",
+          "LensMake": "",
+          "LensModel": "",
+          "FNumber": {
+            "$undefined": true
+          },
+          "ISO": "",
+          "FocalLength": "",
+          "FocalLengthIn35mmFormat": "",
+          "ExposureTime": "",
+          "DateTimeOriginal": {
+            "$undefined": true
+          },
+          "ExposureCompensation": {
+            "$undefined": true
+          },
+          "WhiteBalance": {
+            "$undefined": true
+          },
+          "ExposureProgram": {
+            "$undefined": true
+          },
+          "MeteringMode": {
+            "$undefined": true
+          }
+        }
+      },
+      "actual": {
+        "ok": {
+          "Make": "",
+          "Model": "",
+          "LensMake": "",
+          "LensModel": "",
+          "FNumber": "",
+          "ISO": "",
+          "FocalLength": "",
+          "FocalLengthIn35mmFormat": "",
+          "ExposureTime": "",
+          "DateTimeOriginal": "",
+          "ExposureCompensation": "",
+          "WhiteBalance": "",
+          "ExposureProgram": "",
+          "MeteringMode": ""
+        }
+      }
+    },
+    {
+      "fn": "formatAll",
+      "args": [
+        {
+          "2": {},
+          "😀": null
+        }
+      ],
+      "expected": {
+        "ok": {
+          "Make": "",
+          "Model": "",
+          "LensMake": "",
+          "LensModel": "",
+          "FNumber": {
+            "$undefined": true
+          },
+          "ISO": "",
+          "FocalLength": "",
+          "FocalLengthIn35mmFormat": "",
+          "ExposureTime": "",
+          "DateTimeOriginal": {
+            "$undefined": true
+          },
+          "ExposureCompensation": {
+            "$undefined": true
+          },
+          "WhiteBalance": {
+            "$undefined": true
+          },
+          "ExposureProgram": {
+            "$undefined": true
+          },
+          "MeteringMode": {
+            "$undefined": true
+          }
+        }
+      },
+      "actual": {
+        "ok": {
+          "Make": "",
+          "Model": "",
+          "LensMake": "",
+          "LensModel": "",
+          "FNumber": "",
+          "ISO": "",
+          "FocalLength": "",
+          "FocalLengthIn35mmFormat": "",
+          "ExposureTime": "",
+          "DateTimeOriginal": "",
+          "ExposureCompensation": "",
+          "WhiteBalance": "",
+          "ExposureProgram": "",
+          "MeteringMode": ""
+        }
+      }
+    },
+    {
+      "fn": "formatAll",
+      "args": [
+        {
+          "b": true,
+          "a.b": {
+            "a": {
+              "b": "c"
+            }
+          }
+        }
+      ],
+      "expected": {
+        "ok": {
+          "Make": "",
+          "Model": "",
+          "LensMake": "",
+          "LensModel": "",
+          "FNumber": {
+            "$undefined": true
+          },
+          "ISO": "",
+          "FocalLength": "",
+          "FocalLengthIn35mmFormat": "",
+          "ExposureTime": "",
+          "DateTimeOriginal": {
+            "$undefined": true
+          },
+          "ExposureCompensation": {
+            "$undefined": true
+          },
+          "WhiteBalance": {
+            "$undefined": true
+          },
+          "ExposureProgram": {
+            "$undefined": true
+          },
+          "MeteringMode": {
+            "$undefined": true
+          }
+        }
+      },
+      "actual": {
+        "ok": {
+          "Make": "",
+          "Model": "",
+          "LensMake": "",
+          "LensModel": "",
+          "FNumber": "",
+          "ISO": "",
+          "FocalLength": "",
+          "FocalLengthIn35mmFormat": "",
+          "ExposureTime": "",
+          "DateTimeOriginal": "",
+          "ExposureCompensation": "",
+          "WhiteBalance": "",
+          "ExposureProgram": "",
+          "MeteringMode": ""
+        }
+      }
+    },
+    {
+      "fn": "formatAll",
+      "args": [
+        []
+      ],
+      "expected": {
+        "ok": {
+          "Make": "",
+          "Model": "",
+          "LensMake": "",
+          "LensModel": "",
+          "FNumber": {
+            "$undefined": true
+          },
+          "ISO": "",
+          "FocalLength": "",
+          "FocalLengthIn35mmFormat": "",
+          "ExposureTime": "",
+          "DateTimeOriginal": {
+            "$undefined": true
+          },
+          "ExposureCompensation": {
+            "$undefined": true
+          },
+          "WhiteBalance": {
+            "$undefined": true
+          },
+          "ExposureProgram": {
+            "$undefined": true
+          },
+          "MeteringMode": {
+            "$undefined": true
+          }
+        }
+      },
+      "actual": {
+        "ok": {
+          "Make": "",
+          "Model": "",
+          "LensMake": "",
+          "LensModel": "",
+          "FNumber": "",
+          "ISO": "",
+          "FocalLength": "",
+          "FocalLengthIn35mmFormat": "",
+          "ExposureTime": "",
+          "DateTimeOriginal": "",
+          "ExposureCompensation": "",
+          "WhiteBalance": "",
+          "ExposureProgram": "",
+          "MeteringMode": ""
+        }
+      }
+    },
+    {
+      "fn": "formatAll",
+      "args": [
+        {
+          "10": 0,
+          "home": "x"
+        }
+      ],
+      "expected": {
+        "ok": {
+          "Make": "",
+          "Model": "",
+          "LensMake": "",
+          "LensModel": "",
+          "FNumber": {
+            "$undefined": true
+          },
+          "ISO": "",
+          "FocalLength": "",
+          "FocalLengthIn35mmFormat": "",
+          "ExposureTime": "",
+          "DateTimeOriginal": {
+            "$undefined": true
+          },
+          "ExposureCompensation": {
+            "$undefined": true
+          },
+          "WhiteBalance": {
+            "$undefined": true
+          },
+          "ExposureProgram": {
+            "$undefined": true
+          },
+          "MeteringMode": {
+            "$undefined": true
+          }
+        }
+      },
+      "actual": {
+        "ok": {
+          "Make": "",
+          "Model": "",
+          "LensMake": "",
+          "LensModel": "",
+          "FNumber": "",
+          "ISO": "",
+          "FocalLength": "",
+          "FocalLengthIn35mmFormat": "",
+          "ExposureTime": "",
+          "DateTimeOriginal": "",
+          "ExposureCompensation": "",
+          "WhiteBalance": "",
+          "ExposureProgram": "",
+          "MeteringMode": ""
+        }
+      }
+    },
+    {
+      "fn": "formatAll",
+      "args": [
+        {
+          "ünï": 0
+        }
+      ],
+      "expected": {
+        "ok": {
+          "Make": "",
+          "Model": "",
+          "LensMake": "",
+          "LensModel": "",
+          "FNumber": {
+            "$undefined": true
+          },
+          "ISO": "",
+          "FocalLength": "",
+          "FocalLengthIn35mmFormat": "",
+          "ExposureTime": "",
+          "DateTimeOriginal": {
+            "$undefined": true
+          },
+          "ExposureCompensation": {
+            "$undefined": true
+          },
+          "WhiteBalance": {
+            "$undefined": true
+          },
+          "ExposureProgram": {
+            "$undefined": true
+          },
+          "MeteringMode": {
+            "$undefined": true
+          }
+        }
+      },
+      "actual": {
+        "ok": {
+          "Make": "",
+          "Model": "",
+          "LensMake": "",
+          "LensModel": "",
+          "FNumber": "",
+          "ISO": "",
+          "FocalLength": "",
+          "FocalLengthIn35mmFormat": "",
+          "ExposureTime": "",
+          "DateTimeOriginal": "",
+          "ExposureCompensation": "",
+          "WhiteBalance": "",
+          "ExposureProgram": "",
+          "MeteringMode": ""
+        }
+      }
+    },
+    {
+      "fn": "formatAll",
+      "args": [
+        {
+          "a": [],
+          "title": []
+        }
+      ],
+      "expected": {
+        "ok": {
+          "Make": "",
+          "Model": "",
+          "LensMake": "",
+          "LensModel": "",
+          "FNumber": {
+            "$undefined": true
+          },
+          "ISO": "",
+          "FocalLength": "",
+          "FocalLengthIn35mmFormat": "",
+          "ExposureTime": "",
+          "DateTimeOriginal": {
+            "$undefined": true
+          },
+          "ExposureCompensation": {
+            "$undefined": true
+          },
+          "WhiteBalance": {
+            "$undefined": true
+          },
+          "ExposureProgram": {
+            "$undefined": true
+          },
+          "MeteringMode": {
+            "$undefined": true
+          }
+        }
+      },
+      "actual": {
+        "ok": {
+          "Make": "",
+          "Model": "",
+          "LensMake": "",
+          "LensModel": "",
+          "FNumber": "",
+          "ISO": "",
+          "FocalLength": "",
+          "FocalLengthIn35mmFormat": "",
+          "ExposureTime": "",
+          "DateTimeOriginal": "",
+          "ExposureCompensation": "",
+          "WhiteBalance": "",
+          "ExposureProgram": "",
+          "MeteringMode": ""
+        }
+      }
+    },
+    {
+      "fn": "formatAll",
+      "args": [
+        {
+          "😀": 0,
+          "a": {},
+          "a.b": [
+            "a",
+            1
+          ]
+        }
+      ],
+      "expected": {
+        "ok": {
+          "Make": "",
+          "Model": "",
+          "LensMake": "",
+          "LensModel": "",
+          "FNumber": {
+            "$undefined": true
+          },
+          "ISO": "",
+          "FocalLength": "",
+          "FocalLengthIn35mmFormat": "",
+          "ExposureTime": "",
+          "DateTimeOriginal": {
+            "$undefined": true
+          },
+          "ExposureCompensation": {
+            "$undefined": true
+          },
+          "WhiteBalance": {
+            "$undefined": true
+          },
+          "ExposureProgram": {
+            "$undefined": true
+          },
+          "MeteringMode": {
+            "$undefined": true
+          }
+        }
+      },
+      "actual": {
+        "ok": {
+          "Make": "",
+          "Model": "",
+          "LensMake": "",
+          "LensModel": "",
+          "FNumber": "",
+          "ISO": "",
+          "FocalLength": "",
+          "FocalLengthIn35mmFormat": "",
+          "ExposureTime": "",
+          "DateTimeOriginal": "",
+          "ExposureCompensation": "",
+          "WhiteBalance": "",
+          "ExposureProgram": "",
+          "MeteringMode": ""
+        }
+      }
+    },
+    {
+      "fn": "formatAll",
+      "args": [
+        {
+          "nav": {
+            "a": "b"
+          }
+        }
+      ],
+      "expected": {
+        "ok": {
+          "Make": "",
+          "Model": "",
+          "LensMake": "",
+          "LensModel": "",
+          "FNumber": {
+            "$undefined": true
+          },
+          "ISO": "",
+          "FocalLength": "",
+          "FocalLengthIn35mmFormat": "",
+          "ExposureTime": "",
+          "DateTimeOriginal": {
+            "$undefined": true
+          },
+          "ExposureCompensation": {
+            "$undefined": true
+          },
+          "WhiteBalance": {
+            "$undefined": true
+          },
+          "ExposureProgram": {
+            "$undefined": true
+          },
+          "MeteringMode": {
+            "$undefined": true
+          }
+        }
+      },
+      "actual": {
+        "ok": {
+          "Make": "",
+          "Model": "",
+          "LensMake": "",
+          "LensModel": "",
+          "FNumber": "",
+          "ISO": "",
+          "FocalLength": "",
+          "FocalLengthIn35mmFormat": "",
+          "ExposureTime": "",
+          "DateTimeOriginal": "",
+          "ExposureCompensation": "",
+          "WhiteBalance": "",
+          "ExposureProgram": "",
+          "MeteringMode": ""
+        }
+      }
+    },
+    {
+      "fn": "formatAll",
+      "args": [
+        {
+          "a.b": null
+        }
+      ],
+      "expected": {
+        "ok": {
+          "Make": "",
+          "Model": "",
+          "LensMake": "",
+          "LensModel": "",
+          "FNumber": {
+            "$undefined": true
+          },
+          "ISO": "",
+          "FocalLength": "",
+          "FocalLengthIn35mmFormat": "",
+          "ExposureTime": "",
+          "DateTimeOriginal": {
+            "$undefined": true
+          },
+          "ExposureCompensation": {
+            "$undefined": true
+          },
+          "WhiteBalance": {
+            "$undefined": true
+          },
+          "ExposureProgram": {
+            "$undefined": true
+          },
+          "MeteringMode": {
+            "$undefined": true
+          }
+        }
+      },
+      "actual": {
+        "ok": {
+          "Make": "",
+          "Model": "",
+          "LensMake": "",
+          "LensModel": "",
+          "FNumber": "",
+          "ISO": "",
+          "FocalLength": "",
+          "FocalLengthIn35mmFormat": "",
+          "ExposureTime": "",
+          "DateTimeOriginal": "",
+          "ExposureCompensation": "",
+          "WhiteBalance": "",
+          "ExposureProgram": "",
+          "MeteringMode": ""
+        }
+      }
+    },
+    {
+      "fn": "formatAll",
+      "args": [
+        {
+          "b": {},
+          "a": null
+        }
+      ],
+      "expected": {
+        "ok": {
+          "Make": "",
+          "Model": "",
+          "LensMake": "",
+          "LensModel": "",
+          "FNumber": {
+            "$undefined": true
+          },
+          "ISO": "",
+          "FocalLength": "",
+          "FocalLengthIn35mmFormat": "",
+          "ExposureTime": "",
+          "DateTimeOriginal": {
+            "$undefined": true
+          },
+          "ExposureCompensation": {
+            "$undefined": true
+          },
+          "WhiteBalance": {
+            "$undefined": true
+          },
+          "ExposureProgram": {
+            "$undefined": true
+          },
+          "MeteringMode": {
+            "$undefined": true
+          }
+        }
+      },
+      "actual": {
+        "ok": {
+          "Make": "",
+          "Model": "",
+          "LensMake": "",
+          "LensModel": "",
+          "FNumber": "",
+          "ISO": "",
+          "FocalLength": "",
+          "FocalLengthIn35mmFormat": "",
+          "ExposureTime": "",
+          "DateTimeOriginal": "",
+          "ExposureCompensation": "",
+          "WhiteBalance": "",
+          "ExposureProgram": "",
+          "MeteringMode": ""
+        }
+      }
+    }
+  ],
+  "kept": 0,
+  "recording": "/Volumes/UNITEK/Documents/Development/yiyin/rust/exif-format-rs/cases.jsonl"
+}

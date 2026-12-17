@@ -1,0 +1,388 @@
+{
+  "schemaVersion": "mimosa-finding-ledger-batch/v1",
+  "batchId": "stop-20261216T111223636Z-43667-c65d33670f53",
+  "runId": "20261216T111223636Z-43667-c65d33670f53",
+  "runStatus": "inconclusive",
+  "coverage": {
+    "status": "partial",
+    "reasons": [
+      {
+        "code": "candidate_limit_exceeded",
+        "stage": "candidate-select",
+        "target": "dist-electron/preload/index.js",
+        "detail": "57 changed reviewable file(s) were not scanned because the limit is 20",
+        "affectsCompletion": true
+      },
+      {
+        "code": "baseline_snapshot_unreadable",
+        "stage": "baseline-read",
+        "target": "scripts/legacy-batch/bootstrap.ts",
+        "detail": "file is missing from task baseline",
+        "affectsCompletion": true
+      },
+      {
+        "code": "baseline_snapshot_unreadable",
+        "stage": "baseline-read",
+        "target": "scripts/legacy-batch/cli.ts",
+        "detail": "file is missing from task baseline",
+        "affectsCompletion": true
+      },
+      {
+        "code": "baseline_snapshot_unreadable",
+        "stage": "baseline-read",
+        "target": "scripts/legacy-batch/fixtures.ts",
+        "detail": "file is missing from task baseline",
+        "affectsCompletion": true
+      },
+      {
+        "code": "baseline_snapshot_unreadable",
+        "stage": "baseline-read",
+        "target": "scripts/legacy-batch/main.ts",
+        "detail": "file is missing from task baseline",
+        "affectsCompletion": true
+      },
+      {
+        "code": "baseline_snapshot_unreadable",
+        "stage": "baseline-read",
+        "target": "scripts/legacy-batch/runtime.ts",
+        "detail": "file is missing from task baseline",
+        "affectsCompletion": true
+      },
+      {
+        "code": "baseline_snapshot_unreadable",
+        "stage": "baseline-read",
+        "target": "dist-electron/web/assets/main-D6deRXoo.js",
+        "detail": "file is missing from task baseline",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/telemetry_ts.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/dispatch-omp.sh",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "web/util/util.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "web/store/config.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "web/modules/text-tool/index.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "web/modules/image-tool/index.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "scripts/legacy-batch/bootstrap.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "scripts/legacy-batch/cli.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "scripts/legacy-batch/fixtures.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "scripts/legacy-batch/main.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "scripts/legacy-batch/runtime.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "electron/src/modules/image-tool/index.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "electron/src/modules/image-tool/interface.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "electron/src/common/queue.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "electron/preload/index.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "electron/main/app.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "electron/main/index.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "dist-electron/web/assets/main-D6deRXoo.js",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "stop_budget_exhausted",
+        "stage": "supply-chain-check",
+        "target": ".",
+        "detail": "focused supply-chain check was not run before the gate budget",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "candidate-select",
+        "target": "dist-electron/preload/index.js",
+        "detail": "candidate_limit_exceeded: 57 changed reviewable file(s) were not scanned because the limit is 20",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "baseline-read",
+        "target": "scripts/legacy-batch/bootstrap.ts",
+        "detail": "baseline_snapshot_unreadable: file is missing from task baseline",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "baseline-read",
+        "target": "scripts/legacy-batch/cli.ts",
+        "detail": "baseline_snapshot_unreadable: file is missing from task baseline",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "baseline-read",
+        "target": "scripts/legacy-batch/fixtures.ts",
+        "detail": "baseline_snapshot_unreadable: file is missing from task baseline",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "baseline-read",
+        "target": "scripts/legacy-batch/main.ts",
+        "detail": "baseline_snapshot_unreadable: file is missing from task baseline",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "baseline-read",
+        "target": "scripts/legacy-batch/runtime.ts",
+        "detail": "baseline_snapshot_unreadable: file is missing from task baseline",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "baseline-read",
+        "target": "dist-electron/web/assets/main-D6deRXoo.js",
+        "detail": "baseline_snapshot_unreadable: file is missing from task baseline",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/telemetry_ts.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/dispatch-omp.sh",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "web/util/util.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "web/store/config.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "web/modules/text-tool/index.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "web/modules/image-tool/index.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "scripts/legacy-batch/bootstrap.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "scripts/legacy-batch/cli.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "scripts/legacy-batch/fixtures.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "scripts/legacy-batch/main.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "scripts/legacy-batch/runtime.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "electron/src/modules/image-tool/index.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "electron/src/modules/image-tool/interface.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "electron/src/common/queue.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "electron/preload/index.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "electron/main/app.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "electron/main/index.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "dist-electron/web/assets/main-D6deRXoo.js",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "supply-chain-check",
+        "target": ".",
+        "detail": "stop_budget_exhausted: focused supply-chain check was not run before the gate budget",
+        "affectsCompletion": true
+      }
+    ]
+  },
+  "source": {
+    "component": "zcode-hook",
+    "operationId": "Stop"
+  },
+  "revision": "f8de57a9b04885c3619d18843a89bd504b3e585a",
+  "diffHash": "31d05858e15770a66b09437f3549f6b2e84e90b227cabd1110f87c58da5d1f55",
+  "rulesVersion": "unavailable",
+  "sessionHash": "4cea08b761f62e48ab454c51ff14db25cfc13cd49dc2906a064c5c7cb4d72d67",
+  "reportRef": ".mimosa/reports/task-review-sess_cd4a18ed-595b-47d3-a639-2d7284f922ec-20261216T111223636Z-43667-c65d33670f53.json",
+  "events": [],
+  "observedFindingIds": [],
+  "verifiedFiles": [],
+  "recordedAt": "2026-12-16T11:12:23.956Z"
+}

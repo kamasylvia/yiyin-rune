@@ -1,0 +1,179 @@
+{
+  "input": {
+    "width": 6048,
+    "height": 4024,
+    "orientation": 1,
+    "density": 72,
+    "orientedWidth": 6048,
+    "orientedHeight": 4024
+  },
+  "reset": {
+    "resetW": 6048,
+    "resetH": 4024
+  },
+  "bg": {
+    "w": 7209,
+    "h": 4796
+  },
+  "contentHeight": 4796,
+  "main": {
+    "left": 581,
+    "top": 242,
+    "w": 6048,
+    "h": 4024
+  },
+  "texts": [
+    {
+      "left": 3216,
+      "top": 4387,
+      "w": 778,
+      "h": 161,
+      "segments": [
+        {
+          "type": "img",
+          "value": "",
+          "src": "file:///Volumes/UNITEK/Documents/Development/yiyin/dist-electron/web/logo/nikon-w.svg",
+          "x": 30,
+          "y": 34.44,
+          "w": 354,
+          "h": 98,
+          "font": "bold 134.16px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": " ",
+          "x": 384,
+          "y": 129.5,
+          "w": 44.67527770996094,
+          "h": 0,
+          "font": "bold 134.16px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "ℤ 6 II",
+          "x": 428.67527770996094,
+          "y": 129.5,
+          "w": 319.575927734375,
+          "h": 100,
+          "font": "bold 134.16px PingFang SC, PingFang SC",
+          "color": "#fff"
+        }
+      ]
+    },
+    {
+      "left": 2943,
+      "top": 4548,
+      "w": 1323,
+      "h": 247.744,
+      "segments": [
+        {
+          "type": "text",
+          "value": "50",
+          "x": 30,
+          "y": 104,
+          "w": 118.05596923828125,
+          "h": 73,
+          "font": "bold 98.38400000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "mm f/",
+          "x": 148.05596923828125,
+          "y": 104,
+          "w": 293.073974609375,
+          "h": 91,
+          "font": "bold 98.38400000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "2.8",
+          "x": 441.12994384765625,
+          "y": 104,
+          "w": 145.11045837402344,
+          "h": 73,
+          "font": "bold 98.38400000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": " ",
+          "x": 586.2404022216797,
+          "y": 104,
+          "w": 32.760528564453125,
+          "h": 0,
+          "font": "bold 98.38400000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "1/125",
+          "x": 619.0009307861328,
+          "y": 104,
+          "w": 247.9175262451172,
+          "h": 91,
+          "font": "bold 98.38400000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "s ISO",
+          "x": 866.91845703125,
+          "y": 104,
+          "w": 249.9835205078125,
+          "h": 73,
+          "font": "bold 98.38400000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "400",
+          "x": 1116.9019775390625,
+          "y": 104,
+          "w": 177.08395385742188,
+          "h": 73,
+          "font": "bold 98.38400000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        }
+      ]
+    }
+  ],
+  "mask": {
+    "canvasWidth": 7209,
+    "canvasHeight": 4796,
+    "rate": 1,
+    "rectX": 582,
+    "rectY": 242,
+    "rectWidth": 6046,
+    "rectHeight": 4022,
+    "cornerRadius": 84.504,
+    "blur": 241.44,
+    "overlayColor": "rgba(0, 0, 0, 0.2)",
+    "averageBrightness": 119.33896530536087
+  },
+  "exif": {
+    "Make": "NIKON CORPORATION",
+    "Model": "NIKON Z 6_2",
+    "LensMake": "NIKON",
+    "LensModel": "NIKKOR Z 24-70mm f/2.8 S",
+    "FNumber": "2.8",
+    "ISO": "400",
+    "FocalLength": "50",
+    "FocalLengthIn35mmFormat": "50",
+    "ExposureTime": "1/125",
+    "DateTimeOriginal": "2024/01/02 03:04:05",
+    "ExposureCompensation": "0",
+    "WhiteBalance": "Auto",
+    "ExposureProgram": "M",
+    "MeteringMode": "评价测光"
+  },
+  "composite": {
+    "width": 7209,
+    "height": 4796,
+    "format": "jpeg",
+    "quality": 100
+  }
+}

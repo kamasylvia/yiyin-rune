@@ -1,0 +1,77 @@
+warning[license-not-encountered]: license was not encountered
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/deny.toml:19:4
+   │
+19 │   "Apache-2.0 WITH LLVM-exception",
+   │    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ unmatched license allowance
+
+warning[license-not-encountered]: license was not encountered
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/deny.toml:22:4
+   │
+22 │   "ISC",
+   │    ━━━ unmatched license allowance
+
+warning[duplicate]: found 2 duplicate entries for crate 'bitflags'
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/Cargo.lock:13:1
+   │  
+13 │ ╭ bitflags 1.3.2 registry+https://github.com/rust-lang/crates.io-index
+14 │ │ bitflags 2.13.2 registry+https://github.com/rust-lang/crates.io-index
+   │ ╰─────────────────────────────────────────────────────────────────────┘ lock entries
+   │  
+   ├ bitflags v1.3.2
+     └── png v0.17.16
+         ├── tiny-skia v0.11.4
+         │   ├── resvg v0.45.1
+         │   │   └── yiyin-core v0.1.0
+         │   │       └── yiyin-cli v0.1.0
+         │   └── yiyin-core v0.1.0 (*)
+         └── yiyin-core v0.1.0 (*)
+   ├ bitflags v2.13.2
+     ├── objc2-core-foundation v0.3.2
+     │   ├── objc2-core-graphics v0.3.2
+     │   │   ├── objc2-core-text v0.3.2
+     │   │   │   └── yiyin-platform v0.1.0
+     │   │   │       └── yiyin-core v0.1.0
+     │   │   │           └── yiyin-cli v0.1.0
+     │   │   └── yiyin-platform v0.1.0 (*)
+     │   ├── objc2-core-text v0.3.2 (*)
+     │   └── yiyin-platform v0.1.0 (*)
+     ├── objc2-core-graphics v0.3.2 (*)
+     ├── objc2-core-text v0.3.2 (*)
+     ├── proptest v1.12.0
+     │   └── (dev) yiyin-core v0.1.0 (*)
+     ├── rustix v1.1.6
+     │   └── tempfile v3.27.0
+     │       ├── proptest v1.12.0 (*)
+     │       └── rusty-fork v0.3.1
+     │           └── proptest v1.12.0 (*)
+     └── rustybuzz v0.20.1
+         └── yiyin-core v0.1.0 (*)
+
+warning[duplicate]: found 2 duplicate entries for crate 'miniz_oxide'
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/Cargo.lock:50:1
+   │  
+50 │ ╭ miniz_oxide 0.8.9 registry+https://github.com/rust-lang/crates.io-index
+51 │ │ miniz_oxide 0.9.1 registry+https://github.com/rust-lang/crates.io-index
+   │ ╰───────────────────────────────────────────────────────────────────────┘ lock entries
+   │  
+   ├ miniz_oxide v0.8.9
+     └── png v0.17.16
+         ├── tiny-skia v0.11.4
+         │   ├── resvg v0.45.1
+         │   │   └── yiyin-core v0.1.0
+         │   │       └── yiyin-cli v0.1.0
+         │   └── yiyin-core v0.1.0 (*)
+         └── yiyin-core v0.1.0 (*)
+   ├ miniz_oxide v0.9.1
+     └── flate2 v1.1.11
+         ├── png v0.17.16
+         │   ├── tiny-skia v0.11.4
+         │   │   ├── resvg v0.45.1
+         │   │   │   └── yiyin-core v0.1.0
+         │   │   │       └── yiyin-cli v0.1.0
+         │   │   └── yiyin-core v0.1.0 (*)
+         │   └── yiyin-core v0.1.0 (*)
+         └── usvg v0.45.1
+             └── resvg v0.45.1 (*)
+
+advisories ok, bans ok, licenses ok, sources ok

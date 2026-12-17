@@ -1,0 +1,43 @@
+# L629.message.content[0].text
+# 4522 字
+
+[.work/rust-migration/tasks/T6c2/omp-report.md]
+1:# T6c2 实施报告（T6c 收尾）
+…
+16:## 六件事的实现位置与取舍
+…
+79:### 2.6 Q14：PingFang 按描述符从文件建（只动 `yiyin-platform`）
+…
+81:- 根 `Cargo.toml`：`objc2-core-text` 加 `"CTFontManager"` feature，`objc2-core-foundation` 加 `"CFURL"` feature；未新增 crate，`Cargo.lock` 无变化。
+…
+90:- 计时（release，`default/sony_a7m4_square` 新进程 5 次）：0.020、0.019、0.019、0.020、0.019 秒，中位数 0.019 秒（要求 <1 秒）。未在提交代码里留计时输出。
+91:
+92:## 验收清单十条逐条结果（最后一次改代码之后实测）
+93:
+94:最后修改代码是 clippy 修正（`bold_paths` 加 `#[expect(clippy::fn_params_excessive_bools)]`、`glyph.rs` 测试的 `as_chunks`、`text_raster_parity.rs` 两处 `#[expect]`）加 `cargo fmt --all`；下面的测试、渲染、计时与门槛都在这些修改之后重新跑过。
+95:
+96:1. **`text_raster_parity` 通过，输出四类**：完整输出为
+97:   `比较了 205 个夹具、353 个图层：PingFang 纯文字 168 层（IoU 最低 1.0000，平均差最大 0.000，逐像素全同 168）；含合成粗体 15 层（IoU 最低 0.9499，平均差最大 6.902，逐像素全同 0）；含图标 153 层（IoU 最低 0.9879，平均差最大 0.759，逐像素全同 39）；混合 16 层（图标区 IoU 最低 0.9978，平均差最大 0.311；文字区 IoU 最低 0.9670，平均差最大 4.025）`
+98:   （另单独报告 T6b 已知偏差层 `font-fredericka/dji_fc3582_small_dark3 text_1` 尺寸 323×27 vs 324×27、IoU 0.8258、平均差 12.179）。纯文字 168 层全同 168、合成粗体 15 层、含图标 153 层、混合 16 层及两区数字均与任务书核对值一致。
+99:2. **2.2 单元测试**：`bold.rs` 三个核心测试（`platform_skew_relation_matches_path_from_commands`、`bold_stroke_runs_in_unskewed_space`、`plain_stroke_matches_direct_stroke`）与平台前提测试 `pingfang_outline_skew_shifts_x_by_y` 均在 185 个测试中通过；降级 `fallback.rs` 既有测试通过。
+100:3. **分支覆盖**：合计 **202/206 = 98.06%**，单文件：`canvas.rs` 12/12、`gamma.rs` 14/14、`glyph.rs` 20/22（90.91%）、`glyph/bold.rs` 28/30（93.33%）、`glyph/fallback.rs` 6/6、`icon.rs` 122/122、`mod.rs` 0/0。到不了的分支及保留依据见 2.3 的逐条清单与「验证结果」说明。覆盖率日志：`.work/rust-migration/tasks/T6c2/cov.json`、`cov.log`。
+101:4. **`font/book.rs`**：415 行（≤600）；`book_tests.rs` 的断言与搬之前相同，`font::book::tests::*` 全部通过；对比开工快照 `crates/yiyin-core/src/font/book.rs` 为改动文件、`book_tests.rs` 为新增文件。
+102:5. **严格对照测试**：`geometry_parity`、`text_geometry_parity` 里已无配置存在性跳过分支；两者通过，`geometry_parity` 输出 `比较了 205 个文件、5102 个字段、0 差异`；`text_geometry_parity` 输出 `比较了 205 个夹具、353 个图层、1737 段：段全等 1730/1737（逐位精确 1730），图层全等 351/353（逐位精确 351）`，8 条钉死已知项全部出现。第一轮已达标的数字完全保持。
+103:6. **Q14**：三处建字体入口改完，回落路径保留，三个单测（等价、`Helvetica` 回落、`PingFangNoSuchFace` 回落）通过。release 构建后 `text-geometry` 五次计时为 0.020、0.020、0.020、0.019、0.021 秒，**中位数 0.020 秒**（要求 <1 秒；上一轮 2.0 秒上下）。耗时判断：Q14 前主要花在 `CTFontCreateWithName` 触发按需字体激活，现在 PingFang 走 `PingFang.ttc` 的字体描述符，启动后只读一次描述符列表，单次进程总耗时已降到 20 ms 级。未在代码里留临时计时。
+104:7. **`render-text` 逐字节一致**：release 重建后重跑九个用例 52 个夹具，`shasum -a 256 -c` 核了 **147 个文件，全部 OK，`NOT_OK=0`**（CLI 失败 0 次）。未改清单、未改输出。
+105:8. **`measure_matches_golden`**：通过，输出 `比较了 537 对：宽度逐位相同 537，其中不走系统回退的 510 对里逐位相同 510；系统回退 27 对宽度最大差 0.000e0；墨迹框最大差（非合成粗体 6.104e-5，合成粗体 228 对 1.878e-1）`，与第一轮数字完全相同。
+106:9. **工程门槛**（全部在最后一次修改之后）：
+107:   - `cargo nextest run --all-targets`：**185 tests run: 185 passed (2 slow), 0 skipped**，EXIT=0（日志在 `.work/rust-migration/tasks/T6c2/nextest.log`）。
+108:   - `cargo test --doc`：EXIT=0，通过（`doctest.log`）。
+109:   - `cargo clippy --all-targets --all-features --locked -- -D warnings`：EXIT=0，干净（`clippy.log`）。
+110:   - `cargo fmt --all -- --check`：EXIT=0。
+111:   - `cargo deny check`：EXIT=0（仅有既有 license/duplicate 警告，无错误）。
+112:   - `cargo machete`：EXIT=0。
+113:   - `cargo build --locked` 与 `cargo build --release --locked`：EXIT=0。
+114:10. **`git status` 对比**：开工快照 `crates` 哈希对比：新增 2 个允许的新文件（`crates/yiyin-core/src/font/book_tests.rs`、`crates/yiyin-platform/src/macos_pingfang.rs`），改动 12 个文件全部在允许清单内（`font/book.rs`、`text/raster/canvas.rs`、`text/raster/glyph.rs`、`text/raster/glyph/bold.rs`、`text/raster/glyph/fallback.rs`、`text/raster/icon.rs`、`text/raster/icon_tests.rs`、`tests/geometry_parity.rs`、`tests/text_geometry_parity.rs`、`tests/text_raster_parity.rs`、`platform/macos.rs`、`platform/macos_tests.rs`）。根 `Cargo.toml` 只加 `CFURL` 与 `CTFontManager` 两个 feature；`Cargo.lock` 与快照逐字节相同（diff 退出 0）。快照比对中出现的 `crates/yiyin-core/tests/text_raster_props.proptest-regressions` 是开工前（mtime 15:04，早于 19:07 的快照生成时间）已被 `.gitignore` 忽略的既有文件，本次未触碰。`git status --short` 显示改动与开工前一致（本仓库基线本就未跟踪 `crates/` 与根 `Cargo.toml`/`Cargo.lock`），未执行任何 git 提交/推送/切换分支。
+115:
+116:## 验证结果摘要与取舍说明
+117:
+118:- **第一轮已达标的数字全部保持**：`measure_matches_golden` 与「背景」一节逐项相同；`text_geometry_parity` 的 205 夹具/353 图层/1737 段、1730/1737 段全等、351/353 图层全等、8 条已知项全部相同；`render-text` 147 个文件与第一轮逐字节相同。
+119:- **2.3 取舍**：`glyph.rs` 的像素计数改写为 `saturating_mul` 是对 `usize::try_from` 不可达失败分支的合法去掉，保持 luma 长度校验语义；`bold.rs`、`icon.rs` 去掉的几处检查均给出恒真/恒假推导，已在上文逐条记录；未为覆盖率改任何产品行为。
+120:- **未做的事 / 范围外发现**：未修改范围外文件；未运行 `rust-anything setup/record`、未运行带 `--keep` 的命令；未向 `runs/` 写文件。任务书范围外未发现需要顺手修的问题。

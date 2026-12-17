@@ -1,0 +1,1158 @@
+[
+  {
+    "case": "solid-white",
+    "fixtures": 5,
+    "passed": true,
+    "layer_pass": {
+      "geometry": 5,
+      "exif": 5,
+      "text": 5,
+      "mask": 5,
+      "main": 5,
+      "bg": 5,
+      "composite": 5,
+      "encode": 5,
+      "metadata": 5
+    },
+    "files_failed": 0,
+    "results": [
+      {
+        "fixture": "canon_r5_square_dark",
+        "passed": true,
+        "layers": {
+          "geometry": {
+            "ok": true,
+            "count": 0,
+            "issues": [],
+            "texts_exact_ratio": 1.0,
+            "segments_exact_ratio": 1.0,
+            "ratios_ok": true
+          },
+          "exif": {
+            "ok": true,
+            "total": 14,
+            "diffs": []
+          },
+          "text": {
+            "ok": true,
+            "layers": 2,
+            "iou_min": 1.0,
+            "mad_max": 0.0
+          },
+          "composite": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "main": {
+            "ok": true,
+            "mad": 0.0,
+            "p99": 0.0,
+            "region": [
+              354,
+              246,
+              2868,
+              2868
+            ]
+          },
+          "mask": {
+            "alpha_mad": 0.0,
+            "alpha_ok": true,
+            "rgb_included_ratio": 0.25980034088142195,
+            "rgb_mad": 0.0,
+            "rgb_p99": 0.0,
+            "rgb_max": 0.0,
+            "rgb_ok": true,
+            "ok": true
+          },
+          "bg": {
+            "ok": true,
+            "golden_corner_mad": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rust_corner_mad": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "expected_color": [
+              255,
+              255,
+              255
+            ]
+          },
+          "encode": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "metadata": {
+            "ok": true,
+            "diffs": [],
+            "orientation_ok": true
+          }
+        },
+        "allowlisted": []
+      },
+      {
+        "fixture": "dji_fc3582_small_dark3",
+        "passed": true,
+        "layers": {
+          "geometry": {
+            "ok": true,
+            "count": 0,
+            "issues": [],
+            "texts_exact_ratio": 1.0,
+            "segments_exact_ratio": 1.0,
+            "ratios_ok": true
+          },
+          "exif": {
+            "ok": true,
+            "total": 14,
+            "diffs": []
+          },
+          "text": {
+            "ok": true,
+            "layers": 2,
+            "iou_min": 1.0,
+            "mad_max": 0.0
+          },
+          "composite": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "main": {
+            "ok": true,
+            "mad": 0.0,
+            "p99": 0.0,
+            "region": [
+              137,
+              75,
+              1158,
+              858
+            ]
+          },
+          "mask": {
+            "alpha_mad": 0.0,
+            "alpha_ok": true,
+            "rgb_included_ratio": 0.19421487603305784,
+            "rgb_mad": 0.0,
+            "rgb_p99": 0.0,
+            "rgb_max": 0.0,
+            "rgb_ok": true,
+            "ok": true
+          },
+          "bg": {
+            "ok": true,
+            "golden_corner_mad": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rust_corner_mad": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "expected_color": [
+              255,
+              255,
+              255
+            ]
+          },
+          "encode": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "metadata": {
+            "ok": true,
+            "diffs": [],
+            "orientation_ok": true
+          }
+        },
+        "allowlisted": []
+      },
+      {
+        "fixture": "fujifilm_xt5_pano_dark2",
+        "passed": true,
+        "layers": {
+          "geometry": {
+            "ok": true,
+            "count": 0,
+            "issues": [],
+            "texts_exact_ratio": 1.0,
+            "segments_exact_ratio": 1.0,
+            "ratios_ok": true
+          },
+          "exif": {
+            "ok": true,
+            "total": 14,
+            "diffs": []
+          },
+          "text": {
+            "ok": true,
+            "layers": 2,
+            "iou_min": 1.0,
+            "mad_max": 0.0
+          },
+          "composite": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "main": {
+            "ok": true,
+            "mad": 0.0,
+            "p99": 0.0,
+            "region": [
+              812,
+              164,
+              7912,
+              1912
+            ]
+          },
+          "mask": {
+            "alpha_mad": 0.0,
+            "alpha_ok": true,
+            "rgb_included_ratio": 0.26863776528206057,
+            "rgb_mad": 0.0,
+            "rgb_p99": 0.0,
+            "rgb_max": 0.0,
+            "rgb_ok": true,
+            "ok": true
+          },
+          "bg": {
+            "ok": true,
+            "golden_corner_mad": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rust_corner_mad": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "expected_color": [
+              255,
+              255,
+              255
+            ]
+          },
+          "encode": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "metadata": {
+            "ok": true,
+            "diffs": [],
+            "orientation_ok": true
+          }
+        },
+        "allowlisted": []
+      },
+      {
+        "fixture": "noexif_small_normal",
+        "passed": true,
+        "layers": {
+          "geometry": {
+            "ok": true,
+            "count": 0,
+            "issues": [],
+            "texts_exact_ratio": 1.0,
+            "segments_exact_ratio": 1.0,
+            "ratios_ok": true
+          },
+          "exif": {
+            "ok": true,
+            "total": 0,
+            "diffs": []
+          },
+          "text": {
+            "ok": true,
+            "layers": 0,
+            "iou_min": 1.0,
+            "mad_max": 0.0
+          },
+          "composite": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "main": {
+            "ok": true,
+            "mad": 0.0,
+            "p99": 0.0,
+            "region": [
+              93,
+              75,
+              1158,
+              858
+            ]
+          },
+          "mask": {
+            "alpha_mad": 0.0,
+            "alpha_ok": true,
+            "rgb_included_ratio": 0.07834101382488479,
+            "rgb_mad": 0.0,
+            "rgb_p99": 0.0,
+            "rgb_max": 0.0,
+            "rgb_ok": true,
+            "ok": true
+          },
+          "bg": {
+            "ok": true,
+            "golden_corner_mad": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rust_corner_mad": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "expected_color": [
+              255,
+              255,
+              255
+            ]
+          },
+          "encode": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "metadata": {
+            "ok": true,
+            "diffs": [],
+            "orientation_ok": true
+          }
+        },
+        "allowlisted": []
+      },
+      {
+        "fixture": "sony_a7m4_square",
+        "passed": true,
+        "layers": {
+          "geometry": {
+            "ok": true,
+            "count": 0,
+            "issues": [],
+            "texts_exact_ratio": 1.0,
+            "segments_exact_ratio": 1.0,
+            "ratios_ok": true
+          },
+          "exif": {
+            "ok": true,
+            "total": 14,
+            "diffs": []
+          },
+          "text": {
+            "ok": true,
+            "layers": 2,
+            "iou_min": 1.0,
+            "mad_max": 0.0
+          },
+          "composite": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "main": {
+            "ok": true,
+            "mad": 0.0,
+            "p99": 0.0,
+            "region": [
+              354,
+              246,
+              2868,
+              2868
+            ]
+          },
+          "mask": {
+            "alpha_mad": 0.0,
+            "alpha_ok": true,
+            "rgb_included_ratio": 0.25980034088142195,
+            "rgb_mad": 0.0,
+            "rgb_p99": 0.0,
+            "rgb_max": 0.0,
+            "rgb_ok": true,
+            "ok": true
+          },
+          "bg": {
+            "ok": true,
+            "golden_corner_mad": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rust_corner_mad": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "expected_color": [
+              255,
+              255,
+              255
+            ]
+          },
+          "encode": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "metadata": {
+            "ok": true,
+            "diffs": [],
+            "orientation_ok": true
+          }
+        },
+        "allowlisted": []
+      }
+    ],
+    "allowlisted": [],
+    "deviated": [],
+    "stats": {
+      "texts_total": 8,
+      "texts_exact": 8,
+      "segments_total": 40,
+      "segments_exact": 40,
+      "exif_total": 56,
+      "exif_exact": 56,
+      "text_iou_min": 1.0,
+      "text_mad_max": 0.0,
+      "encode_mad_max": 0.0
+    }
+  },
+  {
+    "case": "blur-50",
+    "fixtures": 5,
+    "passed": true,
+    "layer_pass": {
+      "geometry": 5,
+      "exif": 5,
+      "text": 5,
+      "mask": 5,
+      "main": 5,
+      "bg": 5,
+      "composite": 5,
+      "encode": 5,
+      "metadata": 5
+    },
+    "files_failed": 0,
+    "results": [
+      {
+        "fixture": "canon_r5_square_dark",
+        "passed": true,
+        "layers": {
+          "geometry": {
+            "ok": true,
+            "count": 0,
+            "issues": [],
+            "texts_exact_ratio": 1.0,
+            "segments_exact_ratio": 1.0,
+            "ratios_ok": true
+          },
+          "exif": {
+            "ok": true,
+            "total": 14,
+            "diffs": []
+          },
+          "text": {
+            "ok": true,
+            "layers": 2,
+            "iou_min": 1.0,
+            "mad_max": 0.0
+          },
+          "composite": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "main": {
+            "ok": true,
+            "mad": 0.0,
+            "p99": 0.0,
+            "region": [
+              354,
+              246,
+              2868,
+              2868
+            ]
+          },
+          "mask": {
+            "alpha_mad": 0.0,
+            "alpha_ok": true,
+            "rgb_included_ratio": 0.25980034088142195,
+            "rgb_mad": 0.0,
+            "rgb_p99": 0.0,
+            "rgb_max": 0.0,
+            "rgb_ok": true,
+            "ok": true
+          },
+          "bg": {
+            "ok": true,
+            "mad": 0.0,
+            "p99": 0.0,
+            "included_ratio": 0.22701079457836215
+          },
+          "encode": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "metadata": {
+            "ok": true,
+            "diffs": [],
+            "orientation_ok": true
+          }
+        },
+        "allowlisted": []
+      },
+      {
+        "fixture": "dji_fc3582_small_dark3",
+        "passed": true,
+        "layers": {
+          "geometry": {
+            "ok": true,
+            "count": 0,
+            "issues": [],
+            "texts_exact_ratio": 1.0,
+            "segments_exact_ratio": 1.0,
+            "ratios_ok": true
+          },
+          "exif": {
+            "ok": true,
+            "total": 14,
+            "diffs": []
+          },
+          "text": {
+            "ok": true,
+            "layers": 2,
+            "iou_min": 1.0,
+            "mad_max": 0.0
+          },
+          "composite": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "main": {
+            "ok": true,
+            "mad": 0.0,
+            "p99": 0.0,
+            "region": [
+              137,
+              75,
+              1158,
+              858
+            ]
+          },
+          "mask": {
+            "alpha_mad": 0.0,
+            "alpha_ok": true,
+            "rgb_included_ratio": 0.19421487603305784,
+            "rgb_mad": 0.0,
+            "rgb_p99": 0.0,
+            "rgb_max": 0.0,
+            "rgb_ok": true,
+            "ok": true
+          },
+          "bg": {
+            "ok": true,
+            "mad": 0.0,
+            "p99": 0.0,
+            "included_ratio": 0.17355371900826447
+          },
+          "encode": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "metadata": {
+            "ok": true,
+            "diffs": [],
+            "orientation_ok": true
+          }
+        },
+        "allowlisted": []
+      },
+      {
+        "fixture": "fujifilm_xt5_pano_dark2",
+        "passed": true,
+        "layers": {
+          "geometry": {
+            "ok": true,
+            "count": 0,
+            "issues": [],
+            "texts_exact_ratio": 1.0,
+            "segments_exact_ratio": 1.0,
+            "ratios_ok": true
+          },
+          "exif": {
+            "ok": true,
+            "total": 14,
+            "diffs": []
+          },
+          "text": {
+            "ok": true,
+            "layers": 2,
+            "iou_min": 1.0,
+            "mad_max": 0.0
+          },
+          "composite": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "main": {
+            "ok": true,
+            "mad": 0.0,
+            "p99": 0.0,
+            "region": [
+              812,
+              164,
+              7912,
+              1912
+            ]
+          },
+          "mask": {
+            "alpha_mad": 0.0,
+            "alpha_ok": true,
+            "rgb_included_ratio": 0.26863776528206057,
+            "rgb_mad": 0.0,
+            "rgb_p99": 0.0,
+            "rgb_max": 0.0,
+            "rgb_ok": true,
+            "ok": true
+          },
+          "bg": {
+            "ok": true,
+            "mad": 0.0,
+            "p99": 0.0,
+            "included_ratio": 0.2609287139488482
+          },
+          "encode": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "metadata": {
+            "ok": true,
+            "diffs": [],
+            "orientation_ok": true
+          }
+        },
+        "allowlisted": []
+      },
+      {
+        "fixture": "noexif_small_normal",
+        "passed": true,
+        "layers": {
+          "geometry": {
+            "ok": true,
+            "count": 0,
+            "issues": [],
+            "texts_exact_ratio": 1.0,
+            "segments_exact_ratio": 1.0,
+            "ratios_ok": true
+          },
+          "exif": {
+            "ok": true,
+            "total": 0,
+            "diffs": []
+          },
+          "text": {
+            "ok": true,
+            "layers": 0,
+            "iou_min": 1.0,
+            "mad_max": 0.0
+          },
+          "composite": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "main": {
+            "ok": true,
+            "mad": 0.0,
+            "p99": 0.0,
+            "region": [
+              93,
+              75,
+              1158,
+              858
+            ]
+          },
+          "mask": {
+            "alpha_mad": 0.0,
+            "alpha_ok": true,
+            "rgb_included_ratio": 0.07834101382488479,
+            "rgb_mad": 0.0,
+            "rgb_p99": 0.0,
+            "rgb_max": 0.0,
+            "rgb_ok": true,
+            "ok": true
+          },
+          "bg": {
+            "ok": true,
+            "mad": 0.0,
+            "p99": 0.0,
+            "included_ratio": 0.07834101382488479
+          },
+          "encode": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "metadata": {
+            "ok": true,
+            "diffs": [],
+            "orientation_ok": true
+          }
+        },
+        "allowlisted": []
+      },
+      {
+        "fixture": "sony_a7m4_square",
+        "passed": true,
+        "layers": {
+          "geometry": {
+            "ok": true,
+            "count": 0,
+            "issues": [],
+            "texts_exact_ratio": 1.0,
+            "segments_exact_ratio": 1.0,
+            "ratios_ok": true
+          },
+          "exif": {
+            "ok": true,
+            "total": 14,
+            "diffs": []
+          },
+          "text": {
+            "ok": true,
+            "layers": 2,
+            "iou_min": 1.0,
+            "mad_max": 0.0
+          },
+          "composite": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "main": {
+            "ok": true,
+            "mad": 0.0,
+            "p99": 0.0,
+            "region": [
+              354,
+              246,
+              2868,
+              2868
+            ]
+          },
+          "mask": {
+            "alpha_mad": 0.0,
+            "alpha_ok": true,
+            "rgb_included_ratio": 0.25980034088142195,
+            "rgb_mad": 0.0,
+            "rgb_p99": 0.0,
+            "rgb_max": 0.0,
+            "rgb_ok": true,
+            "ok": true
+          },
+          "bg": {
+            "ok": true,
+            "mad": 0.0,
+            "p99": 0.0,
+            "included_ratio": 0.23025728431133838
+          },
+          "encode": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "metadata": {
+            "ok": true,
+            "diffs": [],
+            "orientation_ok": true
+          }
+        },
+        "allowlisted": []
+      }
+    ],
+    "allowlisted": [],
+    "deviated": [],
+    "stats": {
+      "texts_total": 8,
+      "texts_exact": 8,
+      "segments_total": 40,
+      "segments_exact": 40,
+      "exif_total": 56,
+      "exif_exact": 56,
+      "text_iou_min": 1.0,
+      "text_mad_max": 0.0,
+      "encode_mad_max": 0.0
+    }
+  },
+  {
+    "case": "shadow-0",
+    "fixtures": 5,
+    "passed": true,
+    "layer_pass": {
+      "geometry": 5,
+      "exif": 5,
+      "text": 5,
+      "mask": 5,
+      "main": 5,
+      "bg": 5,
+      "composite": 5,
+      "encode": 5,
+      "metadata": 5
+    },
+    "files_failed": 0,
+    "results": [
+      {
+        "fixture": "canon_r5_square_dark",
+        "passed": true,
+        "layers": {
+          "geometry": {
+            "ok": true,
+            "count": 0,
+            "issues": [],
+            "texts_exact_ratio": 1.0,
+            "segments_exact_ratio": 1.0,
+            "ratios_ok": true
+          },
+          "exif": {
+            "ok": true,
+            "total": 14,
+            "diffs": []
+          },
+          "text": {
+            "ok": true,
+            "layers": 2,
+            "iou_min": 1.0,
+            "mad_max": 0.0
+          },
+          "composite": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "main": {
+            "ok": true,
+            "mad": 0.0,
+            "p99": 0.0,
+            "region": [
+              233,
+              80,
+              2868,
+              2868
+            ]
+          },
+          "mask": {
+            "alpha_mad": 0.0,
+            "alpha_ok": true,
+            "rgb_included_ratio": 0.15680473372781065,
+            "rgb_mad": 0.0,
+            "rgb_p99": 0.0,
+            "rgb_max": 0.0,
+            "rgb_ok": true,
+            "ok": true
+          },
+          "bg": {
+            "ok": true,
+            "mad": 0.0,
+            "p99": 0.0,
+            "included_ratio": 0.12592455621301776
+          },
+          "encode": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "metadata": {
+            "ok": true,
+            "diffs": [],
+            "orientation_ok": true
+          }
+        },
+        "allowlisted": []
+      },
+      {
+        "fixture": "dji_fc3582_small_dark3",
+        "passed": true,
+        "layers": {
+          "geometry": {
+            "ok": true,
+            "count": 0,
+            "issues": [],
+            "texts_exact_ratio": 1.0,
+            "segments_exact_ratio": 1.0,
+            "ratios_ok": true
+          },
+          "exif": {
+            "ok": true,
+            "total": 14,
+            "diffs": []
+          },
+          "text": {
+            "ok": true,
+            "layers": 2,
+            "iou_min": 1.0,
+            "mad_max": 0.0
+          },
+          "composite": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "main": {
+            "ok": true,
+            "mad": 0.0,
+            "p99": 0.0,
+            "region": [
+              88,
+              25,
+              1158,
+              858
+            ]
+          },
+          "mask": {
+            "alpha_mad": 0.0,
+            "alpha_ok": true,
+            "rgb_included_ratio": 0.08733280881195908,
+            "rgb_mad": 0.0,
+            "rgb_p99": 0.0,
+            "rgb_max": 0.0,
+            "rgb_ok": true,
+            "ok": true
+          },
+          "bg": {
+            "ok": true,
+            "mad": 0.0,
+            "p99": 0.0,
+            "included_ratio": 0.06372934697088907
+          },
+          "encode": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "metadata": {
+            "ok": true,
+            "diffs": [],
+            "orientation_ok": true
+          }
+        },
+        "allowlisted": []
+      },
+      {
+        "fixture": "fujifilm_xt5_pano_dark2",
+        "passed": true,
+        "layers": {
+          "geometry": {
+            "ok": true,
+            "count": 0,
+            "issues": [],
+            "texts_exact_ratio": 1.0,
+            "segments_exact_ratio": 1.0,
+            "ratios_ok": true
+          },
+          "exif": {
+            "ok": true,
+            "total": 14,
+            "diffs": []
+          },
+          "text": {
+            "ok": true,
+            "layers": 2,
+            "iou_min": 1.0,
+            "mad_max": 0.0
+          },
+          "composite": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "main": {
+            "ok": true,
+            "mad": 0.0,
+            "p99": 0.0,
+            "region": [
+              489,
+              54,
+              7912,
+              1912
+            ]
+          },
+          "mask": {
+            "alpha_mad": 0.0,
+            "alpha_ok": true,
+            "rgb_included_ratio": 0.15617642442316748,
+            "rgb_mad": 0.0,
+            "rgb_p99": 0.0,
+            "rgb_max": 0.0,
+            "rgb_ok": true,
+            "ok": true
+          },
+          "bg": {
+            "ok": true,
+            "mad": 0.0,
+            "p99": 0.0,
+            "included_ratio": 0.1493747710982054
+          },
+          "encode": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "metadata": {
+            "ok": true,
+            "diffs": [],
+            "orientation_ok": true
+          }
+        },
+        "allowlisted": []
+      },
+      {
+        "fixture": "noexif_small_normal",
+        "passed": true,
+        "layers": {
+          "geometry": {
+            "ok": true,
+            "count": 0,
+            "issues": [],
+            "texts_exact_ratio": 1.0,
+            "segments_exact_ratio": 1.0,
+            "ratios_ok": true
+          },
+          "exif": {
+            "ok": true,
+            "total": 0,
+            "diffs": []
+          },
+          "text": {
+            "ok": true,
+            "layers": 0,
+            "iou_min": 1.0,
+            "mad_max": 0.0
+          },
+          "composite": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "main": {
+            "ok": true,
+            "mad": 0.0,
+            "p99": 0.0,
+            "region": [
+              88,
+              72,
+              1158,
+              858
+            ]
+          },
+          "mask": {
+            "alpha_mad": 0.0,
+            "alpha_ok": true,
+            "rgb_included_ratio": 0.05586152635719906,
+            "rgb_mad": 0.0,
+            "rgb_p99": 0.0,
+            "rgb_max": 0.0,
+            "rgb_ok": true,
+            "ok": true
+          },
+          "bg": {
+            "ok": true,
+            "mad": 0.0,
+            "p99": 0.0,
+            "included_ratio": 0.05586152635719906
+          },
+          "encode": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "metadata": {
+            "ok": true,
+            "diffs": [],
+            "orientation_ok": true
+          }
+        },
+        "allowlisted": []
+      },
+      {
+        "fixture": "sony_a7m4_square",
+        "passed": true,
+        "layers": {
+          "geometry": {
+            "ok": true,
+            "count": 0,
+            "issues": [],
+            "texts_exact_ratio": 1.0,
+            "segments_exact_ratio": 1.0,
+            "ratios_ok": true
+          },
+          "exif": {
+            "ok": true,
+            "total": 14,
+            "diffs": []
+          },
+          "text": {
+            "ok": true,
+            "layers": 2,
+            "iou_min": 1.0,
+            "mad_max": 0.0
+          },
+          "composite": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "main": {
+            "ok": true,
+            "mad": 0.0,
+            "p99": 0.0,
+            "region": [
+              233,
+              80,
+              2868,
+              2868
+            ]
+          },
+          "mask": {
+            "alpha_mad": 0.0,
+            "alpha_ok": true,
+            "rgb_included_ratio": 0.15680473372781065,
+            "rgb_mad": 0.0,
+            "rgb_p99": 0.0,
+            "rgb_max": 0.0,
+            "rgb_ok": true,
+            "ok": true
+          },
+          "bg": {
+            "ok": true,
+            "mad": 0.0,
+            "p99": 0.0,
+            "included_ratio": 0.1275887573964497
+          },
+          "encode": {
+            "ok": true,
+            "mad": 0.0
+          },
+          "metadata": {
+            "ok": true,
+            "diffs": [],
+            "orientation_ok": true
+          }
+        },
+        "allowlisted": []
+      }
+    ],
+    "allowlisted": [],
+    "deviated": [],
+    "stats": {
+      "texts_total": 8,
+      "texts_exact": 8,
+      "segments_total": 40,
+      "segments_exact": 40,
+      "exif_total": 56,
+      "exif_exact": 56,
+      "text_iou_min": 1.0,
+      "text_mad_max": 0.0,
+      "encode_mad_max": 0.0
+    }
+  }
+]

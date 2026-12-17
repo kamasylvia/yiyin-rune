@@ -1,0 +1,240 @@
+//! 配置模型与默认值（`electron/src/config.ts`、`electron/src/interface.ts`）。
+
+use indexmap::IndexMap;
+
+use crate::fields::{FieldItem, default_fields};
+use crate::template::{Template, builtin_templates};
+
+/// 调用方提供的六个路径字段。
+///
+/// 核心库不计算任何操作系统路径；默认配置中的路径由调用方通过本结构传入。
+#[derive(Debug, Clone, PartialEq, Eq, Default)]
+pub struct ConfigPaths {
+    /// 配置文件路径（`dir`）。
+    pub dir: String,
+    /// 图片输出目录（`output`）。
+    pub output: String,
+    /// 缓存目录（`cacheDir`）。
+    pub cache_dir: String,
+    /// 静态资源目录（`staticDir`）。
+    pub static_dir: String,
+    /// 字体映射文件路径（`font.path`）。
+    pub font_path: String,
+    /// 字体目录（`font.dir`）。
+    pub font_dir: String,
+}
+
+impl ConfigPaths {
+    /// 显式构造六个路径字段。
+    ///
+    /// ```
+    /// let paths = framing_core::config::ConfigPaths::new("d", "o", "c", "s", "fp", "fd");
+    /// assert_eq!(paths.output, "o");
+    /// ```
+    pub fn new(
+        dir: &str,
+        output: &str,
+        cache_dir: &str,
+        static_dir: &str,
+        font_path: &str,
+        font_dir: &str,
+    ) -> Self {
+        Self {
+            dir: dir.to_string(),
+            output: output.to_string(),
+            cache_dir: cache_dir.to_string(),
+            static_dir: static_dir.to_string(),
+            font_path: font_path.to_string(),
+            font_dir: font_dir.to_string(),
+        }
+    }
+}
+
+/// 背景占比（`options.bg_rate`）。
+#[derive(Debug, Clone, PartialEq, Default)]
+pub struct BgRate {
+    /// 宽度占比，默认 `0`。
+    pub w: f64,
+    /// 高度占比，默认 `0`。
+    pub h: f64,
+}
+
+/// 输出参数配置（`options`），键名保持遗留下划线命名。
+#[derive(Debug, Clone, PartialEq)]
+pub struct Options {
+    /// 是否启用 IoT 模式。
+    pub iot: bool,
+    /// 是否横屏。
+    pub landscape: bool,
+    /// 是否使用纯色背景。
+    pub solid_bg: bool,
+    /// 纯色背景颜色。
+    pub solid_color: String,
+    /// 是否按原图宽高输出。
+    pub origin_wh_output: bool,
+    /// 圆角半径。
+    pub radius: f64,
+    /// 是否显示圆角设置。
+    pub radius_show: bool,
+    /// 阴影大小。
+    pub shadow: f64,
+    /// 是否显示阴影设置。
+    pub shadow_show: bool,
+    /// 是否显示背景占比设置。
+    pub bg_rate_show: bool,
+    /// 背景占比。
+    pub bg_rate: BgRate,
+    /// 字体名称。
+    pub font: String,
+    /// 主图宽度百分比。
+    pub main_img_w_rate: f64,
+    /// 文本边距。
+    pub text_margin: f64,
+    /// 输出质量。
+    pub quality: f64,
+    /// 输出格式：只接受 `jpeg` 或 `webp`。
+    pub output_format: String,
+    /// 迷你图上下边距。
+    pub mini_top_bottom_margin: f64,
+    /// 背景模糊程度。
+    pub bg_blur: f64,
+    /// 是否显示预览。
+    pub preview_show: bool,
+    /// 预览面板宽度比例。
+    pub preview_pane_width_ratio: f64,
+    /// 预览面板高度比例。
+    pub preview_pane_height_ratio: f64,
+}
+
+impl Default for Options {
+    fn default() -> Self {
+        Self {
+            iot: false,
+            landscape: false,
+            solid_bg: false,
+            solid_color: "#fff".to_string(),
+            origin_wh_output: false,
+            radius: 2.1,
+            radius_show: true,
+            shadow: 6.0,
+            shadow_show: true,
+            bg_rate_show: false,
+            bg_rate: BgRate::default(),
+            font: "PingFang SC".to_string(),
+            main_img_w_rate: 90.0,
+            text_margin: 0.4,
+            quality: 100.0,
+            output_format: "jpeg".to_string(),
+            mini_top_bottom_margin: 0.0,
+            bg_blur: 100.0,
+            preview_show: false,
+            preview_pane_width_ratio: 0.5,
+            preview_pane_height_ratio: 0.85,
+        }
+    }
+}
+
+/// 字体目录与字体映射（`font`）。
+#[derive(Debug, Clone, PartialEq, Default)]
+pub struct FontConfig {
+    /// 字体映射文件路径。
+    pub path: String,
+    /// 字体目录。
+    pub dir: String,
+    /// 字体名称到路径的映射，键序按文件原样保留。
+    pub map: IndexMap<String, String>,
+}
+
+/// 版本更新信息（`versionUpdateInfo`）。
+#[derive(Debug, Clone, PartialEq)]
+pub struct VersionUpdateInfo {
+    /// 版本号。
+    pub version: String,
+    /// 下载链接。
+    pub download_link: String,
+    /// 上次检查时间。
+    pub check_date: f64,
+}
+
+impl Default for VersionUpdateInfo {
+    fn default() -> Self {
+        Self {
+            version: String::new(),
+            download_link: String::new(),
+            check_date: 0.0,
+        }
+    }
+}
+
+/// 完整配置模型（对应遗留 `IConfig`）。
+///
+/// JSON 键序与 `DefaultConfig` 一致；`tempFields` 默认包含 15 个内置字段，
+/// `temps` 默认包含 3 个内置模版，`customTempFields` 为空数组。
+#[derive(Debug, Clone, PartialEq)]
+pub struct Config {
+    /// 配置版本号。
+    pub version: String,
+    /// 配置文件路径。
+    pub dir: String,
+    /// 图片输出目录。
+    pub output: String,
+    /// 缓存目录（`cacheDir`）。
+    pub cache_dir: String,
+    /// 静态资源目录（`staticDir`）。
+    pub static_dir: String,
+    /// 字体配置。
+    pub font: FontConfig,
+    /// 输出参数。
+    pub options: Options,
+    /// 模版字段列表。
+    pub temp_fields: Vec<FieldItem>,
+    /// 自定义模版字段列表。
+    pub custom_temp_fields: Vec<FieldItem>,
+    /// 文本模版列表。
+    pub temps: Vec<Template>,
+    /// 版本更新信息。
+    pub version_update_info: VersionUpdateInfo,
+}
+
+impl Default for Config {
+    fn default() -> Self {
+        Self::default_for("", ConfigPaths::default())
+    }
+}
+
+impl Config {
+    /// 生成默认配置（`getDefConf()`），路径由调用方传入。
+    ///
+    /// `version` 同时写入 `config.version` 与 `versionUpdateInfo.version`。
+    ///
+    /// ```
+    /// use framing_core::config::{Config, ConfigPaths};
+    /// let config = Config::default_for("1.7.1", ConfigPaths::default());
+    /// assert_eq!(config.version, "1.7.1");
+    /// assert_eq!(config.temp_fields.len(), 15);
+    /// assert_eq!(config.temps.len(), 3);
+    /// assert!(config.custom_temp_fields.is_empty());
+    /// ```
+    pub fn default_for(version: &str, paths: ConfigPaths) -> Self {
+        Self {
+            version: version.to_string(),
+            dir: paths.dir,
+            output: paths.output,
+            cache_dir: paths.cache_dir,
+            static_dir: paths.static_dir,
+            font: FontConfig {
+                path: paths.font_path,
+                dir: paths.font_dir,
+                map: IndexMap::new(),
+            },
+            options: Options::default(),
+            temp_fields: default_fields(),
+            custom_temp_fields: Vec::new(),
+            temps: builtin_templates(),
+            version_update_info: VersionUpdateInfo {
+                version: version.to_string(),
+                ..VersionUpdateInfo::default()
+            },
+        }
+    }
+}

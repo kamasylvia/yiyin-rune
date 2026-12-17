@@ -1,0 +1,414 @@
+{
+  "version": "1.7.1",
+  "dir": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/userdata/config.json",
+  "output": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output",
+  "cacheDir": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/.cache",
+  "staticDir": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/userdata/static",
+  "font": {
+    "path": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/userdata/font.json",
+    "dir": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/userdata/font",
+    "map": {}
+  },
+  "options": {
+    "iot": false,
+    "landscape": false,
+    "solid_bg": false,
+    "solid_color": "#fff",
+    "origin_wh_output": false,
+    "radius": 2.1,
+    "radius_show": true,
+    "shadow": 6,
+    "shadow_show": true,
+    "bg_rate_show": false,
+    "bg_rate": {
+      "w": 0,
+      "h": 0
+    },
+    "font": "PingFang SC",
+    "main_img_w_rate": 90,
+    "text_margin": 0.4,
+    "quality": 100,
+    "output_format": "jpeg",
+    "mini_top_bottom_margin": 0,
+    "bg_blur": 100,
+    "preview_show": false,
+    "preview_pane_width_ratio": 0.5,
+    "preview_pane_height_ratio": 0.85
+  },
+  "tempFields": [
+    {
+      "key": "PersonalSign",
+      "name": "个性签名",
+      "show": true,
+      "forceUse": false,
+      "use": false,
+      "value": "",
+      "type": "text",
+      "bImg": "",
+      "wImg": "",
+      "font": {
+        "use": false,
+        "bold": false,
+        "italic": false,
+        "size": 0,
+        "font": "",
+        "caseType": "default",
+        "color": ""
+      }
+    },
+    {
+      "key": "Make",
+      "name": "Logo",
+      "show": true,
+      "forceUse": false,
+      "use": false,
+      "value": "",
+      "type": "text",
+      "bImg": "",
+      "wImg": "",
+      "font": {
+        "use": false,
+        "bold": false,
+        "italic": false,
+        "size": 0,
+        "font": "",
+        "caseType": "default",
+        "color": ""
+      }
+    },
+    {
+      "key": "Model",
+      "name": "型号",
+      "show": true,
+      "forceUse": false,
+      "use": false,
+      "value": "",
+      "type": "text",
+      "bImg": "",
+      "wImg": "",
+      "font": {
+        "use": false,
+        "bold": false,
+        "italic": false,
+        "size": 0,
+        "font": "",
+        "caseType": "default",
+        "color": ""
+      }
+    },
+    {
+      "key": "LensMake",
+      "name": "镜头Logo",
+      "show": true,
+      "forceUse": false,
+      "use": false,
+      "value": "",
+      "type": "text",
+      "bImg": "",
+      "wImg": "",
+      "font": {
+        "use": false,
+        "bold": false,
+        "italic": false,
+        "size": 0,
+        "font": "",
+        "caseType": "default",
+        "color": ""
+      }
+    },
+    {
+      "key": "LensModel",
+      "name": "镜头型号",
+      "show": true,
+      "forceUse": false,
+      "use": false,
+      "value": "",
+      "type": "text",
+      "bImg": "",
+      "wImg": "",
+      "font": {
+        "use": false,
+        "bold": false,
+        "italic": false,
+        "size": 0,
+        "font": "",
+        "caseType": "default",
+        "color": ""
+      }
+    },
+    {
+      "key": "ExposureTime",
+      "name": "快门",
+      "show": true,
+      "forceUse": false,
+      "use": false,
+      "value": "",
+      "type": "text",
+      "bImg": "",
+      "wImg": "",
+      "font": {
+        "use": false,
+        "bold": false,
+        "italic": false,
+        "size": 0,
+        "font": "",
+        "caseType": "default",
+        "color": ""
+      }
+    },
+    {
+      "key": "FNumber",
+      "name": "光圈",
+      "show": true,
+      "forceUse": false,
+      "use": false,
+      "value": "",
+      "type": "text",
+      "bImg": "",
+      "wImg": "",
+      "font": {
+        "use": false,
+        "bold": false,
+        "italic": false,
+        "size": 0,
+        "font": "",
+        "caseType": "default",
+        "color": ""
+      }
+    },
+    {
+      "key": "ISO",
+      "name": "ISO",
+      "show": true,
+      "forceUse": false,
+      "use": false,
+      "value": "",
+      "type": "text",
+      "bImg": "",
+      "wImg": "",
+      "font": {
+        "use": false,
+        "bold": false,
+        "italic": false,
+        "size": 0,
+        "font": "",
+        "caseType": "default",
+        "color": ""
+      }
+    },
+    {
+      "key": "FocalLength",
+      "name": "焦距",
+      "show": true,
+      "forceUse": false,
+      "use": false,
+      "value": "",
+      "type": "text",
+      "bImg": "",
+      "wImg": "",
+      "font": {
+        "use": false,
+        "bold": false,
+        "italic": false,
+        "size": 0,
+        "font": "",
+        "caseType": "default",
+        "color": ""
+      }
+    },
+    {
+      "key": "FocalLengthIn35mmFormat",
+      "name": "等效焦距",
+      "show": true,
+      "forceUse": false,
+      "use": false,
+      "value": "",
+      "type": "text",
+      "bImg": "",
+      "wImg": "",
+      "font": {
+        "use": false,
+        "bold": false,
+        "italic": false,
+        "size": 0,
+        "font": "",
+        "caseType": "default",
+        "color": ""
+      }
+    },
+    {
+      "key": "ExposureProgram",
+      "name": "档位",
+      "show": true,
+      "forceUse": false,
+      "use": false,
+      "value": "",
+      "type": "text",
+      "bImg": "",
+      "wImg": "",
+      "font": {
+        "use": false,
+        "bold": false,
+        "italic": false,
+        "size": 0,
+        "font": "",
+        "caseType": "default",
+        "color": ""
+      }
+    },
+    {
+      "key": "DateTimeOriginal",
+      "name": "拍摄日期",
+      "show": true,
+      "forceUse": false,
+      "use": false,
+      "value": "",
+      "type": "text",
+      "bImg": "",
+      "wImg": "",
+      "font": {
+        "use": false,
+        "bold": false,
+        "italic": false,
+        "size": 0,
+        "font": "",
+        "caseType": "default",
+        "color": ""
+      }
+    },
+    {
+      "key": "ExposureCompensation",
+      "name": "曝光补偿",
+      "show": true,
+      "forceUse": false,
+      "use": false,
+      "value": "",
+      "type": "text",
+      "bImg": "",
+      "wImg": "",
+      "font": {
+        "use": false,
+        "bold": false,
+        "italic": false,
+        "size": 0,
+        "font": "",
+        "caseType": "default",
+        "color": ""
+      }
+    },
+    {
+      "key": "MeteringMode",
+      "name": "测光模式",
+      "show": true,
+      "forceUse": false,
+      "use": false,
+      "value": "",
+      "type": "text",
+      "bImg": "",
+      "wImg": "",
+      "font": {
+        "use": false,
+        "bold": false,
+        "italic": false,
+        "size": 0,
+        "font": "",
+        "caseType": "default",
+        "color": ""
+      }
+    },
+    {
+      "key": "WhiteBalance",
+      "name": "白平衡",
+      "show": true,
+      "forceUse": false,
+      "use": false,
+      "value": "",
+      "type": "text",
+      "bImg": "",
+      "wImg": "",
+      "font": {
+        "use": false,
+        "bold": false,
+        "italic": false,
+        "size": 0,
+        "font": "",
+        "caseType": "default",
+        "color": ""
+      }
+    }
+  ],
+  "customTempFields": [],
+  "temps": [
+    {
+      "key": "make-model",
+      "name": "Logo型号模版",
+      "temp": "{Make} {Model}",
+      "use": true,
+      "type": "system",
+      "verticalAlign": "baseline",
+      "font": {
+        "size": 3,
+        "font": "",
+        "bold": true,
+        "italic": false,
+        "color": "",
+        "caseType": "default"
+      },
+      "position": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    {
+      "key": "exif-params",
+      "name": "参数模版 - 等效焦距",
+      "temp": "{FocalLengthIn35mmFormat}mm f/{FNumber} {ExposureTime}s ISO{ISO}",
+      "use": true,
+      "type": "system",
+      "verticalAlign": "baseline",
+      "font": {
+        "size": 2.2,
+        "font": "",
+        "bold": true,
+        "italic": false,
+        "color": "",
+        "caseType": "default"
+      },
+      "position": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    },
+    {
+      "key": "exif-params-1",
+      "name": "参数模版 - 原始焦距",
+      "temp": "{FocalLength}mm f/{FNumber} {ExposureTime}s ISO{ISO}",
+      "use": false,
+      "type": "system",
+      "verticalAlign": "baseline",
+      "font": {
+        "size": 2.2,
+        "font": "",
+        "bold": true,
+        "italic": false,
+        "color": "",
+        "caseType": "default"
+      },
+      "position": {
+        "left": null,
+        "right": null,
+        "top": null,
+        "bottom": null
+      }
+    }
+  ],
+  "versionUpdateInfo": {
+    "version": "1.7.1",
+    "downloadLink": "",
+    "checkDate": 0
+  }
+}

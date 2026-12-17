@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "mimosa-finding-history/v1",
+  "runId": "20261216T152212896Z-88923-81b19b58f45c",
+  "runStatus": "inconclusive",
+  "errors": [
+    "baseline:.: baseline_partial: baseline capture had enumeration or snapshot errors",
+    "scan:tools/compare-summary.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+  ],
+  "target": ".",
+  "revision": "f8de57a9b04885c3619d18843a89bd504b3e585a",
+  "diffHash": "d6cc0f1c6e47eaecb15b8a4c61874f5c180cdb4e0165138fefe27fa2740ab0b8",
+  "rulesVersion": "unavailable",
+  "recordedAt": "2026-12-16T15:22:12.896Z",
+  "timing": {
+    "startedAt": "2026-12-16T15:22:08.532Z",
+    "completedAt": "2026-12-16T15:22:12.896Z",
+    "durationMs": 4364
+  },
+  "tokens": {
+    "input": 0,
+    "output": 0,
+    "total": 0,
+    "modelCalls": 0,
+    "measurement": "known-zero"
+  },
+  "findings": {
+    "total": 0,
+    "bySeverity": {},
+    "byStatus": {}
+  },
+  "coverage": {
+    "status": "partial",
+    "reasonCounts": {
+      "baseline_partial": 1,
+      "scanner_failed": 1,
+      "project_check_failed": 2
+    }
+  },
+  "evidenceBoundary": "static_only",
+  "immutableReport": ".mimosa/reports/task-review-sess_cd4a18ed-595b-47d3-a639-2d7284f922ec-20261216T152212896Z-88923-81b19b58f45c.json"
+}

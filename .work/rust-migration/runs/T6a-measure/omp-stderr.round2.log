@@ -1,0 +1,6 @@
+Working...
+Session persistence failed: Session lease daemon connection was lost. Writes are retried; unsaved entries stay in memory until the store accepts them again.
+Retrying (1/10): ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()
+2026-12-17T07:50:45.391 [info] [v=0.1.219] bili: proxy runtime resolved: /opt/homebrew/bin/node
+401 OpenCode Go: Invalid credential (HTTP 401, authentication_error) (type=authentication_error)
+exit=1

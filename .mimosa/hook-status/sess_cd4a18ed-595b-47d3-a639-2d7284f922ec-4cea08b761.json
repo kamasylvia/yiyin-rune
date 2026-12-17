@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "mimosa-hook-status/v1",
+  "recordedAt": "2026-12-17T21:55:54.150Z",
+  "sessionId": "sess_cd4a18ed-595b-47d3-a639-2d7284f922ec",
+  "event": "PostToolUse",
+  "toolName": "Write",
+  "file": ".work/rust-migration/tools/review-t6r.sh",
+  "outcome": "clear",
+  "coverage": "complete",
+  "findingCount": 0,
+  "durationMs": 189,
+  "hostState": "hook_complete",
+  "reportHint": ".mimosa/reports/"
+}

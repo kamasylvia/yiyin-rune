@@ -1,0 +1,35 @@
+[两个用例，不带登记表] 退出码 1，用时 22 秒
+    font-chunfeng          4/5 个夹具全等
+        dji_fc3582_small_dark3  texts[1].segments[1].h: 转储 18 | Rust 19
+        dji_fc3582_small_dark3  texts[1].segments[2].h: 转储 14 | Rust 15
+        dji_fc3582_small_dark3  texts[1].segments[6].h: 转储 14 | Rust 15
+    font-fredericka        4/5 个夹具全等
+        dji_fc3582_small_dark3  texts[1].w: 转储 323 | Rust 324
+        dji_fc3582_small_dark3  texts[1].segments[2].h: 转储 18 | Rust 19
+        dji_fc3582_small_dark3  texts[1].segments[4].w: 转储 49.07188415527344 | Rust 50
+        dji_fc3582_small_dark3  texts[1].segments[5].x: 转储 200.2307586669922 | Rust 201.15887451171875
+        dji_fc3582_small_dark3  ……另有 1 处
+    合计：8/10 个夹具全等；图层 15/16 项全等，段 73/80 项全等；近似（差不超过 1e-09）0 处；登记的已知偏差 0 处
+    RESULT: FAIL
+[两个用例，带登记表] 退出码 0，用时 22 秒
+    font-chunfeng          5/5 个夹具全等（另有登记的已知偏差 3 处）
+    font-fredericka        5/5 个夹具全等（另有登记的已知偏差 5 处）
+    合计：10/10 个夹具全等；图层 16/16 项全等，段 80/80 项全等；近似（差不超过 1e-09）0 处；登记的已知偏差 8 处
+    RESULT: PASS
+[两个用例，多一条对不上的条目] 退出码 1，用时 22 秒
+    font-chunfeng          5/5 个夹具全等（另有登记的已知偏差 3 处）
+    font-fredericka        5/5 个夹具全等（另有登记的已知偏差 5 处）
+    合计：10/10 个夹具全等；图层 16/16 项全等，段 80/80 项全等；近似（差不超过 1e-09）0 处；登记的已知偏差 8 处
+    过期的登记条目（差异已消失，请回登记表销账）：{'case': 'font-chunfeng', 'fixture': 'dji_fc3582_small_dark3', 'layer': 0, 'segment': 0, 'field': 'w', 'max_delta': 1.0}
+    RESULT: FAIL
+[两个用例，少一条] 退出码 1，用时 21 秒
+    font-chunfeng          4/5 个夹具全等（另有登记的已知偏差 2 处）
+        dji_fc3582_small_dark3  texts[1].segments[1].h: 转储 18 | Rust 19
+    font-fredericka        5/5 个夹具全等（另有登记的已知偏差 5 处）
+    合计：9/10 个夹具全等；图层 16/16 项全等，段 79/80 项全等；近似（差不超过 1e-09）0 处；登记的已知偏差 7 处
+    RESULT: FAIL
+[全量，带登记表] 退出码 0，用时 443 秒
+    font-chunfeng          5/5 个夹具全等（另有登记的已知偏差 3 处）
+    font-fredericka        5/5 个夹具全等（另有登记的已知偏差 5 处）
+    合计：205/205 个夹具全等；图层 353/353 项全等，段 1737/1737 项全等；近似（差不超过 1e-09）0 处；登记的已知偏差 8 处
+    RESULT: PASS

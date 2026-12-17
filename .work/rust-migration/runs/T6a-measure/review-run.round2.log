@@ -1,0 +1,1055 @@
+toolchain: cargo 1.100.1 (3acc79c0c 2026-11-05) | active: 1.100.1-aarch64-apple-darwin (overridden by '/Volumes/UNITEK/Documents/Development/yiyin/rust-toolchain.toml')
+   Compiling yiyin-platform v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-platform)
+   Compiling yiyin-core v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core)
+   Compiling yiyin-cli v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 2m 32s
+BUILD_LOCKED EXIT=0
+   Compiling yiyin-platform v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-platform)
+   Compiling yiyin-core v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core)
+   Compiling yiyin-cli v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-cli)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1m 31s
+────────────
+ Nextest run ID 69d90f1b-2c78-48d8-9533-29934e65b4c7 with nextest profile: default
+    Starting 99 tests across 19 binaries
+        PASS [   0.096s] ( 1/99) yiyin-core font::glyph::tests::bold_stroke_ratio_has_three_regions
+        PASS [   0.097s] ( 2/99) yiyin-core font::book::tests::empty_book_and_invalid_face_data
+        PASS [   0.202s] ( 3/99) yiyin-core font::book::tests::weight_traits_and_helpers
+        PASS [   0.202s] ( 4/99) yiyin-core font::book::tests::insert_font_replaces_same_weight_and_sorts_new_faces
+        PASS [   0.215s] ( 5/99) yiyin-core font::book::tests::add_font_keeps_custom_kern_and_reports_errors
+        FAIL [   0.008s] ( 6/99) yiyin-core font::resolve::tests::cluster_ranges_cover_mn_mc_me
+  stdout ───
+
+    running 1 test
+    test font::resolve::tests::cluster_ranges_cover_mn_mc_me ... FAILED
+
+    failures:
+
+    failures:
+        font::resolve::tests::cluster_ranges_cover_mn_mc_me
+
+    test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 31 filtered out; finished in 0.00s
+
+  stderr ───
+
+    thread 'font::resolve::tests::cluster_ranges_cover_mn_mc_me' (76273239) panicked at crates/yiyin-core/src/font/resolve_tests.rs:160:5:
+    assertion `left == right` failed
+      left: None
+     right: Some('\u{200b}')
+    note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+  Cancelling due to test failure: 9 tests still running
+        PASS [   2.146s] ( 7/99) yiyin-core font::book::tests::load_skips_missing_files_and_renames_only_neoneon_kern
+        PASS [   4.611s] ( 8/99) yiyin-core font::resolve::tests::emoji_fallback_does_not_get_synthetic_bold
+        PASS [   6.160s] ( 9/99) yiyin-core font::book::tests::select_face_covers_weight_fallback_branches
+        PASS [   8.121s] (10/99) yiyin-core font::resolve::tests::cluster_base_and_combining_mark_is_allocated_as_a_whole
+        PASS [  10.239s] (11/99) yiyin-core font::book::tests::fallback_face_caches_and_reads_weights_and_traits
+        PASS [  12.079s] (12/99) yiyin-core font::resolve::tests::fallback_queue_falls_back_to_first_candidate_for_uncovered_char
+        PASS [  14.261s] (13/99) yiyin-core font::glyph::tests::glyph_bounds_covers_synthetic_bold_skew_and_missing_outlines
+        PASS [  16.250s] (14/99) yiyin-core font::book::tests::poisoned_fallback_cache_still_loads
+        PASS [  18.121s] (15/99) yiyin-core font::resolve::tests::fallback_queue_finds_menlo_for_blackboard_z
+────────────
+     Summary [  18.409s] 15/99 tests run: 14 passed, 1 failed, 0 skipped
+        FAIL [   0.008s] ( 6/99) yiyin-core font::resolve::tests::cluster_ranges_cover_mn_mc_me
+warning: 84/99 tests were not run due to test failure (run with --no-fail-fast to run all tests, or run with --max-fail)
+error: test run failed
+NEXTEST EXIT=100
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 20.28s
+   Doc-tests yiyin_core
+
+running 64 tests
+test crates/yiyin-core/src/config/model.rs - config::model::ConfigPaths::new (line 30) ... ok
+test crates/yiyin-core/src/exif/date.rs - exif::date::parse_strict (line 29) ... ok
+test crates/yiyin-core/src/config/normalize.rs - config::normalize::normalize (line 121) ... ok
+test crates/yiyin-core/src/config/normalize.rs - config::normalize::cp_obj (line 7) ... ok
+test crates/yiyin-core/src/config/serialize.rs - config::serialize::Config::to_json_value (line 271) ... ok
+test crates/yiyin-core/src/config/model.rs - config::model::Config::default_for (line 210) ... ok
+test crates/yiyin-core/src/config/typed.rs - config::typed::Config::from_value (line 147) ... ok
+test crates/yiyin-core/src/exif/date.rs - exif::date::format_date (line 105) ... ok
+test crates/yiyin-core/src/config/serialize.rs - config::serialize::Config::to_json_string (line 284) ... ok
+test crates/yiyin-core/src/config/mod.rs - config::parse_config (line 29) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::to_roman (line 37) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat (line 117) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat::display (line 287) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat::new (line 147) ... ok
+test crates/yiyin-core/src/exif/image_meta.rs - exif::image_meta::read (line 31) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat::format_all (line 265) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat::from_exif (line 192) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat::format_field (line 232) ... ok
+test crates/yiyin-core/src/exif/model.rs - exif::model::Exif::is_empty (line 43) ... ok
+test crates/yiyin-core/src/exif/model.rs - exif::model::Exif::get (line 126) ... ok
+test crates/yiyin-core/src/exif/model.rs - exif::model::Exif::to_json_string (line 77) ... ok
+test crates/yiyin-core/src/exif/normalize/mod.rs - exif::normalize::format_record (line 154) ... ok
+test crates/yiyin-core/src/exif/normalize/mod.rs - exif::normalize::print_tags (line 100) ... ok
+test crates/yiyin-core/src/exif/normalize/mod.rs - exif::normalize::normalize (line 264) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::print_exposure_compensation (line 165) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::print_date_time (line 258) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::metering_mode_name (line 47) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::exposure_program_name (line 24) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::print_exposure_time (line 132) ... ok
+test crates/yiyin-core/src/fields.rs - fields::CaseType::parse (line 66) ... ok
+test crates/yiyin-core/src/fields.rs - fields::FieldItem::default_option (line 147) ... ok
+test crates/yiyin-core/src/exif/parse.rs - exif::parse::read (line 48) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::print_f_number (line 69) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::print_focal_length (line 99) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::white_balance_name (line 10) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::print_focal_length_35mm (line 119) ... ok
+test crates/yiyin-core/src/fields.rs - fields::CaseType::as_str (line 53) ... ok
+test crates/yiyin-core/src/fields.rs - fields::FieldType::as_str (line 17) ... ok
+test crates/yiyin-core/src/fields.rs - fields::FieldType::parse (line 29) ... ok
+test crates/yiyin-core/src/geom/content.rs - geom::content::content_height (line 23) ... ok
+test crates/yiyin-core/src/fields.rs - fields::default_fields (line 194) ... ok
+test crates/yiyin-core/src/geom/bg.rs - geom::bg::bg_size (line 22) ... ok
+test crates/yiyin-core/src/font/resolve.rs - font::resolve::parse_font (line 66) ... ok
+test crates/yiyin-core/src/geom/layout.rs - geom::layout::layout (line 28) ... ok
+test crates/yiyin-core/src/jsnum.rs - jsnum::round_decimal_places (line 198) ... ok
+test crates/yiyin-core/src/geom/place.rs - geom::place::place_main (line 14) ... ok
+test crates/yiyin-core/src/jsnum.rs - jsnum::number_to_string (line 12) ... ok
+test crates/yiyin-core/src/geom/reset.rs - geom::reset::reset_size (line 18) ... ok
+test crates/yiyin-core/src/geom/mask.rs - geom::mask::mask_geometry (line 24) ... ok
+test crates/yiyin-core/src/geom/place.rs - geom::place::place_texts (line 38) ... ok
+test crates/yiyin-core/src/naming.rs - naming::format_ext (line 11) ... ok
+test crates/yiyin-core/src/naming.rs - naming::output_file_name (line 49) ... ok
+test crates/yiyin-core/src/jsnum.rs - jsnum::unary_plus (line 112) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::char_to_number_char_units (line 264) ... ok
+test crates/yiyin-core/src/jsnum.rs - jsnum::math_round (line 89) ... ok
+test crates/yiyin-core/src/template/field_info.rs - template::field_info::get_text_temp_list (line 96) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::char_to_number_char (line 314) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::match_fields (line 91) ... ok
+test crates/yiyin-core/src/template/model.rs - template::model::builtin_templates (line 135) ... ok
+test crates/yiyin-core/src/template/field_info.rs - template::field_info::get_field_temp_info (line 25) ... ok
+test crates/yiyin-core/src/template/model.rs - template::model::get_def_temp (line 96) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::match_any_str_fields (line 131) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::match_fields_with (line 200) ... ok
+test crates/yiyin-core/src/text/measure.rs - text::measure::measure (line 72) ... ok
+
+test result: ok. 64 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+all doctests ran in 12.74s; merged doctests compilation took 12.12s
+   Doc-tests yiyin_platform
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+TEST_DOC EXIT=0
+    Checking yiyin-platform v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-platform)
+    Checking yiyin-core v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core)
+error: equality checks against false can be replaced by a negation
+  --> crates/yiyin-platform/tests/platform.rs:39:32
+   |
+39 |         assert!(!emoji.bold && !emoji.italic == false);
+   |                                ^^^^^^^^^^^^^^^^^^^^^^ help: try: `emoji.italic`
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#bool_comparison
+   = note: `-D clippy::bool-comparison` implied by `-D warnings`
+   = help: to override `-D warnings` add `#[allow(clippy::bool_comparison)]`
+
+error: could not compile `yiyin-platform` (test "platform") due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+error: more than 0 bools in function parameters
+   --> crates/yiyin-core/src/font/book.rs:115:5
+    |
+115 | /     fn build(
+116 | |         family: &str,
+117 | |         weight: u16,
+118 | |         postscript_name: &str,
+...   |
+141 | |         })
+142 | |     }
+    | |_____^
+    |
+    = help: consider refactoring bools into two-variant enums
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#fn_params_excessive_bools
+    = note: requested on the command line with `-D clippy::fn-params-excessive-bools`
+
+error: more than 0 bools in function parameters
+   --> crates/yiyin-core/src/font/book.rs:245:5
+    |
+245 | /     fn insert_loaded(
+246 | |         &mut self,
+247 | |         family: &str,
+248 | |         weight: u16,
+...   |
+269 | |     }
+    | |_____^
+    |
+    = help: consider refactoring bools into two-variant enums
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#fn_params_excessive_bools
+
+error: more than 0 bools in function parameters
+   --> crates/yiyin-core/src/font/book.rs:274:5
+    |
+274 | /     pub(crate) fn select_face(&self, family: &str, bold: bool) -> Option<(Arc<Face>, bool)> {
+275 | |         let faces = self.families.get(family)?;
+276 | |         let wanted = if bold { 700u16 } else { 400u16 };
+277 | |         let exact = faces.iter().find(|face| face.weight == wanted);
+...   |
+296 | |         Some((picked, synthetic))
+297 | |     }
+    | |_____^
+    |
+    = help: consider refactoring bools into two-variant enums
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#fn_params_excessive_bools
+
+error: more than 0 bools in function parameters
+   --> crates/yiyin-core/src/font/glyph.rs:88:1
+    |
+ 88 | / pub(crate) fn glyph_bounds(
+ 89 | |     face: &Face,
+ 90 | |     gid: u16,
+ 91 | |     size: f32,
+...   |
+139 | |     })
+140 | | }
+    | |_^
+    |
+    = help: consider refactoring bools into two-variant enums
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#fn_params_excessive_bools
+
+error: more than 0 bools in function parameters
+   --> crates/yiyin-core/src/font/resolve.rs:237:1
+    |
+237 | / fn resolved_for_system_face(
+238 | |     face: Arc<Face>,
+239 | |     name: &str,
+240 | |     fallback_bold: bool,
+...   |
+255 | | }
+    | |_^
+    |
+    = help: consider refactoring bools into two-variant enums
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#fn_params_excessive_bools
+
+error: this `if` statement can be collapsed
+   --> crates/yiyin-core/src/font/sfnt.rs:119:9
+    |
+119 | /         if bytes.get(record..record.saturating_add(4)) == Some(b"kern") {
+120 | |             if let Some(tag) = bytes.get_mut(record..record.saturating_add(4)) {
+121 | |                 tag.copy_from_slice(b"krnX");
+122 | |             }
+123 | |         }
+    | |_________^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#collapsible_if
+    = note: `-D clippy::collapsible-if` implied by `-D warnings`
+    = help: to override `-D warnings` add `#[allow(clippy::collapsible_if)]`
+help: collapse nested if block
+    |
+119 ~         if bytes.get(record..record.saturating_add(4)) == Some(b"kern")
+120 ~             && let Some(tag) = bytes.get_mut(record..record.saturating_add(4)) {
+121 |                 tag.copy_from_slice(b"krnX");
+122 ~             }
+    |
+
+error: more than 0 bools in function parameters
+  --> crates/yiyin-core/src/text/shape.rs:55:1
+   |
+55 | / fn renders_with(face: &Face, text: &str, allow_ideographic_space: bool) -> bool {
+56 | |     let Some(rb_face) = rustybuzz::Face::from_slice(&face.data, face.index) else {
+57 | |         return false;
+58 | |     };
+...  |
+74 | |     true
+75 | | }
+   | |_^
+   |
+   = help: consider refactoring bools into two-variant enums
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#fn_params_excessive_bools
+
+error: more than 0 bools in function parameters
+   --> crates/yiyin-core/src/text/word.rs:221:1
+    |
+221 | / fn word_end(chars: &[char], start: usize, is_8bit: bool) -> usize {
+222 | |     let n = chars.len();
+223 | |     let Some(&first_char) = chars.get(start) else {
+224 | |         return n;
+...   |
+275 | |     n
+276 | | }
+    | |_^
+    |
+    = help: consider refactoring bools into two-variant enums
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#fn_params_excessive_bools
+
+error: could not compile `yiyin-core` (lib) due to 8 previous errors
+error: `panic` should not be present in production code
+   --> crates/yiyin-core/src/font/book.rs:508:13
+    |
+508 |             panic!("毒化缓存锁");
+    |             ^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#panic
+    = note: requested on the command line with `-D clippy::panic`
+
+error: casting `f64` to `f32` may truncate the value
+  --> crates/yiyin-core/src/font/resolve_tests.rs:45:25
+   |
+45 |         let expected = ((size_text.parse::<f64>().unwrap_or(0.0) as f32) * 100.0_f32).floor() / 100.0_f32;
+   |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = help: if this is intentional allow the lint with `#[allow(clippy::cast_possible_truncation)]` ...
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#cast_possible_truncation
+   = note: `-D clippy::cast-possible-truncation` implied by `-D warnings`
+   = help: to override `-D warnings` add `#[allow(clippy::cast_possible_truncation)]`
+
+error: float has excessive precision
+  --> crates/yiyin-core/src/font/resolve_tests.rs:56:31
+   |
+56 |     assert_eq!(metrics.width, 60.011993408203125_f32);
+   |                               ^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#excessive_precision
+   = note: `-D clippy::excessive-precision` implied by `-D warnings`
+   = help: to override `-D warnings` add `#[allow(clippy::excessive_precision)]`
+help: consider changing the type or truncating it to
+   |
+56 -     assert_eq!(metrics.width, 60.011993408203125_f32);
+56 +     assert_eq!(metrics.width, 60.011_993_f32);
+   |
+
+error: casting `usize` to `u16` may truncate the value
+   --> crates/yiyin-core/src/font/sfnt.rs:146:38
+    |
+146 |         bytes[4..6].copy_from_slice(&(tags.len() as u16).to_be_bytes());
+    |                                      ^^^^^^^^^^^^^^^^^^^
+    |
+    = help: if this is intentional allow the lint with `#[allow(clippy::cast_possible_truncation)]` ...
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#cast_possible_truncation
+help: ... or use `try_from` and handle the error accordingly
+    |
+146 -         bytes[4..6].copy_from_slice(&(tags.len() as u16).to_be_bytes());
+146 +         bytes[4..6].copy_from_slice(&u16::try_from(tags.len()).to_be_bytes());
+    |
+
+error: casting `usize` to `u16` may truncate the value
+   --> crates/yiyin-core/src/font/sfnt.rs:169:34
+    |
+169 |         bytes.extend_from_slice(&(tags.len() as u16).to_be_bytes());
+    |                                  ^^^^^^^^^^^^^^^^^^^
+    |
+    = help: if this is intentional allow the lint with `#[allow(clippy::cast_possible_truncation)]` ...
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#cast_possible_truncation
+help: ... or use `try_from` and handle the error accordingly
+    |
+169 -         bytes.extend_from_slice(&(tags.len() as u16).to_be_bytes());
+169 +         bytes.extend_from_slice(&u16::try_from(tags.len()).to_be_bytes());
+    |
+
+error: could not compile `yiyin-core` (lib test) due to 13 previous errors
+CLIPPY EXIT=101
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/font/book.rs:57:
+ ];
+ 
+ /// PingFang SC 的字面：字重与 PostScript 名。
+-const PINGFANG_FACES: [(u16, &str); 2] = [(400, "PingFangSC-Regular"), (600, "PingFangSC-Semibold")];
++const PINGFANG_FACES: [(u16, &str); 2] =
++    [(400, "PingFangSC-Regular"), (600, "PingFangSC-Semibold")];
+ 
+ /// 字重到 CoreText 归一化字重特征（`kCTFontWeightTrait`）的换算。
+ fn weight_trait(weight: u16) -> f64 {
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/font/book.rs:251:
+         strip_legacy_kern: bool,
+         data: FontData,
+     ) {
+-        let face = Face::build(
+-            family,
+-            weight,
+-            postscript,
+-            known,
+-            strip_legacy_kern,
+-            data,
+-        );
++        let face = Face::build(family, weight, postscript, known, strip_legacy_kern, data);
+         let faces = self.families.entry(family.to_string()).or_default();
+         if let Some(existing) = faces.iter_mut().find(|item| item.weight == weight) {
+             *existing = face;
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/font/book.rs:351:
+ 
+     fn has_table(data: &[u8], tag: &[u8; 4]) -> bool {
+         let count = usize::from(read_u16(data, 4).unwrap_or(0));
+-        (0..count).any(|i| {
+-            data.get(12 + i * 16..12 + i * 16 + 4) == Some(tag.as_slice())
+-        })
++        (0..count).any(|i| data.get(12 + i * 16..12 + i * 16 + 4) == Some(tag.as_slice()))
+     }
+ 
+     #[test]
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/font/book.rs:400:
+     #[test]
+     fn add_font_keeps_custom_kern_and_reports_errors() {
+         let mut book = FontBook::empty();
+-        assert!(book.add_font("Missing", Path::new("/no/such/font.ttf")).is_err());
++        assert!(
++            book.add_font("Missing", Path::new("/no/such/font.ttf"))
++                .is_err()
++        );
+         book.add_font("CustomNeoneon", &font_dir().join("Neoneon.otf"))
+             .expect("添加自定义字体");
+         let face = &book.families["CustomNeoneon"][0];
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/font/book.rs:431:
+     #[test]
+     fn select_face_covers_weight_fallback_branches() {
+         let book = book();
+-        let (bold_face, synthetic) = book.select_face("FrederickatheGreat", true).expect("粗体选中");
++        let (bold_face, synthetic) = book
++            .select_face("FrederickatheGreat", true)
++            .expect("粗体选中");
+         assert!(synthetic);
+         assert_eq!(bold_face.weight, 400);
+         let (pf_bold, synthetic) = book.select_face("PingFang SC", true).expect("粗体选中");
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/font/book.rs:442:
+         let data = FontData { bytes, index: 0 };
+         let mut custom = FontBook::empty();
+         custom.insert_font("Only700", 700, data.clone());
+-        assert_eq!(custom.select_face("Only700", false).expect("回落").0.weight, 700);
++        assert_eq!(
++            custom.select_face("Only700", false).expect("回落").0.weight,
++            700
++        );
+         custom.insert_font("Heavy", 800, data.clone());
+         custom.insert_font("Heavy", 400, data);
+-        assert_eq!(custom.select_face("Heavy", true).expect("选最重").0.weight, 800);
++        assert_eq!(
++            custom.select_face("Heavy", true).expect("选最重").0.weight,
++            800
++        );
+     }
+ 
+     #[test]
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/font/book.rs:453:
+         let book = book();
+         assert!(book.fallback_face("NoSuchFont-XYZ", "None").is_none());
+         assert!(book.fallback_face("NoSuchFont-XYZ", "None").is_none());
+-        let regular = book
+-            .fallback_face("Menlo-Regular", "Menlo")
+-            .expect("Menlo");
+-        let regular_again = book
+-            .fallback_face("Menlo-Regular", "Menlo")
+-            .expect("Menlo");
++        let regular = book.fallback_face("Menlo-Regular", "Menlo").expect("Menlo");
++        let regular_again = book.fallback_face("Menlo-Regular", "Menlo").expect("Menlo");
+         assert!(Arc::ptr_eq(&regular, &regular_again));
+         assert_eq!(regular.weight, 400);
+         assert!(!regular.bold_trait);
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/font/book.rs:465:
+-        let bold = book.fallback_face("Menlo-Bold", "Menlo").expect("Menlo Bold");
++        let bold = book
++            .fallback_face("Menlo-Bold", "Menlo")
++            .expect("Menlo Bold");
+         assert_eq!(bold.weight, 700);
+         assert!(bold.bold_trait);
+         let italic = book
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/font/glyph.rs:1:
+ //! 字形轮廓与墨迹框：取轮廓、合成粗体（描边）、合成斜体（错切），输出控制点框。
+ 
+-use tiny_skia::{
+-    LineCap, LineJoin, PathBuilder, PathStroker, Stroke, Transform,
+-};
++use tiny_skia::{LineCap, LineJoin, PathBuilder, PathStroker, Stroke, Transform};
+ use ttf_parser::{GlyphId, OutlineBuilder};
+ 
+ use super::book::Face;
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/font/glyph.rs:164:
+     #[test]
+     fn glyph_bounds_covers_synthetic_bold_skew_and_missing_outlines() {
+         let book = book();
+-        let (face, _) = book.select_face("FrederickatheGreat", false).expect("内置字体");
++        let (face, _) = book
++            .select_face("FrederickatheGreat", false)
++            .expect("内置字体");
+         let parsed = face.parsed().expect("内置字体可解析");
+         let m = parsed.glyph_index('m').expect("m 有字形").0;
+         for size in [8.0_f32, 20.0, 60.0] {
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/font/resolve.rs:88:
+     } else {
+         0.0
+     };
+-    let families = rest.split(',').map(|family| family.trim().to_string()).collect();
++    let families = rest
++        .split(',')
++        .map(|family| family.trim().to_string())
++        .collect();
+     CssFont {
+         bold,
+         italic,
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/font/resolve.rs:149:
+ }
+ 
+ fn is_common_or_inherited(script: Script) -> bool {
+-    matches!(
+-        script,
+-        Script::Common | Script::Inherited | Script::Unknown
+-    )
++    matches!(script, Script::Common | Script::Inherited | Script::Unknown)
+ }
+ 
+ /// 解析每个字符的文字系统；通用、继承与未知并入前一个，词首并入后面第一个。
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/font/resolve.rs:244:
+ ) -> ResolvedChar {
+     let is_emoji = face.family.contains("Apple Color Emoji");
+     let same_as_fallback = name == fallback_name;
+-    let face_bold =
+-        face.bold_trait || face.weight >= 600 || (same_as_fallback && fallback_bold);
++    let face_bold = face.bold_trait || face.weight >= 600 || (same_as_fallback && fallback_bold);
+     let face_italic = face.italic_trait || (same_as_fallback && fallback_italic);
+     ResolvedChar {
+         face,
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/font/resolve_tests.rs:60:
+         ("left", -4.000799655914307_f64, f64::from(metrics.left)),
+         ("right", 95.91917419433594_f64, f64::from(metrics.right)),
+         ("ascent", 72.21443939208984_f64, f64::from(metrics.ascent)),
+-        ("descent", 1.4002838134765625_f64, f64::from(metrics.descent)),
++        (
++            "descent",
++            1.4002838134765625_f64,
++            f64::from(metrics.descent),
++        ),
+     ];
+     for (name, golden, measured) in expected {
+         assert!(
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/font/resolve_tests.rs:156:
+     assert!(!is_cluster_mark('A'));
+     let chars: Vec<char> = "A\u{0301}\u{093E}\u{20DD}B".chars().collect();
+     assert_eq!(cluster_ranges(&chars), vec![(0, 4), (4, 5)]);
+-    assert_eq!(choose_hint(&['A', '\u{0301}'], &[(0, 2)], &[0], &[]), Some('A'));
++    assert_eq!(
++        choose_hint(&['A', '\u{0301}'], &[(0, 2)], &[0], &[]),
++        Some('A')
++    );
+     assert_eq!(
+         choose_hint(&['\u{200B}'], &[(0, 1)], &[0], &['\u{200B}']),
+         Some('\u{200B}')
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/font/sfnt.rs:9:
+     0x636d_6170, // cmap
+     0x676c_7966, // glyf
+     0x6c6f_6361, // loca
+-    0x4346_4620, // CFF 
++    0x4346_4620, // CFF
+     0x4753_5542, // GSUB
+     0x4750_4f53, // GPOS
+     0x4744_4546, // GDEF
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/font/sfnt.rs:221:
+         let bad_base = ttc_with_tags(0, 0xFFFF, &[b"kern"]);
+         assert_eq!(without_legacy_kern(bad_base.clone(), 0), bad_base);
+         let oob_index = ttc_with_tags(1, 16, &[b"kern"]);
+-        assert_eq!(
+-            without_legacy_kern(oob_index.clone(), 9),
+-            oob_index
+-        );
++        assert_eq!(without_legacy_kern(oob_index.clone(), 9), oob_index);
+         let mut huge_index = single_font_with_tags(&[b"kern"]);
+         huge_index = without_legacy_kern(huge_index, u32::MAX);
+         assert_eq!(directory_tags(&huge_index), vec![*b"krnX"]);
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/text/measure.rs:97:
+             let mut run_width = 0.0_f32;
+             let mut run_bounds = RectF::default();
+             for glyph in shape_run(&run.face, &run.text, size, scale) {
+-                if let Some(glyph_box) = glyph_bounds(
+-                    &run.face,
+-                    glyph.gid,
+-                    size,
+-                    run.synthetic_bold,
+-                    run.skew,
+-                ) {
++                if let Some(glyph_box) =
++                    glyph_bounds(&run.face, glyph.gid, size, run.synthetic_bold, run.skew)
++                {
+                     let mut glyph_rect = RectF {
+                         x: glyph_box.left,
+                         y: glyph_box.top,
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/text/measure.rs:161:
+         let book = book();
+         let font = "12px PingFang SC";
+         assert_eq!(measure(&book, font, ""), Default::default());
+-        assert_eq!(measure(&book, font, "\u{200B}\u{FEFF}\u{00AD}"), Default::default());
+-        assert_eq!(measure(&book, "12px UnknownFamily", "abc"), Default::default());
+-        assert_eq!(measure(&book, "12px UnknownFamily, Missing", "abc"), Default::default());
++        assert_eq!(
++            measure(&book, font, "\u{200B}\u{FEFF}\u{00AD}"),
++            Default::default()
++        );
++        assert_eq!(
++            measure(&book, "12px UnknownFamily", "abc"),
++            Default::default()
++        );
++        assert_eq!(
++            measure(&book, "12px UnknownFamily, Missing", "abc"),
++            Default::default()
++        );
+     }
+ 
+     #[test]
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/text/shape.rs:42:
+     if face.uses_trak_path() {
+         scaled_fixed(i64::from(units), scale, upem)
+     } else {
+-        let width =
+-            (f64::from(units) * f64::from(size) / f64::from(upem)) as f32;
++        let width = (f64::from(units) * f64::from(size) / f64::from(upem)) as f32;
+         (width * 65536.0_f32) as i64
+     }
+ }
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/text/shape.rs:101:
+         let gid = u16::try_from(info.glyph_id).unwrap_or(0);
+         let x_offset = scale_units(pos.x_offset, scale, upem);
+         let advance = if face.known {
+-            let units = rb_face
+-                .glyph_hor_advance(GlyphId(gid))
+-                .unwrap_or(0);
++            let units = rb_face.glyph_hor_advance(GlyphId(gid)).unwrap_or(0);
+             if units != 0 && pos.x_advance == 0 {
+                 0.0
+             } else {
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/text/shape.rs:153:
+         let bad = invalid_face();
+         assert!(shape_run(&bad, "A", 12.0, hb_scale(12.0)).is_empty());
+         assert!(!renders(&bad, "A"));
+-        let book = FontBook::load(&PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font"));
++        let book = FontBook::load(
++            &PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font"),
++        );
+         let face = book
+             .fallback_face("Helvetica", "Helvetica")
+             .expect("Helvetica 是系统字体");
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/text/shape.rs:161:
+         assert!(renders(&face, "A"));
+         assert!(!renders(&face, "ℤ"));
+         assert!(renders_last_resort(&face, "A"));
+-        let builtin = FontBook::load(&PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font"));
++        let builtin = FontBook::load(
++            &PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font"),
++        );
+         let (fred, _) = builtin
+             .select_face("FrederickatheGreat", false)
+             .expect("内置字体");
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/text/shape.rs:171:
+ 
+     #[test]
+     fn helvetica_av_is_narrower_than_single_glyphs_when_available() {
+-        let book = FontBook::load(&PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font"));
++        let book = FontBook::load(
++            &PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font"),
++        );
+         let Some(face) = book.fallback_face("Helvetica", "Helvetica") else {
+             return;
+         };
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/text/word.rs:9:
+ pub(crate) const ZERO_WIDTH: char = '\u{200B}';
+ 
+ const CJK_SYMBOL_CHARS: [u32; 103] = [
+-    0x2C7, 0x2CA, 0x2CB, 0x2D9, 0x2020, 0x2021, 0x2030, 0x203B, 0x203C, 0x2042, 0x2047, 0x2048, 0x2049,
+-    0x2051, 0x20DD, 0x20DE, 0x2100, 0x2103, 0x2105, 0x2109, 0x210A, 0x2113, 0x2116, 0x2121, 0x212B,
+-    0x213B, 0x2150, 0x2151, 0x2152, 0x217F, 0x2189, 0x2307, 0x23F0, 0x23F3, 0x2312, 0x23CE, 0x2423,
+-    0x25A0, 0x25A1, 0x25A2, 0x25AA, 0x25AB, 0x25B1, 0x25B2, 0x25B3, 0x25B6, 0x25B7, 0x25BC, 0x25BD,
+-    0x25C0, 0x25C1, 0x25C6, 0x25C7, 0x25C9, 0x25CB, 0x25CC, 0x25EF, 0x2605, 0x2606, 0x260E, 0x2616,
+-    0x2617, 0x261D, 0x2640, 0x2642, 0x267F, 0x2693, 0x26A0, 0x26A1, 0x26BD, 0x26BE, 0x26CE, 0x26D4,
+-    0x26EA, 0x26F5, 0x26F9, 0x26FA, 0x26FD, 0x2705, 0x2708, 0x2713, 0x271A, 0x2728, 0x273F, 0x2740,
+-    0x274C, 0x274E, 0x27B0, 0x27BF, 0x2B1A, 0x2B1B, 0x2B1C, 0x2B50, 0x2B55, 0xFE10, 0xFE11, 0xFE12,
+-    0xFE19, 0xFF1D, 0x1F100, 0x1F004, 0x1F0CF, 0x1F18E,
++    0x2C7, 0x2CA, 0x2CB, 0x2D9, 0x2020, 0x2021, 0x2030, 0x203B, 0x203C, 0x2042, 0x2047, 0x2048,
++    0x2049, 0x2051, 0x20DD, 0x20DE, 0x2100, 0x2103, 0x2105, 0x2109, 0x210A, 0x2113, 0x2116, 0x2121,
++    0x212B, 0x213B, 0x2150, 0x2151, 0x2152, 0x217F, 0x2189, 0x2307, 0x23F0, 0x23F3, 0x2312, 0x23CE,
++    0x2423, 0x25A0, 0x25A1, 0x25A2, 0x25AA, 0x25AB, 0x25B1, 0x25B2, 0x25B3, 0x25B6, 0x25B7, 0x25BC,
++    0x25BD, 0x25C0, 0x25C1, 0x25C6, 0x25C7, 0x25C9, 0x25CB, 0x25CC, 0x25EF, 0x2605, 0x2606, 0x260E,
++    0x2616, 0x2617, 0x261D, 0x2640, 0x2642, 0x267F, 0x2693, 0x26A0, 0x26A1, 0x26BD, 0x26BE, 0x26CE,
++    0x26D4, 0x26EA, 0x26F5, 0x26F9, 0x26FA, 0x26FD, 0x2705, 0x2708, 0x2713, 0x271A, 0x2728, 0x273F,
++    0x2740, 0x274C, 0x274E, 0x27B0, 0x27BF, 0x2B1A, 0x2B1B, 0x2B1C, 0x2B50, 0x2B55, 0xFE10, 0xFE11,
++    0xFE12, 0xFE19, 0xFF1D, 0x1F100, 0x1F004, 0x1F0CF, 0x1F18E,
+ ];
+ 
+ const CJK_SYMBOL_RANGES: [(u32, u32); 71] = [
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/text/word.rs:348:
+         assert!(is_delimiter('\t'));
+         assert!(!is_delimiter('a'));
+         assert_eq!(word_ranges(&[]), Vec::new());
+-        assert_eq!(word_ranges(&"ab cd".chars().collect::<Vec<_>>()), vec![(0, 2), (2, 3), (3, 5)]);
++        assert_eq!(
++            word_ranges(&"ab cd".chars().collect::<Vec<_>>()),
++            vec![(0, 2), (2, 3), (3, 5)]
++        );
+         let non_cjk = "é评".chars().collect::<Vec<_>>();
+         assert_eq!(word_ranges(&non_cjk), vec![(0, 1), (1, 2)]);
+         let cjk_common_start = "、评价".chars().collect::<Vec<_>>();
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/text/word.rs:355:
+         assert_eq!(word_ranges(&cjk_common_start), vec![(0, 2), (2, 3)]);
+         let cjk_tail_common = "评价、A".chars().collect::<Vec<_>>();
+-        assert_eq!(
+-            word_ranges(&cjk_tail_common),
+-            vec![(0, 1), (1, 3), (3, 4)]
+-        );
++        assert_eq!(word_ranges(&cjk_tail_common), vec![(0, 1), (1, 3), (3, 4)]);
+         let cjk_marks = "评\u{0301}\u{200D}\u{1F600}\u{1F3FB}价"
+             .chars()
+             .collect::<Vec<_>>();
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/tests/font_public.rs:63:
+     let neoneon_path = font_dir().join("Neoneon.otf");
+ 
+     let mut book = FontBook::empty();
+-    assert!(book.add_font("Missing", Path::new("/no/such/font.ttf")).is_err());
+-    book.add_font("CustomNeoneon", &neoneon_path).expect("自定义字体");
++    assert!(
++        book.add_font("Missing", Path::new("/no/such/font.ttf"))
++            .is_err()
++    );
++    book.add_font("CustomNeoneon", &neoneon_path)
++        .expect("自定义字体");
+     let custom = measure(&book, "100.02px CustomNeoneon, PingFang SC", "AV");
+     let single_a = measure(&book, "100.02px CustomNeoneon, PingFang SC", "A");
+     let single_v = measure(&book, "100.02px CustomNeoneon, PingFang SC", "V");
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/tests/font_public.rs:77:
+     book.insert_font("Fam", 400, data.clone());
+     book.insert_font("Fam", 800, data.clone());
+     book.insert_font("Fam", 400, data);
+-    assert_eq!(measure(&book, "20px Fam", "A").width, measure(&book, "20px Fam", "A").width);
++    assert_eq!(
++        measure(&book, "20px Fam", "A").width,
++        measure(&book, "20px Fam", "A").width
++    );
+     assert!(measure(&book, "bold 20px Fam", "A").width > 0.0);
+ 
+     let only = FontData {
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/tests/font_public.rs:99:
+     assert!(measure(&book, "bold 20px Bad, Fam", "A").width.is_finite());
+ 
+     let default_book = FontBook::default();
+-    assert_eq!(measure(&default_book, "12px UnknownFamily", "abc"), Default::default());
++    assert_eq!(
++        measure(&default_book, "12px UnknownFamily", "abc"),
++        Default::default()
++    );
+     let missing = FontBook::load(Path::new("/definitely/missing/font-dir"));
+     assert!(measure(&missing, "12px UnknownFamily", "abc") == Default::default());
+ }
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/tests/font_public.rs:151:
+         ("100.02px PingFang SC, PingFang SC", "\u{10FFFF}"),
+         ("100.02px PingFang SC, PingFang SC", "\u{1F600}"),
+         ("100.02px FrederickatheGreat", "\u{3000}"),
+-        ("20px PingFang SC", "é 中\u{0301}\u{200D}\u{1F600}\u{1F3FB}价"),
++        (
++            "20px PingFang SC",
++            "é 中\u{0301}\u{200D}\u{1F600}\u{1F3FB}价",
++        ),
+         ("20px PingFang SC", "a\tb\nc\u{00A0}d"),
+         ("20px PingFang SC", "a\u{200B}b"),
+     ];
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/tests/font_public.rs:158:
+     for (font, text) in cases {
+         let metrics = measure(&book, font, text);
+-        assert!(metrics.width.is_finite() && metrics.width >= 0.0, "{font} {text:?}");
++        assert!(
++            metrics.width.is_finite() && metrics.width >= 0.0,
++            "{font} {text:?}"
++        );
+         assert!(metrics.left.is_finite(), "{font} {text:?}");
+         assert!(metrics.right.is_finite(), "{font} {text:?}");
+         assert!(metrics.ascent.is_finite(), "{font} {text:?}");
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-platform/src/macos.rs:3:
+ use std::ptr;
+ 
+ use objc2_core_foundation::{
+-    CFDictionary, CFNumber, CFRetained, CFRange, CFString, CFType, CGAffineTransform,
++    CFDictionary, CFNumber, CFRange, CFRetained, CFString, CFType, CGAffineTransform,
+ };
+ use objc2_core_text::{
+     CTFont, CTFontDescriptor, CTFontTableOptions, kCTFontFamilyNameAttribute, kCTFontSymbolicTrait,
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-platform/src/macos.rs:21:
+     0x636d_6170, // cmap
+     0x676c_7966, // glyf
+     0x6c6f_6361, // loca
+-    0x4346_4620, // CFF 
++    0x4346_4620, // CFF
+     0x4753_5542, // GSUB
+     0x4750_4f53, // GPOS
+     0x4744_4546, // GDEF
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-platform/src/macos.rs:248:
+     // SAFETY: descriptor 是有效字体描述符；不限制必须属性。
+     let matched = unsafe { descriptor.matching_font_descriptor(None) }?;
+     // SAFETY: matched 是有效描述符；空矩阵指针表示单位矩阵。
+-    let font = unsafe { CTFont::with_font_descriptor(&matched, 12.0, ptr::null::<CGAffineTransform>()) };
++    let font =
++        unsafe { CTFont::with_font_descriptor(&matched, 12.0, ptr::null::<CGAffineTransform>()) };
+     if !covers(&font, text) {
+         return None;
+     }
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-platform/src/macos.rs:322:
+             font_in_family("Apple SD Gothic Neo", true, false, 0.3, "한"),
+             Some("AppleSDGothicNeo-SemiBold".to_string())
+         );
+-        assert_eq!(font_in_family("NoSuchFamilyXYZ", false, false, 0.0, ""), None);
++        assert_eq!(
++            font_in_family("NoSuchFamilyXYZ", false, false, 0.0, ""),
++            None
++        );
+         assert_eq!(font_in_family("Menlo", false, false, 0.0, "한"), None);
+-        assert_eq!(font_in_family("Menlo", false, false, 0.0, "\u{1F600}"), None);
++        assert_eq!(
++            font_in_family("Menlo", false, false, 0.0, "\u{1F600}"),
++            None
++        );
+         assert_eq!(
+             font_in_family("Apple Color Emoji", false, false, 0.0, "\u{1F600}"),
+             Some("AppleColorEmoji".to_string())
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-platform/tests/platform.rs:43:
+ 
+     #[test]
+     fn font_in_family_probes() {
+-        assert_eq!(
+-            font_in_family("Menlo", false, false, 0.0, "이"),
+-            None
+-        );
++        assert_eq!(font_in_family("Menlo", false, false, 0.0, "이"), None);
+         assert_eq!(
+             font_in_family("Menlo", false, false, 0.0, "A"),
+             Some("Menlo-Regular".to_string())
+FMT EXIT=1
+warning[license-not-encountered]: license was not encountered
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/deny.toml:14:4
+   │
+14 │   "Apache-2.0 WITH LLVM-exception",
+   │    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ unmatched license allowance
+
+warning[license-not-encountered]: license was not encountered
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/deny.toml:17:4
+   │
+17 │   "ISC",
+   │    ━━━ unmatched license allowance
+
+warning[duplicate]: found 2 duplicate entries for crate 'bitflags'
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/Cargo.lock:12:1
+   │  
+12 │ ╭ bitflags 1.3.2 registry+https://github.com/rust-lang/crates.io-index
+13 │ │ bitflags 2.13.2 registry+https://github.com/rust-lang/crates.io-index
+   │ ╰─────────────────────────────────────────────────────────────────────┘ lock entries
+   │  
+   ├ bitflags v1.3.2
+     └── png v0.17.16
+         └── tiny-skia v0.11.4
+             └── yiyin-core v0.1.0
+                 └── yiyin-cli v0.1.0
+   ├ bitflags v2.13.2
+     ├── objc2-core-foundation v0.3.2
+     │   ├── objc2-core-graphics v0.3.2
+     │   │   └── objc2-core-text v0.3.2
+     │   │       └── yiyin-platform v0.1.0
+     │   │           └── yiyin-core v0.1.0
+     │   │               └── yiyin-cli v0.1.0
+     │   ├── objc2-core-text v0.3.2 (*)
+     │   └── yiyin-platform v0.1.0 (*)
+     ├── objc2-core-graphics v0.3.2 (*)
+     ├── objc2-core-text v0.3.2 (*)
+     ├── proptest v1.12.0
+     │   └── (dev) yiyin-core v0.1.0 (*)
+     ├── rustix v1.1.6
+     │   └── tempfile v3.27.0
+     │       ├── proptest v1.12.0 (*)
+     │       └── rusty-fork v0.3.1
+     │           └── proptest v1.12.0 (*)
+     └── rustybuzz v0.20.1
+         └── yiyin-core v0.1.0 (*)
+
+warning[duplicate]: found 2 duplicate entries for crate 'miniz_oxide'
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/Cargo.lock:45:1
+   │  
+45 │ ╭ miniz_oxide 0.8.9 registry+https://github.com/rust-lang/crates.io-index
+46 │ │ miniz_oxide 0.9.1 registry+https://github.com/rust-lang/crates.io-index
+   │ ╰───────────────────────────────────────────────────────────────────────┘ lock entries
+   │  
+   ├ miniz_oxide v0.8.9
+     └── png v0.17.16
+         └── tiny-skia v0.11.4
+             └── yiyin-core v0.1.0
+                 └── yiyin-cli v0.1.0
+   ├ miniz_oxide v0.9.1
+     └── flate2 v1.1.11
+         └── png v0.17.16
+             └── tiny-skia v0.11.4
+                 └── yiyin-core v0.1.0
+                     └── yiyin-cli v0.1.0
+
+error[unmaintained]: `ttf-parser` is unmaintained
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/Cargo.lock:79:1
+   │
+79 │ ttf-parser 0.25.1 registry+https://github.com/rust-lang/crates.io-index
+   │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ unmaintained advisory detected
+   │
+   ├ ID: RUSTSEC-2026-0192
+   ├ Advisory: https://rustsec.org/advisories/RUSTSEC-2026-0192
+   ├ The author of `ttf-parser` has stated that the crate is unmaintained and will not receive further fixes (see the referenced issue).
+     
+     ## Alternative(s)
+     
+     - [`skrifa`](https://crates.io/crates/skrifa), an actively maintained TrueType and OpenType font parsing crate, part of the Google Fonts "oxidize" (`fontations`) project.
+   ├ Announcement: https://github.com/harfbuzz/ttf-parser/issues/217
+   ├ Solution: No safe upgrade is available!
+   ├ ttf-parser v0.25.1
+     ├── rustybuzz v0.20.1
+     │   └── yiyin-core v0.1.0
+     │       └── yiyin-cli v0.1.0
+     └── yiyin-core v0.1.0 (*)
+
+error[unmaintained]: `rustybuzz` is unmaintained
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/Cargo.lock:66:1
+   │
+66 │ rustybuzz 0.20.1 registry+https://github.com/rust-lang/crates.io-index
+   │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ unmaintained advisory detected
+   │
+   ├ ID: RUSTSEC-2026-0206
+   ├ Advisory: https://rustsec.org/advisories/RUSTSEC-2026-0206
+   ├ The current maintainer of `rustybuzz` has stated that the crate is unmaintained and will not receive further fixes or updates (see the referenced issue).
+     
+     ## Alternative(s)
+     
+     - [`harfrust`](https://github.com/harfbuzz/harfrust), an actively maintained and updated alternative which is part of the Harfbuzz project.
+   ├ Announcement: https://github.com/harfbuzz/rustybuzz/issues/166
+   ├ Solution: No safe upgrade is available!
+   ├ rustybuzz v0.20.1
+     └── yiyin-core v0.1.0
+         └── yiyin-cli v0.1.0
+
+advisories FAILED, bans ok, licenses ok, sources ok
+DENY EXIT=1
+Analyzing dependencies of crates in this directory...
+cargo-machete didn't find any unused dependencies in this directory. Good job!
+Done!
+MACHETE EXIT=0
+== 分支覆盖率 ==
+COV_EXIT=101
+COV_JSON_MISSING（llvm-cov 末尾输出如下）
+
+thread 'font::resolve::tests::cluster_ranges_cover_mn_mc_me' (76284734) panicked at crates/yiyin-core/src/font/resolve_tests.rs:160:5:
+assertion `left == right` failed
+  left: None
+ right: Some('\u{200b}')
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    font::resolve::tests::cluster_ranges_cover_mn_mc_me
+
+test result: FAILED. 31 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.39s
+
+error: test failed, to rerun pass `-p yiyin-core --lib`
+error: process didn't exit successfully: `/Volumes/UNITEK/.rustup/toolchains/1.100.1-aarch64-apple-darwin/bin/cargo test --tests --manifest-path /Volumes/UNITEK/Documents/Development/yiyin/Cargo.toml --target-dir /Volumes/UNITEK/Documents/Development/yiyin/target/llvm-cov-target` (exit status: 101)
+== release 构建（对照用）==
+   Compiling simd-adler32 v0.3.10
+   Compiling adler2 v2.0.1
+   Compiling crc32fast v1.5.6
+   Compiling libm v0.2.16
+   Compiling bitflags v2.13.2
+   Compiling cfg-if v1.0.5
+   Compiling bytemuck v1.25.2
+   Compiling bitflags v1.3.2
+   Compiling log v0.4.35
+   Compiling arrayref v0.3.9
+   Compiling objc2-core-foundation v0.3.2
+   Compiling miniz_oxide v0.9.1
+   Compiling miniz_oxide v0.8.9
+   Compiling fdeflate v0.3.7
+   Compiling unicode-general-category v1.1.0
+   Compiling strict-num v0.1.1
+   Compiling unicode-script v0.5.9
+   Compiling unicode-properties v0.1.5
+   Compiling tiny-skia-path v0.11.4
+   Compiling unicode-ccc v0.4.0
+   Compiling unicode-bidi-mirroring v0.4.0
+   Compiling smallvec v1.16.6
+   Compiling arrayvec v0.7.9
+   Compiling objc2-core-graphics v0.3.2
+   Compiling objc2-core-text v0.3.2
+   Compiling yiyin-platform v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-platform)
+   Compiling flate2 v1.1.11
+   Compiling png v0.17.16
+   Compiling core_maths v0.1.1
+   Compiling ttf-parser v0.25.1
+   Compiling tiny-skia v0.11.4
+   Compiling rustybuzz v0.20.1
+   Compiling yiyin-core v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core)
+   Compiling yiyin-cli v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-cli)
+    Finished `release` profile [optimized] target(s) in 43.94s
+BUILD_RELEASE EXIT=0
+== crate 内的测量对照测试：单独再跑一遍并显示输出，确认没有走跳过分支 ==
+MEASURE_PARITY_EXIT=0
+5:        PASS [  17.915s] (1/1) yiyin-core::measure_parity measure_matches_golden
+9:    比较了 537 对：宽度逐位相同 537，其中不走系统回退的 510 对里逐位相同 510；系统回退 27 对宽度最大差 0.000e0；墨迹框最大差（非合成粗体 6.104e-5，合成粗体 228 对 1.878e-1）
+16:     Summary [  18.342s] 1 test run: 1 passed, 0 skipped
+== 独立对照：yiyin-cli measure 对 measureText 黄金表（537 对，system_fallback 标记决定宽度是否按容差）==
+宽度逐位相同 510/510（不交给系统字体的对）
+交给系统字体的 27 对：宽度在 0.01 像素内的 27/27，最大差 0
+墨迹框最大差（像素，309 对按 0.01 验收）：left 0  right 0  ascent 0  descent 0
+合成粗体字面的墨迹框最大差（像素，228 对按 0.25 验收）：left 0  right 0  ascent 0  descent 0
+未量的对：0
+RESULT: PASS
+COMPARE_MEASURE_EXIT=0
+== 改动范围 ==
+内容变了    .work/rust-migration/tools/compare-text-layers.py
+PROTECTED_CHECK FAIL（受保护文件 895 个）
+PROTECTED_EXIT=1
+-- 根 Cargo.toml 相对派遣前的差异（0 相同，1 有差异，2 找不到快照）--
+ROOT_CARGO_DIFF_EXIT=0
+ M .gitignore
+ M electron/main/app.ts
+ M electron/main/index.ts
+ M electron/preload/index.ts
+ M electron/src/common/queue.ts
+ M electron/src/modules/image-tool/index.ts
+ M electron/src/modules/image-tool/interface.ts
+ M package.json
+ M web/main/app.svelte
+ M web/modules/image-tool/index.ts
+ M web/modules/text-tool/index.ts
+ M web/store/config.ts
+ M web/util/util.ts
+?? .github/workflows/rust.yml
+?? .mimosa/
+?? .ohmyrust/
+?? .work/
+?? .zcode/
+?? Cargo.lock
+?? Cargo.toml
+?? clippy.toml
+?? crates/
+?? deny.toml
+?? probes/
+?? rust-toolchain.toml
+?? rust/
+?? rustfmt.toml
+?? scripts/legacy-batch/
+== 报告与产物是否在盘上 ==
+HAVE tasks/T6a/omp-report.md (120 行)
+== 行数上限 ==
+   10984 total
+     513 crates/yiyin-core/src/font/book.rs
+     462 crates/yiyin-core/src/font/resolve.rs
+     430 crates/yiyin-core/src/text/word.rs
+     382 crates/yiyin-core/tests/template_exif.rs
+     369 crates/yiyin-core/tests/exif_normalize.rs
+     357 crates/yiyin-core/tests/geometry_units.rs
+     337 crates/yiyin-platform/src/macos.rs
+== 生产代码里的 unwrap / expect（供人工辨认，doctest 里的算合法）==
+crates/yiyin-core/src/text/shape.rs:159:            .expect("Helvetica 是系统字体");
+crates/yiyin-core/src/text/shape.rs:167:            .expect("内置字体");
+crates/yiyin-core/src/font/sfnt.rs:187:        .expect("有可用表");
+crates/yiyin-core/src/font/glyph.rs:167:        let (face, _) = book.select_face("FrederickatheGreat", false).expect("内置字体");
+crates/yiyin-core/src/font/glyph.rs:168:        let parsed = face.parsed().expect("内置字体可解析");
+crates/yiyin-core/src/font/glyph.rs:169:        let m = parsed.glyph_index('m').expect("m 有字形").0;
+crates/yiyin-core/src/font/glyph.rs:180:        let space = parsed.glyph_index(' ').expect("空格有字形").0;
+crates/yiyin-core/src/font/book.rs:374:        let bytes = fs::read(font_dir().join("FrederickatheGreat.ttf")).expect("读字体");
+crates/yiyin-core/src/font/book.rs:405:            .expect("添加自定义字体");
+crates/yiyin-core/src/font/book.rs:418:        let bytes = fs::read(font_dir().join("FrederickatheGreat.ttf")).expect("读字体");
+crates/yiyin-core/src/font/book.rs:434:        let (bold_face, synthetic) = book.select_face("FrederickatheGreat", true).expect("粗体选中");
+crates/yiyin-core/src/font/book.rs:437:        let (pf_bold, synthetic) = book.select_face("PingFang SC", true).expect("粗体选中");
+crates/yiyin-core/src/font/book.rs:441:        let bytes = fs::read(font_dir().join("FrederickatheGreat.ttf")).expect("读字体");
+crates/yiyin-core/src/font/book.rs:445:        assert_eq!(custom.select_face("Only700", false).expect("回落").0.weight, 700);
+crates/yiyin-core/src/font/book.rs:448:        assert_eq!(custom.select_face("Heavy", true).expect("选最重").0.weight, 800);
+crates/yiyin-core/src/font/book.rs:458:            .expect("Menlo");
+crates/yiyin-core/src/font/book.rs:461:            .expect("Menlo");
+crates/yiyin-core/src/font/book.rs:465:        let bold = book.fallback_face("Menlo-Bold", "Menlo").expect("Menlo Bold");
+crates/yiyin-core/src/font/book.rs:470:            .expect("Menlo Italic");
+crates/yiyin-core/src/font/book.rs:480:                .expect("系统字体");
+crates/yiyin-core/src/font/book.rs:498:        let face = book.select_face("Bad", false).expect("插入空数据").0;
+crates/yiyin-core/src/font/book.rs:507:            let _guard = book.fallback.lock().expect("锁可用");
+crates/yiyin-platform/src/macos.rs:272:        let tables = font_tables("Menlo-Regular").expect("Menlo 是系统字体");
+crates/yiyin-platform/src/macos.rs:280:        let menlo = fallback_font("PingFangSC-Regular", "ℤ").expect("ℤ 有系统回退");
+crates/yiyin-platform/src/macos.rs:285:        let korean = fallback_font("PingFangSC-Semibold", "한").expect("한 有系统回退");
+crates/yiyin-platform/src/macos.rs:290:        let emoji = fallback_font("PingFangSC-Regular", "\u{1F600}").expect("emoji 回退");
+REVIEW_DONE

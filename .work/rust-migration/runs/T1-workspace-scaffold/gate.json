@@ -1,0 +1,68 @@
+{
+  "status": "pass",
+  "exit_code": 0,
+  "score": 100,
+  "cwd": "/Volumes/UNITEK/Documents/Development/yiyin",
+  "gates": [
+    {
+      "name": "static_audit",
+      "status": "pass",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "name": "fmt",
+      "command": "cargo fmt --check",
+      "status": "pass",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_ms": 57,
+      "output": ""
+    },
+    {
+      "name": "clippy",
+      "command": "cargo clippy --all-targets --all-features -- -D warnings",
+      "status": "pass",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_ms": 162,
+      "output": ""
+    },
+    {
+      "name": "nextest",
+      "command": "cargo nextest run --no-tests=warn",
+      "status": "pass",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_ms": 345,
+      "output": ""
+    },
+    {
+      "name": "doctest",
+      "command": "cargo test --doc",
+      "status": "pass",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_ms": 71,
+      "output": ""
+    },
+    {
+      "name": "deny",
+      "command": "cargo deny check",
+      "status": "pass",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_ms": 2604,
+      "output": ""
+    },
+    {
+      "name": "machete",
+      "command": "cargo machete",
+      "status": "pass",
+      "exit_code": 0,
+      "timed_out": false,
+      "duration_ms": 30,
+      "output": ""
+    }
+  ]
+}

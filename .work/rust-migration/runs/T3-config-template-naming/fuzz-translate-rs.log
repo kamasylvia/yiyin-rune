@@ -1,0 +1,1 @@
+error: no fresh cases were compared: 2 generated inputs could not be recorded (the original timed out, its result could not be encoded, or it ended the run). Check the original on those inputs, raise RUST_ANYTHING_CASE_TIMEOUT, or try another --seed

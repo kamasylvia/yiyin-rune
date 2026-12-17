@@ -1,0 +1,217 @@
+{
+  "schemaVersion": "mimosa-finding-ledger-batch/v1",
+  "batchId": "stop-20261216T125849080Z-65179-98b0e9bdab17",
+  "runId": "20261216T125849080Z-65179-98b0e9bdab17",
+  "runStatus": "inconclusive",
+  "coverage": {
+    "status": "partial",
+    "reasons": [
+      {
+        "code": "baseline_partial",
+        "stage": "baseline",
+        "target": ".",
+        "detail": "baseline capture had enumeration or snapshot errors",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/review-t0c.sh",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/compare-render-steps.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/make-corpus.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/compare-case.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/review-t1.sh",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/selftest-compare.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/calibrate-tolerances.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/check-default-config.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/review-t3.sh",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/review-t1b.sh",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/compare-exif.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "baseline",
+        "target": ".",
+        "detail": "baseline_partial: baseline capture had enumeration or snapshot errors",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/review-t0c.sh",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/compare-render-steps.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/make-corpus.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/compare-case.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/review-t1.sh",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/selftest-compare.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/calibrate-tolerances.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/check-default-config.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/review-t3.sh",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/review-t1b.sh",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/compare-exif.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      }
+    ]
+  },
+  "source": {
+    "component": "zcode-hook",
+    "operationId": "Stop"
+  },
+  "revision": "f8de57a9b04885c3619d18843a89bd504b3e585a",
+  "diffHash": "f291c9644d13abd794d822d8bba1aa89be102fdef397fc3f2a78ebfaea00d90a",
+  "rulesVersion": "unavailable",
+  "sessionHash": "4cea08b761f62e48ab454c51ff14db25cfc13cd49dc2906a064c5c7cb4d72d67",
+  "reportRef": ".mimosa/reports/task-review-sess_cd4a18ed-595b-47d3-a639-2d7284f922ec-20261216T125849080Z-65179-98b0e9bdab17.json",
+  "events": [
+    {
+      "eventId": "hook-0cb7e43a9484b77f24f45bf163969cec",
+      "findingId": "mimosa-a94ebf8594a722b919ba80ff",
+      "type": "finding_observed",
+      "at": "2026-12-16T11:44:22.871Z",
+      "identity": {
+        "projectRelativeFile": ".work/rust-migration/tools/review-t0c.sh",
+        "ruleId": "security",
+        "codeEvidenceHash": "b5e3006e66920d46d1ff4b888826db478412d113a3c3877218a9936a6468698c",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 67,
+      "endLine": 67,
+      "reasonCode": "advisory",
+      "reportedToAgent": true,
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "evidenceHash": "b5e3006e66920d46d1ff4b888826db478412d113a3c3877218a9936a6468698c"
+      },
+      "sequence": 0
+    }
+  ],
+  "observedFindingIds": [],
+  "verifiedFiles": [],
+  "recordedAt": "2026-12-16T12:58:49.900Z"
+}

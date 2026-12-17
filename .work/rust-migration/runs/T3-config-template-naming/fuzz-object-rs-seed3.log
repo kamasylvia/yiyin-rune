@@ -1,0 +1,2 @@
+Seed 3 (replay with --seed 3)
+No fresh cases (1 round): every case it generated is already in the recording. Try a larger --cases or another --seed.

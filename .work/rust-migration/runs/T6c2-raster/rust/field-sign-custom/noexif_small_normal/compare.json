@@ -1,0 +1,97 @@
+{
+  "golden_dir": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/golden/field-sign-custom/dump/noexif_small_normal",
+  "rust_dir": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T6c2-raster/rust/field-sign-custom/noexif_small_normal",
+  "passed": true,
+  "layer_count": 1,
+  "layer_exact_ratio": 1.0,
+  "known_registry": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T6b/known-deviations.json",
+  "totals": {
+    "text": {
+      "count": 1,
+      "exact": 1,
+      "iou_min": 1.0,
+      "mad_max": 0.0,
+      "mad_nonzero_max": 0.0
+    }
+  },
+  "tolerances": {
+    "text": [
+      0.995,
+      0.2
+    ],
+    "icon": [
+      0.985,
+      2.0
+    ],
+    "bold": [
+      0.9,
+      8.0
+    ]
+  },
+  "layers": [
+    {
+      "layer": 0,
+      "kind": "text",
+      "layer_ok": true,
+      "size_ok": true,
+      "alpha_ok": true,
+      "rgb_ok": true,
+      "layer_exact": true,
+      "golden_wh": [
+        203,
+        59.027
+      ],
+      "rust_wh": [
+        203,
+        59.027
+      ],
+      "iou": 1.0,
+      "mad": 0.0,
+      "mad_nonzero": 0.0,
+      "rgb": {
+        "rgb_mad": 0.0,
+        "rgb_opaque_max": 0,
+        "rgb_opaque_pixels": 644
+      },
+      "segments": {
+        "count": 1,
+        "count_mismatch": false,
+        "exact": 1,
+        "exact_ratio": 1.0,
+        "worst_xy": 0.0,
+        "worst_wh": 0.0,
+        "within_tolerance": true,
+        "rows": [
+          {
+            "index": 0,
+            "type": "text",
+            "value": "壹印 · 测试签名",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              30,
+              26.5,
+              143.31997680664062,
+              19
+            ],
+            "rust": [
+              30,
+              26.5,
+              143.31997680664062,
+              19
+            ]
+          }
+        ],
+        "known": [],
+        "stale": []
+      },
+      "regions": null,
+      "exempt": false,
+      "known_used": [],
+      "stale": []
+    }
+  ]
+}

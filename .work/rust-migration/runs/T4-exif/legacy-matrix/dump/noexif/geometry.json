@@ -1,0 +1,46 @@
+{
+  "input": {
+    "width": 400,
+    "height": 300,
+    "orientation": 1,
+    "density": 72,
+    "orientedWidth": 400,
+    "orientedHeight": 300
+  },
+  "reset": {
+    "resetW": 400,
+    "resetH": 300
+  },
+  "bg": {
+    "w": 448,
+    "h": 336
+  },
+  "contentHeight": 336,
+  "main": {
+    "left": 24,
+    "top": 18,
+    "w": 400,
+    "h": 300
+  },
+  "texts": [],
+  "mask": {
+    "canvasWidth": 448,
+    "canvasHeight": 336,
+    "rate": 1,
+    "rectX": 25,
+    "rectY": 18,
+    "rectWidth": 398,
+    "rectHeight": 298,
+    "cornerRadius": 6.300000000000001,
+    "blur": 18,
+    "overlayColor": "rgba(0, 0, 0, 0.2)",
+    "averageBrightness": 129.94534350199092
+  },
+  "exif": null,
+  "composite": {
+    "width": 448,
+    "height": 336,
+    "format": "jpeg",
+    "quality": 100
+  }
+}

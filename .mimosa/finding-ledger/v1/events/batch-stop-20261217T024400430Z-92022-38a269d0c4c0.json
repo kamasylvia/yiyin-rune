@@ -1,0 +1,531 @@
+{
+  "schemaVersion": "mimosa-finding-ledger-batch/v1",
+  "batchId": "stop-20261217T024400430Z-92022-38a269d0c4c0",
+  "runId": "20261217T024400430Z-92022-38a269d0c4c0",
+  "runStatus": "inconclusive",
+  "coverage": {
+    "status": "partial",
+    "reasons": [
+      {
+        "code": "bash_discovery_incomplete",
+        "stage": "bash-discovery",
+        "target": ".work/rust-migration/tools/run-legacy-job.py",
+        "detail": "project enumeration exceeded 5000 reviewable files",
+        "affectsCompletion": true
+      },
+      {
+        "code": "candidate_limit_exceeded",
+        "stage": "candidate-select",
+        "target": ".work/rust-migration/tools/compare-measure.py",
+        "detail": "53 changed reviewable file(s) were not scanned because the limit is 20",
+        "affectsCompletion": true
+      },
+      {
+        "code": "baseline_partial",
+        "stage": "baseline",
+        "target": ".",
+        "detail": "baseline capture had enumeration or snapshot errors",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/compare-exif.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/compare-case.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/protected-files.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/font-inventory.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/text-reference.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/p1-diff.sh",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/probes/kern-probe/main.js",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/text-units.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/probes/advance-probe/main.js",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/advance-fit.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/fallback-ask.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/probes/fallback-probe/main.js",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/probes/measure-probe/main.js",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/make-measure-golden.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/script-table-check.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "stop_budget_exhausted",
+        "stage": "supply-chain-check",
+        "target": ".",
+        "detail": "focused supply-chain check was not run before the gate budget",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "bash-discovery",
+        "target": ".work/rust-migration/tools/run-legacy-job.py",
+        "detail": "bash_discovery_incomplete: project enumeration exceeded 5000 reviewable files",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "candidate-select",
+        "target": ".work/rust-migration/tools/compare-measure.py",
+        "detail": "candidate_limit_exceeded: 53 changed reviewable file(s) were not scanned because the limit is 20",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "baseline",
+        "target": ".",
+        "detail": "baseline_partial: baseline capture had enumeration or snapshot errors",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/compare-exif.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/compare-case.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/protected-files.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/font-inventory.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/text-reference.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/p1-diff.sh",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/probes/kern-probe/main.js",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/text-units.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/probes/advance-probe/main.js",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/advance-fit.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/fallback-ask.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/probes/fallback-probe/main.js",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/probes/measure-probe/main.js",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/make-measure-golden.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/script-table-check.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affectsCompletion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "supply-chain-check",
+        "target": ".",
+        "detail": "stop_budget_exhausted: focused supply-chain check was not run before the gate budget",
+        "affectsCompletion": true
+      }
+    ]
+  },
+  "source": {
+    "component": "zcode-hook",
+    "operationId": "Stop"
+  },
+  "revision": "f8de57a9b04885c3619d18843a89bd504b3e585a",
+  "diffHash": "0e1cf31e33badd4c343ccb3c0fa191e8ff55b97a81745086cc716a1fc4b5fe58",
+  "rulesVersion": "unavailable",
+  "sessionHash": "4cea08b761f62e48ab454c51ff14db25cfc13cd49dc2906a064c5c7cb4d72d67",
+  "reportRef": ".mimosa/reports/task-review-sess_cd4a18ed-595b-47d3-a639-2d7284f922ec-20261217T024400430Z-92022-38a269d0c4c0.json",
+  "events": [
+    {
+      "eventId": "hook-8b7e5e6a45829890ba556b2f63e0b771",
+      "findingId": "mimosa-62d640d7ac051fb351f7e4fd",
+      "type": "finding_blocked",
+      "at": "2026-12-16T20:20:37.201Z",
+      "identity": {
+        "projectRelativeFile": ".work/rust-migration/probes/measure-probe/main.js",
+        "ruleId": "security",
+        "codeEvidenceHash": "3bb44b5510339efe7082b2f0ab97119f86371e51dd9dd4423eb49d8a67185514",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 40,
+      "endLine": 40,
+      "reasonCode": "deny",
+      "reportedToAgent": true,
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "evidenceHash": "3bb44b5510339efe7082b2f0ab97119f86371e51dd9dd4423eb49d8a67185514"
+      },
+      "sequence": 0
+    },
+    {
+      "eventId": "hook-0fcb00094b9cbde71e8aed8b6cd178b0",
+      "findingId": "mimosa-62d640d7ac051fb351f7e4fd",
+      "type": "finding_blocked",
+      "at": "2026-12-16T20:20:56.945Z",
+      "identity": {
+        "projectRelativeFile": ".work/rust-migration/probes/measure-probe/main.js",
+        "ruleId": "security",
+        "codeEvidenceHash": "3bb44b5510339efe7082b2f0ab97119f86371e51dd9dd4423eb49d8a67185514",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 42,
+      "endLine": 42,
+      "reasonCode": "deny",
+      "reportedToAgent": true,
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "evidenceHash": "3bb44b5510339efe7082b2f0ab97119f86371e51dd9dd4423eb49d8a67185514"
+      },
+      "sequence": 1
+    },
+    {
+      "eventId": "hook-dccc06955a2b2270c1037b3126e0e303",
+      "findingId": "mimosa-b3b520f16da80106cdf60de9",
+      "type": "finding_blocked",
+      "at": "2026-12-16T20:21:16.009Z",
+      "identity": {
+        "projectRelativeFile": ".work/rust-migration/probes/measure-probe/main.js",
+        "ruleId": "security",
+        "codeEvidenceHash": "3f13d892eba922e0bbe9509e4c9c556a0481f7ce13c3547913e238ee0e8ecb8c",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 46,
+      "endLine": 46,
+      "reasonCode": "deny",
+      "reportedToAgent": true,
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "evidenceHash": "3f13d892eba922e0bbe9509e4c9c556a0481f7ce13c3547913e238ee0e8ecb8c"
+      },
+      "sequence": 2
+    },
+    {
+      "eventId": "hook-38d57a99a673b57efc83c77fe790efc0",
+      "findingId": "mimosa-62d640d7ac051fb351f7e4fd",
+      "type": "static_fix_verified",
+      "at": "2026-12-16T20:21:43.018Z",
+      "identity": {
+        "projectRelativeFile": ".work/rust-migration/probes/measure-probe/main.js",
+        "ruleId": "security",
+        "codeEvidenceHash": "3bb44b5510339efe7082b2f0ab97119f86371e51dd9dd4423eb49d8a67185514",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 42,
+      "endLine": 42,
+      "reasonCode": "static_rescan_passed",
+      "reportedToAgent": false,
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "observed",
+        "producer": "deterministic",
+        "evidenceHash": "3bb44b5510339efe7082b2f0ab97119f86371e51dd9dd4423eb49d8a67185514"
+      },
+      "sequence": 3
+    },
+    {
+      "eventId": "hook-bfc8764d9d395ffc38f56fdeb788b89b",
+      "findingId": "mimosa-b3b520f16da80106cdf60de9",
+      "type": "static_fix_verified",
+      "at": "2026-12-16T20:21:43.018Z",
+      "identity": {
+        "projectRelativeFile": ".work/rust-migration/probes/measure-probe/main.js",
+        "ruleId": "security",
+        "codeEvidenceHash": "3f13d892eba922e0bbe9509e4c9c556a0481f7ce13c3547913e238ee0e8ecb8c",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 46,
+      "endLine": 46,
+      "reasonCode": "static_rescan_passed",
+      "reportedToAgent": false,
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "observed",
+        "producer": "deterministic",
+        "evidenceHash": "3f13d892eba922e0bbe9509e4c9c556a0481f7ce13c3547913e238ee0e8ecb8c"
+      },
+      "sequence": 4
+    },
+    {
+      "eventId": "hook-47b5818045fecd2ff83efa783f171181",
+      "findingId": "mimosa-c80c8fbff94a699b10b12034",
+      "type": "finding_blocked",
+      "at": "2026-12-17T01:29:25.006Z",
+      "identity": {
+        "projectRelativeFile": ".work/rust-migration/probes/lut-probe/main.js",
+        "ruleId": "security",
+        "codeEvidenceHash": "4f769489215ffc6dd97e1cd83f7331ed8d38bbd77fbe7be9420945dd707ead01",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 7,
+      "endLine": 7,
+      "reasonCode": "deny",
+      "reportedToAgent": true,
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "evidenceHash": "4f769489215ffc6dd97e1cd83f7331ed8d38bbd77fbe7be9420945dd707ead01"
+      },
+      "sequence": 5
+    },
+    {
+      "eventId": "hook-08b0bfdcaf1dd21c9d47a28cfb68d8a0",
+      "findingId": "mimosa-398b5eb02904fb9bd15cd57c",
+      "type": "finding_blocked",
+      "at": "2026-12-17T01:29:55.764Z",
+      "identity": {
+        "projectRelativeFile": ".work/rust-migration/probes/lut-probe/main.js",
+        "ruleId": "security",
+        "codeEvidenceHash": "796e46d2732a676e344cc4614d7c4dbd9deec610fc9efe941ba9737649261cc3",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 11,
+      "endLine": 11,
+      "reasonCode": "deny",
+      "reportedToAgent": true,
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "evidenceHash": "796e46d2732a676e344cc4614d7c4dbd9deec610fc9efe941ba9737649261cc3"
+      },
+      "sequence": 6
+    },
+    {
+      "eventId": "hook-72b306dd47be3628b32acd2cedad8014",
+      "findingId": "mimosa-56fb88270f4321347f8f0406",
+      "type": "finding_observed",
+      "at": "2026-12-17T01:29:58.174Z",
+      "identity": {
+        "projectRelativeFile": ".work/rust-migration/probes/lut-probe/make-colors.py",
+        "ruleId": "security",
+        "codeEvidenceHash": "8cd56a14dd125bbdb55fcafa50633bce4a4f7097833ddc6be1edc9050076e808",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 60,
+      "endLine": 60,
+      "reasonCode": "advisory",
+      "reportedToAgent": true,
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "evidenceHash": "8cd56a14dd125bbdb55fcafa50633bce4a4f7097833ddc6be1edc9050076e808"
+      },
+      "sequence": 7
+    },
+    {
+      "eventId": "hook-e719f3feeb4a0bd02809dae6e2d48938",
+      "findingId": "mimosa-c80c8fbff94a699b10b12034",
+      "type": "static_fix_verified",
+      "at": "2026-12-17T01:30:28.119Z",
+      "identity": {
+        "projectRelativeFile": ".work/rust-migration/probes/lut-probe/main.js",
+        "ruleId": "security",
+        "codeEvidenceHash": "4f769489215ffc6dd97e1cd83f7331ed8d38bbd77fbe7be9420945dd707ead01",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 7,
+      "endLine": 7,
+      "reasonCode": "static_rescan_passed",
+      "reportedToAgent": false,
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "observed",
+        "producer": "deterministic",
+        "evidenceHash": "4f769489215ffc6dd97e1cd83f7331ed8d38bbd77fbe7be9420945dd707ead01"
+      },
+      "sequence": 8
+    },
+    {
+      "eventId": "hook-70ace0269d9218a93dda32d1fb7ebe1b",
+      "findingId": "mimosa-398b5eb02904fb9bd15cd57c",
+      "type": "static_fix_verified",
+      "at": "2026-12-17T01:30:28.119Z",
+      "identity": {
+        "projectRelativeFile": ".work/rust-migration/probes/lut-probe/main.js",
+        "ruleId": "security",
+        "codeEvidenceHash": "796e46d2732a676e344cc4614d7c4dbd9deec610fc9efe941ba9737649261cc3",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 11,
+      "endLine": 11,
+      "reasonCode": "static_rescan_passed",
+      "reportedToAgent": false,
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "observed",
+        "producer": "deterministic",
+        "evidenceHash": "796e46d2732a676e344cc4614d7c4dbd9deec610fc9efe941ba9737649261cc3"
+      },
+      "sequence": 9
+    }
+  ],
+  "observedFindingIds": [],
+  "verifiedFiles": [],
+  "recordedAt": "2026-12-17T02:44:01.719Z"
+}

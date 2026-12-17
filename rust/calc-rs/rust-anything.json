@@ -1,0 +1,37 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "common/utils/calc.ts",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "calc-rs",
+  "exports": [
+    {
+      "name": "roundDecimalPlaces",
+      "file": "common/utils/calc.ts",
+      "line": 1,
+      "params": [
+        {
+          "name": "n",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "place",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "float_tolerance": 1e-9
+}

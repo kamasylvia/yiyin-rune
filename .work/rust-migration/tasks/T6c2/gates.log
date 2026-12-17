@@ -1,0 +1,369 @@
+   Compiling yiyin-cli v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1m 21s
+BUILD_LOCKED EXIT=0
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 19.24s
+   Doc-tests yiyin_core
+
+running 88 tests
+test crates/yiyin-core/src/config/normalize.rs - config::normalize::normalize (line 121) ... ok
+test crates/yiyin-core/src/config/serialize.rs - config::serialize::Config::to_json_value (line 274) ... ok
+test crates/yiyin-core/src/config/normalize.rs - config::normalize::cp_obj (line 7) ... ok
+test crates/yiyin-core/src/config/serialize.rs - config::serialize::Config::to_json_string (line 287) ... ok
+test crates/yiyin-core/src/config/typed.rs - config::typed::Config::from_value (line 147) ... ok
+test crates/yiyin-core/src/config/model.rs - config::model::Config::default_for (line 210) ... ok
+test crates/yiyin-core/src/config/model.rs - config::model::ConfigPaths::new (line 30) ... ok
+test crates/yiyin-core/src/config/mod.rs - config::parse_config (line 29) ... ok
+test crates/yiyin-core/src/exif/date.rs - exif::date::format_date (line 105) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat::display (line 287) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::to_roman (line 37) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat::format_all (line 265) ... ok
+test crates/yiyin-core/src/exif/date.rs - exif::date::parse_strict (line 29) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat::new (line 147) ... ok
+test crates/yiyin-core/src/exif/image_meta.rs - exif::image_meta::read (line 31) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat::from_exif (line 192) ... ok
+test crates/yiyin-core/src/exif/model.rs - exif::model::Exif::get (line 126) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat::format_field (line 232) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat (line 117) ... ok
+test crates/yiyin-core/src/exif/normalize/mod.rs - exif::normalize::normalize (line 264) ... ok
+test crates/yiyin-core/src/exif/model.rs - exif::model::Exif::is_empty (line 43) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::exposure_program_name (line 24) ... ok
+test crates/yiyin-core/src/exif/normalize/mod.rs - exif::normalize::format_record (line 154) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::print_date_time (line 258) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::metering_mode_name (line 47) ... ok
+test crates/yiyin-core/src/exif/normalize/mod.rs - exif::normalize::print_tags (line 100) ... ok
+test crates/yiyin-core/src/exif/model.rs - exif::model::Exif::to_json_string (line 77) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::print_focal_length (line 99) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::print_exposure_compensation (line 165) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::print_exposure_time (line 132) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::print_f_number (line 69) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::white_balance_name (line 10) ... ok
+test crates/yiyin-core/src/fields.rs - fields::CaseType::as_str (line 53) ... ok
+test crates/yiyin-core/src/exif/parse.rs - exif::parse::read (line 48) ... ok
+test crates/yiyin-core/src/fields.rs - fields::FieldItem::default_option (line 147) ... ok
+test crates/yiyin-core/src/fields.rs - fields::CaseType::parse (line 66) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::print_focal_length_35mm (line 119) ... ok
+test crates/yiyin-core/src/fields.rs - fields::FieldType::parse (line 29) ... ok
+test crates/yiyin-core/src/geom/content.rs - geom::content::content_height (line 23) ... ok
+test crates/yiyin-core/src/geom/layout.rs - geom::layout::layout (line 28) ... ok
+test crates/yiyin-core/src/geom/place.rs - geom::place::place_main (line 14) ... ok
+test crates/yiyin-core/src/font/resolve.rs - font::resolve::parse_font (line 66) ... ok
+test crates/yiyin-core/src/fields.rs - fields::FieldType::as_str (line 17) ... ok
+test crates/yiyin-core/src/geom/bg.rs - geom::bg::bg_size (line 22) ... ok
+test crates/yiyin-core/src/geom/place.rs - geom::place::place_texts (line 38) ... ok
+test crates/yiyin-core/src/fields.rs - fields::default_fields (line 194) ... ok
+test crates/yiyin-core/src/geom/mask.rs - geom::mask::mask_geometry (line 24) ... ok
+test crates/yiyin-core/src/jsnum.rs - jsnum::math_round (line 89) ... ok
+test crates/yiyin-core/src/geom/reset.rs - geom::reset::reset_size (line 18) ... ok
+test crates/yiyin-core/src/jsnum.rs - jsnum::number_to_string (line 12) ... ok
+test crates/yiyin-core/src/jsnum.rs - jsnum::round_decimal_places (line 198) ... ok
+test crates/yiyin-core/src/template/field_info.rs - template::field_info::get_text_temp_list (line 96) ... ok
+test crates/yiyin-core/src/naming.rs - naming::format_ext (line 11) ... ok
+test crates/yiyin-core/src/template/field_info.rs - template::field_info::get_field_temp_info (line 25) ... ok
+test crates/yiyin-core/src/naming.rs - naming::output_file_name (line 49) ... ok
+test crates/yiyin-core/src/template/model.rs - template::model::builtin_templates (line 139) ... ok
+test crates/yiyin-core/src/jsnum.rs - jsnum::unary_plus (line 112) ... ok
+test crates/yiyin-core/src/template/model.rs - template::model::get_def_temp (line 99) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::char_to_number_char (line 314) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::match_fields (line 91) ... ok
+test crates/yiyin-core/src/text/font_param.rs - text::font_param::get_font (line 21) ... ok
+test crates/yiyin-core/src/text/icon.rs - text::icon::svg_natural_size (line 143) ... ok
+test crates/yiyin-core/src/text/font_param.rs - text::font_param::merge_font_param (line 73) ... ok
+test crates/yiyin-core/src/text/layers.rs - text::layers::build_layers (line 38) ... ok
+test crates/yiyin-core/src/text/font_param.rs - text::font_param::get_max_font_param (line 126) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::char_to_number_char_units (line 264) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::match_fields_with (line 200) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::match_any_str_fields (line 131) ... ok
+test crates/yiyin-core/src/text/layers.rs - text::layers::build_layers_with_canvas (line 82) ... ok
+test crates/yiyin-core/src/text/layout.rs - text::layout::create_text_img (line 130) ... ok
+test crates/yiyin-core/src/text/raster/canvas.rs - text::raster::canvas::Canvas::composite (line 51) ... ok
+test crates/yiyin-core/src/text/layout.rs - text::layout::SegmentType::as_str (line 28) ... ok
+test crates/yiyin-core/src/text/mod.rs - text::js_trim (line 39) ... ok
+test crates/yiyin-core/src/text/raster/canvas.rs - text::raster::canvas::Canvas::new (line 16) ... ok
+test crates/yiyin-core/src/text/measure.rs - text::measure::measure (line 149) ... ok
+test crates/yiyin-core/src/text/raster/canvas.rs - text::raster::canvas::Canvas::to_rgba (line 104) ... ok
+test crates/yiyin-core/src/text/raster/canvas.rs - text::raster::canvas::encode_png (line 148) ... ok
+test crates/yiyin-core/src/text/raster/gamma.rs - text::raster::gamma::parse_color (line 114) ... ok
+test crates/yiyin-core/src/text/raster/glyph.rs - text::raster::glyph::baseline (line 36) ... ok
+test crates/yiyin-core/src/text/raster/gamma.rs - text::raster::gamma::table (line 82) ... ok
+test crates/yiyin-core/src/text/raster/glyph.rs - text::raster::glyph::phase (line 18) ... ok
+test crates/yiyin-core/src/text/raster/gamma.rs - text::raster::gamma::select_table (line 94) ... ok
+test crates/yiyin-core/src/text/raster/icon.rs - text::raster::icon::Mapping::stretch (line 25) ... ok
+test crates/yiyin-core/src/text/raster/mod.rs - text::raster::RasterImage::encode_png (line 32) ... ok
+test crates/yiyin-core/src/text/raster/icon.rs - text::raster::icon::clip_fractions (line 88) ... ok
+test crates/yiyin-core/src/text/raster/icon.rs - text::raster::icon::Mapping::meet (line 42) ... ok
+test crates/yiyin-core/src/text/raster/mod.rs - text::raster::Rasterizer<'a>::render_layer (line 65) ... ok
+test crates/yiyin-core/src/text/segment.rs - text::segment::gen_text_img (line 55) ... ok
+
+test result: ok. 88 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+all doctests ran in 35.30s; merged doctests compilation took 34.49s
+   Doc-tests yiyin_platform
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+TEST_DOC EXIT=0
+    Checking yiyin-platform v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-platform)
+    Checking yiyin-core v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core)
+error: more than 0 bools in function parameters
+   --> crates/yiyin-core/src/text/raster/glyph/bold.rs:191:1
+    |
+191 | / fn bold_paths(commands: &[OutlineCommand], size: f32, skew: bool) -> Option<(Path, Path)> {
+192 | |     let path = path_from_commands(commands)?;
+193 | |     let local = if skew {
+...   |
+214 | |     Some((path, stroked))
+215 | | }
+    | |_^
+    |
+    = help: consider refactoring bools into two-variant enums
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#fn_params_excessive_bools
+    = note: requested on the command line with `-D clippy::fn-params-excessive-bools`
+
+error: could not compile `yiyin-core` (lib) due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+error: using `chunks_exact` with a constant chunk size
+   --> crates/yiyin-core/src/text/raster/glyph.rs:303:34
+    |
+303 |         assert!(canvas.to_rgba().chunks_exact(4).any(|pixel| pixel[3] > 0));
+    |                                  ^^^^^^^^^^^^^^^ help: consider using `as_chunks` instead: `as_chunks::<4>().0.iter()`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#chunks_exact_to_as_chunks
+    = note: `-D clippy::chunks-exact-to-as-chunks` implied by `-D warnings`
+    = help: to override `-D warnings` add `#[allow(clippy::chunks_exact_to_as_chunks)]`
+
+error: could not compile `yiyin-core` (lib test) due to 2 previous errors
+CLIPPY EXIT=101
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/text/raster/glyph/bold.rs:350:
+             .collect()
+     }
+ 
+-    fn assert_bounds_close(
+-        actual: tiny_skia::Rect,
+-        expected: tiny_skia::Rect,
+-        message: &str,
+-    ) {
++    fn assert_bounds_close(actual: tiny_skia::Rect, expected: tiny_skia::Rect, message: &str) {
+         const TOLERANCE: f32 = 1e-4;
+         for (name, a, b) in [
+             ("left", actual.left(), expected.left()),
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/text/raster/icon_tests.rs:233:
+     let plain = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"4\" height=\"2\"><rect width=\"4\" height=\"2\"/></svg>";
+     assert!(render_icon("<div width=\"4\" height=\"2\"/>", 0.0, 0.0, 4.0, 2.0).is_err());
+     assert!(render_icon("<svg width=\"100%\" height=\"100%\"/>", 0.0, 0.0, 4.0, 2.0).is_err());
+-    assert!(render_icon("<svg xmlns=\"http://www.w3.org/2000/svg\"/>", 0.0, 0.0, 4.0, 2.0).is_err());
++    assert!(
++        render_icon(
++            "<svg xmlns=\"http://www.w3.org/2000/svg\"/>",
++            0.0,
++            0.0,
++            4.0,
++            2.0
++        )
++        .is_err()
++    );
++    assert!(
++        render_icon(
++            "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"4\" height=\"2\" x=\">",
++            0.0,
++            0.0,
++            4.0,
++            2.0
++        )
++        .is_err()
++    );
+     assert!(render_icon(
+-        "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"4\" height=\"2\" x=\">",
+-        0.0,
+-        0.0,
+-        4.0,
+-        2.0
+-    )
+-    .is_err());
+-    assert!(render_icon(
+         "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"0\" height=\"2\"><rect width=\"4\" height=\"2\"/></svg>",
+         0.0,
+         0.0,
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/text/raster/icon_tests.rs:264:
+         );
+         assert!(render_icon(&svg, 0.0, 0.0, 4.0, 2.0).is_err(), "{view_box}");
+     }
+-    assert!(render_icon(
+-        "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"4\" height=\"2\"><rect",
+-        0.0,
+-        0.0,
+-        4.0,
+-        2.0
+-    )
+-    .is_err());
++    assert!(
++        render_icon(
++            "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"4\" height=\"2\"><rect",
++            0.0,
++            0.0,
++            4.0,
++            2.0
++        )
++        .is_err()
++    );
+     assert!(render_icon(plain, -1e20, 0.0, 4.0, 2.0).is_err());
+     assert!(render_icon(plain, 0.0, -1e20, 4.0, 2.0).is_err());
+     assert!(render_icon(plain, 0.0, 0.0, f64::NAN, 2.0).is_err());
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/src/text/raster/icon_tests.rs:289:
+     let tiny_view_height = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 2 1e-308\"><rect width=\"4\" height=\"2\"/></svg>";
+     assert!(render_icon(tiny_view_height, 0.0, 0.0, 4.0, 2.0).is_err());
+     let too_big = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"4\" height=\"2\"><rect width=\"4\" height=\"2\"/></svg>";
+-    assert!(render_icon(
+-        too_big,
+-        0.0,
+-        0.0,
+-        f64::from(u32::MAX),
+-        f64::from(u32::MAX),
+-    )
+-    .is_err());
++    assert!(render_icon(too_big, 0.0, 0.0, f64::from(u32::MAX), f64::from(u32::MAX),).is_err());
+ }
+ 
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core/tests/text_raster_parity.rs:337:
+         self.whole.record(label, iou, mad);
+     }
+ 
+-    fn record_mixed(
+-        &mut self,
+-        label: &str,
+-        exact: bool,
+-        icon: (f64, f64),
+-        text: (f64, f64),
+-    ) {
++    fn record_mixed(&mut self, label: &str, exact: bool, icon: (f64, f64), text: (f64, f64)) {
+         self.count += 1;
+         if exact {
+             self.exact += 1;
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-platform/src/macos.rs:192:
+     }
+ }
+ 
+-#[expect(
+-    unsafe_code,
+-    reason = "CTFontCreateWithGraphicsFont 是 unsafe 接口"
+-)]
++#[expect(unsafe_code, reason = "CTFontCreateWithGraphicsFont 是 unsafe 接口")]
+ fn make_ct_font(source: FontSource<'_>, size: f64) -> Option<CFRetained<CTFont>> {
+     match source {
+         FontSource::System(name) => Some(named_ct_font(name, size)),
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-platform/src/macos_pingfang.rs:113:
+     CachedDescriptors { entries }
+ }
+ 
+-static PINGFANG_DESCRIPTORS: LazyLock<CachedDescriptors> =
+-    LazyLock::new(load_pingfang_descriptors);
++static PINGFANG_DESCRIPTORS: LazyLock<CachedDescriptors> = LazyLock::new(load_pingfang_descriptors);
+ 
+ fn pingfang_descriptors() -> &'static [(String, CFRetained<CTFontDescriptor>)] {
+     &PINGFANG_DESCRIPTORS.entries
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-platform/src/macos_tests.rs:20:
+                 && outline_points(a)
+                     .iter()
+                     .zip(outline_points(b))
+-                    .all(|((ax, ay), (bx, by))| {
+-                        (ax - bx).abs() <= 1e-9 && (ay - by).abs() <= 1e-9
+-                    })
++                    .all(|((ax, ay), (bx, by))| (ax - bx).abs() <= 1e-9 && (ay - by).abs() <= 1e-9)
+         })
+ }
+ 
+Diff in /Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-platform/src/macos_tests.rs:130:
+ #[test]
+ fn pingfang_descriptor_font_matches_named_font() {
+     let chars = [
+-        '永', '雨', '山', '水', '木', '火', '土', '金', '日', '月', '田', '口', '心', '手',
+-        '目', '耳', '足', '马', '鸟', '鱼',
++        '永', '雨', '山', '水', '木', '火', '土', '金', '日', '月', '田', '口', '心', '手', '目',
++        '耳', '足', '马', '鸟', '鱼',
+     ];
+     for size in [12.0, 22.022, 36.0] {
+         let via_descriptor = GlyphFont::new(FontSource::System("PingFangSC-Regular"), size)
+FMT EXIT=1
+warning[license-not-encountered]: license was not encountered
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/deny.toml:19:4
+   │
+19 │   "Apache-2.0 WITH LLVM-exception",
+   │    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ unmatched license allowance
+
+warning[license-not-encountered]: license was not encountered
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/deny.toml:22:4
+   │
+22 │   "ISC",
+   │    ━━━ unmatched license allowance
+
+warning[duplicate]: found 2 duplicate entries for crate 'bitflags'
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/Cargo.lock:13:1
+   │  
+13 │ ╭ bitflags 1.3.2 registry+https://github.com/rust-lang/crates.io-index
+14 │ │ bitflags 2.13.2 registry+https://github.com/rust-lang/crates.io-index
+   │ ╰─────────────────────────────────────────────────────────────────────┘ lock entries
+   │  
+   ├ bitflags v1.3.2
+     └── png v0.17.16
+         ├── tiny-skia v0.11.4
+         │   ├── resvg v0.45.1
+         │   │   └── yiyin-core v0.1.0
+         │   │       └── yiyin-cli v0.1.0
+         │   └── yiyin-core v0.1.0 (*)
+         └── yiyin-core v0.1.0 (*)
+   ├ bitflags v2.13.2
+     ├── objc2-core-foundation v0.3.2
+     │   ├── objc2-core-graphics v0.3.2
+     │   │   ├── objc2-core-text v0.3.2
+     │   │   │   └── yiyin-platform v0.1.0
+     │   │   │       └── yiyin-core v0.1.0
+     │   │   │           └── yiyin-cli v0.1.0
+     │   │   └── yiyin-platform v0.1.0 (*)
+     │   ├── objc2-core-text v0.3.2 (*)
+     │   └── yiyin-platform v0.1.0 (*)
+     ├── objc2-core-graphics v0.3.2 (*)
+     ├── objc2-core-text v0.3.2 (*)
+     ├── proptest v1.12.0
+     │   └── (dev) yiyin-core v0.1.0 (*)
+     ├── rustix v1.1.6
+     │   └── tempfile v3.27.0
+     │       ├── proptest v1.12.0 (*)
+     │       └── rusty-fork v0.3.1
+     │           └── proptest v1.12.0 (*)
+     └── rustybuzz v0.20.1
+         └── yiyin-core v0.1.0 (*)
+
+warning[duplicate]: found 2 duplicate entries for crate 'miniz_oxide'
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/Cargo.lock:50:1
+   │  
+50 │ ╭ miniz_oxide 0.8.9 registry+https://github.com/rust-lang/crates.io-index
+51 │ │ miniz_oxide 0.9.1 registry+https://github.com/rust-lang/crates.io-index
+   │ ╰───────────────────────────────────────────────────────────────────────┘ lock entries
+   │  
+   ├ miniz_oxide v0.8.9
+     └── png v0.17.16
+         ├── tiny-skia v0.11.4
+         │   ├── resvg v0.45.1
+         │   │   └── yiyin-core v0.1.0
+         │   │       └── yiyin-cli v0.1.0
+         │   └── yiyin-core v0.1.0 (*)
+         └── yiyin-core v0.1.0 (*)
+   ├ miniz_oxide v0.9.1
+     └── flate2 v1.1.11
+         ├── png v0.17.16
+         │   ├── tiny-skia v0.11.4
+         │   │   ├── resvg v0.45.1
+         │   │   │   └── yiyin-core v0.1.0
+         │   │   │       └── yiyin-cli v0.1.0
+         │   │   └── yiyin-core v0.1.0 (*)
+         │   └── yiyin-core v0.1.0 (*)
+         └── usvg v0.45.1
+             └── resvg v0.45.1 (*)
+
+advisories ok, bans ok, licenses ok, sources ok
+DENY EXIT=0
+Analyzing dependencies of crates in this directory...
+cargo-machete didn't find any unused dependencies in this directory. Good job!
+Done!
+MACHETE EXIT=0

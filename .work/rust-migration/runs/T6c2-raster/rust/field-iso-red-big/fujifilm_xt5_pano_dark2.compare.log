@@ -1,0 +1,5 @@
+layer 0 [icon]: size 516x80 vs 516x80 | IoU=0.9993 MAD=0.07 (nonzero 0.277) | rgb pm MAD=0.278 opaque max=0 | segments exact=3/3 worstXY=0.0000 worstWH=0.0000 | PASS
+layer 1 [text]: size 720x140.02100000000002 vs 720x140.02100000000002 | IoU=1.0000 MAD=0.00 (nonzero 0.000) | rgb pm MAD=0.000 opaque max=0 | segments exact=7/7 worstXY=0.0000 worstWH=0.0000 | PASS
+icon: 1 层，逐像素全同 0，交并比最低 0.9993，平均差最大 0.066（按非零面积归一 0.277），要求 交并比 ≥ 0.985、平均差 ≤ 2.0
+text: 1 层，逐像素全同 1，交并比最低 1.0000，平均差最大 0.000（按非零面积归一 0.000），要求 交并比 ≥ 0.995、平均差 ≤ 0.2
+RESULT: PASS

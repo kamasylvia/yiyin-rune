@@ -1,0 +1,11 @@
+[
+  {"t": 0.05, "type": "tap", "key": "text-input/value/input"},
+  {"t": 0.15, "type": "type", "text": "abc 中文", "every": 0.02},
+  {"t": 0.70, "type": "key", "name": "Enter"},
+  {"t": 0.90, "drop_files": {"paths": ["/tmp/from-finder/photo-01.jpg", "/tmp/from-finder/notes.txt"], "key": "drop-zone"}},
+  {"t": 1.10, "type": "tap", "key": "open-files"},
+  {"t": 1.30, "type": "file-dialog", "paths": ["/tmp/picked/a.raw", "/tmp/picked/b.nef", "/tmp/picked/说明.txt"]},
+  {"t": 1.50, "type": "tap", "key": "probe-popover-trigger"},
+  {"t": 1.70, "type": "tap", "key": "probe-tooltip-trigger"},
+  {"t": 1.90, "type": "tap", "key": "dialog-trigger"}
+]

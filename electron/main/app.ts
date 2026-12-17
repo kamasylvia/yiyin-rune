@@ -10,6 +10,8 @@ import { genMainImgShadowQueue, genTextImgQueue, imageToolQueue } from '@src/com
 import { config, storeConfig } from '@src/config'
 import { hasNewVersion } from '@utils'
 import { app, BrowserWindow } from 'electron'
+// 批量模式专用：非批量模式下所有分支均走原逻辑。
+import { batchEnabled, batchHooks } from '@/scripts/legacy-batch/runtime'
 
 const isDev = import.meta.env.DEV
 const log = new Logger('App')
@@ -27,8 +29,8 @@ export default class Application {
     // 为Windows 10+通知设置应用程序名称
     if (process.platform === 'win32') app.setAppUserModelId(app.getName())
 
-    // 强制确保单例运行
-    if (!app.requestSingleInstanceLock()) {
+    // 强制确保单例运行（批量模式专用：跳过单例锁，允许与界面进程并存）
+    if (!batchEnabled && !app.requestSingleInstanceLock()) {
       app.quit()
       process.exit(0)
     }
@@ -85,13 +87,27 @@ export default class Application {
       })
     }
 
-    this.win.on('ready-to-show', () => {
-      this.checkAssetsUpdate()
-    })
+    // 批量模式专用：跳过版本检查，避免网络请求与写配置。
+    if (!batchEnabled) {
+      this.win.on('ready-to-show', () => {
+        this.checkAssetsUpdate()
+      })
+    }
 
     imageToolQueue.on(async (imgTool) => {
       if (imgTool) {
-        await imgTool.genWatermark().catch((e: Error) => {
+        // 批量模式专用：向 harness 汇报任务起止。
+        if (batchEnabled) {
+          batchHooks.onTaskStart?.(imgTool.id)
+        }
+        await imgTool.genWatermark().then(() => {
+          if (batchEnabled) {
+            batchHooks.onTaskDone?.(imgTool.id)
+          }
+        }).catch((e: Error) => {
+          if (batchEnabled) {
+            batchHooks.onTaskDone?.(imgTool.id, e)
+          }
           this.win.webContents.send(routerConfig.on.faildTask, {
             id: imgTool.id,
             msg: e.message,
@@ -152,6 +168,11 @@ export default class Application {
       webPreferences: {
         webSecurity: false,
       },
+    }
+
+    // 批量模式专用：不显示窗口。
+    if (batchEnabled) {
+      opts.show = false
     }
 
     if (import.meta.env.PROD) {

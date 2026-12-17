@@ -1,0 +1,1436 @@
+[
+  {
+    "source": "legacy-matrix",
+    "fixture": "date-blank",
+    "image": ".work/rust-migration/tasks/T4/matrix/date-blank.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "date-dateonly",
+    "image": ".work/rust-migration/tasks/T4/matrix/date-dateonly.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "date-subsec",
+    "image": ".work/rust-migration/tasks/T4/matrix/date-subsec.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "date-tz",
+    "image": ".work/rust-migration/tasks/T4/matrix/date-tz.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "date-zero",
+    "image": ".work/rust-migration/tasks/T4/matrix/date-zero.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "date2-hour24",
+    "image": ".work/rust-migration/tasks/T4/matrix/date2-hour24.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": [
+      {
+        "key": "DateTimeOriginal",
+        "golden": "2024/01/03 00:00:00",
+        "rust": "",
+        "reason": "原图写的是 2024:01:02 24:00:00；遗留用 new Date 宽松解析，滚到下一天；Rust 版严格解析判为无效后置空（蓝图 L8 修正，T4 行为规格第 7 条）"
+      }
+    ]
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "date2-last-second",
+    "image": ".work/rust-migration/tasks/T4/matrix/date2-last-second.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "date2-leap-bad",
+    "image": ".work/rust-migration/tasks/T4/matrix/date2-leap-bad.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": [
+      {
+        "key": "DateTimeOriginal",
+        "golden": "2023/03/01 12:00:00",
+        "rust": "",
+        "reason": "原图写的是 2023:02:29，不是闰年；遗留用 new Date 宽松解析，滚到 3 月 1 日；Rust 版严格解析判为无效后置空（蓝图 L8 修正，T4 行为规格第 7 条）"
+      }
+    ]
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "date2-leap-ok",
+    "image": ".work/rust-migration/tasks/T4/matrix/date2-leap-ok.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "date2-month13",
+    "image": ".work/rust-migration/tasks/T4/matrix/date2-month13.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "date2-second60",
+    "image": ".work/rust-migration/tasks/T4/matrix/date2-second60.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "dens-u1-100",
+    "image": ".work/rust-migration/tasks/T4/matrix/dens-u1-100.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "dens-u1-2",
+    "image": ".work/rust-migration/tasks/T4/matrix/dens-u1-2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "dens-u1-300",
+    "image": ".work/rust-migration/tasks/T4/matrix/dens-u1-300.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "dens-u1-x1",
+    "image": ".work/rust-migration/tasks/T4/matrix/dens-u1-x1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "dens-u1-y1",
+    "image": ".work/rust-migration/tasks/T4/matrix/dens-u1-y1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "dens-u2-300_4",
+    "image": ".work/rust-migration/tasks/T4/matrix/dens-u2-300_4.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "dens-u2-72_5",
+    "image": ".work/rust-migration/tasks/T4/matrix/dens-u2-72_5.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "dens-u3-100",
+    "image": ".work/rust-migration/tasks/T4/matrix/dens-u3-100.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "dens-u3-300",
+    "image": ".work/rust-migration/tasks/T4/matrix/dens-u3-300.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "dens-xy",
+    "image": ".work/rust-migration/tasks/T4/matrix/dens-xy.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "dens-yx",
+    "image": ".work/rust-migration/tasks/T4/matrix/dens-yx.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec-0",
+    "image": ".work/rust-migration/tasks/T4/matrix/ec-0.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec-m0",
+    "image": ".work/rust-migration/tasks/T4/matrix/ec-m0.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec-m0_3",
+    "image": ".work/rust-migration/tasks/T4/matrix/ec-m0_3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec-m1",
+    "image": ".work/rust-migration/tasks/T4/matrix/ec-m1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec-m1_7",
+    "image": ".work/rust-migration/tasks/T4/matrix/ec-m1_7.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec-m2",
+    "image": ".work/rust-migration/tasks/T4/matrix/ec-m2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec-p0_3",
+    "image": ".work/rust-migration/tasks/T4/matrix/ec-p0_3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec-p1",
+    "image": ".work/rust-migration/tasks/T4/matrix/ec-p1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec-p1_7",
+    "image": ".work/rust-migration/tasks/T4/matrix/ec-p1_7.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec-p2",
+    "image": ".work/rust-migration/tasks/T4/matrix/ec-p2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec2-1_2",
+    "image": ".work/rust-migration/tasks/T4/matrix/ec2-1_2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec2-1_3",
+    "image": ".work/rust-migration/tasks/T4/matrix/ec2-1_3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec2-1_4",
+    "image": ".work/rust-migration/tasks/T4/matrix/ec2-1_4.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec2-1_6",
+    "image": ".work/rust-migration/tasks/T4/matrix/ec2-1_6.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec2-2_3",
+    "image": ".work/rust-migration/tasks/T4/matrix/ec2-2_3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec2-3_2",
+    "image": ".work/rust-migration/tasks/T4/matrix/ec2-3_2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec2-4_3",
+    "image": ".work/rust-migration/tasks/T4/matrix/ec2-4_3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec2-5_3",
+    "image": ".work/rust-migration/tasks/T4/matrix/ec2-5_3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec2-7_3",
+    "image": ".work/rust-migration/tasks/T4/matrix/ec2-7_3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec2-m1_2",
+    "image": ".work/rust-migration/tasks/T4/matrix/ec2-m1_2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec2-m1_3",
+    "image": ".work/rust-migration/tasks/T4/matrix/ec2-m1_3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ec2-m2_3",
+    "image": ".work/rust-migration/tasks/T4/matrix/ec2-m2_3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "eprog-0",
+    "image": ".work/rust-migration/tasks/T4/matrix/eprog-0.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "eprog-1",
+    "image": ".work/rust-migration/tasks/T4/matrix/eprog-1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "eprog-2",
+    "image": ".work/rust-migration/tasks/T4/matrix/eprog-2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "eprog-3",
+    "image": ".work/rust-migration/tasks/T4/matrix/eprog-3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "eprog-4",
+    "image": ".work/rust-migration/tasks/T4/matrix/eprog-4.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "eprog-5",
+    "image": ".work/rust-migration/tasks/T4/matrix/eprog-5.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "eprog-6",
+    "image": ".work/rust-migration/tasks/T4/matrix/eprog-6.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "eprog-7",
+    "image": ".work/rust-migration/tasks/T4/matrix/eprog-7.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "eprog-8",
+    "image": ".work/rust-migration/tasks/T4/matrix/eprog-8.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "eprog-9",
+    "image": ".work/rust-migration/tasks/T4/matrix/eprog-9.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et-0_3",
+    "image": ".work/rust-migration/tasks/T4/matrix/et-0_3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et-1",
+    "image": ".work/rust-migration/tasks/T4/matrix/et-1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et-1_250",
+    "image": ".work/rust-migration/tasks/T4/matrix/et-1_250.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et-1_60",
+    "image": ".work/rust-migration/tasks/T4/matrix/et-1_60.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et-1_8000",
+    "image": ".work/rust-migration/tasks/T4/matrix/et-1_8000.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et-2_5",
+    "image": ".work/rust-migration/tasks/T4/matrix/et-2_5.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et-30",
+    "image": ".work/rust-migration/tasks/T4/matrix/et-30.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et2-0_000125",
+    "image": ".work/rust-migration/tasks/T4/matrix/et2-0_000125.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et2-0_000333333",
+    "image": ".work/rust-migration/tasks/T4/matrix/et2-0_000333333.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et2-0_002",
+    "image": ".work/rust-migration/tasks/T4/matrix/et2-0_002.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et2-0_00625",
+    "image": ".work/rust-migration/tasks/T4/matrix/et2-0_00625.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et2-0_0125",
+    "image": ".work/rust-migration/tasks/T4/matrix/et2-0_0125.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et2-0_03333333",
+    "image": ".work/rust-migration/tasks/T4/matrix/et2-0_03333333.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et2-0_06666667",
+    "image": ".work/rust-migration/tasks/T4/matrix/et2-0_06666667.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et2-0_1",
+    "image": ".work/rust-migration/tasks/T4/matrix/et2-0_1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et2-0_142857",
+    "image": ".work/rust-migration/tasks/T4/matrix/et2-0_142857.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et2-0_2",
+    "image": ".work/rust-migration/tasks/T4/matrix/et2-0_2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et2-0_24",
+    "image": ".work/rust-migration/tasks/T4/matrix/et2-0_24.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et2-0_25",
+    "image": ".work/rust-migration/tasks/T4/matrix/et2-0_25.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et2-0_25001",
+    "image": ".work/rust-migration/tasks/T4/matrix/et2-0_25001.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et2-0_3333333333",
+    "image": ".work/rust-migration/tasks/T4/matrix/et2-0_3333333333.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et2-0_4",
+    "image": ".work/rust-migration/tasks/T4/matrix/et2-0_4.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et2-0_5",
+    "image": ".work/rust-migration/tasks/T4/matrix/et2-0_5.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et2-0_7",
+    "image": ".work/rust-migration/tasks/T4/matrix/et2-0_7.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et2-1_3",
+    "image": ".work/rust-migration/tasks/T4/matrix/et2-1_3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et2-1_6",
+    "image": ".work/rust-migration/tasks/T4/matrix/et2-1_6.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "et2-4",
+    "image": ".work/rust-migration/tasks/T4/matrix/et2-4.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fl-105_5",
+    "image": ".work/rust-migration/tasks/T4/matrix/fl-105_5.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fl-12",
+    "image": ".work/rust-migration/tasks/T4/matrix/fl-12.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fl-12_5",
+    "image": ".work/rust-migration/tasks/T4/matrix/fl-12_5.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fl35-0",
+    "image": ".work/rust-migration/tasks/T4/matrix/fl35-0.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fl35-36",
+    "image": ".work/rust-migration/tasks/T4/matrix/fl35-36.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fl35-absent",
+    "image": ".work/rust-migration/tasks/T4/matrix/fl35-absent.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fn-11",
+    "image": ".work/rust-migration/tasks/T4/matrix/fn-11.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fn-16",
+    "image": ".work/rust-migration/tasks/T4/matrix/fn-16.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fn-1_2",
+    "image": ".work/rust-migration/tasks/T4/matrix/fn-1_2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fn-1_8",
+    "image": ".work/rust-migration/tasks/T4/matrix/fn-1_8.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fn-2_8",
+    "image": ".work/rust-migration/tasks/T4/matrix/fn-2_8.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fn-4",
+    "image": ".work/rust-migration/tasks/T4/matrix/fn-4.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fn2-0_95",
+    "image": ".work/rust-migration/tasks/T4/matrix/fn2-0_95.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fn2-10",
+    "image": ".work/rust-migration/tasks/T4/matrix/fn2-10.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fn2-14",
+    "image": ".work/rust-migration/tasks/T4/matrix/fn2-14.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fn2-1_0",
+    "image": ".work/rust-migration/tasks/T4/matrix/fn2-1_0.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fn2-1_7",
+    "image": ".work/rust-migration/tasks/T4/matrix/fn2-1_7.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fn2-22",
+    "image": ".work/rust-migration/tasks/T4/matrix/fn2-22.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fn2-2_0",
+    "image": ".work/rust-migration/tasks/T4/matrix/fn2-2_0.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fn2-2_2",
+    "image": ".work/rust-migration/tasks/T4/matrix/fn2-2_2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fn2-32",
+    "image": ".work/rust-migration/tasks/T4/matrix/fn2-32.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fn2-3_5",
+    "image": ".work/rust-migration/tasks/T4/matrix/fn2-3_5.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fn2-5_6",
+    "image": ".work/rust-migration/tasks/T4/matrix/fn2-5_6.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "fn2-8",
+    "image": ".work/rust-migration/tasks/T4/matrix/fn2-8.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "iso-100",
+    "image": ".work/rust-migration/tasks/T4/matrix/iso-100.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "iso-6400",
+    "image": ".work/rust-migration/tasks/T4/matrix/iso-6400.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "iso-absent",
+    "image": ".work/rust-migration/tasks/T4/matrix/iso-absent.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "iso2-102400",
+    "image": ".work/rust-migration/tasks/T4/matrix/iso2-102400.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "iso2-12800",
+    "image": ".work/rust-migration/tasks/T4/matrix/iso2-12800.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "iso2-204800",
+    "image": ".work/rust-migration/tasks/T4/matrix/iso2-204800.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "iso2-320",
+    "image": ".work/rust-migration/tasks/T4/matrix/iso2-320.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "iso2-50",
+    "image": ".work/rust-migration/tasks/T4/matrix/iso2-50.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "iso2-51200",
+    "image": ".work/rust-migration/tasks/T4/matrix/iso2-51200.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "iso2-65535",
+    "image": ".work/rust-migration/tasks/T4/matrix/iso2-65535.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "lens-absent",
+    "image": ".work/rust-migration/tasks/T4/matrix/lens-absent.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "lens-make-only",
+    "image": ".work/rust-migration/tasks/T4/matrix/lens-make-only.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "lens-model-only",
+    "image": ".work/rust-migration/tasks/T4/matrix/lens-model-only.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "make-apple",
+    "image": ".work/rust-migration/tasks/T4/matrix/make-apple.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "make-canon",
+    "image": ".work/rust-migration/tasks/T4/matrix/make-canon.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "make-dji",
+    "image": ".work/rust-migration/tasks/T4/matrix/make-dji.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "make-fuji",
+    "image": ".work/rust-migration/tasks/T4/matrix/make-fuji.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "make-nikon",
+    "image": ".work/rust-migration/tasks/T4/matrix/make-nikon.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "make-nikon-d850",
+    "image": ".work/rust-migration/tasks/T4/matrix/make-nikon-d850.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "make-sony",
+    "image": ".work/rust-migration/tasks/T4/matrix/make-sony.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "make-sony-a9m3",
+    "image": ".work/rust-migration/tasks/T4/matrix/make-sony-a9m3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-canon-0",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-canon-0.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-canon-1",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-canon-1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-canon-2",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-canon-2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": [
+      {
+        "key": "MeteringMode",
+        "golden": "",
+        "rust": "中央重点测光",
+        "reason": "遗留的 switch 少写一个分支，exiftool 打印的 Center-weighted average 被置成空串；Rust 版按代码意图译出（T4 行为规格第 10 条）"
+      }
+    ]
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-canon-3",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-canon-3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-canon-4",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-canon-4.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-canon-5",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-canon-5.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-canon-6",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-canon-6.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-canon-7",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-canon-7.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-fuji-0",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-fuji-0.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-fuji-1",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-fuji-1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-fuji-2",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-fuji-2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": [
+      {
+        "key": "MeteringMode",
+        "golden": "",
+        "rust": "中央重点测光",
+        "reason": "遗留的 switch 少写一个分支，exiftool 打印的 Center-weighted average 被置成空串；Rust 版按代码意图译出（T4 行为规格第 10 条）"
+      }
+    ]
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-fuji-3",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-fuji-3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-fuji-4",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-fuji-4.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-fuji-5",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-fuji-5.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-fuji-6",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-fuji-6.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-fuji-7",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-fuji-7.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-nikon-0",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-nikon-0.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-nikon-1",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-nikon-1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-nikon-2",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-nikon-2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": [
+      {
+        "key": "MeteringMode",
+        "golden": "",
+        "rust": "中央重点测光",
+        "reason": "遗留的 switch 少写一个分支，exiftool 打印的 Center-weighted average 被置成空串；Rust 版按代码意图译出（T4 行为规格第 10 条）"
+      }
+    ]
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-nikon-3",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-nikon-3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-nikon-4",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-nikon-4.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-nikon-5",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-nikon-5.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-nikon-6",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-nikon-6.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-nikon-7",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-nikon-7.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-sony-0",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-sony-0.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-sony-1",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-sony-1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-sony-2",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-sony-2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": [
+      {
+        "key": "MeteringMode",
+        "golden": "",
+        "rust": "中央重点测光",
+        "reason": "遗留的 switch 少写一个分支，exiftool 打印的 Center-weighted average 被置成空串；Rust 版按代码意图译出（T4 行为规格第 10 条）"
+      }
+    ]
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-sony-3",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-sony-3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-sony-4",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-sony-4.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-sony-5",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-sony-5.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-sony-6",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-sony-6.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "meter-sony-7",
+    "image": ".work/rust-migration/tasks/T4/matrix/meter-sony-7.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "noexif",
+    "image": ".work/rust-migration/tasks/T4/matrix/noexif.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ori-1",
+    "image": ".work/rust-migration/tasks/T4/matrix/ori-1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ori-2",
+    "image": ".work/rust-migration/tasks/T4/matrix/ori-2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ori-3",
+    "image": ".work/rust-migration/tasks/T4/matrix/ori-3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ori-4",
+    "image": ".work/rust-migration/tasks/T4/matrix/ori-4.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ori-5",
+    "image": ".work/rust-migration/tasks/T4/matrix/ori-5.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ori-6",
+    "image": ".work/rust-migration/tasks/T4/matrix/ori-6.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ori-7",
+    "image": ".work/rust-migration/tasks/T4/matrix/ori-7.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "ori-8",
+    "image": ".work/rust-migration/tasks/T4/matrix/ori-8.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "res-300",
+    "image": ".work/rust-migration/tasks/T4/matrix/res-300.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "res-absent",
+    "image": ".work/rust-migration/tasks/T4/matrix/res-absent.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "unit-1",
+    "image": ".work/rust-migration/tasks/T4/matrix/unit-1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "unit-3",
+    "image": ".work/rust-migration/tasks/T4/matrix/unit-3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "wb-0",
+    "image": ".work/rust-migration/tasks/T4/matrix/wb-0.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "wb-1",
+    "image": ".work/rust-migration/tasks/T4/matrix/wb-1.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "legacy-matrix",
+    "fixture": "wb-2",
+    "image": ".work/rust-migration/tasks/T4/matrix/wb-2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  }
+]

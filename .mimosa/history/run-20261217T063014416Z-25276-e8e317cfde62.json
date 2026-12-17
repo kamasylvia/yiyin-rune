@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "mimosa-finding-history/v1",
+  "runId": "20261217T063014416Z-25276-e8e317cfde62",
+  "runStatus": "inconclusive",
+  "errors": [
+    "bash-discovery:.work/rust-migration/tools/review-t0.sh: bash_discovery_incomplete: project enumeration exceeded 5000 reviewable files",
+    "baseline:.: baseline_partial: baseline capture had enumeration or snapshot errors",
+    "scan:.work/rust-migration/tools/compare-text-layers.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/compare-case.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/runs/t7-prep/extract-icc.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/selftest-compare.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/runs/t7-prep/check-known-case.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/runs/t1c-prep/make-assets.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+  ],
+  "target": ".",
+  "revision": "f8de57a9b04885c3619d18843a89bd504b3e585a",
+  "diffHash": "cf95cf83311f7ff47bc61d40321bfad66e6e82a1dbd04d57826209bfc9b4ecb9",
+  "rulesVersion": "unavailable",
+  "recordedAt": "2026-12-17T06:30:14.416Z",
+  "timing": {
+    "startedAt": "2026-12-17T06:29:59.110Z",
+    "completedAt": "2026-12-17T06:30:14.416Z",
+    "durationMs": 15306
+  },
+  "tokens": {
+    "input": 0,
+    "output": 0,
+    "total": 0,
+    "modelCalls": 0,
+    "measurement": "known-zero"
+  },
+  "findings": {
+    "total": 0,
+    "bySeverity": {},
+    "byStatus": {}
+  },
+  "coverage": {
+    "status": "partial",
+    "reasonCounts": {
+      "bash_discovery_incomplete": 1,
+      "baseline_partial": 1,
+      "scanner_failed": 6,
+      "project_check_failed": 8
+    }
+  },
+  "evidenceBoundary": "static_only",
+  "immutableReport": ".mimosa/reports/task-review-sess_cd4a18ed-595b-47d3-a639-2d7284f922ec-20261217T063014416Z-25276-e8e317cfde62.json"
+}

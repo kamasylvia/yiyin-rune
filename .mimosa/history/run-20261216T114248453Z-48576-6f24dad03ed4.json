@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "mimosa-finding-history/v1",
+  "runId": "20261216T114248453Z-48576-6f24dad03ed4",
+  "runStatus": "inconclusive",
+  "errors": [
+    "baseline:.: baseline_partial: baseline capture had enumeration or snapshot errors",
+    "scan:.work/rust-migration/tools/dispatch-omp.sh: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/review-t0.sh: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/make-corpus.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/compare-text-layers.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+  ],
+  "target": ".",
+  "revision": "f8de57a9b04885c3619d18843a89bd504b3e585a",
+  "diffHash": "747e0f617442fad02251b0dd809d565455fc01df8bde243077e06fd79724ca46",
+  "rulesVersion": "unavailable",
+  "recordedAt": "2026-12-16T11:42:48.453Z",
+  "timing": {
+    "startedAt": "2026-12-16T11:42:46.021Z",
+    "completedAt": "2026-12-16T11:42:48.453Z",
+    "durationMs": 2432
+  },
+  "tokens": {
+    "input": 0,
+    "output": 0,
+    "total": 0,
+    "modelCalls": 0,
+    "measurement": "known-zero"
+  },
+  "findings": {
+    "total": 0,
+    "bySeverity": {},
+    "byStatus": {}
+  },
+  "coverage": {
+    "status": "partial",
+    "reasonCounts": {
+      "baseline_partial": 1,
+      "scanner_failed": 4,
+      "project_check_failed": 5
+    }
+  },
+  "evidenceBoundary": "static_only",
+  "immutableReport": ".mimosa/reports/task-review-sess_cd4a18ed-595b-47d3-a639-2d7284f922ec-20261216T114248453Z-48576-6f24dad03ed4.json"
+}

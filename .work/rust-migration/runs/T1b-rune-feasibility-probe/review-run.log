@@ -1,0 +1,403 @@
+== 1. 依赖 rev ==
+507:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"	547:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"
+598:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"	611:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"
+629:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"	638:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"
+643:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"	655:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"
+679:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"	687:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"
+708:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"	713:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"
+721:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"	733:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"
+761:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"	766:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"
+776:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"	788:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"
+805:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"	827:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"
+847:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"	855:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"
+863:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"	873:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"
+900:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"	923:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"
+928:source = "git+https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd65015466e4592123b2da3eae6c025ef7"	
+RUNE_FAMILY_CRATES=27
+RUNE_REV_MATCH=27
+OTHER_REVS=0
+TOTAL_DEPS=119
+== workspace 隔离 ==
+PROBE_WORKSPACE_ROOT /Volumes/UNITEK/Documents/Development/yiyin/probes/rune-probe
+PROBE_TARGET_DIR /Volumes/UNITEK/Documents/Development/yiyin/probes/rune-probe/target
+ROOT_MEMBERS ['yiyin-cli', 'yiyin-core']
+ROOT_CARGO_LOCK_SAME=NO
+== 2. 构建 ==
+BUILD_RELEASE_EXIT=0 real 842.81
+BIN_SIZE=48521088 bytes
+TARGET_SIZE=839M
+== 3. 无头产物 ==
+out/after-input.png
+out/after-script.png
+out/dark.png
+out/default.png
+out/dialog.png
+out/overlays-dark.png
+out/overlays.png
+out/popover.png
+out/tooltip.png
+out/tree-after-input.json
+out/tree-after-script.json
+out/tree-dark.json
+out/tree-overlays.json
+out/tree.json
+PNG after-input.png 198967 bytes PNG image data, 1800 x 1460, 8-bit/color RGBA, non-interlace
+PNG after-script.png 224066 bytes PNG image data, 1800 x 1460, 8-bit/color RGBA, non-interlace
+PNG dark.png 198976 bytes PNG image data, 1800 x 1460, 8-bit/color RGBA, non-interlace
+PNG default.png 200367 bytes PNG image data, 1800 x 1460, 8-bit/color RGBA, non-interlace
+PNG dialog.png 219907 bytes PNG image data, 1800 x 1460, 8-bit/color RGBA, non-interlace
+PNG overlays-dark.png 225077 bytes PNG image data, 1800 x 1460, 8-bit/color RGBA, non-interlace
+PNG overlays.png 230934 bytes PNG image data, 1800 x 1460, 8-bit/color RGBA, non-interlace
+PNG popover.png 215308 bytes PNG image data, 1800 x 1460, 8-bit/color RGBA, non-interlace
+PNG tooltip.png 204117 bytes PNG image data, 1800 x 1460, 8-bit/color RGBA, non-interlace
+== 4. 元素树里要能找到的东西 ==
+--- tree-after-input.json: 133 个带文本的节点
+     window 阴音 Rune 能力探针
+       group
+         group
+           group
+             label 阴音 Rune 能力探针
+             group
+               button 最小化
+               button 关闭
+           group
+             group
+               label 必打通的控件都在这里
+               label ILCE-7M4 f/1.8 ISO100 春风楷
+               group
+                 group
+                   Hello 123 中文输入 text-input 标签文本
+               status 已提交：Hello 123 中文输入
+               group 强调色 ColorPicker
+                 Saturation 72%, brightness 95% slider Saturation and brightness
+                 group
+                   210° slider Hue
+                 group
+                   group
+                     group
+                       #449bf2 text-input Hex
+               group
+                 40 slider 滑块 Slider
+               switch 开关 Switch
+               标准 combo-box 预设 Select
+               group
+                 group
+                   button 基础设置 Accordion
+                   group
+                     region 基础设置 Accordion
+                       label 手风琴展开的内容：中文与 ASCII 混排 test 123
+                 group
+                   button 高级设置 Accordion
+             group
+               label 拖拽与原生对话框
+               group
+                 label 把文件拖到这里
+                 label 从文件管理器拖入，路径会列在下方
+               status 拖入的文件（0 个）
+               group
+                 label （暂无拖入文件）
+               button 打开文件（多选）
+               status 对话框选中的文件（0 个）
+               group
+                 label （暂无对话框结果）
+               group
+                 button 打开 Popover
+                   label 打开 Popover
+                 button 悬停显示 Tooltip
+                   label 悬停显示 Tooltip
+                 button 打开 Dialog
+               status 字体：../../web/assets/font/春风楷.ttf → 字体族 "Slidechunfeng"
+       status
+     group
+     group
+     group
+     阴音 Rune 能力探针 text
+--- tree-after-script.json: 158 个带文本的节点
+     window 阴音 Rune 能力探针
+       group
+         group
+           group
+             label 阴音 Rune 能力探针
+             group
+               button 最小化
+               button 关闭
+           group
+             group
+               label 必打通的控件都在这里
+               label ILCE-7M4 f/1.8 ISO100 春风楷
+               group
+                 group
+                   abc 中文 text-input 标签文本
+               status 已提交：abc 中文
+               group 强调色 ColorPicker
+                 Saturation 72%, brightness 95% slider Saturation and brightness
+                 group
+                   210° slider Hue
+                 group
+                   group
+                     group
+                       #449bf2 text-input Hex
+               group
+                 40 slider 滑块 Slider
+               switch 开关 Switch
+               标准 combo-box 预设 Select
+               group
+                 group
+                   button 基础设置 Accordion
+                   group
+                     region 基础设置 Accordion
+                       label 手风琴展开的内容：中文与 ASCII 混排 test 123
+                 group
+                   button 高级设置 Accordion
+             group
+               label 拖拽与原生对话框
+               group
+                 label 把文件拖到这里
+                 label 从文件管理器拖入，路径会列在下方
+               status 拖入的文件（2 个）
+               group
+                 label /tmp/from-finder/photo-01.jpg
+                 label /tmp/from-finder/notes.txt
+               button 打开文件（多选）
+               status 对话框选中的文件（3 个）
+               group
+                 label /tmp/picked/a.raw
+                 label /tmp/picked/b.nef
+                 label /tmp/picked/说明.txt
+               group
+                 button 打开 Popover
+                   label 打开 Popover
+                 button 悬停显示 Tooltip
+                   label 悬停显示 Tooltip
+                 button 打开 Dialog
+               status 字体：../../web/assets/font/春风楷.ttf → 字体族 "Slidechunfeng"
+         group
+           dialog 对话框 Dialog
+--- tree-dark.json: 133 个带文本的节点
+     window 阴音 Rune 能力探针
+       group
+         group
+           group
+             label 阴音 Rune 能力探针
+             group
+               button 最小化
+               button 关闭
+           group
+             group
+               label 必打通的控件都在这里
+               label ILCE-7M4 f/1.8 ISO100 春风楷
+               group
+                 group
+                    text-input 标签文本
+               status 尚未提交（回车提交）
+               group 强调色 ColorPicker
+                 Saturation 72%, brightness 95% slider Saturation and brightness
+                 group
+                   210° slider Hue
+                 group
+                   group
+                     group
+                       #449bf2 text-input Hex
+               group
+                 40 slider 滑块 Slider
+               switch 开关 Switch
+               标准 combo-box 预设 Select
+               group
+                 group
+                   button 基础设置 Accordion
+                   group
+                     region 基础设置 Accordion
+                       label 手风琴展开的内容：中文与 ASCII 混排 test 123
+                 group
+                   button 高级设置 Accordion
+             group
+               label 拖拽与原生对话框
+               group
+                 label 把文件拖到这里
+                 label 从文件管理器拖入，路径会列在下方
+               status 拖入的文件（0 个）
+               group
+                 label （暂无拖入文件）
+               button 打开文件（多选）
+               status 对话框选中的文件（0 个）
+               group
+                 label （暂无对话框结果）
+               group
+                 button 打开 Popover
+                   label 打开 Popover
+                 button 悬停显示 Tooltip
+                   label 悬停显示 Tooltip
+                 button 打开 Dialog
+               status 字体：../../web/assets/font/春风楷.ttf → 字体族 "Slidechunfeng"
+       status
+     group
+     group
+     group
+     阴音 Rune 能力探针 text
+--- tree-overlays.json: 174 个带文本的节点
+     window 阴音 Rune 能力探针
+       group
+         group
+           group
+             label 阴音 Rune 能力探针
+             group
+               button 最小化
+               button 关闭
+           group
+             group
+               label 必打通的控件都在这里
+               label ILCE-7M4 f/1.8 ISO100 春风楷
+               group
+                 group
+                    text-input 标签文本
+               status 尚未提交（回车提交）
+               group 强调色 ColorPicker
+                 Saturation 72%, brightness 95% slider Saturation and brightness
+                 group
+                   210° slider Hue
+                 group
+                   group
+                     group
+                       #449bf2 text-input Hex
+               group
+                 40 slider 滑块 Slider
+               switch 开关 Switch
+               标准 combo-box 预设 Select
+               group
+                 group
+                   button 基础设置 Accordion
+                   group
+                     region 基础设置 Accordion
+                       label 手风琴展开的内容：中文与 ASCII 混排 test 123
+                 group
+                   button 高级设置 Accordion
+             group
+               label 拖拽与原生对话框
+               group
+                 label 把文件拖到这里
+                 label 从文件管理器拖入，路径会列在下方
+               status 拖入的文件（0 个）
+               group
+                 label （暂无拖入文件）
+               button 打开文件（多选）
+               status 对话框选中的文件（0 个）
+               group
+                 label （暂无对话框结果）
+               group
+                 button 打开 Popover
+                   label 打开 Popover
+                 button 悬停显示 Tooltip
+                   label 悬停显示 Tooltip
+                 button 打开 Dialog
+               status 字体：../../web/assets/font/春风楷.ttf → 字体族 "Slidechunfeng"
+         dialog 弹出层 Popover
+           group
+             label 弹出层 Popover
+             button Close
+           group
+--- tree.json: 133 个带文本的节点
+     window 阴音 Rune 能力探针
+       group
+         group
+           group
+             label 阴音 Rune 能力探针
+             group
+               button 最小化
+               button 关闭
+           group
+             group
+               label 必打通的控件都在这里
+               label ILCE-7M4 f/1.8 ISO100 春风楷
+               group
+                 group
+                    text-input 标签文本
+               status 尚未提交（回车提交）
+               group 强调色 ColorPicker
+                 Saturation 72%, brightness 95% slider Saturation and brightness
+                 group
+                   210° slider Hue
+                 group
+                   group
+                     group
+                       #449bf2 text-input Hex
+               group
+                 40 slider 滑块 Slider
+               switch 开关 Switch
+               标准 combo-box 预设 Select
+               group
+                 group
+                   button 基础设置 Accordion
+                   group
+                     region 基础设置 Accordion
+                       label 手风琴展开的内容：中文与 ASCII 混排 test 123
+                 group
+                   button 高级设置 Accordion
+             group
+               label 拖拽与原生对话框
+               group
+                 label 把文件拖到这里
+                 label 从文件管理器拖入，路径会列在下方
+               status 拖入的文件（0 个）
+               group
+                 label （暂无拖入文件）
+               button 打开文件（多选）
+               status 对话框选中的文件（0 个）
+               group
+                 label （暂无对话框结果）
+               group
+                 button 打开 Popover
+                   label 打开 Popover
+                 button 悬停显示 Tooltip
+                   label 悬停显示 Tooltip
+                 button 打开 Dialog
+               status 字体：../../web/assets/font/春风楷.ttf → 字体族 "Slidechunfeng"
+       status
+     group
+     group
+     group
+     阴音 Rune 能力探针 text
+== 5/6. 改动范围 ==
+ M .gitignore
+ M electron/main/app.ts
+ M electron/main/index.ts
+ M electron/preload/index.ts
+ M electron/src/common/queue.ts
+ M electron/src/modules/image-tool/index.ts
+ M electron/src/modules/image-tool/interface.ts
+ M package.json
+ M web/main/app.svelte
+ M web/modules/image-tool/index.ts
+ M web/modules/text-tool/index.ts
+ M web/store/config.ts
+ M web/util/util.ts
+?? .github/workflows/rust.yml
+?? .mimosa/
+?? .ohmyrust/
+?? .work/
+?? .zcode/
+?? Cargo.lock
+?? Cargo.toml
+?? clippy.toml
+?? crates/
+?? deny.toml
+?? probes/
+?? rust-toolchain.toml
+?? rust/
+?? rustfmt.toml
+?? scripts/legacy-batch/
+GITIGNORE_NUMSTAT: 10	0	.gitignore
+LEGACY_NUMSTAT:
+27	6	electron/main/app.ts
+22	1	electron/main/index.ts
+8	0	electron/preload/index.ts
+3	0	electron/src/common/queue.ts
+86	2	electron/src/modules/image-tool/index.ts
+3	0	electron/src/modules/image-tool/interface.ts
+2	1	package.json
+20	2	web/main/app.svelte
+34	0	web/modules/image-tool/index.ts
+17	0	web/modules/text-tool/index.ts
+7	0	web/store/config.ts
+13	0	web/util/util.ts
+PROBE_FORBID: /Volumes/UNITEK/Documents/Development/yiyin/probes/rune-probe/src/main.rs:1 /Volumes/UNITEK/Documents/Development/yiyin/probes/rune-probe/src/titlebar.rs:0 /Volumes/UNITEK/Documents/Development/yiyin/probes/rune-probe/src/ui.rs:0 
+REVIEW_DONE

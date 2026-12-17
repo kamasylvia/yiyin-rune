@@ -1,0 +1,574 @@
+[
+  {
+    "fixture": "sony_a7m4_square",
+    "case": "blur-1",
+    "encode_fullres": 0.793,
+    "composite_1_8": 0.786,
+    "main_mad": 0.0,
+    "main_p99": 0.0,
+    "bg": {
+      "mad": 2.944,
+      "p99": 12.263,
+      "included_ratio": 0.23
+    },
+    "mask": {
+      "alpha_mad": 0.0,
+      "rgb_mad": 2.733,
+      "rgb_p99": 12.208,
+      "rgb_max": 12.667
+    },
+    "text_iou": [
+      1.0,
+      1.0
+    ],
+    "text_mad": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "fixture": "sony_a7m4_square",
+    "case": "blur-50",
+    "encode_fullres": 0.547,
+    "composite_1_8": 0.54,
+    "main_mad": 0.0,
+    "main_p99": 0.0,
+    "bg": {
+      "mad": 2.041,
+      "p99": 6.931,
+      "included_ratio": 0.23
+    },
+    "mask": {
+      "alpha_mad": 0.0,
+      "rgb_mad": 1.906,
+      "rgb_p99": 7.12,
+      "rgb_max": 8.104
+    },
+    "text_iou": [
+      1.0,
+      1.0
+    ],
+    "text_mad": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "fixture": "sony_a7m4_square",
+    "case": "blur-150",
+    "encode_fullres": 0.443,
+    "composite_1_8": 0.431,
+    "main_mad": 0.0,
+    "main_p99": 0.0,
+    "bg": {
+      "mad": 1.446,
+      "p99": 5.0,
+      "included_ratio": 0.23
+    },
+    "mask": {
+      "alpha_mad": 0.0,
+      "rgb_mad": 1.458,
+      "rgb_p99": 5.0,
+      "rgb_max": 5.5
+    },
+    "text_iou": [
+      1.0,
+      1.0
+    ],
+    "text_mad": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "fixture": "sony_a7m4_square",
+    "case": "radius-5",
+    "encode_fullres": 0.159,
+    "composite_1_8": 0.154,
+    "main_mad": 0.0,
+    "main_p99": 0.0,
+    "bg": {
+      "mad": 0.247,
+      "p99": 4.436,
+      "included_ratio": 0.23
+    },
+    "mask": {
+      "alpha_mad": 0.32,
+      "rgb_mad": 0.22,
+      "rgb_p99": 4.246,
+      "rgb_max": 6.449
+    },
+    "text_iou": [
+      1.0,
+      1.0
+    ],
+    "text_mad": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "fixture": "sony_a7m4_square",
+    "case": "radius-25",
+    "encode_fullres": 2.895,
+    "composite_1_8": 2.845,
+    "main_mad": 1.377,
+    "main_p99": 57.0,
+    "bg": {
+      "mad": 3.145,
+      "p99": 29.962,
+      "included_ratio": 0.23
+    },
+    "mask": {
+      "alpha_mad": 9.565,
+      "rgb_mad": 2.809,
+      "rgb_p99": 29.612,
+      "rgb_max": 39.303
+    },
+    "text_iou": [
+      1.0,
+      1.0
+    ],
+    "text_mad": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "fixture": "sony_a7m4_square",
+    "case": "radius-off",
+    "encode_fullres": 0.314,
+    "composite_1_8": 0.309,
+    "main_mad": 0.0,
+    "main_p99": 0.0,
+    "bg": {
+      "mad": 1.113,
+      "p99": 2.163,
+      "included_ratio": 0.23
+    },
+    "mask": {
+      "alpha_mad": 0.068,
+      "rgb_mad": 1.076,
+      "rgb_p99": 2.088,
+      "rgb_max": 2.439
+    },
+    "text_iou": [
+      1.0,
+      1.0
+    ],
+    "text_mad": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "fixture": "sony_a7m4_square",
+    "case": "shadow-off",
+    "note": "尺寸不同 (3334, 3334) vs (3576, 3576)",
+    "mask": {},
+    "text_iou": [
+      1.0,
+      1.0
+    ],
+    "text_mad": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "fixture": "sony_a7m4_square",
+    "case": "shadow-20",
+    "note": "尺寸不同 (4206, 4206) vs (3576, 3576)",
+    "mask": {},
+    "text_iou": [
+      1.0,
+      1.0
+    ],
+    "text_mad": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "fixture": "sony_a7m4_square",
+    "case": "margin-6",
+    "note": "尺寸不同 (3607, 3607) vs (3576, 3576)",
+    "mask": {},
+    "text_iou": [
+      1.0,
+      1.0
+    ],
+    "text_mad": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "fixture": "sony_a7m4_square",
+    "case": "main-rate-70",
+    "note": "尺寸不同 (4286, 4286) vs (3576, 3576)",
+    "mask": {},
+    "text_iou": [
+      0.153,
+      0.126
+    ],
+    "text_mad": [
+      65.46,
+      65.86
+    ]
+  },
+  {
+    "fixture": "sony_a7m4_square",
+    "case": "jpeg-q80",
+    "encode_fullres": 0.189,
+    "composite_1_8": 0.135,
+    "main_mad": 0.107,
+    "main_p99": 2.0,
+    "bg": {
+      "mad": 0.147,
+      "p99": 0.66,
+      "included_ratio": 0.23
+    },
+    "mask": {
+      "alpha_mad": 0.0,
+      "rgb_mad": 0.0,
+      "rgb_p99": 0.0,
+      "rgb_max": 0.0
+    },
+    "text_iou": [
+      1.0,
+      1.0
+    ],
+    "text_mad": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "fixture": "sony_a7m4_square",
+    "case": "webp-q80",
+    "encode_fullres": 0.602,
+    "composite_1_8": 0.524,
+    "main_mad": 0.532,
+    "main_p99": 2.0,
+    "bg": {
+      "mad": 0.416,
+      "p99": 1.019,
+      "included_ratio": 0.23
+    },
+    "mask": {
+      "alpha_mad": 0.0,
+      "rgb_mad": 0.0,
+      "rgb_p99": 0.0,
+      "rgb_max": 0.0
+    },
+    "text_iou": [
+      1.0,
+      1.0
+    ],
+    "text_mad": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "fixture": "sony_a7m4_square",
+    "case": "font-chunfeng",
+    "note": "尺寸不同 (3593, 3593) vs (3576, 3576)",
+    "mask": {},
+    "text_iou": [
+      0.19,
+      0.147
+    ],
+    "text_mad": [
+      55.63,
+      59.17
+    ]
+  },
+  {
+    "fixture": "dji_fc3582_small_dark3",
+    "case": "blur-1",
+    "encode_fullres": 0.066,
+    "composite_1_8": 0.062,
+    "main_mad": 0.0,
+    "main_p99": 0.0,
+    "bg": {
+      "mad": 0.109,
+      "p99": 1.0,
+      "included_ratio": 0.174
+    },
+    "mask": {
+      "alpha_mad": 0.0,
+      "rgb_mad": 0.147,
+      "rgb_p99": 1.0,
+      "rgb_max": 1.0
+    },
+    "text_iou": [
+      1.0,
+      1.0
+    ],
+    "text_mad": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "fixture": "dji_fc3582_small_dark3",
+    "case": "blur-50",
+    "encode_fullres": 0.047,
+    "composite_1_8": 0.045,
+    "main_mad": 0.0,
+    "main_p99": 0.0,
+    "bg": {
+      "mad": 0.094,
+      "p99": 1.0,
+      "included_ratio": 0.174
+    },
+    "mask": {
+      "alpha_mad": 0.0,
+      "rgb_mad": 0.125,
+      "rgb_p99": 1.0,
+      "rgb_max": 1.0
+    },
+    "text_iou": [
+      1.0,
+      1.0
+    ],
+    "text_mad": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "fixture": "dji_fc3582_small_dark3",
+    "case": "blur-150",
+    "encode_fullres": 0.021,
+    "composite_1_8": 0.019,
+    "main_mad": 0.0,
+    "main_p99": 0.0,
+    "bg": {
+      "mad": 0.029,
+      "p99": 0.844,
+      "included_ratio": 0.174
+    },
+    "mask": {
+      "alpha_mad": 0.0,
+      "rgb_mad": 0.059,
+      "rgb_p99": 1.0,
+      "rgb_max": 1.0
+    },
+    "text_iou": [
+      1.0,
+      1.0
+    ],
+    "text_mad": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "fixture": "dji_fc3582_small_dark3",
+    "case": "radius-5",
+    "encode_fullres": 0.032,
+    "composite_1_8": 0.03,
+    "main_mad": 0.0,
+    "main_p99": 0.0,
+    "bg": {
+      "mad": 0.048,
+      "p99": 0.731,
+      "included_ratio": 0.174
+    },
+    "mask": {
+      "alpha_mad": 0.24,
+      "rgb_mad": 0.043,
+      "rgb_p99": 0.721,
+      "rgb_max": 0.768
+    },
+    "text_iou": [
+      1.0,
+      1.0
+    ],
+    "text_mad": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "fixture": "dji_fc3582_small_dark3",
+    "case": "radius-25",
+    "encode_fullres": 0.675,
+    "composite_1_8": 0.671,
+    "main_mad": 0.163,
+    "main_p99": 8.0,
+    "bg": {
+      "mad": 0.536,
+      "p99": 4.349,
+      "included_ratio": 0.174
+    },
+    "mask": {
+      "alpha_mad": 7.182,
+      "rgb_mad": 0.479,
+      "rgb_p99": 4.336,
+      "rgb_max": 4.646
+    },
+    "text_iou": [
+      1.0,
+      1.0
+    ],
+    "text_mad": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "fixture": "dji_fc3582_small_dark3",
+    "case": "radius-off",
+    "encode_fullres": 0.13,
+    "composite_1_8": 0.129,
+    "main_mad": 0.0,
+    "main_p99": 0.0,
+    "bg": {
+      "mad": 0.45,
+      "p99": 0.713,
+      "included_ratio": 0.174
+    },
+    "mask": {
+      "alpha_mad": 0.052,
+      "rgb_mad": 0.447,
+      "rgb_p99": 0.712,
+      "rgb_max": 0.727
+    },
+    "text_iou": [
+      1.0,
+      1.0
+    ],
+    "text_mad": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "fixture": "dji_fc3582_small_dark3",
+    "case": "shadow-off",
+    "note": "尺寸不同 (1001, 1334) vs (1074, 1432)",
+    "mask": {},
+    "text_iou": [
+      1.0,
+      1.0
+    ],
+    "text_mad": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "fixture": "dji_fc3582_small_dark3",
+    "case": "shadow-20",
+    "note": "尺寸不同 (1263, 1684) vs (1074, 1432)",
+    "mask": {},
+    "text_iou": [
+      1.0,
+      1.0
+    ],
+    "text_mad": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "fixture": "dji_fc3582_small_dark3",
+    "case": "margin-6",
+    "note": "尺寸不同 (1084, 1446) vs (1074, 1432)",
+    "mask": {},
+    "text_iou": [
+      1.0,
+      1.0
+    ],
+    "text_mad": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "fixture": "dji_fc3582_small_dark3",
+    "case": "main-rate-70",
+    "note": "尺寸不同 (1287, 1715) vs (1074, 1432)",
+    "mask": {},
+    "text_iou": [
+      0.175,
+      0.144
+    ],
+    "text_mad": [
+      60.06,
+      62.57
+    ]
+  },
+  {
+    "fixture": "dji_fc3582_small_dark3",
+    "case": "jpeg-q80",
+    "encode_fullres": 0.085,
+    "composite_1_8": 0.037,
+    "main_mad": 0.004,
+    "main_p99": 0.0,
+    "bg": {
+      "mad": 0.057,
+      "p99": 0.25,
+      "included_ratio": 0.174
+    },
+    "mask": {
+      "alpha_mad": 0.0,
+      "rgb_mad": 0.0,
+      "rgb_p99": 0.0,
+      "rgb_max": 0.0
+    },
+    "text_iou": [
+      1.0,
+      1.0
+    ],
+    "text_mad": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "fixture": "dji_fc3582_small_dark3",
+    "case": "webp-q80",
+    "encode_fullres": 0.124,
+    "composite_1_8": 0.083,
+    "main_mad": 0.006,
+    "main_p99": 0.0,
+    "bg": {
+      "mad": 0.109,
+      "p99": 0.5,
+      "included_ratio": 0.174
+    },
+    "mask": {
+      "alpha_mad": 0.0,
+      "rgb_mad": 0.0,
+      "rgb_p99": 0.0,
+      "rgb_max": 0.0
+    },
+    "text_iou": [
+      1.0,
+      1.0
+    ],
+    "text_mad": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "fixture": "dji_fc3582_small_dark3",
+    "case": "font-chunfeng",
+    "note": "尺寸不同 (1080, 1440) vs (1074, 1432)",
+    "mask": {},
+    "text_iou": [
+      0.187,
+      0.161
+    ],
+    "text_mad": [
+      46.21,
+      53.4
+    ]
+  }
+]

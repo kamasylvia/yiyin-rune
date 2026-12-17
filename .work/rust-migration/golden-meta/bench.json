@@ -1,0 +1,115 @@
+{
+  "inputs": [
+    "nikon_z62_landscape.jpg",
+    "nikon_z62_orientation6.jpg",
+    "sony_a7m4_square.jpg",
+    "fujifilm_xt5_pano_dark2.jpg",
+    "canon_r5_square_dark.jpg",
+    "dji_fc3582_small_dark3.jpg"
+  ],
+  "repeats": 3,
+  "runs": [
+    {
+      "label": "warmup",
+      "tasks": [
+        7105,
+        3330,
+        2398,
+        1451,
+        943,
+        447
+      ],
+      "total": 10704,
+      "peakWorkingSetKb": 2068656,
+      "processCountAtPeak": 4,
+      "loadavg_before": [
+        5.43,
+        5.98,
+        5.88
+      ],
+      "loadavg_after": [
+        4.6,
+        5.77,
+        5.81
+      ]
+    },
+    {
+      "label": "run1",
+      "tasks": [
+        6666,
+        2145,
+        2345,
+        1208,
+        1103,
+        364
+      ],
+      "total": 9373,
+      "peakWorkingSetKb": 2055728,
+      "processCountAtPeak": 4,
+      "loadavg_before": [
+        4.6,
+        5.77,
+        5.81
+      ],
+      "loadavg_after": [
+        4.69,
+        5.73,
+        5.79
+      ]
+    },
+    {
+      "label": "run2",
+      "tasks": [
+        6816,
+        2206,
+        2368,
+        1233,
+        1130,
+        379
+      ],
+      "total": 9441,
+      "peakWorkingSetKb": 1985792,
+      "processCountAtPeak": 4,
+      "loadavg_before": [
+        4.69,
+        5.73,
+        5.79
+      ],
+      "loadavg_after": [
+        5.17,
+        5.78,
+        5.81
+      ]
+    },
+    {
+      "label": "run3",
+      "tasks": [
+        6799,
+        2167,
+        2381,
+        1253,
+        1173,
+        433
+      ],
+      "total": 9477,
+      "peakWorkingSetKb": 1826000,
+      "processCountAtPeak": 4,
+      "loadavg_before": [
+        5.17,
+        5.78,
+        5.81
+      ],
+      "loadavg_after": [
+        5.78,
+        5.89,
+        5.85
+      ]
+    }
+  ],
+  "host": {
+    "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "ncpu": 10,
+    "cargo": "/Volumes/UNITEK/.cargo/bin/cargo"
+  }
+}

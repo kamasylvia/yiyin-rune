@@ -1,0 +1,5 @@
+yarn run v1.22.22
+$ node scripts/legacy-batch/cli.ts --job /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/golden/jobs/blur-50.json
+Done in 8.58s.
+
+[make-corpus] exit=0 wall=8.7s

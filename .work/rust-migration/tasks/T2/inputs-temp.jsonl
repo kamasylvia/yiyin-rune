@@ -1,0 +1,20 @@
+{"fn":"matchFields","args":["{FONT}{SIZE}{COLOR}"]}
+{"fn":"matchFields","args":[""]}
+{"fn":"matchFields","args":["无大括号中文测试"]}
+{"fn":"matchFields","args":["{font} {Size2} {中文} {}"]}
+{"fn":"matchFields","args":["{A}{A}{B1}", "/\\{([A-Z]+)\\}/g"]}
+{"fn":"matchAnyStrFields","args":["{字体}{字号}{Font1}"]}
+{"fn":"matchAnyStrFields","args":[""]}
+{"fn":"matchAnyStrFields","args":["{FONT} {SIZE}"]}
+{"fn":"matchAnyStrFields","args":["无大括号中文测试"]}
+{"fn":"matchAnyStrFields","args":["{中文}{abc}{123}{A_B}"]}
+{"fn":"matchFields","args":["NIKON CORPORATION"]}
+{"fn":"matchFields","args":["NIKON Z 6_2"]}
+{"fn":"matchAnyStrFields","args":["NIKON CORPORATION"]}
+{"fn":"matchAnyStrFields","args":["NIKON Z 6_2"]}
+{"fn":"matchAnyStrFields","args":["SONY"]}
+{"fn":"matchAnyStrFields","args":["ILCE-7M4"]}
+{"fn":"matchAnyStrFields","args":["Canon"]}
+{"fn":"matchAnyStrFields","args":["Fujifilm"]}
+{"fn":"matchFields","args":["{MAKE} {MODEL} NIKON Z 6_2 SONY ILCE-7M4 Canon Fujifilm"]}
+{"fn":"matchAnyStrFields","args":["{MAKE} {MODEL} NIKON Z 6_2 SONY ILCE-7M4 Canon Fujifilm"]}

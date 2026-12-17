@@ -1,0 +1,132 @@
+toolchain: cargo 1.100.1 (3acc79c0c 2026-11-05) | rustc 1.100.1 (20ddd0171 2026-11-25) | CARGO_HOME=/Volumes/UNITEK/.cargo
+active toolchain: 1.100.1-aarch64-apple-darwin (overridden by '/Volumes/UNITEK/Documents/Development/yiyin/rust-toolchain.toml')
+   Compiling yiyin-core v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core)
+   Compiling yiyin-cli v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 16.95s
+BUILD_LOCKED EXIT=0
+   Compiling yiyin-core v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core)
+   Compiling yiyin-cli v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-cli)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 2.02s
+     Running unittests src/main.rs (target/debug/build/yiyin-cli/45056f29bcd177c4/out/yiyin_cli-45056f29bcd177c4)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/build/yiyin-core/f3caf5b3a4c9ddd2/out/yiyin_core-f3caf5b3a4c9ddd2)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+TEST_ALL_TARGETS EXIT=0
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s
+   Doc-tests yiyin_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+TEST_DOC EXIT=0
+    Checking yiyin-core v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core)
+    Checking yiyin-cli v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.32s
+CLIPPY EXIT=0
+FMT EXIT=0
+warning[license-not-encountered]: license was not encountered
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/deny.toml:13:4
+   │
+13 │   "Apache-2.0 WITH LLVM-exception",
+   │    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ unmatched license allowance
+
+warning[license-not-encountered]: license was not encountered
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/deny.toml:14:4
+   │
+14 │   "BSD-2-Clause",
+   │    ━━━━━━━━━━━━ unmatched license allowance
+
+warning[license-not-encountered]: license was not encountered
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/deny.toml:15:4
+   │
+15 │   "BSD-3-Clause",
+   │    ━━━━━━━━━━━━ unmatched license allowance
+
+warning[license-not-encountered]: license was not encountered
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/deny.toml:16:4
+   │
+16 │   "ISC",
+   │    ━━━ unmatched license allowance
+
+warning[license-not-encountered]: license was not encountered
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/deny.toml:18:4
+   │
+18 │   "Zlib",
+   │    ━━━━ unmatched license allowance
+
+advisories ok, bans ok, licenses ok, sources ok
+DENY EXIT=0
+Analyzing dependencies of crates in this directory...
+cargo-machete didn't find any unused dependencies in this directory. Good job!
+Done!
+MACHETE EXIT=0
+== ohmyrust audit ==
+AUDIT_EXIT=0
+AUDIT status=pass score=100 errors=0 warnings=0
+== ohmyrust gate ==
+GATE_EXIT=0
+GATE status=pass score=100 degraded=None
+    Finished `release` profile [optimized] target(s) in 0.74s
+BUILD_RELEASE EXIT=0
+VERSION_OUTPUT=yiyin-cli 0.1.0
+== git visibility ==
+ M .gitignore
+ M electron/main/app.ts
+ M electron/main/index.ts
+ M electron/preload/index.ts
+ M electron/src/common/queue.ts
+ M electron/src/modules/image-tool/index.ts
+ M electron/src/modules/image-tool/interface.ts
+ M package.json
+ M web/main/app.svelte
+ M web/modules/image-tool/index.ts
+ M web/modules/text-tool/index.ts
+ M web/store/config.ts
+ M web/util/util.ts
+?? .github/workflows/rust.yml
+?? .mimosa/
+?? .ohmyrust/
+?? .work/
+?? .zcode/
+?? Cargo.lock
+?? Cargo.toml
+?? clippy.toml
+?? crates/
+?? deny.toml
+?? rust-toolchain.toml
+?? rustfmt.toml
+?? scripts/legacy-batch/
+CARGO_LOCK_VISIBLE
+TARGET_IGNORED
+GOLDEN_IGNORED
+== legacy files untouched by T1 (numstat) ==
+10	0	.gitignore
+27	6	electron/main/app.ts
+22	1	electron/main/index.ts
+8	0	electron/preload/index.ts
+3	0	electron/src/common/queue.ts
+86	2	electron/src/modules/image-tool/index.ts
+3	0	electron/src/modules/image-tool/interface.ts
+2	1	package.json
+20	2	web/main/app.svelte
+34	0	web/modules/image-tool/index.ts
+17	0	web/modules/text-tool/index.ts
+7	0	web/store/config.ts
+13	0	web/util/util.ts
+== lint sanity ==
+crates/yiyin-cli/src/main.rs:3:#![forbid(unsafe_code)]
+crates/yiyin-core/src/lib.rs:7:#![forbid(unsafe_code)]
+crates/yiyin-core/src/lib.rs:8:#![deny(missing_docs)]
+crates/yiyin-cli/src/main.rs:0
+crates/yiyin-core/src/error.rs:0
+crates/yiyin-core/src/lib.rs:0
+REVIEW_DONE

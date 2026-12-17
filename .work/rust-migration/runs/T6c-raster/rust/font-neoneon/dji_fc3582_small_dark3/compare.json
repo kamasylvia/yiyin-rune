@@ -1,0 +1,359 @@
+{
+  "golden_dir": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/golden/font-neoneon/dump/dji_fc3582_small_dark3",
+  "rust_dir": ".work/rust-migration/runs/T6c-raster/rust/font-neoneon/dji_fc3582_small_dark3",
+  "passed": true,
+  "layer_count": 2,
+  "layer_exact_ratio": 1.0,
+  "known_registry": ".work/rust-migration/tasks/T6b/known-deviations.json",
+  "totals": {
+    "mixed": {
+      "count": 1,
+      "exact": 0,
+      "iou_min": 0.9791386271870794,
+      "mad_max": 3.399299719887955,
+      "mad_nonzero_max": 9.302798006899195,
+      "iou_min_icon": 1.0,
+      "mad_max_icon": 0.028622540250447227,
+      "iou_min_text": 0.9670212765957447,
+      "mad_max_text": 4.025074726004649
+    },
+    "bold": {
+      "count": 1,
+      "exact": 0,
+      "iou_min": 0.9498525073746312,
+      "mad_max": 6.9019268489673475,
+      "mad_nonzero_max": 15.816763617133791
+    }
+  },
+  "tolerances": {
+    "text": [
+      0.995,
+      0.2
+    ],
+    "icon": [
+      0.985,
+      2.0
+    ],
+    "bold": [
+      0.9,
+      8.0
+    ]
+  },
+  "layers": [
+    {
+      "layer": 0,
+      "kind": "mixed",
+      "layer_ok": true,
+      "size_ok": true,
+      "alpha_ok": true,
+      "rgb_ok": true,
+      "layer_exact": true,
+      "golden_wh": [
+        210,
+        34
+      ],
+      "rust_wh": [
+        210,
+        34
+      ],
+      "iou": 0.9791386271870794,
+      "mad": 3.399299719887955,
+      "mad_nonzero": 9.302798006899195,
+      "rgb": {
+        "rgb_mad": 9.302798006899195,
+        "rgb_opaque_max": 0,
+        "rgb_opaque_pixels": 643
+      },
+      "segments": {
+        "count": 3,
+        "count_mismatch": false,
+        "exact": 3,
+        "exact_ratio": 1.0,
+        "worst_xy": 0.0,
+        "worst_wh": 0.0,
+        "within_tolerance": true,
+        "rows": [
+          {
+            "index": 0,
+            "type": "img",
+            "value": "",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              30,
+              5.25,
+              43,
+              25
+            ],
+            "rust": [
+              30,
+              5.25,
+              43,
+              25
+            ]
+          },
+          {
+            "index": 1,
+            "type": "text",
+            "value": " ",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              73,
+              29.5,
+              10.450439453125,
+              0
+            ],
+            "rust": [
+              73,
+              29.5,
+              10.450439453125,
+              0
+            ]
+          },
+          {
+            "index": 2,
+            "type": "text",
+            "value": "fc3582",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              83.450439453125,
+              29.5,
+              96.66653442382812,
+              26
+            ],
+            "rust": [
+              83.450439453125,
+              29.5,
+              96.66653442382812,
+              26
+            ]
+          }
+        ],
+        "known": [],
+        "stale": []
+      },
+      "regions": {
+        "icon": {
+          "iou": 1.0,
+          "mad": 0.028622540250447227,
+          "pixels": 1118
+        },
+        "text": {
+          "iou": 0.9670212765957447,
+          "mad": 4.025074726004649,
+          "pixels": 6022
+        }
+      },
+      "exempt": false,
+      "known_used": [],
+      "stale": []
+    },
+    {
+      "layer": 1,
+      "kind": "bold",
+      "layer_ok": true,
+      "size_ok": true,
+      "alpha_ok": true,
+      "rgb_ok": true,
+      "layer_exact": true,
+      "golden_wh": [
+        321,
+        54.027
+      ],
+      "rust_wh": [
+        321,
+        54.027
+      ],
+      "iou": 0.9498525073746312,
+      "mad": 6.9019268489673475,
+      "mad_nonzero": 15.816763617133791,
+      "rgb": {
+        "rgb_mad": 15.816763617133791,
+        "rgb_opaque_max": 0,
+        "rgb_opaque_pixels": 168
+      },
+      "segments": {
+        "count": 7,
+        "count_mismatch": false,
+        "exact": 7,
+        "exact_ratio": 1.0,
+        "worst_xy": 0.0,
+        "worst_wh": 0.0,
+        "within_tolerance": true,
+        "rows": [
+          {
+            "index": 0,
+            "type": "text",
+            "value": "50",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              30,
+              23,
+              23.42926025390625,
+              19
+            ],
+            "rust": [
+              30,
+              23,
+              23.42926025390625,
+              19
+            ]
+          },
+          {
+            "index": 1,
+            "type": "text",
+            "value": "mm f/",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              53.42926025390625,
+              23,
+              60.07051086425781,
+              19
+            ],
+            "rust": [
+              53.42926025390625,
+              23,
+              60.07051086425781,
+              19
+            ]
+          },
+          {
+            "index": 2,
+            "type": "text",
+            "value": "2.8",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              113.49977111816406,
+              23,
+              30.607772827148438,
+              19
+            ],
+            "rust": [
+              113.49977111816406,
+              23,
+              30.607772827148438,
+              19
+            ]
+          },
+          {
+            "index": 3,
+            "type": "text",
+            "value": " ",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              144.1075439453125,
+              23,
+              7.6629486083984375,
+              0
+            ],
+            "rust": [
+              144.1075439453125,
+              23,
+              7.6629486083984375,
+              0
+            ]
+          },
+          {
+            "index": 4,
+            "type": "text",
+            "value": "1/125",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              151.77049255371094,
+              23,
+              54.63157653808594,
+              19
+            ],
+            "rust": [
+              151.77049255371094,
+              23,
+              54.63157653808594,
+              19
+            ]
+          },
+          {
+            "index": 5,
+            "type": "text",
+            "value": "s ISO",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              206.40206909179688,
+              23,
+              50.95423889160156,
+              19
+            ],
+            "rust": [
+              206.40206909179688,
+              23,
+              50.95423889160156,
+              19
+            ]
+          },
+          {
+            "index": 6,
+            "type": "text",
+            "value": "400",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              257.35630798339844,
+              23,
+              34.1309814453125,
+              19
+            ],
+            "rust": [
+              257.35630798339844,
+              23,
+              34.1309814453125,
+              19
+            ]
+          }
+        ],
+        "known": [],
+        "stale": []
+      },
+      "regions": null,
+      "exempt": false,
+      "known_used": [],
+      "stale": []
+    }
+  ]
+}

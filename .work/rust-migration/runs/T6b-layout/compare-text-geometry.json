@@ -1,0 +1,2094 @@
+[
+  {
+    "case": "blur-0",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "blur-0",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "blur-0",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "blur-0",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "blur-0",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "blur-1",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "blur-1",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "blur-1",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "blur-1",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "blur-1",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "blur-150",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "blur-150",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "blur-150",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "blur-150",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "blur-150",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "blur-50",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "blur-50",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "blur-50",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "blur-50",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "blur-50",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "combo-a",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "combo-a",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "combo-a",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "combo-a",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "combo-a",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "combo-b",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "combo-b",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "combo-b",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "combo-b",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "combo-b",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "default",
+    "fixture": "apple_iphone15pro_landscape",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "default",
+    "fixture": "canon_landscape_normal",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "default",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "default",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "default",
+    "fixture": "dji_mavic3_pano",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "default",
+    "fixture": "fujifilm_x100vi_portrait",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "default",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "default",
+    "fixture": "nikon_z62_landscape",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "default",
+    "fixture": "nikon_z62_orientation6",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "default",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "default",
+    "fixture": "sony_a7m4_portrait",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "default",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "field-iso-red-big",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "field-iso-red-big",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "field-iso-red-big",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "field-iso-red-big",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "field-iso-red-big",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "field-model-hidden",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 8,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "field-model-hidden",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 8,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "field-model-hidden",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 8,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "field-model-hidden",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "field-model-hidden",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 8,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "field-sign-custom",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 3,
+    "segments": 11,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "field-sign-custom",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 3,
+    "segments": 11,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "field-sign-custom",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 3,
+    "segments": 11,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "field-sign-custom",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 1,
+    "segments": 1,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "field-sign-custom",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 3,
+    "segments": 11,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "font-chunfeng",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "font-chunfeng",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [
+      {
+        "path": "texts[1].segments[1].h",
+        "golden": 18,
+        "rust": 19
+      },
+      {
+        "path": "texts[1].segments[2].h",
+        "golden": 14,
+        "rust": 15
+      },
+      {
+        "path": "texts[1].segments[6].h",
+        "golden": 14,
+        "rust": 15
+      }
+    ],
+    "near": []
+  },
+  {
+    "case": "font-chunfeng",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "font-chunfeng",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "font-chunfeng",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "font-fredericka",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "font-fredericka",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [
+      {
+        "path": "texts[1].w",
+        "golden": 323,
+        "rust": 324
+      },
+      {
+        "path": "texts[1].segments[2].h",
+        "golden": 18,
+        "rust": 19
+      },
+      {
+        "path": "texts[1].segments[4].w",
+        "golden": 49.07188415527344,
+        "rust": 50
+      },
+      {
+        "path": "texts[1].segments[5].x",
+        "golden": 200.2307586669922,
+        "rust": 201.15887451171875
+      },
+      {
+        "path": "texts[1].segments[6].x",
+        "golden": 257.2307586669922,
+        "rust": 258.15887451171875
+      }
+    ],
+    "near": []
+  },
+  {
+    "case": "font-fredericka",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "font-fredericka",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "font-fredericka",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "font-neoneon",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "font-neoneon",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "font-neoneon",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "font-neoneon",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "font-neoneon",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "font-qiantu",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "font-qiantu",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "font-qiantu",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "font-qiantu",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "font-qiantu",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "jpeg-q80",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "jpeg-q80",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "jpeg-q80",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "jpeg-q80",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "jpeg-q80",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "landscape-portrait",
+    "fixture": "fujifilm_x100vi_portrait",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "landscape-portrait",
+    "fixture": "nikon_z62_orientation6",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "landscape-portrait",
+    "fixture": "sony_a7m4_portrait",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "main-rate-50",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "main-rate-50",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "main-rate-50",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "main-rate-50",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "main-rate-50",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "main-rate-70",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "main-rate-70",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "main-rate-70",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "main-rate-70",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "main-rate-70",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "margin-15",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "margin-15",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "margin-15",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "margin-15",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "margin-15",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "margin-5",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "margin-5",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "margin-5",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "margin-5",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "margin-5",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "margin-6",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "margin-6",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "margin-6",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "margin-6",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "margin-6",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "radius-25",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "radius-25",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "radius-25",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "radius-25",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "radius-25",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "radius-5",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "radius-5",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "radius-5",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "radius-5",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "radius-5",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "radius-off",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "radius-off",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "radius-off",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "radius-off",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "radius-off",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "rate-1-1",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "rate-1-1",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "rate-1-1",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "rate-1-1",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "rate-1-1",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "rate-3-2",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "rate-3-2",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "rate-3-2",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "rate-3-2",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "rate-3-2",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "rate-4-5",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "rate-4-5",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "rate-4-5",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "rate-4-5",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "rate-4-5",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "shadow-0",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "shadow-0",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "shadow-0",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "shadow-0",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "shadow-0",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "shadow-20",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "shadow-20",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "shadow-20",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "shadow-20",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "shadow-20",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "shadow-off",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "shadow-off",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "shadow-off",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "shadow-off",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "shadow-off",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "solid-dark",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "solid-dark",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "solid-dark",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "solid-dark",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "solid-dark",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "solid-white",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "solid-white",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "solid-white",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "solid-white",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "solid-white",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "temp-center",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "temp-center",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "temp-center",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "temp-center",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "temp-center",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "temp-custom-datetime",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 3,
+    "segments": 17,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "temp-custom-datetime",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 3,
+    "segments": 17,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "temp-custom-datetime",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 3,
+    "segments": 17,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "temp-custom-datetime",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "temp-custom-datetime",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 3,
+    "segments": 17,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "temp-italic-color",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 3,
+    "segments": 13,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "temp-italic-color",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 3,
+    "segments": 13,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "temp-italic-color",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 3,
+    "segments": 13,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "temp-italic-color",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "temp-italic-color",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 3,
+    "segments": 13,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "temp-upcase",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 3,
+    "segments": 13,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "temp-upcase",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 3,
+    "segments": 13,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "temp-upcase",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 3,
+    "segments": 13,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "temp-upcase",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "temp-upcase",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 3,
+    "segments": 13,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "temps-all3",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 3,
+    "segments": 17,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "temps-all3",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 3,
+    "segments": 17,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "temps-all3",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 3,
+    "segments": 17,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "temps-all3",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "temps-all3",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 3,
+    "segments": 17,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "text-margin-2",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "text-margin-2",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "text-margin-2",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "text-margin-2",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "text-margin-2",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "webp",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "webp",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "webp",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "webp",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "webp",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "webp-q80",
+    "fixture": "canon_r5_square_dark",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "webp-q80",
+    "fixture": "dji_fc3582_small_dark3",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "webp-q80",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "webp-q80",
+    "fixture": "noexif_small_normal",
+    "passed": true,
+    "layers": 0,
+    "segments": 0,
+    "diffs": [],
+    "known": [],
+    "near": []
+  },
+  {
+    "case": "webp-q80",
+    "fixture": "sony_a7m4_square",
+    "passed": true,
+    "layers": 2,
+    "segments": 10,
+    "diffs": [],
+    "known": [],
+    "near": []
+  }
+]

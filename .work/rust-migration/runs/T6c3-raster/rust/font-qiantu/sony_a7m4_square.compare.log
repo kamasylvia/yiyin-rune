@@ -1,0 +1,5 @@
+layer 0 [mixed]: size 769x129 vs 769x129 | IoU=0.9994 MAD=0.17 (nonzero 0.768) | 图标区 IoU=1.0000 MAD=0.000 文字区 IoU=0.9977 MAD=0.274 | rgb pm MAD=0.768 opaque max=0 | segments exact=3/3 worstXY=0.0000 worstWH=0.0000 | PASS
+layer 1 [bold]: size 912x188.018 vs 912x188.018 | IoU=0.9930 MAD=1.11 (nonzero 4.778) | rgb pm MAD=4.778 opaque max=0 | segments exact=7/7 worstXY=0.0000 worstWH=0.0000 | PASS
+bold: 1 层，逐像素全同 0，交并比最低 0.9930，平均差最大 1.113（按非零面积归一 4.778），要求 交并比 ≥ 0.9、平均差 ≤ 8.0
+mixed: 1 层（图标段与合成粗体文字段都有，分区判定），逐像素全同 0，图标区交并比最低 1.0000、平均差最大 0.000（要求 交并比 ≥ 0.985、平均差 ≤ 2.0）；文字区交并比最低 0.9977、平均差最大 0.274（要求 交并比 ≥ 0.9、平均差 ≤ 8.0）
+RESULT: PASS

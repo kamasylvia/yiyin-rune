@@ -24,3 +24,13 @@ pnpm-debug.log*
 *.sw?
 *.lock
 *.local
+
+# Rust 迁移的黄金语料与运行产物（体积大，不进 git）
+/.work/rust-migration/golden/
+
+# Rust 构建与 PGO 产物
+/target/
+/pgo-data/
+/probes/*/target/
+/probes/.rune-src/
+!Cargo.lock

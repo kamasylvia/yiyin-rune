@@ -1,0 +1,15 @@
+{
+  "unit": "common/utils/calc.ts",
+  "files": 1,
+  "fingerprint": "fab1cdf765136239",
+  "loosened": {
+    "float_tolerance": 1e-9,
+    "ignore_key_order": false,
+    "messages": false
+  },
+  "cases": 226,
+  "cases_hash": "5715d158e5a62180",
+  "generated": 226,
+  "dropped": 0,
+  "inapplicable": 0
+}

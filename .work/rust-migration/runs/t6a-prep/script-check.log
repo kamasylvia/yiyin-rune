@@ -1,0 +1,87 @@
+Some CFF FDArray/FontDict keys were ignored upon compile: PaintType
+Some CFF FDArray/FontDict keys were ignored upon compile: PaintType
+measureText 黄金表：321 对；五个量全部逐位相同 267 对；width 321/321  left 296/321  right 309/321  asc 306/321  desc 313/321
+  墨迹框最大绝对差（像素）：left 3.70e-06  right 3.05e-05  asc 3.05e-05  desc 1.53e-05
+  模型没有登记系统回退字符的对：6
+  bold 100.02px FrederickatheGreat, PingFa ' fi fl': 不同的量 ['right']
+      right  黄金 212.0100555419922      模型 212.01007080078125
+  bold 100.02px FrederickatheGreat, PingFa 'café': 不同的量 ['left', 'desc']
+      left   黄金 -1.6671777963638306    模型 -1.6671779155731201
+      desc   黄金 4.806083679199219      模型 4.8060760498046875
+  bold 100.02px FrederickatheGreat, PingFa 'f/ fi': 不同的量 ['left']
+      left   黄金 0.9438273310661316     模型 0.9438276290893555
+  bold 100.02px FrederickatheGreat, PingFa 'ffl ffi ffl': 不同的量 ['left']
+      left   黄金 0.9438273310661316     模型 0.9438276290893555
+  bold 100.02px FrederickatheGreat, PingFa 'fjord office fluff w': 不同的量 ['left']
+      left   黄金 0.9438273310661316     模型 0.9438276290893555
+  bold 100.02px FrederickatheGreat, PingFa 'last ': 不同的量 ['left', 'asc', 'desc']
+      left   黄金 1.7756463289260864     模型 1.7756458520889282
+      asc    黄金 74.63695526123047      模型 74.636962890625
+      desc   黄金 4.806083679199219      模型 4.8060760498046875
+  bold 100.02px FrederickatheGreat, PingFa 'κόσμε': 没有登记系统回退字符 'ό'
+  bold 100.02px FrederickatheGreat, PingFa '—–·': 不同的量 ['right']
+      right  黄金 131.5692596435547      模型 131.56927490234375
+  bold 100.02px Neoneon, PingFang SC       ' first': 不同的量 ['asc']
+      asc    黄金 81.57882690429688      模型 81.57881164550781
+  bold 100.02px Neoneon, PingFang SC       'a\tb': 不同的量 ['right']
+      right  黄金 146.71185302734375     模型 146.71182250976562
+  bold 100.02px Neoneon, PingFang SC       'a  b': 不同的量 ['right']
+      right  黄金 181.51881408691406     模型 181.51878356933594
+  bold 100.02px Neoneon, PingFang SC       'ab': 不同的量 ['right']
+      right  黄金 111.9049072265625      模型 111.9048843383789
+  bold 100.02px Neoneon, PingFang SC       'a\xa0b': 不同的量 ['right']
+      right  黄金 146.71185302734375     模型 146.71182250976562
+  bold 100.02px Neoneon, PingFang SC       'a\xadb': 不同的量 ['right']
+      right  黄金 111.9049072265625      模型 111.9048843383789
+  bold 100.02px Neoneon, PingFang SC       'a\u200bb': 不同的量 ['right']
+      right  黄金 111.9049072265625      模型 111.9048843383789
+  bold 100.02px Neoneon, PingFang SC       'café': 不同的量 ['left']
+      left   黄金 1.1627376079559326     模型 1.1627339124679565
+  bold 100.02px Neoneon, PingFang SC       'fjord office fluff w': 不同的量 ['asc']
+      asc    黄金 82.7790756225586       模型 82.77904510498047
+  bold 100.02px Neoneon, PingFang SC       'last ': 不同的量 ['asc']
+      asc    黄金 81.57882690429688      模型 81.57881164550781
+  bold 100.02px Neoneon, PingFang SC       'w w': 不同的量 ['left', 'asc']
+      left   黄金 1.79159414768219       模型 1.791594386100769
+      asc    黄金 81.88084411621094      模型 81.8808364868164
+  bold 100.02px Neoneon, PingFang SC       'www': 不同的量 ['left', 'asc']
+      left   黄金 1.79159414768219       模型 1.791594386100769
+      asc    黄金 81.88084411621094      模型 81.8808364868164
+  bold 100.02px Neoneon, PingFang SC       'κόσμε': 没有登记系统回退字符 'ό'
+  bold 100.02px 千图小兔, PingFang SC          'fjord office fluff w': 不同的量 ['desc']
+      desc   黄金 24.967491149902344     模型 24.967483520507812
+  bold 100.02px 千图小兔, PingFang SC          'zj': 不同的量 ['left']
+      left   黄金 -0.2385503202676773    模型 -0.23854999244213104
+  bold 100.02px 千图小兔, PingFang SC          'κόσμε': 没有登记系统回退字符 'ό'
+  bold 100.02px 千图小兔, PingFang SC          '—–·': 不同的量 ['left']
+      left   黄金 -12.640026092529297    模型 -12.64002799987793
+  bold 100.02px 千图小兔, PingFang SC          '℃ ㎏ ㎡': 不同的量 ['left']
+      left   黄金 -5.438586711883545     模型 -5.438587188720703
+  bold 100.02px 千图小兔, PingFang SC          '二〇二四 年': 不同的量 ['left']
+      left   黄金 -10.039505958557129    模型 -10.039506912231445
+  bold 100.02px 春风楷, PingFang SC           'a\tb': 不同的量 ['left']
+      left   黄金 -2.2379469871520996    模型 -2.2379472255706787
+  bold 100.02px 春风楷, PingFang SC           'a  b': 不同的量 ['left']
+      left   黄金 -2.2379469871520996    模型 -2.2379472255706787
+  bold 100.02px 春风楷, PingFang SC           'ab': 不同的量 ['left']
+      left   黄金 -2.2379469871520996    模型 -2.2379472255706787
+  bold 100.02px 春风楷, PingFang SC           'a\xa0b': 不同的量 ['left']
+      left   黄金 -2.2379469871520996    模型 -2.2379472255706787
+  bold 100.02px 春风楷, PingFang SC           'a\xadb': 不同的量 ['left']
+      left   黄金 -2.2379469871520996    模型 -2.2379472255706787
+  bold 100.02px 春风楷, PingFang SC           'a\u200bb': 不同的量 ['left']
+      left   黄金 -2.2379469871520996    模型 -2.2379472255706787
+  bold 100.02px 春风楷, PingFang SC           'café': 不同的量 ['left']
+      left   黄金 -6.838866233825684     模型 -6.8388671875
+  bold 100.02px 春风楷, PingFang SC           'w w': 不同的量 ['right']
+      right  黄金 234.60940551757812     模型 234.60939025878906
+  bold 100.02px 春风楷, PingFang SC           'www': 不同的量 ['right']
+      right  黄金 203.40316772460938     模型 203.4031524658203
+  bold 100.02px 春风楷, PingFang SC           'κόσμε': 没有登记系统回退字符 'ό'
+  bold 134.16px PingFang SC, PingFang SC   'κόσμε': 没有登记系统回退字符 'ό'
+  bold 134.16px PingFang SC, PingFang SC   '你好，世界！': 不同的量 ['desc']
+      desc   黄金 25.222091674804688     模型 25.222076416015625
+  bold 22.022000000000002px Neoneon, PingF 's ISO': 不同的量 ['left', 'right']
+      left   黄金 0.4616725444793701     模型 0.46167242527008057
+      right  黄金 49.105133056640625     模型 49.10512924194336
+  ……共 60 对不一致

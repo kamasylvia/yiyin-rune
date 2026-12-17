@@ -1,0 +1,195 @@
+== fmt
+FMT_EXIT=0
+== nextest
+warning: variable does not need to be mutable
+  --> crates/yiyin-core/src/naming.rs:71:17
+   |
+71 |             let mut segments: Vec<&str> = parsed.split('-').collect();
+   |                 ----^^^^^^^^
+   |                 |
+   |                 help: remove this `mut`
+   |
+   = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: `yiyin-core` (lib) generated 1 warning (run `cargo fix --lib -p yiyin-core` to apply 1 suggestion)
+warning: `yiyin-core` (lib test) generated 1 warning (1 duplicate)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 5.40s
+────────────
+ Nextest run ID bd94c4c9-9910-4706-99e0-c97b31d47c91 with nextest profile: default
+    Starting 29 tests across 7 binaries
+        PASS [   0.023s] ( 1/29) yiyin-core::jsnum_naming format_ext_maps_known_formats
+        PASS [   0.006s] ( 2/29) yiyin-core::jsnum_naming math_round_handles_halves_and_negative_zero
+        PASS [   0.016s] ( 3/29) yiyin-core::jsnum_naming number_to_string_matches_js
+        PASS [   0.047s] ( 4/29) yiyin-core::config_coerce from_value_numeric_coercion_and_output_format
+        PASS [   0.046s] ( 5/29) yiyin-core::config_coerce parse_config_numeric_string_coercion_reports_warnings
+        PASS [   0.048s] ( 6/29) yiyin-core::config_coerce from_value_defaults_and_fallbacks
+        PASS [   0.006s] ( 7/29) yiyin-core::jsnum_naming unary_plus_matches_js_to_number
+        PASS [   0.007s] ( 8/29) yiyin-core::jsnum_naming output_file_name_matches_legacy_behavior
+        PASS [   0.006s] ( 9/29) yiyin-core::jsnum_naming round_decimal_places_matches_js
+        PASS [   0.077s] (10/29) yiyin-core::config_basic default_serialization_matches_js_number_and_key_order
+        PASS [   0.077s] (11/29) yiyin-core::config_basic default_config_matches_legacy_shape
+        PASS [   0.077s] (12/29) yiyin-core::config_basic normalization_rules_and_deep_copy
+        PASS [   0.078s] (13/29) yiyin-core::config_basic parse_config_resets_on_invalid_or_missing_version
+        PASS [   0.079s] (14/29) yiyin-core::config_basic serialization_escapes_and_nonfinite_numbers
+        PASS [   0.082s] (15/29) yiyin-core::config_basic parse_config_merges_and_appends_builtins
+        PASS [   0.059s] (16/29) yiyin-core::proptest_core number_to_string_never_emits_negative_zero
+        PASS [   0.057s] (17/29) yiyin-core::template_exif builtin_templates_and_default_temp
+        PASS [   0.057s] (18/29) yiyin-core::template_exif exif_base_and_specialized_formatting
+        PASS [   0.055s] (19/29) yiyin-core::template_exif exif_nikon_and_sony_models
+        PASS [   0.058s] (20/29) yiyin-core::template_exif char_to_number_char_maps_and_errors
+        PASS [   0.026s] (21/29) yiyin-core::template_exif match_any_str_fields_unicode_and_cases
+        PASS [   0.055s] (22/29) yiyin-core::template_exif field_temp_info_and_text_temps
+        PASS [   0.065s] (23/29) yiyin-core::proptest_core to_roman_reconstructs_nonnegative_integers
+        PASS [   0.008s] (24/29) yiyin-core::template_exif match_fields_order_and_duplicates
+        PASS [   0.009s] (25/29) yiyin-core::template_exif match_fields_with_custom_matchers
+        PASS [   0.009s] (26/29) yiyin-core::template_exif to_roman_boundaries
+        PASS [   0.095s] (27/29) yiyin-core::proptest_core numeric_string_coercion_roundtrip
+        PASS [   0.096s] (28/29) yiyin-core::proptest_core output_file_name_increments_sequence
+        PASS [   0.115s] (29/29) yiyin-core::proptest_core match_fields_preserves_js_key_order_and_duplicate_position
+────────────
+     Summary [   0.207s] 29 tests run: 29 passed, 0 skipped
+NEXTEST_EXIT=0
+== doctest
+warning: variable does not need to be mutable
+  --> crates/yiyin-core/src/naming.rs:71:17
+   |
+71 |             let mut segments: Vec<&str> = parsed.split('-').collect();
+   |                 ----^^^^^^^^
+   |                 |
+   |                 help: remove this `mut`
+   |
+   = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: `yiyin-core` (lib) generated 1 warning (run `cargo fix --lib -p yiyin-core` to apply 1 suggestion)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.02s
+   Doc-tests yiyin_core
+
+running 34 tests
+test crates/yiyin-core/src/config/model.rs - config::model::ConfigPaths::new (line 30) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat::format_all (line 223) ... ok
+test crates/yiyin-core/src/config/model.rs - config::model::Config::default_for (line 210) ... ok
+test crates/yiyin-core/src/config/normalize.rs - config::normalize::cp_obj (line 7) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat (line 89) ... ok
+test crates/yiyin-core/src/config/serialize.rs - config::serialize::Config::to_json_value (line 271) ... ok
+test crates/yiyin-core/src/config/normalize.rs - config::normalize::normalize (line 95) ... ok
+test crates/yiyin-core/src/config/typed.rs - config::typed::Config::from_value (line 147) ... ok
+test crates/yiyin-core/src/config/mod.rs - config::parse_config (line 29) ... ok
+test crates/yiyin-core/src/config/serialize.rs - config::serialize::Config::to_json_string (line 284) ... ok
+test crates/yiyin-core/src/exif/model.rs - exif::model::Exif::get (line 41) ... ok
+test crates/yiyin-core/src/fields.rs - fields::CaseType::as_str (line 53) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat::format_field (line 192) ... ok
+test crates/yiyin-core/src/fields.rs - fields::FieldItem::default_option (line 147) ... ok
+test crates/yiyin-core/src/fields.rs - fields::FieldType::as_str (line 17) ... ok
+test crates/yiyin-core/src/fields.rs - fields::CaseType::parse (line 66) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::to_roman (line 31) ... ok
+test crates/yiyin-core/src/fields.rs - fields::FieldType::parse (line 29) ... ok
+test crates/yiyin-core/src/fields.rs - fields::default_fields (line 194) ... ok
+test crates/yiyin-core/src/jsnum.rs - jsnum::math_round (line 89) ... ok
+test crates/yiyin-core/src/jsnum.rs - jsnum::round_decimal_places (line 198) ... ok
+test crates/yiyin-core/src/jsnum.rs - jsnum::unary_plus (line 112) ... ok
+test crates/yiyin-core/src/naming.rs - naming::format_ext (line 11) ... ok
+test crates/yiyin-core/src/template/model.rs - template::model::get_def_temp (line 96) ... ok
+test crates/yiyin-core/src/jsnum.rs - jsnum::number_to_string (line 12) ... ok
+test crates/yiyin-core/src/template/field_info.rs - template::field_info::get_text_temp_list (line 96) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::char_to_number_char (line 314) ... ok
+test crates/yiyin-core/src/template/field_info.rs - template::field_info::get_field_temp_info (line 25) ... ok
+test crates/yiyin-core/src/template/model.rs - template::model::builtin_templates (line 135) ... ok
+test crates/yiyin-core/src/naming.rs - naming::output_file_name (line 49) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::match_fields (line 91) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::char_to_number_char_units (line 264) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::match_any_str_fields (line 131) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::match_fields_with (line 200) ... ok
+
+test result: ok. 34 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+all doctests ran in 17.61s; merged doctests compilation took 16.96s
+DOC_EXIT=0
+== clippy
+    Checking yiyin-core v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core)
+error: variable does not need to be mutable
+  --> crates/yiyin-core/src/naming.rs:71:17
+   |
+71 |             let mut segments: Vec<&str> = parsed.split('-').collect();
+   |                 ----^^^^^^^^
+   |                 |
+   |                 help: remove this `mut`
+   |
+   = note: `-D unused-mut` implied by `-D warnings`
+   = help: to override `-D warnings` add `#[allow(unused_mut)]`
+
+error: accessing last element with `segments.get(segments.len() - 1)`
+  --> crates/yiyin-core/src/naming.rs:73:28
+   |
+73 |                 let last = segments.get(segments.len() - 1).copied().unwrap_or("");
+   |                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ help: try: `segments.last()`
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#get_last_with_len
+   = note: `-D clippy::get-last-with-len` implied by `-D warnings`
+   = help: to override `-D warnings` add `#[allow(clippy::get_last_with_len)]`
+
+error: could not compile `yiyin-core` (lib test) due to 2 previous errors
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `yiyin-core` (lib) due to 2 previous errors
+CLIPPY_EXIT=101
+== deny
+warning[license-not-encountered]: license was not encountered
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/deny.toml:14:4
+   │
+14 │   "Apache-2.0 WITH LLVM-exception",
+   │    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ unmatched license allowance
+
+warning[license-not-encountered]: license was not encountered
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/deny.toml:15:4
+   │
+15 │   "BSD-2-Clause",
+   │    ━━━━━━━━━━━━ unmatched license allowance
+
+warning[license-not-encountered]: license was not encountered
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/deny.toml:16:4
+   │
+16 │   "BSD-3-Clause",
+   │    ━━━━━━━━━━━━ unmatched license allowance
+
+warning[license-not-encountered]: license was not encountered
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/deny.toml:17:4
+   │
+17 │   "ISC",
+   │    ━━━ unmatched license allowance
+
+advisories ok, bans ok, licenses ok, sources ok
+DENY_EXIT=0
+== machete
+Analyzing dependencies of crates in this directory...
+cargo-machete didn't find any unused dependencies in this directory. Good job!
+Done!
+MACHETE_EXIT=0
+== release
+   Compiling serde_core v1.0.230
+   Compiling zmij v1.0.23
+   Compiling serde_json v1.0.157
+   Compiling hashbrown v0.17.2
+   Compiling equivalent v1.0.3
+   Compiling memchr v2.8.4
+   Compiling itoa v1.0.19
+   Compiling foldhash v0.2.0
+   Compiling indexmap v2.15.0
+   Compiling yiyin-core v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core)
+warning: variable does not need to be mutable
+  --> crates/yiyin-core/src/naming.rs:71:17
+   |
+71 |             let mut segments: Vec<&str> = parsed.split('-').collect();
+   |                 ----^^^^^^^^
+   |                 |
+   |                 help: remove this `mut`
+   |
+   = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: `yiyin-core` (lib) generated 1 warning (run `cargo fix --lib -p yiyin-core` to apply 1 suggestion)
+   Compiling yiyin-cli v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-cli)
+    Finished `release` profile [optimized] target(s) in 32.64s
+RELEASE_EXIT=0
+CLI_EXIT=0
+一致：CLI 输出与遗留默认配置逐字节相同（路径字段按占位串比较）
+CONFIG_CHECK_EXIT=0
+RUST_METADATA_EXIT=0
+DONE

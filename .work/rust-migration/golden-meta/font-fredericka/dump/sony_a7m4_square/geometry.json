@@ -1,0 +1,179 @@
+{
+  "input": {
+    "width": 3000,
+    "height": 3000,
+    "orientation": 1,
+    "density": 72,
+    "orientedWidth": 3000,
+    "orientedHeight": 3000
+  },
+  "reset": {
+    "resetW": 3000,
+    "resetH": 3000
+  },
+  "bg": {
+    "w": 3581,
+    "h": 3581
+  },
+  "contentHeight": 3581,
+  "main": {
+    "left": 291,
+    "top": 180,
+    "w": 3000,
+    "h": 3000
+  },
+  "texts": [
+    {
+      "left": 1396,
+      "top": 3271,
+      "w": 789,
+      "h": 131,
+      "segments": [
+        {
+          "type": "img",
+          "value": "",
+          "src": "file:///Volumes/UNITEK/Documents/Development/yiyin/dist-electron/web/logo/sony-w.svg",
+          "x": 30,
+          "y": 28.37,
+          "w": 449,
+          "h": 79,
+          "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": " ",
+          "x": 479,
+          "y": 105,
+          "w": 36.33538818359375,
+          "h": 0,
+          "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "α7m4",
+          "x": 515.3353881835938,
+          "y": 105,
+          "w": 244.49183654785156,
+          "h": 83,
+          "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+          "color": "#fff"
+        }
+      ]
+    },
+    {
+      "left": 1325,
+      "top": 3402,
+      "w": 932,
+      "h": 179.018,
+      "segments": [
+        {
+          "type": "text",
+          "value": "50",
+          "x": 30,
+          "y": 74,
+          "w": 81,
+          "h": 61,
+          "font": "bold 73.34800000000001px FrederickatheGreat, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "mm f/",
+          "x": 111,
+          "y": 74,
+          "w": 202,
+          "h": 61,
+          "font": "bold 73.34800000000001px FrederickatheGreat, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "2.8",
+          "x": 313,
+          "y": 74,
+          "w": 90.45741271972656,
+          "h": 60,
+          "font": "bold 73.34800000000001px FrederickatheGreat, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": " ",
+          "x": 403.45741271972656,
+          "y": 74,
+          "w": 26.643035888671875,
+          "h": 0,
+          "font": "bold 73.34800000000001px FrederickatheGreat, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "1/125",
+          "x": 430.10044860839844,
+          "y": 74,
+          "w": 163.43930053710938,
+          "h": 62,
+          "font": "bold 73.34800000000001px FrederickatheGreat, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "s ISO",
+          "x": 593.5397491455078,
+          "y": 74,
+          "w": 188.7931671142578,
+          "h": 62,
+          "font": "bold 73.34800000000001px FrederickatheGreat, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "400",
+          "x": 782.3329162597656,
+          "y": 74,
+          "w": 120,
+          "h": 59,
+          "font": "bold 73.34800000000001px FrederickatheGreat, PingFang SC",
+          "color": "#fff"
+        }
+      ]
+    }
+  ],
+  "mask": {
+    "canvasWidth": 3581,
+    "canvasHeight": 3581,
+    "rate": 1,
+    "rectX": 292,
+    "rectY": 180,
+    "rectWidth": 2998,
+    "rectHeight": 2998,
+    "cornerRadius": 63.00000000000001,
+    "blur": 180,
+    "overlayColor": "rgba(0, 0, 0, 0.2)",
+    "averageBrightness": 127.87630084293751
+  },
+  "exif": {
+    "Make": "SONY",
+    "Model": "ILCE-7M4",
+    "LensMake": "SONY",
+    "LensModel": "FE 24-70mm F2.8 GM II",
+    "FNumber": "2.8",
+    "ISO": "400",
+    "FocalLength": "50",
+    "FocalLengthIn35mmFormat": "50",
+    "ExposureTime": "1/125",
+    "DateTimeOriginal": "2024/01/02 03:04:05",
+    "ExposureCompensation": "0",
+    "WhiteBalance": "Auto",
+    "ExposureProgram": "M",
+    "MeteringMode": "评价测光"
+  },
+  "composite": {
+    "width": 3581,
+    "height": 3581,
+    "format": "jpeg",
+    "quality": 100
+  }
+}

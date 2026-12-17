@@ -1,0 +1,344 @@
+{
+  "golden_dir": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/golden/default/dump/fujifilm_x100vi_portrait",
+  "rust_dir": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T6c2-raster/rust/default/fujifilm_x100vi_portrait",
+  "passed": true,
+  "layer_count": 2,
+  "layer_exact_ratio": 1.0,
+  "known_registry": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T6b/known-deviations.json",
+  "totals": {
+    "icon": {
+      "count": 1,
+      "exact": 0,
+      "iou_min": 0.9972415857674379,
+      "mad_max": 0.17095331755340018,
+      "mad_nonzero_max": 0.6812096866037872
+    },
+    "text": {
+      "count": 1,
+      "exact": 1,
+      "iou_min": 1.0,
+      "mad_max": 0.0,
+      "mad_nonzero_max": 0.0
+    }
+  },
+  "tolerances": {
+    "text": [
+      0.995,
+      0.2
+    ],
+    "icon": [
+      0.985,
+      2.0
+    ],
+    "bold": [
+      0.9,
+      8.0
+    ]
+  },
+  "layers": [
+    {
+      "layer": 0,
+      "kind": "icon",
+      "layer_ok": true,
+      "size_ok": true,
+      "alpha_ok": true,
+      "rgb_ok": true,
+      "layer_exact": true,
+      "golden_wh": [
+        1597,
+        241
+      ],
+      "rust_wh": [
+        1597,
+        241
+      ],
+      "iou": 0.9972415857674379,
+      "mad": 0.17095331755340018,
+      "mad_nonzero": 0.6812096866037872,
+      "rgb": {
+        "rgb_mad": 0.6478201000134594,
+        "rgb_opaque_max": 0,
+        "rgb_opaque_pixels": 89066
+      },
+      "segments": {
+        "count": 3,
+        "count_mismatch": false,
+        "exact": 3,
+        "exact_ratio": 1.0,
+        "worst_xy": 0.0,
+        "worst_wh": 0.0,
+        "within_tolerance": true,
+        "rows": [
+          {
+            "index": 0,
+            "type": "img",
+            "value": "",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              30,
+              51.41,
+              880,
+              147
+            ],
+            "rust": [
+              30,
+              51.41,
+              880,
+              147
+            ]
+          },
+          {
+            "index": 1,
+            "type": "text",
+            "value": " ",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              910,
+              194,
+              67.15277099609375,
+              0
+            ],
+            "rust": [
+              910,
+              194,
+              67.15277099609375,
+              0
+            ]
+          },
+          {
+            "index": 2,
+            "type": "text",
+            "value": "x100vi",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              977.1527709960938,
+              194,
+              590.46044921875,
+              150
+            ],
+            "rust": [
+              977.1527709960938,
+              194,
+              590.46044921875,
+              150
+            ]
+          }
+        ],
+        "known": [],
+        "stale": []
+      },
+      "regions": null,
+      "exempt": false,
+      "known_used": [],
+      "stale": []
+    },
+    {
+      "layer": 1,
+      "kind": "text",
+      "layer_ok": true,
+      "size_ok": true,
+      "alpha_ok": true,
+      "rgb_ok": true,
+      "layer_exact": true,
+      "golden_wh": [
+        1959,
+        371.494
+      ],
+      "rust_wh": [
+        1959,
+        371.494
+      ],
+      "iou": 1.0,
+      "mad": 0.0,
+      "mad_nonzero": 0.0,
+      "rgb": {
+        "rgb_mad": 0.0,
+        "rgb_opaque_max": 0,
+        "rgb_opaque_pixels": 70026
+      },
+      "segments": {
+        "count": 7,
+        "count_mismatch": false,
+        "exact": 7,
+        "exact_ratio": 1.0,
+        "worst_xy": 0.0,
+        "worst_wh": 0.0,
+        "within_tolerance": true,
+        "rows": [
+          {
+            "index": 0,
+            "type": "text",
+            "value": "50",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              30,
+              156,
+              177.45599365234375,
+              110
+            ],
+            "rust": [
+              30,
+              156,
+              177.45599365234375,
+              110
+            ]
+          },
+          {
+            "index": 1,
+            "type": "text",
+            "value": "mm f/",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              207.45599365234375,
+              156,
+              440.53448486328125,
+              137
+            ],
+            "rust": [
+              207.45599365234375,
+              156,
+              440.53448486328125,
+              137
+            ]
+          },
+          {
+            "index": 2,
+            "type": "text",
+            "value": "2.8",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              647.990478515625,
+              156,
+              218.12298583984375,
+              110
+            ],
+            "rust": [
+              647.990478515625,
+              156,
+              218.12298583984375,
+              110
+            ]
+          },
+          {
+            "index": 3,
+            "type": "text",
+            "value": " ",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              866.1134643554688,
+              156,
+              49.24403381347656,
+              0
+            ],
+            "rust": [
+              866.1134643554688,
+              156,
+              49.24403381347656,
+              0
+            ]
+          },
+          {
+            "index": 4,
+            "type": "text",
+            "value": "1/125",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              915.3574981689453,
+              156,
+              372.6575927734375,
+              137
+            ],
+            "rust": [
+              915.3574981689453,
+              156,
+              372.6575927734375,
+              137
+            ]
+          },
+          {
+            "index": 5,
+            "type": "text",
+            "value": "s ISO",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              1288.0150909423828,
+              156,
+              375.7630615234375,
+              110
+            ],
+            "rust": [
+              1288.0150909423828,
+              156,
+              375.7630615234375,
+              110
+            ]
+          },
+          {
+            "index": 6,
+            "type": "text",
+            "value": "400",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              1663.7781524658203,
+              156,
+              266.1839904785156,
+              110
+            ],
+            "rust": [
+              1663.7781524658203,
+              156,
+              266.1839904785156,
+              110
+            ]
+          }
+        ],
+        "known": [],
+        "stale": []
+      },
+      "regions": null,
+      "exempt": false,
+      "known_used": [],
+      "stale": []
+    }
+  ]
+}

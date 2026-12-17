@@ -1,0 +1,8 @@
+== release
+   Compiling yiyin-core v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core)
+   Compiling yiyin-cli v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-cli)
+    Finished `release` profile [optimized] target(s) in 45.28s
+RELEASE_EXIT=0
+CLI_EXIT=0
+一致：CLI 输出与遗留默认配置逐字节相同（路径字段按占位串比较）
+CONFIG_CHECK_EXIT=0

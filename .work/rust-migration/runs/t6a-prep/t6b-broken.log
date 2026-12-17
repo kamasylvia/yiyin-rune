@@ -1,0 +1,54 @@
+default                1/12 个夹具全等
+    apple_iphone15pro_landscape  texts[1].h: 转储 247.744 | Rust 248.744
+    canon_landscape_normal  texts[0].segments.count: 转储 3 | Rust 2
+    canon_landscape_normal  texts[0].segments[0].type: 转储 'img' | Rust 'text'
+    canon_landscape_normal  texts[0].segments[0].value: 转储 '' | Rust ' '
+    canon_landscape_normal  texts[0].segments[0].src: 转储 'canon-w.svg' | Rust ''
+    canon_landscape_normal  ……另有 32 处
+    canon_r5_square_dark  texts[0].segments.count: 转储 3 | Rust 2
+    canon_r5_square_dark  texts[0].segments[0].type: 转储 'img' | Rust 'text'
+    canon_r5_square_dark  texts[0].segments[0].value: 转储 '' | Rust ' '
+    canon_r5_square_dark  texts[0].segments[0].src: 转储 'canon-w.svg' | Rust ''
+    canon_r5_square_dark  ……另有 32 处
+    dji_fc3582_small_dark3  texts[0].segments.count: 转储 3 | Rust 2
+    dji_fc3582_small_dark3  texts[0].segments[0].type: 转储 'img' | Rust 'text'
+    dji_fc3582_small_dark3  texts[0].segments[0].value: 转储 '' | Rust ' '
+    dji_fc3582_small_dark3  texts[0].segments[0].src: 转储 'dji-w.svg' | Rust ''
+    dji_fc3582_small_dark3  ……另有 32 处
+    dji_mavic3_pano  texts[0].segments.count: 转储 3 | Rust 2
+    dji_mavic3_pano  texts[0].segments[0].type: 转储 'img' | Rust 'text'
+    dji_mavic3_pano  texts[0].segments[0].value: 转储 '' | Rust ' '
+    dji_mavic3_pano  texts[0].segments[0].src: 转储 'dji-w.svg' | Rust ''
+    dji_mavic3_pano  ……另有 32 处
+    fujifilm_x100vi_portrait  texts[0].segments.count: 转储 3 | Rust 2
+    fujifilm_x100vi_portrait  texts[0].segments[0].type: 转储 'img' | Rust 'text'
+    fujifilm_x100vi_portrait  texts[0].segments[0].value: 转储 '' | Rust ' '
+    fujifilm_x100vi_portrait  texts[0].segments[0].src: 转储 'fujifilm-w.svg' | Rust ''
+    fujifilm_x100vi_portrait  ……另有 32 处
+    fujifilm_xt5_pano_dark2  texts[0].segments.count: 转储 3 | Rust 2
+    fujifilm_xt5_pano_dark2  texts[0].segments[0].type: 转储 'img' | Rust 'text'
+    fujifilm_xt5_pano_dark2  texts[0].segments[0].value: 转储 '' | Rust ' '
+    fujifilm_xt5_pano_dark2  texts[0].segments[0].src: 转储 'fujifilm-w.svg' | Rust ''
+    fujifilm_xt5_pano_dark2  ……另有 32 处
+    nikon_z62_landscape  texts[0].segments.count: 转储 3 | Rust 2
+    nikon_z62_landscape  texts[0].segments[0].type: 转储 'img' | Rust 'text'
+    nikon_z62_landscape  texts[0].segments[0].value: 转储 '' | Rust ' '
+    nikon_z62_landscape  texts[0].segments[0].src: 转储 'nikon-w.svg' | Rust ''
+    nikon_z62_landscape  ……另有 32 处
+    nikon_z62_orientation6  texts[0].segments.count: 转储 3 | Rust 2
+    nikon_z62_orientation6  texts[0].segments[0].type: 转储 'img' | Rust 'text'
+    nikon_z62_orientation6  texts[0].segments[0].value: 转储 '' | Rust ' '
+    nikon_z62_orientation6  texts[0].segments[0].src: 转储 'nikon-w.svg' | Rust ''
+    nikon_z62_orientation6  ……另有 32 处
+    sony_a7m4_portrait  texts[0].segments.count: 转储 3 | Rust 2
+    sony_a7m4_portrait  texts[0].segments[0].type: 转储 'img' | Rust 'text'
+    sony_a7m4_portrait  texts[0].segments[0].value: 转储 '' | Rust ' '
+    sony_a7m4_portrait  texts[0].segments[0].src: 转储 'sony-w.svg' | Rust ''
+    sony_a7m4_portrait  ……另有 32 处
+    sony_a7m4_square  texts[0].segments.count: 转储 3 | Rust 2
+    sony_a7m4_square  texts[0].segments[0].type: 转储 'img' | Rust 'text'
+    sony_a7m4_square  texts[0].segments[0].value: 转储 '' | Rust ' '
+    sony_a7m4_square  texts[0].segments[0].src: 转储 'sony-w.svg' | Rust ''
+    sony_a7m4_square  ……另有 32 处
+合计：1/12 个夹具全等；图层 1/22 项全等，段 -230/110 项全等；近似（差不超过 1e-09）1 处
+RESULT: FAIL

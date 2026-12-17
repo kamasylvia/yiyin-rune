@@ -1,0 +1,29 @@
+ok   compare-case 正向退出码为 0
+ok   compare-case 正向三个用例全过
+ok   compare-case 正向误差为零（编码 MAD 0、文字 IoU 1、MAD 0）
+ok   compare-text-layers 正向 IoU=1、MAD=0
+ok   compare-render-steps 正向通过
+ok   compare-render-steps 遮罩 RGB 的比较区域不为空
+ok   compare-render-steps 纯色背景通过
+ok   compare-geometry 正向（回放转储）205 个夹具实例全等
+ok   compare-geometry 扰动 bg.w → 不通过
+ok   compare-geometry 一个夹具都没比到 → 不通过（不许空集合通过）
+ok   compare-exif 正向（回放 exif.json）12 张零差异
+ok   compare-exif 扰动 Model → 不通过
+ok   compare-text-geometry 正向（回放转储）205 个夹具全等
+ok   compare-text-geometry 扰动段宽 → 不通过
+ok   compare-text-geometry 扰动字体串 → 不通过
+ok   扰动 bg.w → geometry 不通过
+ok   扰动文字图层 top → geometry 不通过，text 层不受影响
+ok   扰动 exif.json 的 Model → 只有 exif 层不通过
+ok   连 geometry.json 里的 Model 一起改 → exif 与 geometry 都不通过
+ok   扰动遮罩 RGB（照片之外）→ mask 层不通过
+ok   compare-render-steps 对同一扰动也报 mask_rgb 不通过
+ok   扰动合成图 → main 不通过，geometry 与 text 不受影响
+ok   已知盲区：模糊量差一倍（100% 顶替 50%）在整图各层上都看不出来
+ok   换成纯色背景的合成图 → bg 与 composite 不通过，geometry 不受影响
+ok   换成纯色背景的成品 → encode 不通过，bg 不受影响
+ok   纯色背景的角落被涂灰 → bg 不通过
+ok   豁免对不上的 MeteringMode 仍报错
+
+自检：27/27 项符合预期

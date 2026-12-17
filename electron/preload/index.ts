@@ -1,3 +1,4 @@
+import process from 'node:process'
 import routerConfig from '@root/router-config'
 import { contextBridge, ipcRenderer } from 'electron'
 
@@ -38,3 +39,10 @@ contextBridge.exposeInMainWorld('api', generateRouter(routerConfig).reduce((o, i
   }
   return o
 }, {} as any))
+
+// 批量模式专用：仅在批量模式暴露就绪通知接口，默认窗口形状不变。
+if (process.env.YIYIN_BATCH_JOB) {
+  contextBridge.exposeInMainWorld('batchApi', {
+    ready: () => ipcRenderer.send('batch:ready'),
+  })
+}

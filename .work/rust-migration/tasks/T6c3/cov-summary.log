@@ -1,0 +1,10 @@
+== /crates/yiyin-core/src/text/raster/ ==
+  canvas.rs                                分支   12/12    行  139/149 
+  gamma.rs                                 分支   14/14    行  168/168 
+  glyph.rs                                 分支   20/22    行  246/248 
+  glyph/bold.rs                            分支   24/26    行  385/392 
+  glyph/fallback.rs                        分支    4/4     行   75/75  
+  icon.rs                                  分支  122/122   行  340/340 
+  mod.rs                                   分支    0/0     行   39/46  
+TOTAL /crates/yiyin-core/src/text/raster/ 分支 196/200 = 98.00%
+WORKSPACE branches 96.95% lines 93.47% functions 91.09%

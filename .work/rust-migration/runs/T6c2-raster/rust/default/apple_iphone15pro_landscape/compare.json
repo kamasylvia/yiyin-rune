@@ -1,0 +1,337 @@
+{
+  "golden_dir": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/golden/default/dump/apple_iphone15pro_landscape",
+  "rust_dir": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T6c2-raster/rust/default/apple_iphone15pro_landscape",
+  "passed": true,
+  "layer_count": 2,
+  "layer_exact_ratio": 1.0,
+  "known_registry": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T6b/known-deviations.json",
+  "totals": {
+    "text": {
+      "count": 2,
+      "exact": 2,
+      "iou_min": 1.0,
+      "mad_max": 0.0,
+      "mad_nonzero_max": 0.0
+    }
+  },
+  "tolerances": {
+    "text": [
+      0.995,
+      0.2
+    ],
+    "icon": [
+      0.985,
+      2.0
+    ],
+    "bold": [
+      0.9,
+      8.0
+    ]
+  },
+  "layers": [
+    {
+      "layer": 0,
+      "kind": "text",
+      "layer_ok": true,
+      "size_ok": true,
+      "alpha_ok": true,
+      "rgb_ok": true,
+      "layer_exact": true,
+      "golden_wh": [
+        1333,
+        161
+      ],
+      "rust_wh": [
+        1333,
+        161
+      ],
+      "iou": 1.0,
+      "mad": 0.0,
+      "mad_nonzero": 0.0,
+      "rgb": {
+        "rgb_mad": 0.0,
+        "rgb_opaque_max": 0,
+        "rgb_opaque_pixels": 41530
+      },
+      "segments": {
+        "count": 3,
+        "count_mismatch": false,
+        "exact": 3,
+        "exact_ratio": 1.0,
+        "worst_xy": 0.0,
+        "worst_wh": 0.0,
+        "within_tolerance": true,
+        "rows": [
+          {
+            "index": 0,
+            "type": "text",
+            "value": "Apple",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              30,
+              129.5,
+              362.76861572265625,
+              125
+            ],
+            "rust": [
+              30,
+              129.5,
+              362.76861572265625,
+              125
+            ]
+          },
+          {
+            "index": 1,
+            "type": "text",
+            "value": " ",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              392.76861572265625,
+              129.5,
+              44.67527770996094,
+              0
+            ],
+            "rust": [
+              392.76861572265625,
+              129.5,
+              44.67527770996094,
+              0
+            ]
+          },
+          {
+            "index": 2,
+            "type": "text",
+            "value": "iphone 15 pro",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              437.4438934326172,
+              129.5,
+              865.86865234375,
+              125
+            ],
+            "rust": [
+              437.4438934326172,
+              129.5,
+              865.86865234375,
+              125
+            ]
+          }
+        ],
+        "known": [],
+        "stale": []
+      },
+      "regions": null,
+      "exempt": false,
+      "known_used": [],
+      "stale": []
+    },
+    {
+      "layer": 1,
+      "kind": "text",
+      "layer_ok": true,
+      "size_ok": true,
+      "alpha_ok": true,
+      "rgb_ok": true,
+      "layer_exact": true,
+      "golden_wh": [
+        1323,
+        247.744
+      ],
+      "rust_wh": [
+        1323,
+        247.744
+      ],
+      "iou": 1.0,
+      "mad": 0.0,
+      "mad_nonzero": 0.0,
+      "rgb": {
+        "rgb_mad": 0.0,
+        "rgb_opaque_max": 0,
+        "rgb_opaque_pixels": 30644
+      },
+      "segments": {
+        "count": 7,
+        "count_mismatch": false,
+        "exact": 7,
+        "exact_ratio": 1.0,
+        "worst_xy": 0.0,
+        "worst_wh": 0.0,
+        "within_tolerance": true,
+        "rows": [
+          {
+            "index": 0,
+            "type": "text",
+            "value": "50",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              30,
+              104,
+              118.05596923828125,
+              73
+            ],
+            "rust": [
+              30,
+              104,
+              118.05596923828125,
+              73
+            ]
+          },
+          {
+            "index": 1,
+            "type": "text",
+            "value": "mm f/",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              148.05596923828125,
+              104,
+              293.073974609375,
+              91
+            ],
+            "rust": [
+              148.05596923828125,
+              104,
+              293.073974609375,
+              91
+            ]
+          },
+          {
+            "index": 2,
+            "type": "text",
+            "value": "2.8",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              441.12994384765625,
+              104,
+              145.11045837402344,
+              73
+            ],
+            "rust": [
+              441.12994384765625,
+              104,
+              145.11045837402344,
+              73
+            ]
+          },
+          {
+            "index": 3,
+            "type": "text",
+            "value": " ",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              586.2404022216797,
+              104,
+              32.760528564453125,
+              0
+            ],
+            "rust": [
+              586.2404022216797,
+              104,
+              32.760528564453125,
+              0
+            ]
+          },
+          {
+            "index": 4,
+            "type": "text",
+            "value": "1/125",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              619.0009307861328,
+              104,
+              247.9175262451172,
+              91
+            ],
+            "rust": [
+              619.0009307861328,
+              104,
+              247.9175262451172,
+              91
+            ]
+          },
+          {
+            "index": 5,
+            "type": "text",
+            "value": "s ISO",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              866.91845703125,
+              104,
+              249.9835205078125,
+              73
+            ],
+            "rust": [
+              866.91845703125,
+              104,
+              249.9835205078125,
+              73
+            ]
+          },
+          {
+            "index": 6,
+            "type": "text",
+            "value": "400",
+            "d_x": 0.0,
+            "d_y": 0.0,
+            "d_w": 0.0,
+            "d_h": 0.0,
+            "exact": true,
+            "golden": [
+              1116.9019775390625,
+              104,
+              177.08395385742188,
+              73
+            ],
+            "rust": [
+              1116.9019775390625,
+              104,
+              177.08395385742188,
+              73
+            ]
+          }
+        ],
+        "known": [],
+        "stale": []
+      },
+      "regions": null,
+      "exempt": false,
+      "known_used": [],
+      "stale": []
+    }
+  ]
+}

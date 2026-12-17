@@ -3,6 +3,7 @@ import type { IConfig } from '@src/interface'
 import type { RGBA } from 'sharp'
 
 import type { ImageToolOption, Material, OutputFilePaths, SizeInfo } from './interface'
+import type { BatchGeometry, BatchMaskMeta, BatchTextGeometry } from '@/scripts/legacy-batch/runtime'
 import { Buffer } from 'node:buffer'
 import Event from 'node:events'
 import fs from 'node:fs'
@@ -17,8 +18,9 @@ import { config } from '@src/config'
 import paths from '@src/path'
 import { getFileName, getFormatExt, md5, tryCatch, usePromise } from '@utils'
 import fluentFfmpeg from 'fluent-ffmpeg'
-
 import sharp from 'sharp'
+// 批量模式专用：非批量模式不启用任何钩子。
+import { batchEnabled, batchHooks } from '@/scripts/legacy-batch/runtime'
 
 const log = new Logger('ImageTool')
 const NotInit = Symbol('未初始化')
@@ -59,6 +61,13 @@ export class ImageTool extends Event {
   }
 
   private contentH: number
+
+  // 批量模式专用：记录实际使用的几何参数，供基线转储。
+  private batchMaskMeta: BatchMaskMeta | null = null
+
+  private batchTextGeometry: BatchTextGeometry[] = []
+
+  private batchComposite: BatchGeometry['composite'] | null = null
 
   // eslint-disable-next-line accessor-pairs
   set progress(n: number) {
@@ -169,6 +178,54 @@ export class ImageTool extends Event {
     await this.composite()
     this.progress = 100
 
+    // 批量模式专用：在清理缓存文件前交出本任务的几何、Exif、文字与遮罩转储。
+    if (batchEnabled && batchHooks.onDump) {
+      const maskBuffer = fs.existsSync(this.outputFileNames.mask)
+        ? fs.readFileSync(this.outputFileNames.mask)
+        : null
+      const composite = this.batchComposite || {
+        width: this.material.bg.w,
+        height: this.material.bg.h,
+        format: this.outputOpt.output_format || 'jpeg',
+        quality: this.outputOpt.quality || 100,
+      }
+      batchHooks.onDump(this.id, {
+        name: this.name,
+        geometry: {
+          input: {
+            width: this.meta.width,
+            height: this.meta.height,
+            orientation: this.meta.orientation ?? 1,
+            density: this.meta.density ?? null,
+            orientedWidth: this.sizeInfo.w,
+            orientedHeight: this.sizeInfo.h,
+          },
+          reset: {
+            resetW: this.sizeInfo.resetW,
+            resetH: this.sizeInfo.resetH,
+          },
+          bg: {
+            w: this.material.bg.w,
+            h: this.material.bg.h,
+          },
+          contentHeight: this.contentH,
+          main: {
+            left: this.material.main[0].left,
+            top: this.material.main[0].top,
+            w: this.material.main[0].w,
+            h: this.material.main[0].h,
+          },
+          texts: this.batchTextGeometry,
+          mask: this.batchMaskMeta,
+          exif: this.exif ?? null,
+          composite,
+        },
+        exif: this.exif ?? null,
+        textBuffers: this.material.text.map(i => i.buf).filter((b): b is Buffer => Boolean(b)),
+        maskBuffer,
+      })
+    }
+
     this.delCacheFile()
   }
 
@@ -248,6 +305,8 @@ export class ImageTool extends Event {
           h: i.h,
           top: 0,
           left: 0,
+          // 批量模式专用：保留渲染进程回传的分段几何信息。
+          ...(batchEnabled && i.segments ? { segments: i.segments } : {}),
         }))
 
         if (import.meta.env.DEV) {
@@ -299,6 +358,7 @@ export class ImageTool extends Event {
     // 文字
     if (this.material.text?.length) {
       const textCompositeList: sharp.OverlayOptions[] = []
+      if (batchEnabled) this.batchTextGeometry = []
       for (let i = this.material.text.length - 1; i >= 0; i--) {
         const text = this.material.text[i]
         const _composite: sharp.OverlayOptions = {
@@ -314,6 +374,17 @@ export class ImageTool extends Event {
         }
 
         textCompositeList.push(_composite)
+
+        // 批量模式专用：记录文字图层实际合成使用的 left/top/w/h。
+        if (batchEnabled) {
+          this.batchTextGeometry[i] = {
+            left: _composite.left ?? 0,
+            top: _composite.top ?? 0,
+            w: text.w,
+            h: text.h,
+            segments: text.segments || [],
+          }
+        }
       }
 
       composite.push(...textCompositeList)
@@ -342,6 +413,15 @@ export class ImageTool extends Event {
     }
 
     await output.toFile(this.outputFileNames.composite)
+
+    if (batchEnabled) {
+      this.batchComposite = {
+        width: this.material.bg.w,
+        height: this.material.bg.h,
+        format: this.outputOpt.output_format || 'jpeg',
+        quality: this.outputOpt.quality || 100,
+      }
+    }
 
     log.info('【%s】图片合成完毕，输出到文件: ', this.id, this.outputFileNames.composite)
     return true
@@ -424,13 +504,17 @@ export class ImageTool extends Event {
       rate = 10240 / this.material.bg.w
     }
 
-    const handler: Parameters<typeof genMainImgShadowQueue.on>[number] = async ({ id, data }) => {
+    const handler: Parameters<typeof genMainImgShadowQueue.on>[number] = async ({ id, data, maskMeta }) => {
       if (id === this.id) {
         if (this.isCancelled) {
           clearTimeout(timer)
           genMainImgShadowQueue.off(handler)
           r(false)
           return
+        }
+        // 批量模式专用：记录渲染进程计算遮罩时实际使用的几何参数。
+        if (batchEnabled && maskMeta) {
+          this.batchMaskMeta = maskMeta
         }
         fs.writeFileSync(this.outputFileNames.mask, Buffer.from(data.split(',')[1], 'base64'))
 

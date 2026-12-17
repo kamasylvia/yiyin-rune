@@ -1,0 +1,227 @@
+{
+  "project_name": "yiyin",
+  "legacy_language": "TypeScript",
+  "user": "kamasylvia",
+  "model": null,
+  "source_url": "git@github.com:kamasylvia/yiyin.git",
+  "scope_summary": "Electron + Svelte 4 + TypeScript \u684c\u9762\u5e94\u7528\u5168\u91cf\u91cd\u5199\u4e3a Rust\uff08rune GUI\uff09\uff1b\u8303\u56f4\u4e3a electron/ web/ common/ \u4e09\u4e2a\u76ee\u5f55\u7684\u624b\u5199\u6e90\u7801\uff0c\u4e0d\u542b\u751f\u6210\u7269 electron/src/modules/logger \u4e0e\u53d1\u7248\u811a\u672c",
+  "started_at_epoch": 1797417563.805009,
+  "completed_at": null,
+  "_active_bucket": {
+    "name": "rewrite",
+    "started_at": 1797423250.325548
+  },
+  "_bucket_seconds": {
+    "discovery": 931.9726839065552,
+    "blueprint": 4747.7906749248505,
+    "rewrite": 0.0,
+    "test_heal": 0.0,
+    "parity": 0.0,
+    "pgo_bench": 0.0
+  },
+  "story": {
+    "headline": "",
+    "intro": "",
+    "ch1_narrative": "",
+    "ch2_narrative": "",
+    "ch3_narrative": "",
+    "ch4_narrative": "",
+    "ch5_narrative": ""
+  },
+  "census": {
+    "before": {
+      "scanned": true,
+      "files": 71,
+      "code_loc": 4957,
+      "comment_loc": 392,
+      "comment_pct": 7.9,
+      "max_file_loc": 610,
+      "avg_file_loc": 75,
+      "files_under_400_pct": 97.2,
+      "doc_tests": 0,
+      "max_nesting_depth": 7,
+      "avg_fn_loc": 11,
+      "hazards_count": 52,
+      "latent_bugs_found": 8
+    },
+    "after": {
+      "scanned": false,
+      "files": 0,
+      "code_loc": 0,
+      "comment_loc": 0,
+      "comment_pct": null,
+      "max_file_loc": 0,
+      "avg_file_loc": 0,
+      "files_under_400_pct": null,
+      "doc_tests": 0,
+      "max_nesting_depth": null,
+      "avg_fn_loc": null,
+      "unsafe_blocks": null,
+      "forbid_unsafe": false,
+      "branch_coverage_pct": null,
+      "clippy_warnings": null
+    }
+  },
+  "opportunities": [
+    {
+      "category": "latent_bug",
+      "title": "delFont \u62fc\u9519\u5220\u9664\u8def\u5f84\uff0c\u5b57\u4f53\u6587\u4ef6\u6c38\u4e0d\u5220\u9664",
+      "file": "electron/src/router/query.ts:56",
+      "description": "path.resolve \u7528\u4e86 font.path\uff08font.json \u6587\u4ef6\uff09\u800c\u975e font.dir \u76ee\u5f55\uff0cexistsSync \u6052\u4e3a\u5047\uff0c\u53ea\u5220\u8bb0\u5f55\u4e0d\u5220\u6587\u4ef6\u3002Rust \u7248\u4fee\u6b63\u3002"
+    },
+    {
+      "category": "latent_bug",
+      "title": "\u66f4\u65b0\u68c0\u67e5\u7684\u8d44\u4ea7\u540d\u4e0e\u7248\u672c\u6bd4\u8f83\u90fd\u9519",
+      "file": "electron/src/utils/common.ts:79",
+      "description": "\u7248\u672c\u53f7\u6309\u5b57\u7b26\u4e32\u6bd4\u8f83\uff1b\u8d44\u4ea7\u540d\u6309 process.platform\uff08darwin/win32\uff09\u52a0 x64 \u5339\u914d\uff0c\u5b9e\u9645\u4ea7\u7269\u7528 mac/win \u4e14 mac \u4e3a arm64\uff0c\u4e0b\u8f7d\u94fe\u63a5\u6052\u4e3a\u7a7a\u3002Rust \u7248\u6309\u8bed\u4e49\u5316\u7248\u672c\u6bd4\u8f83\u5e76\u4e0e\u65b0 CI \u4ea7\u7269\u540d\u5bf9\u9f50\u3002"
+    },
+    {
+      "category": "hygiene",
+      "title": "\u66f4\u65b0\u68c0\u67e5\u6309\u5c0f\u65f6\u8282\u6d41\uff0c\u53d8\u91cf\u540d\u5374\u53eb dayTs",
+      "file": "electron/main/app.ts:109",
+      "description": "setMinutes(0,0,0) \u662f\u6309\u5c0f\u65f6\u53d6\u6574\u3002Rust \u7248\u6539\u4e3a\u6309\u5929\u3002"
+    },
+    {
+      "category": "hygiene",
+      "title": "\u80cc\u666f\u6a21\u7cca\u5e2e\u52a9\u6587\u6848\u7684\u9ed8\u8ba4\u503c\u4e0e\u4ee3\u7801\u4e0d\u7b26",
+      "file": "web/main/components/actions/index.svelte:525",
+      "description": "\u5e2e\u52a9\u5199\u300c\u9ed8\u8ba4\u503c\uff1a 15\u300d\uff0cconfig \u9ed8\u8ba4 100\u3002Rust \u7248\u6587\u6848\u6539\u4e3a 100\u3002"
+    },
+    {
+      "category": "architecture",
+      "title": "\u914d\u7f6e\u9ed8\u8ba4\u503c\u6709\u4e24\u4efd\u4e14\u5df2\u6f02\u79fb",
+      "file": "web/store/config.ts:20",
+      "description": "\u6e32\u67d3\u5c42\u4e0e\u4e3b\u8fdb\u7a0b\u5404\u4e00\u4efd\u9ed8\u8ba4\u503c\uff0corigin_wh_output\u3001bg_rate_show\u3001font \u4e09\u5904\u4e0d\u4e00\u81f4\u3002Rust \u7248\u53ea\u7559\u4e00\u4efd\u3002"
+    },
+    {
+      "category": "hygiene",
+      "title": "solid_bg \u7c7b\u578b\u5199\u6210\u5b57\u9762\u91cf false",
+      "file": "electron/src/modules/image-tool/interface.ts:22",
+      "description": "\u5e94\u4e3a boolean\u3002Rust \u7248\u7528 bool\u3002"
+    },
+    {
+      "category": "latent_bug",
+      "title": "\u6d4b\u5149\u6a21\u5f0f\u5339\u914d\u4e32\u672b\u5c3e\u591a\u4e00\u4e2a\u7a7a\u683c",
+      "file": "electron/src/modules/exiftool/index.ts:159",
+      "description": "'highlight-weighted ' \u6c38\u8fdc\u5339\u914d\u4e0d\u4e0a\u3002Rust \u7248\u4fee\u6b63\u3002"
+    },
+    {
+      "category": "latent_bug",
+      "title": "\u7528 new Date \u89e3\u6790\u975e\u6807\u51c6\u65e5\u671f",
+      "file": "electron/src/modules/exiftool/index.ts:121",
+      "description": "\u4f9d\u8d56\u5f15\u64ce\u7684\u5bbd\u677e\u89e3\u6790\u3002Rust \u7248\u4e25\u683c\u89e3\u6790 YYYY:MM:DD HH:MM:SS \u5e76\u5254\u9664\u6b21\u79d2\u4e0e\u65f6\u533a\u3002"
+    },
+    {
+      "category": "latent_bug",
+      "title": "setConfig \u4e0d\u4fdd\u5b58\u8f93\u51fa\u76ee\u5f55",
+      "file": "electron/src/router/query.ts:15",
+      "description": "\u53ea\u6709\u76ee\u5f55\u9009\u62e9\u6846\u4f1a\u843d\u76d8\uff0c\u4e14\u7f29\u8fdb\u683c\u5f0f\u4e0d\u4e00\u81f4\u3002Rust \u7248\u7edf\u4e00\u6301\u4e45\u5316\u3002"
+    },
+    {
+      "category": "safety",
+      "title": "\u6e32\u67d3\u8fdb\u7a0b\u5173\u6c99\u7bb1\u5e76\u5f00 Node \u96c6\u6210\uff0c\u5b89\u88c5\u5305\u672a\u7b7e\u540d",
+      "file": "electron/main/app.ts:151",
+      "description": "webSecurity false \u52a0 nodeIntegration true\u3002Rust \u7248\u65e0 Web \u6e32\u67d3\u8fdb\u7a0b\uff0c\u95ee\u9898\u6d88\u5931\u3002"
+    },
+    {
+      "category": "architecture",
+      "title": "\u4f9d\u8d56\u5916\u90e8 exiftool \u8fdb\u7a0b\u89e3\u6790 EXIF",
+      "file": "electron/src/modules/exiftool/index.ts:65",
+      "description": "Perl \u811a\u672c\u7ea6 7MB \u968f\u5305\u5206\u53d1\u3002Rust \u7248\u6539\u7528 kamadak-exif\uff1b\u4ee3\u4ef7\u662f\u4e0d\u89e3\u6790\u5382\u5546 MakerNote\uff08\u89c1\u84dd\u56fe Q4\uff09\u3002"
+    },
+    {
+      "category": "performance",
+      "title": "\u6587\u5b57\u56fe\u5c42\u4e0e\u906e\u7f69\u4ee5 base64 dataURL \u8de8\u8fdb\u7a0b\u5f80\u8fd4\uff0c\u4e2d\u95f4\u6587\u4ef6\u56db\u6b21\u843d\u76d8",
+      "file": "electron/src/modules/image-tool/index.ts:275",
+      "description": "\u7ba1\u7ebf\u8de8\u4e3b\u8fdb\u7a0b\u4e0e\u6e32\u67d3\u8fdb\u7a0b\uff0c\u9760 20 \u79d2\u8d85\u65f6\u515c\u5e95\u3002Rust \u7248\u7ba1\u7ebf\u7eaf\u51fd\u6570\u5316\u3001\u5168\u5728\u5185\u5b58\u3002"
+    },
+    {
+      "category": "architecture",
+      "title": "\u7167\u642c\uff1a\u56fe\u6807\u7c7b\u5b57\u6bb5\u9ad8\u5ea6\u53d6\u81ea\u6837\u4f8b\u4e32\u7684\u4e0a\u5347\u9ad8\u5ea6",
+      "file": "web/modules/text-tool/index.ts:199",
+      "description": "\u7528 'QSOPNYuiyl90' \u7684 actualBoundingBoxAscent \u5f53\u56fe\u6807\u9ad8\u5ea6\u3002\u5df2\u8fdb\u5165\u8f93\u51fa\uff0cRust \u7248\u539f\u6837\u590d\u523b\u3002"
+    },
+    {
+      "category": "architecture",
+      "title": "\u7167\u642c\uff1a\u6587\u5b57\u5e95\u90e8\u95f4\u8ddd\u662f\u80cc\u666f\u9ad8\u5ea6\u4e58\u4ee5\u9b54\u6570 0.027",
+      "file": "electron/src/modules/image-tool/index.ts:512",
+      "description": "\u5df2\u8fdb\u5165\u8f93\u51fa\uff0cRust \u7248\u539f\u6837\u590d\u523b\u3002"
+    },
+    {
+      "category": "architecture",
+      "title": "\u7167\u642c\uff1a\u6a21\u7cca\u6e90\u5f3a\u5236\u62c9\u4f38\u6210 3025\u00d73025 \u518d\u62c9\u4f38\u56de\u80cc\u666f\u5c3a\u5bf8",
+      "file": "electron/src/modules/image-tool/index.ts:360",
+      "description": "\u80cc\u666f\u6bd4\u4f8b\u56e0\u6b64\u5931\u771f\uff0c\u5c5e\u65e2\u6709\u89c6\u89c9\u884c\u4e3a\uff0cRust \u7248\u539f\u6837\u590d\u523b\u3002"
+    },
+    {
+      "category": "architecture",
+      "title": "\u7167\u642c\uff1a\u80cc\u666f\u5bbd\u8d85\u8fc7 10240 \u65f6\u906e\u7f69\u5148\u7f29\u5c0f\u751f\u6210\u518d\u653e\u5927",
+      "file": "electron/src/modules/image-tool/index.ts:422",
+      "description": "\u8fb9\u7f18\u53d8\u7cca\uff0c\u5c5e\u65e2\u6709\u884c\u4e3a\uff0cRust \u7248\u539f\u6837\u590d\u523b\u3002"
+    },
+    {
+      "category": "architecture",
+      "title": "\u7167\u642c\uff1a\u5b57\u4f53\u4e32\u603b\u662f\u8ffd\u52a0 PingFang SC \u4f5c\u4e3a\u56de\u9000",
+      "file": "web/modules/text-tool/index.ts:297",
+      "description": "\u5f71\u54cd\u7f3a\u5b57\u65f6\u7684\u56de\u9000\u4e0e\u5bbd\u5ea6\uff0cRust \u7248\u663e\u5f0f\u5efa\u6a21\u56de\u9000\u94fe\u3002"
+    },
+    {
+      "category": "hygiene",
+      "title": "\u6b7b\u4ee3\u7801\uff1a7 \u4e2a IPC \u901a\u9053\u3001\u6574\u6587\u4ef6\u65e0\u5f15\u7528\u3001\u6052\u5047\u5206\u652f",
+      "file": "electron/router-config.ts:4",
+      "description": "composite\u3001compositeFail\u3001createBgImg\u3001getFontList\u3001on:createMask\u3001on:taskStart\u3001on:composite\uff1bweb/util/model-map.ts\uff1bprocessing \u6052 false\u3002\u4e0d\u79fb\u690d\u3002"
+    },
+    {
+      "category": "hygiene",
+      "title": "\u9057\u7559\u4ee3\u7801\u96f6\u6d4b\u8bd5",
+      "file": ".",
+      "description": "71 \u4e2a\u6e90\u6587\u4ef6\u6ca1\u6709\u4efb\u4f55\u6d4b\u8bd5\uff0crust-anything \u5206\u6790\u4e5f\u62a5 0 test files\u3002\u79fb\u690d\u524d\u5148\u7528\u6279\u91cf harness \u5efa\u7acb\u7279\u5f81\u5316\u57fa\u7ebf\u3002"
+    },
+    {
+      "category": "architecture",
+      "title": "12 \u4e2a\u6838\u5fc3\u5355\u5143\u4e92\u76f8 import\uff0c\u5f62\u6210 2154 \u884c\u7684\u7ea0\u7f20\u56e2",
+      "file": "electron/src/modules/image-tool/index.ts:1",
+      "description": "\u4e3b\u8fdb\u7a0b\u7ba1\u7ebf\u3001\u6e32\u67d3\u8fdb\u7a0b\u6587\u5b57\u4e0e\u906e\u7f69\u3001\u961f\u5217\u3001\u8def\u7531\u3001\u914d\u7f6e\u5faa\u73af\u4f9d\u8d56\u3002Rust \u7248\u6309\u4f9d\u8d56\u987a\u5e8f\u62c6\u6210 geom\u3001text\u3001render\u3001pipeline \u5206\u5c42\u3002"
+    },
+    {
+      "category": "latent_bug",
+      "title": "\u80cc\u666f\u6a21\u7cca\u91cf 0 \u88ab\u5f53\u6210 100",
+      "file": "electron/src/modules/image-tool/index.ts:456",
+      "description": "ffmpeg \u534a\u5f84\u5199\u4f5c this.blur * ((bg_blur || 100) / 100)\uff0c0 \u662f\u5047\u503c\uff0c\u754c\u9762\u4e0a\u6ed1\u5757\u4e0e\u8f93\u5165\u6846\u90fd\u5141\u8bb8\u586b 0\uff0c\u7528\u6237\u9009 0% \u5f97\u5230\u7684\u4ecd\u662f\u9ed8\u8ba4\u6a21\u7cca\u3002\u9ec4\u91d1\u8bed\u6599\u7684 blur-0 \u7528\u4f8b\u4e0e default \u7528\u4f8b\u9010\u5b57\u8282\u76f8\u540c\u3002Rust \u7248\u4fee\u6b63\u4e3a 0 \u5373\u4e0d\u6a21\u7cca\uff0c\u8bb0\u4e3a\u6709\u610f\u504f\u79bb\u3002"
+    },
+    {
+      "category": "latent_bug",
+      "title": "\u9634\u5f71\u5f3a\u5ea6 0 \u65f6\u5185\u5bb9\u9ad8\u5ea6\u4e0e\u906e\u7f69\u6a21\u7cca\u6309\u4e0d\u540c\u9ed8\u8ba4\u503c\u7b97",
+      "file": "electron/src/modules/image-tool/index.ts:601",
+      "description": "\u5185\u5bb9\u9ad8\u5ea6\u7528 shadow || 0\uff0c\u906e\u7f69\u6a21\u7cca\u7528 shadow || 6\uff08web/modules/image-tool/index.ts:62\uff09\u3002shadow \u4e3a 0 \u65f6\u4e3b\u56fe\u4e0a\u4e0b\u4e0d\u7559\u9634\u5f71\u7a7a\u95f4\uff0c\u4f46\u9634\u5f71\u4ecd\u6309 6% \u753b\u51fa\uff0c\u88ab\u753b\u5e03\u8fb9\u7f18\u88c1\u6389\u3002\u754c\u9762\u5141\u8bb8 shadow \u53d6 0\u3002\u9ec4\u91d1\u8bed\u6599\u7684 shadow-0 \u7528\u4f8b\u56fa\u5b9a\u4e86\u8fd9\u4e2a\u884c\u4e3a\uff1a\u4e3b\u56fe top \u53ea\u6709 14 \u50cf\u7d20\uff0c\u906e\u7f69\u6a21\u7cca\u91cf 180\u3002"
+    },
+    {
+      "category": "latent_bug",
+      "title": "\u4e2d\u592e\u91cd\u70b9\u6d4b\u5149\u88ab\u7f6e\u6210\u7a7a\u4e32",
+      "file": "common/modules/exif-format/base.ts",
+      "description": "exiftool \u5bf9\u4e2d\u592e\u91cd\u70b9\u6d4b\u5149\u6253\u5370 Center-weighted average\uff0c\u8f6c\u5c0f\u5199\u540e\u4e0e\u5339\u914d\u4e32 center-weighted \u4e0d\u76f8\u7b49\uff0cswitch \u6ca1\u6709\u547d\u4e2d\uff0c\u7ed3\u679c\u7f6e\u7a7a\u3002\u4ece\u4ee3\u7801\u610f\u56fe\u770b\u662f\u6f0f\u5199\u3002Rust \u7248\u6309\u610f\u56fe\u5904\u7406\uff1a\u4ee5 center-weighted \u5f00\u5934\u5373\u8bd1\u4e3a\u4e2d\u592e\u91cd\u70b9\u6d4b\u5149\uff0c\u8bb0\u4e3a\u6709\u610f\u504f\u79bb\u3002"
+    }
+  ],
+  "test_iterations": [],
+  "parity_iterations": [],
+  "benchmarks": [
+    {
+      "stage": "legacy_baseline",
+      "label": "\u9057\u7559 Electron \u7248\uff1a6 \u5f20\u56fe\u5e76\u53d1 2",
+      "wall_time_ms": 9441.0,
+      "peak_rss_mb": 2008.0,
+      "speedup": 1.0,
+      "notes": "\u4e09\u6b21\u6b63\u5f0f\u8fd0\u884c 9373/9441/9477 ms\uff0c\u53d6\u4e2d\u4f4d\u6570\uff1b\u5cf0\u503c\u4e3a\u5168\u90e8\u8fdb\u7a0b workingSetSize \u4e4b\u548c\uff0c\u4e09\u6b21 1826000/1985792/2055728 KB\uff0c\u53d6\u6700\u5927\u300210 \u6838\u673a\u5668\uff0c\u8fd0\u884c\u65f6 1 \u5206\u949f\u8d1f\u8f7d\u5747\u503c 4.6\u20135.4\u3002\u7531 tools/make-corpus.py bench \u751f\u6210\uff0c\u660e\u7ec6 golden-meta/bench.json\uff1b\u8f93\u5165\u4e3a fixtures \u4e0b\u7684 nikon_z62_landscape\u3001nikon_z62_orientation6\u3001sony_a7m4_square\u3001fujifilm_xt5_pano_dark2\u3001canon_r5_square_dark\u3001dji_fc3582_small_dark3\u3002"
+    }
+  ],
+  "time_buckets": [],
+  "scorecard": [],
+  "roi": {},
+  "spotlight": {
+    "explanation": "",
+    "legacy_file": "",
+    "legacy_code": "",
+    "rust_file": "",
+    "rust_code": ""
+  }
+}

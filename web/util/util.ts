@@ -95,6 +95,9 @@ export interface IFontInfo {
 
 const loadFonts: FontFace[] = [...(document.fonts as any).keys()]
 
+// 批量模式专用：记录打包字体的加载 Promise，供就绪通知等待。
+const batchFontPromises: Promise<any>[] = []
+
 // 导入字体
 export async function importFont(arr: IFontInfo[]) {
   const fontPromise: Promise<any>[] = []
@@ -109,6 +112,10 @@ export async function importFont(arr: IFontInfo[]) {
     const _font = font.load().catch(e => console.log('%s 字体加载失败', i.name, e))
 
     fontPromise.push(_font)
+    // 批量模式专用：仅批量模式收集字体加载状态。
+    if (typeof window !== 'undefined' && (window as any).batchApi) {
+      batchFontPromises.push(_font)
+    }
     loadFonts.push(font)
   }
 
@@ -118,6 +125,12 @@ export async function importFont(arr: IFontInfo[]) {
       (document.fonts as any).add(_font)
     }
   }
+}
+
+// 批量模式专用：等待所有已注册打包字体加载完成。
+export async function waitBatchFonts() {
+  await Promise.all(batchFontPromises)
+  await document.fonts.ready
 }
 
 export function createCanvas(w: number, h: number) {

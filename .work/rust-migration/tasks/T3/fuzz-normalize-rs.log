@@ -1,0 +1,22 @@
+Seed 1 (replay with --seed 1)
+63/83 fresh cases match (1 round)
+- normalizeConfig("x", ["a",1]): expected {"ok":{"0":"x","1":1}}, got {"ok":{}}
+- normalizeConfig({}, ["a",1]): expected {"ok":{"0":"a","1":1}}, got {"ok":{}}
+- normalizeConfig(["a",1], "x"): expected {"ok":{"0":"a"}}, got {"ok":{}}
+- normalizeConfig([], "x"): expected {"ok":{"0":"x"}}, got {"ok":{}}
+- normalizeConfig(0, "x"): expected {"ok":{"0":"x"}}, got {"ok":{}}
+- normalizeConfig({"a":"b"}, ["a",1]): expected {"ok":{"0":"a","1":1}}, got {"ok":{}}
+- normalizeConfig([], ["a",1]): expected {"ok":{"0":"a","1":1}}, got {"ok":{}}
+- normalizeConfig({"a":"b"}, "x"): expected {"ok":{"0":"x"}}, got {"ok":{}}
+- normalizeConfig({}, "x"): expected {"ok":{"0":"x"}}, got {"ok":{}}
+- normalizeConfig(true, ["a",1]): expected {"ok":{"0":"a","1":1}}, got {"ok":{}}
+- normalizeConfig(["a",1], ["a",1]): expected {"ok":{"0":"a","1":1}}, got {"ok":{}}
+- normalizeConfig(null, "x"): expected {"ok":{"0":"x"}}, got {"ok":{}}
+- normalizeConfig(null, ["a",1]): expected {"ok":{"0":"a","1":1}}, got {"ok":{}}
+- normalizeConfig("x", "x"): expected {"ok":{"0":"x"}}, got {"ok":{}}
+- normalizeConfig({"a":{"b":"c"}}, ["a",1]): expected {"ok":{"0":"a","1":1}}, got {"ok":{}}
+- normalizeConfig(true, "x"): expected {"ok":{"0":"x"}}, got {"ok":{}}
+- normalizeConfig({"a":{"b":"c"}}, "x"): expected {"ok":{"0":"x"}}, got {"ok":{}}
+- normalizeConfig(0, ["a",1]): expected {"ok":{"0":"a","1":1}}, got {"ok":{}}
+- normalizeConfig("X", "x"): expected {"ok":{"0":"X"}}, got {"ok":{}}
+- normalizeConfig("x", "X"): expected {"ok":{"0":"x"}}, got {"ok":{}}

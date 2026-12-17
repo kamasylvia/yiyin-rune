@@ -1,0 +1,223 @@
+warning: --branch option is unstable
+info: cargo-llvm-cov currently setting cfg(coverage) and cfg(coverage_nightly); you can opt-out it by passing --no-cfg-coverage and --no-cfg-coverage-nightly
+   Compiling yiyin-platform v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-platform)
+   Compiling yiyin-core v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core)
+   Compiling yiyin-cli v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-cli)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 49.87s
+     Running unittests src/main.rs (target/llvm-cov-target/debug/build/yiyin-cli/98a4f9ea007cc89e/out/yiyin_cli-98a4f9ea007cc89e)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/llvm-cov-target/debug/build/yiyin-core/9b24ab51cf9645d1/out/yiyin_core-9b24ab51cf9645d1)
+
+running 34 tests
+test font::glyph::tests::bold_stroke_ratio_has_three_regions ... ok
+test font::resolve::tests::choose_hint_gives_up_when_hint_already_asked ... ok
+test font::book::tests::empty_book_and_invalid_face_data ... ok
+test font::resolve::tests::cluster_ranges_cover_mn_mc_me ... ok
+test font::book::tests::weight_traits_and_helpers ... ok
+test font::book::tests::insert_font_replaces_same_weight_and_sorts_new_faces ... ok
+test font::book::tests::add_font_keeps_custom_kern_and_reports_errors ... ok
+test font::book::tests::select_face_covers_weight_fallback_branches ... ok
+test font::book::tests::poisoned_fallback_cache_still_loads ... ok
+test font::resolve::tests::parse_font_edges_and_effective_sizes ... ok
+test font::book::tests::load_skips_missing_files_and_renames_only_neoneon_kern ... ok
+test font::resolve::tests::ideographic_space_skips_font_that_substitutes_space_glyph ... ok
+test font::sfnt::tests::build_sfnt_filters_sorts_and_pads_tables ... ok
+test font::sfnt::tests::without_legacy_kern_handles_truncated_ttc_header ... ok
+test font::sfnt::tests::without_legacy_kern_leaves_malformed_input_untouched ... ok
+test font::sfnt::tests::without_legacy_kern_renames_single_font_and_ttc ... ok
+test text::measure::tests::empty_zero_width_and_unknown_family_measure_to_zero ... ok
+test text::measure::tests::neoneon_av_matches_sum_of_single_glyph_advances ... ok
+test text::measure::tests::rect_union_matches_empty_and_nonempty_rules ... ok
+test text::shape::tests::helvetica_av_is_narrower_than_single_glyphs_when_available ... ok
+test font::resolve::tests::parse_font_keeps_flags_size_and_families ... ok
+test text::word::tests::normalize_space_maps_controls_and_zero_width_characters ... ok
+test font::glyph::tests::glyph_bounds_covers_synthetic_bold_skew_and_missing_outlines ... ok
+test text::word::tests::word_end_covers_each_branch ... ok
+test text::shape::tests::invalid_or_empty_text_never_renders_or_shapes ... ok
+test font::resolve::tests::cluster_base_and_combining_mark_is_allocated_as_a_whole ... ok
+test font::resolve::tests::omicron_is_drawn_by_pingfang_without_system_fallback ... ok
+test font::book::tests::fallback_face_caches_and_reads_weights_and_traits ... ok
+test font::resolve::tests::fallback_queue_finds_menlo_for_blackboard_z ... ok
+test font::resolve::tests::fallback_queue_falls_back_to_first_candidate_for_uncovered_char ... ok
+test font::resolve::tests::single_candidate_uses_system_fallback_for_ideographic_space ... ok
+test text::word::tests::normalize_space_preserves_length ... ok
+test text::word::tests::word_ranges_tile_the_original ... ok
+test font::resolve::tests::emoji_fallback_does_not_get_synthetic_bold ... ok
+
+test result: ok. 34 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.90s
+
+     Running tests/config_basic.rs (target/llvm-cov-target/debug/build/yiyin-core/10c5d2083bd20e63/out/config_basic-10c5d2083bd20e63)
+
+running 6 tests
+test parse_config_resets_on_invalid_or_missing_version ... ok
+test default_config_matches_legacy_shape ... ok
+test normalization_rules_and_deep_copy ... ok
+test default_serialization_matches_js_number_and_key_order ... ok
+test serialization_escapes_and_nonfinite_numbers ... ok
+test parse_config_merges_and_appends_builtins ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/config_coerce.rs (target/llvm-cov-target/debug/build/yiyin-core/a94cf7331e54981c/out/config_coerce-a94cf7331e54981c)
+
+running 3 tests
+test from_value_numeric_coercion_and_output_format ... ok
+test from_value_defaults_and_fallbacks ... ok
+test parse_config_numeric_string_coercion_reports_warnings ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/exif_enum_names.rs (target/llvm-cov-target/debug/build/yiyin-core/35630f0254ce1359/out/exif_enum_names-35630f0254ce1359)
+
+running 1 test
+test enum_names_match_exiftool ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/exif_field_value.rs (target/llvm-cov-target/debug/build/yiyin-core/0cb8ed4c388b8a42/out/exif_field_value-0cb8ed4c388b8a42)
+
+running 4 tests
+test to_roman_and_nikon_model_huge_values_terminate ... ok
+test exif_bool_values_pass_through ... ok
+test exif_field_value_types_and_errors ... ok
+test exif_make_and_model_error_paths ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/exif_image_meta.rs (target/llvm-cov-target/debug/build/yiyin-core/3c6e9e888a613f98/out/exif_image_meta-3c6e9e888a613f98)
+
+running 1 test
+test image_meta_matches_matrix_manifest ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.68s
+
+     Running tests/exif_normalize.rs (target/llvm-cov-target/debug/build/yiyin-core/2ca49c5181f3e43f/out/exif_normalize-2ca49c5181f3e43f)
+
+running 4 tests
+test date_parsing_and_formatting ... ok
+test raw_tags_print_and_normalize ... ok
+test normalize_covers_legacy_rules ... ok
+test print_strings_match_exiftool ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/exif_parse.rs (target/llvm-cov-target/debug/build/yiyin-core/3d4a9e839681613e/out/exif_parse-3d4a9e839681613e)
+
+running 2 tests
+test image_meta_rejects_invalid_jpeg_shapes ... ok
+test parse_reads_matrix_variants ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/font_public.rs (target/llvm-cov-target/debug/build/yiyin-core/5752537b0bfde475/out/font_public-5752537b0bfde475)
+
+running 4 tests
+test parse_font_public_edges ... ok
+test public_font_book_paths_and_measure_edges ... ok
+test load_handles_crafted_and_malformed_neoneon_files ... ok
+test measure_public_branches_stay_finite ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.63s
+
+     Running tests/geometry_parity.rs (target/llvm-cov-target/debug/build/yiyin-core/f009a68aa2bfe9ae/out/geometry_parity-f009a68aa2bfe9ae)
+
+running 1 test
+test geometry_parity ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.00s
+
+     Running tests/geometry_units.rs (target/llvm-cov-target/debug/build/yiyin-core/26ea50c3bb3e04dc/out/geometry_units-26ea50c3bb3e04dc)
+
+running 9 tests
+test bg_size_none_and_zero_share_falsy_branch_and_widen_width ... ok
+test content_height_empty_and_nonempty_text_branches ... ok
+test reset_size_bg_rate_and_truthiness_branches ... ok
+test mask_geometry_branches_and_shadow_defaults ... ok
+test floating_point_order_matches_legacy ... ok
+test layout_sony_square_and_empty_texts ... ok
+test mask_rate_below_one_when_background_width_exceeds_10240 ... ok
+test landscape_switches_portrait_image ... ok
+test place_main_and_place_texts_order_and_empty ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/jsnum_naming.rs (target/llvm-cov-target/debug/build/yiyin-core/b4663098f44ad8b5/out/jsnum_naming-b4663098f44ad8b5)
+
+running 6 tests
+test math_round_handles_halves_and_negative_zero ... ok
+test round_decimal_places_matches_js ... ok
+test format_ext_maps_known_formats ... ok
+test number_to_string_matches_js ... ok
+test unary_plus_matches_js_to_number ... ok
+test output_file_name_matches_legacy_behavior ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/measure_parity.rs (target/llvm-cov-target/debug/build/yiyin-core/9188872b3ffde797/out/measure_parity-9188872b3ffde797)
+
+running 1 test
+test measure_matches_golden ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 18.52s
+
+     Running tests/measure_props.rs (target/llvm-cov-target/debug/build/yiyin-core/c72253bc221e0db6/out/measure_props-c72253bc221e0db6)
+
+running 2 tests
+test empty_text_is_all_zero ... ok
+test arbitrary_text_measurement_is_nonnegative_and_finite ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.89s
+
+     Running tests/proptest_core.rs (target/llvm-cov-target/debug/build/yiyin-core/4c2754bf6a61cf8a/out/proptest_core-4c2754bf6a61cf8a)
+
+running 8 tests
+test to_roman_reconstructs_nonnegative_integers ... ok
+test number_to_string_never_emits_negative_zero ... ok
+test content_height_empty_and_nonempty_relation ... ok
+test bg_size_respects_height_and_main_width_invariants ... ok
+test reset_size_is_positive_and_landscape_output_is_wide ... ok
+test numeric_string_coercion_roundtrip ... ok
+test output_file_name_increments_sequence ... ok
+test match_fields_preserves_js_key_order_and_duplicate_position ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running tests/template_exif.rs (target/llvm-cov-target/debug/build/yiyin-core/52be91de812e2382/out/template_exif-52be91de812e2382)
+
+running 9 tests
+test to_roman_boundaries ... ok
+test builtin_templates_and_default_temp ... ok
+test match_any_str_fields_unicode_and_cases ... ok
+test char_to_number_char_maps_and_errors ... ok
+test match_fields_with_custom_matchers ... ok
+test match_fields_order_and_duplicates ... ok
+test exif_base_and_specialized_formatting ... ok
+test field_temp_info_and_text_temps ... ok
+test exif_nikon_and_sony_models ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/llvm-cov-target/debug/build/yiyin-platform/8489ca38841af75d/out/yiyin_platform-8489ca38841af75d)
+
+running 3 tests
+test macos::tests::font_lookup_and_tables ... ok
+test macos::tests::font_in_family_matches_traits_and_coverage ... ok
+test macos::tests::fallback_font_returns_traits_and_handles_no_coverage ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.12s
+
+     Running tests/platform.rs (target/llvm-cov-target/debug/build/yiyin-platform/5aafc19c8aa067ee/out/platform-5aafc19c8aa067ee)
+
+running 3 tests
+test macos::lookup_and_tables ... ok
+test macos::font_in_family_probes ... ok
+test macos::fallback_font_probes ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.12s
+
+
+    Finished report saved to /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T6a-measure/cov.json

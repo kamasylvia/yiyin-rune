@@ -1,0 +1,276 @@
+# L42.message.content[0].text
+# 8933 字
+
+  705 crates/yiyin-core/tests/text_raster_parity.rs
+  791 crates/yiyin-core/tests/text_geometry_units.rs
+  490 crates/yiyin-core/src/text/raster/glyph/bold.rs
+ 1986 total
+--- parity 440-520 ---
+//! 与黄金 `text_N.png` 逐层比较栅格化文字图层的 alpha。
+//!
+//! 分类看几何：全是文本段且没有合成粗体是「PingFang 纯文字」；全是文本段且有合成粗体是
+//! 「含合成粗体」；含图标段且没有合成粗体文本段是「含图标」；两者都有是「混合」。
+//! 混合层按图标段矩形分区判定，其余类别按整层判定。阈值与通过标准一致。
+
+use std::path::{Path, PathBuf};
+
+use serde_json::Value;
+use yiyin_core::config::{Config, ConfigPaths, parse_config};
+use yiyin_core::exif::model::Exif;
+use yiyin_core::font::{FontBook, parse_font};
+use yiyin_core::text::layers::build_layers_with_canvas;
+use yiyin_core::text::layout::SegmentType;
+use yiyin_core::text::raster::Rasterizer;
+
+fn repo_root() -> PathBuf {
+    PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..")
+}
+
+fn sorted_dirs(root: &Path) -> Vec<PathBuf> {
+    let Ok(entries) = std::fs::read_dir(root) else {
+        return Vec::new();
+    };
+    let mut dirs: Vec<PathBuf> = entries
+        .filter_map(|entry| entry.ok().map(|e| e.path()))
+        .filter(|path| path.is_dir())
+        .collect();
+    dirs.sort();
+    dirs
+}
+
+#[expect(
+    clippy::expect_used,
+    reason = "对照测试辅助函数读取固定黄金语料，字段缺失或类型不符时应直接失败"
+)]
+fn read_exif(path: &Path) -> Exif {
+    let text = std::fs::read_to_string(path).expect("读取 exif.json 失败");
+    let value: Value = serde_json::from_str(&text).expect("解析 exif.json 失败");
+    if value.is_null() {
+        return Exif::default();
+    }
+    let object = value.as_object().expect("exif.json 不是对象");
+    let field = |key: &str| -> String {
+        let text = match object.get(key) {
+            Some(Value::String(text)) => Some(text.as_str()),
+            None => Some(""),
+            Some(_) => None,
+        };
+        let message = format!("exif.json 的 {key} 不是字符串");
+        text.expect(&message).to_string()
+    };
+    Exif {
+        make: field("Make"),
+        model: field("Model"),
+        lens_make: field("LensMake"),
+        lens_model: field("LensModel"),
+        exposure_time: field("ExposureTime"),
+        f_number: field("FNumber"),
+        iso: field("ISO"),
+            kind.label()
+        ));
+    }
+}
+
+#[test]
+#[expect(
+    clippy::panic,
+    reason = "对照测试遇到计算或栅格化失败应直接让测试失败并打印原因"
+)]
+fn text_raster_parity() {
+    let meta_root = repo_root().join(".work/rust-migration/golden-meta");
+    if !meta_root.is_dir() {
+        println!("跳过：无黄金语料");
+        return;
+    }
+    let golden_root = repo_root().join(".work/rust-migration/golden");
+    let font_dir = repo_root().join("web/assets/font");
+    let logo_dir = repo_root().join("web/public/logo");
+    let book = FontBook::load(&font_dir);
+    let mut rasterizer = Rasterizer::new(&book);
+    let logo_path = logo_dir.to_string_lossy().into_owned();
+    let logo_exists = |url: &str| {
+        url.strip_prefix("file://")
+            .is_some_and(|path| Path::new(path).is_file())
+    };
+    let read_logo_url = |url: &str| -> Option<String> {
+        let path = url.strip_prefix("file://")?;
+        std::fs::read_to_string(path).ok()
+    };
+    let read_logo_name =
+        |name: &str| -> Option<String> { std::fs::read_to_string(logo_dir.join(name)).ok() };
+
+    let mut fixtures = 0_usize;
+    let mut layers_total = 0_usize;
+    let mut stats = [
+        (LayerKind::Text, ClassStats::new()),
+        (LayerKind::Bold, ClassStats::new()),
+        (LayerKind::Icon, ClassStats::new()),
+        (LayerKind::Mixed, ClassStats::new()),
+    ];
+    let mut failures: Vec<String> = Vec::new();
+    let mut special_note: Option<String> = None;
+    let mut canvas_height_notes: Vec<String> = Vec::new();
+
+    for case_dir in sorted_dirs(&meta_root) {
+        let case_name = case_dir
+            .file_name()
+            .and_then(|name| name.to_str())
+            .unwrap_or("?")
+            .to_string();
+        let config_path = case_dir.join("effective-config.json");
+        if !config_path.is_file() {
+            continue;
+        }
+        let config_text =
+            std::fs::read_to_string(&config_path).expect("读取 effective-config.json 失败");
+        let defaults = Config::default_for("1.7.1", ConfigPaths::default());
+        let (config, _warnings) = parse_config(Some(&config_text), &defaults);
+        for fixture_dir in sorted_dirs(&case_dir.join("dump")) {
+            let geometry_path = fixture_dir.join("geometry.json");
+            if !geometry_path.is_file() {
+                continue;
+            }
+            let fixture_name = fixture_dir
+                .file_name()
+                .and_then(|name| name.to_str())
+                .unwrap_or("?")
+                .to_string();
+            let label = format!("{case_name}/{fixture_name}");
+            let geometry_text =
+                std::fs::read_to_string(&geometry_path).expect("读取 geometry.json 失败");
+            let geometry: Value =
+                serde_json::from_str(&geometry_text).expect("解析 geometry.json 失败");
+            let input = geometry.get("input").expect("geometry.json 缺少 input");
+            let width = u32::try_from(
+                input
+                    .get("orientedWidth")
+                    .and_then(Value::as_u64)
+                    .expect("缺少 orientedWidth"),
+            )
+            .expect("orientedWidth 超出 u32");
+            let height = u32::try_from(
+                input
+                    .get("orientedHeight")
+                    .and_then(Value::as_u64)
+                    .expect("缺少 orientedHeight"),
+            )
+            .expect("orientedHeight 超出 u32");
+            let exif = read_exif(&fixture_dir.join("exif.json"));
+            let layered = build_layers_with_canvas(
+--- geometry units head ---
+use std::sync::LazyLock;
+
+use yiyin_core::config::{Config, Options};
+use yiyin_core::exif::model::Exif;
+use yiyin_core::fields::{CaseType, FieldItem, FieldType, FontParam};
+use yiyin_core::font::FontBook;
+use yiyin_core::template::{Template, TemplateFont};
+use yiyin_core::text::layers::build_layers;
+use yiyin_core::text::layout::{
+    SegmentType, create_text_img, get_font, get_max_font_param, merge_font_param, svg_natural_size,
+};
+use yiyin_core::text::segment::{SlotItem, SlotValue, TextItem, gen_text_img};
+
+fn book() -> &'static FontBook {
+    static BOOK: LazyLock<FontBook> = LazyLock::new(|| {
+        let dir =
+            std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font");
+        FontBook::load(&dir)
+    });
+    &BOOK
+}
+
+fn template(temp: &str) -> Template {
+    Template {
+        use_flag: true,
+        temp: temp.to_string(),
+        font: TemplateFont {
+            size: 10.0,
+            ..TemplateFont::default()
+        },
+        ..Template::default()
+    }
+}
+
+fn field(key: &str) -> FieldItem {
+    FieldItem::default_option(key, key, "")
+}
+
+fn no_logo(_: &str) -> bool {
+    false
+}
+
+#[test]
+fn font_spelling_edge_cases() {
+    let tpl = TemplateFont {
+        size: 0.0,
+        bold: true,
+        italic: true,
+        ..TemplateFont::default()
+    };
+    assert_eq!(get_font(&tpl, None), "bold italic PingFang SC");
+    // extra.use 为真用 extra 的四个字段全覆盖（含粗体清零），但字号仍被模板假值拉回
+    let extra = FontParam {
+        use_flag: true,
+        size: 50.0,
+        ..FontParam::default()
+    };
+    assert_eq!(get_font(&tpl, Some(&extra)), "PingFang SC");
+    let nan_size = TemplateFont {
+        size: f64::NAN,
+        ..TemplateFont::default()
+    };
+    let extra = FontParam {
+        use_flag: true,
+        size: 50.0,
+        ..FontParam::default()
+    };
+    assert_eq!(get_font(&nan_size, Some(&extra)), "PingFang SC");
+    assert_eq!(get_font(&nan_size, None), "PingFang SC");
+    // extra.use 假时完全忽略 extra
+    let tpl = TemplateFont {
+        size: 120.0,
+        font: "Arial".to_string(),
+        ..TemplateFont::default()
+    };
+    let extra = FontParam {
+        use_flag: false,
+        bold: true,
+        italic: true,
+        size: 9.0,
+--- test markers geometry ---
+14:fn book() -> &'static FontBook {
+23:fn template(temp: &str) -> Template {
+35:fn field(key: &str) -> FieldItem {
+39:fn no_logo(_: &str) -> bool {
+43:#[test]
+44:fn font_spelling_edge_cases() {
+98:#[test]
+99:fn merge_and_max_edges() {
+169:#[test]
+170:fn segment_skips_empty_and_undefined_field_errors() {
+198:#[test]
+199:fn segment_no_field_plain_text() {
+217:#[test]
+218:fn segment_shown_false_and_empty_values_keep_alignment() {
+293:#[test]
+294:fn segment_same_field_twice_only_replaces_first() {
+316:#[test]
+317:fn segment_single_part_without_marker_survives() {
+335:#[test]
+336:fn segment_template_case_transforms_common_text_only() {
+365:#[test]
+366:fn segment_image_field_solid_bg_selection() {
+453:#[test]
+454:fn layout_empty_and_whitespace_items() {
+494:#[test]
+495:fn layout_template_height_truncation_and_defaults() {
+550:#[test]
+551:fn layout_colors_and_case_and_alignment() {
+635:#[test]
+636:fn layout_icon_paths_and_errors() {
+675:#[test]
+676:fn svg_units_percent_and_attribute_forms() {
+725:#[test]
+726:fn layers_end_to_end_and_empty() {
+

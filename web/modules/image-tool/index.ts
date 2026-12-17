@@ -9,6 +9,9 @@ export class ImageTool {
 
   private rate: number
 
+  // 批量模式专用：记录遮罩生成时实际使用的几何参数。
+  private maskMeta: Record<string, any> | null = null
+
   constructor(opt: ImageToolOption) {
     this.opt = opt.options
     this.material = opt.material
@@ -24,21 +27,30 @@ export class ImageTool {
 
     ctx.drawImage(bgImg, 0, 0, canvas.width, canvas.height)
 
+    const isBatch = typeof window !== 'undefined' && Boolean((window as any).batchApi)
+    let batchOverlayColor: string | null = null
+    let batchAverageBrightness: number | null = null
+
     // 添加黑色蒙层，突出主体图片
     if (!opt.solid_bg) {
       const averageBrightness = this.calcAverageBrightness(ctx, canvas.width, canvas.height)
+      if (isBatch) batchAverageBrightness = averageBrightness
 
       if (averageBrightness < 15) {
         ctx.fillStyle = 'rgba(180, 180, 180, 0.2)' // 灰色半透明覆盖层
+        if (isBatch) batchOverlayColor = 'rgba(180, 180, 180, 0.2)'
       }
       else if (averageBrightness < 20) {
         ctx.fillStyle = 'rgba(158, 158, 158, 0.2)' // 灰色半透明覆盖层
+        if (isBatch) batchOverlayColor = 'rgba(158, 158, 158, 0.2)'
       }
       else if (averageBrightness < 40) {
         ctx.fillStyle = 'rgba(128, 128, 128, 0.2)' // 灰色半透明覆盖层
+        if (isBatch) batchOverlayColor = 'rgba(128, 128, 128, 0.2)'
       }
       else {
         ctx.fillStyle = 'rgba(0, 0, 0, 0.2)'
+        if (isBatch) batchOverlayColor = 'rgba(0, 0, 0, 0.2)'
       }
 
       ctx.fillRect(0, 0, canvas.width, canvas.height)
@@ -89,7 +101,29 @@ export class ImageTool {
     ctx.clip()
     ctx.clearRect(rectX, rectY, rectWidth, rectHeight)
 
+    // 批量模式专用：仅批量模式记录遮罩几何参数。
+    if (isBatch) {
+      this.maskMeta = {
+        canvasWidth: canvas.width,
+        canvasHeight: canvas.height,
+        rate: this.rate,
+        rectX,
+        rectY,
+        rectWidth,
+        rectHeight,
+        cornerRadius,
+        blur,
+        overlayColor: batchOverlayColor,
+        averageBrightness: batchAverageBrightness,
+      }
+    }
+
     return canvas.toDataURL('image/png', 100)
+  }
+
+  // 批量模式专用：供 app.svelte 回传遮罩几何参数。
+  getMaskMeta() {
+    return this.maskMeta
   }
 
   // 计算图片整体亮度

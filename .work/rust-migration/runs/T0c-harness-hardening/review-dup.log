@@ -1,0 +1,5 @@
+yarn run v1.22.22
+$ node scripts/legacy-batch/cli.ts --job /tmp/yiyin-review-t0c/dup-job.json
+输入文件名冲突（去扩展名后同名）: same
+error Command failed with exit code 1.
+info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.

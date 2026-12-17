@@ -1,0 +1,12 @@
+[package]
+name = "rune-probe"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+# 探针是独立 Cargo workspace，避免被仓库根 workspace 吞并
+[workspace]
+
+[dependencies]
+rune = { git = "https://github.com/anomalyco/rune", rev = "ef68f8bd65015466e4592123b2da3eae6c025ef7", features = ["tooling", "native-file-dialog"] }
+rune-kit = { git = "https://github.com/anomalyco/rune", rev = "ef68f8bd65015466e4592123b2da3eae6c025ef7", default-features = false }

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "mimosa-hook-status/v1",
+  "recordedAt": "2026-12-17T01:28:42.301Z",
+  "sessionId": "sess_cd4a18ed-595b-47d3-a639-2d7284f922ec",
+  "event": "PostToolUse",
+  "toolName": "Write",
+  "file": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/probes/lut-probe/colors.py",
+  "outcome": "inconclusive",
+  "coverage": "partial",
+  "findingCount": 0,
+  "durationMs": 33,
+  "hostState": "hook_complete",
+  "reportHint": ".mimosa/reports/"
+}

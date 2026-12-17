@@ -1,0 +1,35 @@
+# Starter cargo-deny configuration for AI-assisted Rust projects
+# Run: cargo deny check
+
+[advisories]
+version = 2
+yanked = "warn"
+# RUSTSEC-2026-0192（ttf-parser）与 RUSTSEC-2026-0206（rustybuzz）是「无人维护」公告，不是漏洞，
+# 公告写明没有可直接升级到的版本（替代品是 skrifa 与 harfrust）。T6a 的整形与轮廓读取是按这两份
+# 源码对齐 Chromium 112 的（537 对宽度逐位相同），换库另立一步：先让 T6a 的对照测试当回归网，
+# 换完就把这里删掉。2026-12-17 评审人登记，待用户决定换不换。
+ignore = ["RUSTSEC-2026-0192", "RUSTSEC-2026-0206"]
+
+[licenses]
+version = 2
+allow = [
+  "MIT",
+  "GPL-3.0-only",
+  "Apache-2.0",
+  "Apache-2.0 WITH LLVM-exception",
+  "BSD-2-Clause",
+  "BSD-3-Clause",
+  "ISC",
+  "Unicode-3.0",
+  "Zlib",
+]
+confidence-threshold = 0.8
+
+[bans]
+multiple-versions = "warn"
+wildcards = "allow"
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "warn"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]

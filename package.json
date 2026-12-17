@@ -19,7 +19,8 @@
     "push:release": "node release.js",
     "push:dev": "node dev.js",
     "fix": "eslint --fix",
-    "release": "auto-release"
+    "release": "auto-release",
+    "batch": "node scripts/legacy-batch/cli.ts"
   },
   "dependencies": {
     "@ffmpeg-installer/ffmpeg": "^1.1.0",

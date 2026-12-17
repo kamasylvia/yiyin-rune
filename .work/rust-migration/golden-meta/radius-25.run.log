@@ -1,0 +1,5 @@
+yarn run v1.22.22
+$ node scripts/legacy-batch/cli.ts --job /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/golden/jobs/radius-25.json
+Done in 9.68s.
+
+[make-corpus] exit=0 wall=9.8s

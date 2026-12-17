@@ -1,0 +1,1566 @@
+2026-12-17 01:36:24 [INFO] [ImageTool] 【07cc71598c639690d33c9a5e775ff67a】初始化基础数据
+2026-12-17 01:36:24 [INFO] [ImageTool] 【62228c64911b6489c1ae3f4b593ab3bc】初始化基础数据
+2026-12-17 01:36:25 [INFO] [ImageTool] 【62228c64911b6489c1ae3f4b593ab3bc】初步计算背景图片大小
+2026-12-17 01:36:25 [INFO] [ImageTool] 【62228c64911b6489c1ae3f4b593ab3bc】生成文本图片
+2026-12-17 01:36:25 [INFO] [ImageTool] 【07cc71598c639690d33c9a5e775ff67a】初步计算背景图片大小
+2026-12-17 01:36:25 [INFO] [ImageTool] 【07cc71598c639690d33c9a5e775ff67a】生成文本图片
+2026-12-17 01:36:26 [INFO] [ImageTool] 【07cc71598c639690d33c9a5e775ff67a】生成主图
+2026-12-17 01:36:26 [INFO] [ImageTool] 【62228c64911b6489c1ae3f4b593ab3bc】生成主图
+2026-12-17 01:36:26 [INFO] [ImageTool] 【62228c64911b6489c1ae3f4b593ab3bc】计算内容高度
+2026-12-17 01:36:26 [INFO] [ImageTool] 【62228c64911b6489c1ae3f4b593ab3bc】生成背景图
+2026-12-17 01:36:26 [INFO] [ImageTool] 【07cc71598c639690d33c9a5e775ff67a】计算内容高度
+2026-12-17 01:36:26 [INFO] [ImageTool] 【07cc71598c639690d33c9a5e775ff67a】生成背景图
+2026-12-17 01:36:29 [INFO] [ImageTool] 【62228c64911b6489c1ae3f4b593ab3bc】生成主图阴影遮罩
+2026-12-17 01:36:29 [INFO] [ImageTool] 【07cc71598c639690d33c9a5e775ff67a】生成主图阴影遮罩
+2026-12-17 01:36:29 [INFO] [ImageTool] 【62228c64911b6489c1ae3f4b593ab3bc】图片合成...
+2026-12-17 01:36:30 [INFO] [ImageTool] 【07cc71598c639690d33c9a5e775ff67a】图片合成...
+2026-12-17 01:36:30 [INFO] [ImageTool] 【62228c64911b6489c1ae3f4b593ab3bc】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/date-dateonly.jpg
+2026-12-17 01:36:30 [INFO] [ImageTool] 【701550c67f1c6e728615c774b576fb97】初始化基础数据
+2026-12-17 01:36:30 [INFO] [ImageTool] 【07cc71598c639690d33c9a5e775ff67a】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/date-blank.jpg
+2026-12-17 01:36:30 [INFO] [ImageTool] 【c16302fd9b7969f5a87dee5310971c67】初始化基础数据
+2026-12-17 01:36:30 [INFO] [ImageTool] 【701550c67f1c6e728615c774b576fb97】初步计算背景图片大小
+2026-12-17 01:36:30 [INFO] [ImageTool] 【701550c67f1c6e728615c774b576fb97】生成文本图片
+2026-12-17 01:36:30 [INFO] [ImageTool] 【c16302fd9b7969f5a87dee5310971c67】初步计算背景图片大小
+2026-12-17 01:36:30 [INFO] [ImageTool] 【c16302fd9b7969f5a87dee5310971c67】生成文本图片
+2026-12-17 01:36:30 [INFO] [ImageTool] 【701550c67f1c6e728615c774b576fb97】生成主图
+2026-12-17 01:36:31 [INFO] [ImageTool] 【c16302fd9b7969f5a87dee5310971c67】生成主图
+2026-12-17 01:36:31 [INFO] [ImageTool] 【701550c67f1c6e728615c774b576fb97】计算内容高度
+2026-12-17 01:36:31 [INFO] [ImageTool] 【701550c67f1c6e728615c774b576fb97】生成背景图
+2026-12-17 01:36:31 [INFO] [ImageTool] 【c16302fd9b7969f5a87dee5310971c67】计算内容高度
+2026-12-17 01:36:31 [INFO] [ImageTool] 【c16302fd9b7969f5a87dee5310971c67】生成背景图
+2026-12-17 01:36:31 [INFO] [ImageTool] 【701550c67f1c6e728615c774b576fb97】生成主图阴影遮罩
+2026-12-17 01:36:31 [INFO] [ImageTool] 【701550c67f1c6e728615c774b576fb97】图片合成...
+2026-12-17 01:36:31 [INFO] [ImageTool] 【701550c67f1c6e728615c774b576fb97】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/date-subsec.jpg
+2026-12-17 01:36:31 [INFO] [ImageTool] 【e39534477a8bb64e50fa0981b3185760】初始化基础数据
+2026-12-17 01:36:31 [INFO] [ImageTool] 【e39534477a8bb64e50fa0981b3185760】初步计算背景图片大小
+2026-12-17 01:36:31 [INFO] [ImageTool] 【e39534477a8bb64e50fa0981b3185760】生成文本图片
+2026-12-17 01:36:31 [INFO] [ImageTool] 【e39534477a8bb64e50fa0981b3185760】生成主图
+2026-12-17 01:36:31 [INFO] [ImageTool] 【c16302fd9b7969f5a87dee5310971c67】生成主图阴影遮罩
+2026-12-17 01:36:31 [INFO] [ImageTool] 【c16302fd9b7969f5a87dee5310971c67】图片合成...
+2026-12-17 01:36:31 [INFO] [ImageTool] 【c16302fd9b7969f5a87dee5310971c67】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/date-tz.jpg
+2026-12-17 01:36:31 [INFO] [ImageTool] 【4beae88557418f558bc1b7ea8d7d06a3】初始化基础数据
+2026-12-17 01:36:31 [INFO] [ImageTool] 【4beae88557418f558bc1b7ea8d7d06a3】初步计算背景图片大小
+2026-12-17 01:36:31 [INFO] [ImageTool] 【4beae88557418f558bc1b7ea8d7d06a3】生成文本图片
+2026-12-17 01:36:31 [INFO] [ImageTool] 【e39534477a8bb64e50fa0981b3185760】计算内容高度
+2026-12-17 01:36:31 [INFO] [ImageTool] 【e39534477a8bb64e50fa0981b3185760】生成背景图
+2026-12-17 01:36:31 [INFO] [ImageTool] 【4beae88557418f558bc1b7ea8d7d06a3】生成主图
+2026-12-17 01:36:31 [INFO] [ImageTool] 【4beae88557418f558bc1b7ea8d7d06a3】计算内容高度
+2026-12-17 01:36:31 [INFO] [ImageTool] 【4beae88557418f558bc1b7ea8d7d06a3】生成背景图
+2026-12-17 01:36:31 [INFO] [ImageTool] 【e39534477a8bb64e50fa0981b3185760】生成主图阴影遮罩
+2026-12-17 01:36:31 [INFO] [ImageTool] 【e39534477a8bb64e50fa0981b3185760】图片合成...
+2026-12-17 01:36:31 [INFO] [ImageTool] 【e39534477a8bb64e50fa0981b3185760】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/date-zero.jpg
+2026-12-17 01:36:31 [INFO] [ImageTool] 【d2a55949c26056e865b3f980e2ec674b】初始化基础数据
+2026-12-17 01:36:31 [INFO] [ImageTool] 【d2a55949c26056e865b3f980e2ec674b】初步计算背景图片大小
+2026-12-17 01:36:31 [INFO] [ImageTool] 【d2a55949c26056e865b3f980e2ec674b】生成文本图片
+2026-12-17 01:36:31 [INFO] [ImageTool] 【d2a55949c26056e865b3f980e2ec674b】生成主图
+2026-12-17 01:36:31 [INFO] [ImageTool] 【4beae88557418f558bc1b7ea8d7d06a3】生成主图阴影遮罩
+2026-12-17 01:36:31 [INFO] [ImageTool] 【4beae88557418f558bc1b7ea8d7d06a3】图片合成...
+2026-12-17 01:36:31 [INFO] [ImageTool] 【4beae88557418f558bc1b7ea8d7d06a3】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/date2-hour24.jpg
+2026-12-17 01:36:31 [INFO] [ImageTool] 【fa6544ca6622f996f96fc064705f263b】初始化基础数据
+2026-12-17 01:36:31 [INFO] [ImageTool] 【d2a55949c26056e865b3f980e2ec674b】计算内容高度
+2026-12-17 01:36:31 [INFO] [ImageTool] 【d2a55949c26056e865b3f980e2ec674b】生成背景图
+2026-12-17 01:36:31 [INFO] [ImageTool] 【fa6544ca6622f996f96fc064705f263b】初步计算背景图片大小
+2026-12-17 01:36:31 [INFO] [ImageTool] 【fa6544ca6622f996f96fc064705f263b】生成文本图片
+2026-12-17 01:36:31 [INFO] [ImageTool] 【fa6544ca6622f996f96fc064705f263b】生成主图
+2026-12-17 01:36:31 [INFO] [ImageTool] 【d2a55949c26056e865b3f980e2ec674b】生成主图阴影遮罩
+2026-12-17 01:36:31 [INFO] [ImageTool] 【d2a55949c26056e865b3f980e2ec674b】图片合成...
+2026-12-17 01:36:32 [INFO] [ImageTool] 【d2a55949c26056e865b3f980e2ec674b】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/date2-last-second.jpg
+2026-12-17 01:36:32 [INFO] [ImageTool] 【3d6e95a41386f754f394664cafd03003】初始化基础数据
+2026-12-17 01:36:32 [INFO] [ImageTool] 【fa6544ca6622f996f96fc064705f263b】计算内容高度
+2026-12-17 01:36:32 [INFO] [ImageTool] 【fa6544ca6622f996f96fc064705f263b】生成背景图
+2026-12-17 01:36:32 [INFO] [ImageTool] 【3d6e95a41386f754f394664cafd03003】初步计算背景图片大小
+2026-12-17 01:36:32 [INFO] [ImageTool] 【3d6e95a41386f754f394664cafd03003】生成文本图片
+2026-12-17 01:36:32 [INFO] [ImageTool] 【3d6e95a41386f754f394664cafd03003】生成主图
+2026-12-17 01:36:32 [INFO] [ImageTool] 【fa6544ca6622f996f96fc064705f263b】生成主图阴影遮罩
+2026-12-17 01:36:32 [INFO] [ImageTool] 【fa6544ca6622f996f96fc064705f263b】图片合成...
+2026-12-17 01:36:32 [INFO] [ImageTool] 【3d6e95a41386f754f394664cafd03003】计算内容高度
+2026-12-17 01:36:32 [INFO] [ImageTool] 【3d6e95a41386f754f394664cafd03003】生成背景图
+2026-12-17 01:36:32 [INFO] [ImageTool] 【fa6544ca6622f996f96fc064705f263b】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/date2-leap-bad.jpg
+2026-12-17 01:36:32 [INFO] [ImageTool] 【dd8e31dfc2b91ba95b82a0dcce5f51d3】初始化基础数据
+2026-12-17 01:36:32 [INFO] [ImageTool] 【dd8e31dfc2b91ba95b82a0dcce5f51d3】初步计算背景图片大小
+2026-12-17 01:36:32 [INFO] [ImageTool] 【dd8e31dfc2b91ba95b82a0dcce5f51d3】生成文本图片
+2026-12-17 01:36:32 [INFO] [ImageTool] 【dd8e31dfc2b91ba95b82a0dcce5f51d3】生成主图
+2026-12-17 01:36:32 [INFO] [ImageTool] 【3d6e95a41386f754f394664cafd03003】生成主图阴影遮罩
+2026-12-17 01:36:32 [INFO] [ImageTool] 【3d6e95a41386f754f394664cafd03003】图片合成...
+2026-12-17 01:36:32 [INFO] [ImageTool] 【3d6e95a41386f754f394664cafd03003】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/date2-leap-ok.jpg
+2026-12-17 01:36:32 [INFO] [ImageTool] 【a888aaf26c5e539485eea98c24a2b258】初始化基础数据
+2026-12-17 01:36:32 [INFO] [ImageTool] 【a888aaf26c5e539485eea98c24a2b258】初步计算背景图片大小
+2026-12-17 01:36:32 [INFO] [ImageTool] 【a888aaf26c5e539485eea98c24a2b258】生成文本图片
+2026-12-17 01:36:32 [INFO] [ImageTool] 【dd8e31dfc2b91ba95b82a0dcce5f51d3】计算内容高度
+2026-12-17 01:36:32 [INFO] [ImageTool] 【dd8e31dfc2b91ba95b82a0dcce5f51d3】生成背景图
+2026-12-17 01:36:32 [INFO] [ImageTool] 【a888aaf26c5e539485eea98c24a2b258】生成主图
+2026-12-17 01:36:32 [INFO] [ImageTool] 【a888aaf26c5e539485eea98c24a2b258】计算内容高度
+2026-12-17 01:36:32 [INFO] [ImageTool] 【a888aaf26c5e539485eea98c24a2b258】生成背景图
+2026-12-17 01:36:32 [INFO] [ImageTool] 【dd8e31dfc2b91ba95b82a0dcce5f51d3】生成主图阴影遮罩
+2026-12-17 01:36:32 [INFO] [ImageTool] 【dd8e31dfc2b91ba95b82a0dcce5f51d3】图片合成...
+2026-12-17 01:36:32 [INFO] [ImageTool] 【dd8e31dfc2b91ba95b82a0dcce5f51d3】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/date2-month13.jpg
+2026-12-17 01:36:32 [INFO] [ImageTool] 【4ec7b2faba6a2ce1ddad2c4ab8113913】初始化基础数据
+2026-12-17 01:36:32 [INFO] [ImageTool] 【4ec7b2faba6a2ce1ddad2c4ab8113913】初步计算背景图片大小
+2026-12-17 01:36:32 [INFO] [ImageTool] 【4ec7b2faba6a2ce1ddad2c4ab8113913】生成文本图片
+2026-12-17 01:36:32 [INFO] [ImageTool] 【a888aaf26c5e539485eea98c24a2b258】生成主图阴影遮罩
+2026-12-17 01:36:32 [INFO] [ImageTool] 【4ec7b2faba6a2ce1ddad2c4ab8113913】生成主图
+2026-12-17 01:36:32 [INFO] [ImageTool] 【a888aaf26c5e539485eea98c24a2b258】图片合成...
+2026-12-17 01:36:32 [INFO] [ImageTool] 【4ec7b2faba6a2ce1ddad2c4ab8113913】计算内容高度
+2026-12-17 01:36:32 [INFO] [ImageTool] 【4ec7b2faba6a2ce1ddad2c4ab8113913】生成背景图
+2026-12-17 01:36:33 [INFO] [ImageTool] 【a888aaf26c5e539485eea98c24a2b258】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/date2-second60.jpg
+2026-12-17 01:36:33 [INFO] [ImageTool] 【7a32d60e0838cf486073980f88326154】初始化基础数据
+2026-12-17 01:36:33 [INFO] [ImageTool] 【4ec7b2faba6a2ce1ddad2c4ab8113913】生成主图阴影遮罩
+2026-12-17 01:36:33 [INFO] [ImageTool] 【7a32d60e0838cf486073980f88326154】初步计算背景图片大小
+2026-12-17 01:36:33 [INFO] [ImageTool] 【7a32d60e0838cf486073980f88326154】生成文本图片
+2026-12-17 01:36:33 [INFO] [ImageTool] 【4ec7b2faba6a2ce1ddad2c4ab8113913】图片合成...
+2026-12-17 01:36:33 [INFO] [ImageTool] 【7a32d60e0838cf486073980f88326154】生成主图
+2026-12-17 01:36:33 [INFO] [ImageTool] 【4ec7b2faba6a2ce1ddad2c4ab8113913】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/dens-u1-100.jpg
+2026-12-17 01:36:33 [INFO] [ImageTool] 【6bf40ec62bd0ae8fcc55b3aa0676041f】初始化基础数据
+2026-12-17 01:36:33 [INFO] [ImageTool] 【6bf40ec62bd0ae8fcc55b3aa0676041f】初步计算背景图片大小
+2026-12-17 01:36:33 [INFO] [ImageTool] 【6bf40ec62bd0ae8fcc55b3aa0676041f】生成文本图片
+2026-12-17 01:36:33 [INFO] [ImageTool] 【6bf40ec62bd0ae8fcc55b3aa0676041f】生成主图
+2026-12-17 01:36:33 [INFO] [ImageTool] 【7a32d60e0838cf486073980f88326154】计算内容高度
+2026-12-17 01:36:33 [INFO] [ImageTool] 【7a32d60e0838cf486073980f88326154】生成背景图
+2026-12-17 01:36:33 [INFO] [ImageTool] 【6bf40ec62bd0ae8fcc55b3aa0676041f】计算内容高度
+2026-12-17 01:36:33 [INFO] [ImageTool] 【6bf40ec62bd0ae8fcc55b3aa0676041f】生成背景图
+2026-12-17 01:36:33 [INFO] [ImageTool] 【7a32d60e0838cf486073980f88326154】生成主图阴影遮罩
+2026-12-17 01:36:33 [INFO] [ImageTool] 【7a32d60e0838cf486073980f88326154】图片合成...
+2026-12-17 01:36:34 [INFO] [ImageTool] 【7a32d60e0838cf486073980f88326154】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/dens-u1-2.jpg
+2026-12-17 01:36:34 [INFO] [ImageTool] 【7a2d15d812458997f4fd29cfedbe36c0】初始化基础数据
+2026-12-17 01:36:34 [INFO] [ImageTool] 【7a2d15d812458997f4fd29cfedbe36c0】初步计算背景图片大小
+2026-12-17 01:36:34 [INFO] [ImageTool] 【7a2d15d812458997f4fd29cfedbe36c0】生成文本图片
+2026-12-17 01:36:34 [INFO] [ImageTool] 【7a2d15d812458997f4fd29cfedbe36c0】生成主图
+2026-12-17 01:36:34 [INFO] [ImageTool] 【6bf40ec62bd0ae8fcc55b3aa0676041f】生成主图阴影遮罩
+2026-12-17 01:36:34 [INFO] [ImageTool] 【6bf40ec62bd0ae8fcc55b3aa0676041f】图片合成...
+2026-12-17 01:36:34 [INFO] [ImageTool] 【6bf40ec62bd0ae8fcc55b3aa0676041f】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/dens-u1-300.jpg
+2026-12-17 01:36:34 [INFO] [ImageTool] 【9d995d497c37fc90fde6b33f5915dbe5】初始化基础数据
+2026-12-17 01:36:34 [INFO] [ImageTool] 【9d995d497c37fc90fde6b33f5915dbe5】初步计算背景图片大小
+2026-12-17 01:36:34 [INFO] [ImageTool] 【9d995d497c37fc90fde6b33f5915dbe5】生成文本图片
+2026-12-17 01:36:34 [INFO] [ImageTool] 【7a2d15d812458997f4fd29cfedbe36c0】计算内容高度
+2026-12-17 01:36:34 [INFO] [ImageTool] 【7a2d15d812458997f4fd29cfedbe36c0】生成背景图
+2026-12-17 01:36:34 [INFO] [ImageTool] 【9d995d497c37fc90fde6b33f5915dbe5】生成主图
+2026-12-17 01:36:34 [INFO] [ImageTool] 【9d995d497c37fc90fde6b33f5915dbe5】计算内容高度
+2026-12-17 01:36:34 [INFO] [ImageTool] 【9d995d497c37fc90fde6b33f5915dbe5】生成背景图
+2026-12-17 01:36:34 [INFO] [ImageTool] 【7a2d15d812458997f4fd29cfedbe36c0】生成主图阴影遮罩
+2026-12-17 01:36:34 [INFO] [ImageTool] 【7a2d15d812458997f4fd29cfedbe36c0】图片合成...
+2026-12-17 01:36:34 [INFO] [ImageTool] 【7a2d15d812458997f4fd29cfedbe36c0】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/dens-u1-x1.jpg
+2026-12-17 01:36:34 [INFO] [ImageTool] 【a3c956860f7a07d827a7a489a497e913】初始化基础数据
+2026-12-17 01:36:34 [INFO] [ImageTool] 【a3c956860f7a07d827a7a489a497e913】初步计算背景图片大小
+2026-12-17 01:36:34 [INFO] [ImageTool] 【a3c956860f7a07d827a7a489a497e913】生成文本图片
+2026-12-17 01:36:34 [INFO] [ImageTool] 【a3c956860f7a07d827a7a489a497e913】生成主图
+2026-12-17 01:36:34 [INFO] [ImageTool] 【9d995d497c37fc90fde6b33f5915dbe5】生成主图阴影遮罩
+2026-12-17 01:36:34 [INFO] [ImageTool] 【9d995d497c37fc90fde6b33f5915dbe5】图片合成...
+2026-12-17 01:36:34 [INFO] [ImageTool] 【9d995d497c37fc90fde6b33f5915dbe5】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/dens-u1-y1.jpg
+2026-12-17 01:36:34 [INFO] [ImageTool] 【0a1428fa9ad4e2b6eeadf8188e23b8cd】初始化基础数据
+2026-12-17 01:36:34 [INFO] [ImageTool] 【a3c956860f7a07d827a7a489a497e913】计算内容高度
+2026-12-17 01:36:34 [INFO] [ImageTool] 【a3c956860f7a07d827a7a489a497e913】生成背景图
+2026-12-17 01:36:34 [INFO] [ImageTool] 【0a1428fa9ad4e2b6eeadf8188e23b8cd】初步计算背景图片大小
+2026-12-17 01:36:34 [INFO] [ImageTool] 【0a1428fa9ad4e2b6eeadf8188e23b8cd】生成文本图片
+2026-12-17 01:36:34 [INFO] [ImageTool] 【0a1428fa9ad4e2b6eeadf8188e23b8cd】生成主图
+2026-12-17 01:36:34 [INFO] [ImageTool] 【a3c956860f7a07d827a7a489a497e913】生成主图阴影遮罩
+2026-12-17 01:36:34 [INFO] [ImageTool] 【a3c956860f7a07d827a7a489a497e913】图片合成...
+2026-12-17 01:36:35 [INFO] [ImageTool] 【0a1428fa9ad4e2b6eeadf8188e23b8cd】计算内容高度
+2026-12-17 01:36:35 [INFO] [ImageTool] 【0a1428fa9ad4e2b6eeadf8188e23b8cd】生成背景图
+2026-12-17 01:36:35 [INFO] [ImageTool] 【a3c956860f7a07d827a7a489a497e913】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/dens-u2-300_4.jpg
+2026-12-17 01:36:35 [INFO] [ImageTool] 【1474cc15c80bf7bbff610e7cce0b0c90】初始化基础数据
+2026-12-17 01:36:35 [INFO] [ImageTool] 【1474cc15c80bf7bbff610e7cce0b0c90】初步计算背景图片大小
+2026-12-17 01:36:35 [INFO] [ImageTool] 【1474cc15c80bf7bbff610e7cce0b0c90】生成文本图片
+2026-12-17 01:36:35 [INFO] [ImageTool] 【1474cc15c80bf7bbff610e7cce0b0c90】生成主图
+2026-12-17 01:36:35 [INFO] [ImageTool] 【0a1428fa9ad4e2b6eeadf8188e23b8cd】生成主图阴影遮罩
+2026-12-17 01:36:35 [INFO] [ImageTool] 【1474cc15c80bf7bbff610e7cce0b0c90】计算内容高度
+2026-12-17 01:36:35 [INFO] [ImageTool] 【1474cc15c80bf7bbff610e7cce0b0c90】生成背景图
+2026-12-17 01:36:35 [INFO] [ImageTool] 【0a1428fa9ad4e2b6eeadf8188e23b8cd】图片合成...
+2026-12-17 01:36:35 [INFO] [ImageTool] 【0a1428fa9ad4e2b6eeadf8188e23b8cd】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/dens-u2-72_5.jpg
+2026-12-17 01:36:35 [INFO] [ImageTool] 【d3196325851e925478a6e1d6a0c9076a】初始化基础数据
+2026-12-17 01:36:35 [INFO] [ImageTool] 【d3196325851e925478a6e1d6a0c9076a】初步计算背景图片大小
+2026-12-17 01:36:35 [INFO] [ImageTool] 【d3196325851e925478a6e1d6a0c9076a】生成文本图片
+2026-12-17 01:36:35 [INFO] [ImageTool] 【1474cc15c80bf7bbff610e7cce0b0c90】生成主图阴影遮罩
+2026-12-17 01:36:35 [INFO] [ImageTool] 【d3196325851e925478a6e1d6a0c9076a】生成主图
+2026-12-17 01:36:36 [INFO] [ImageTool] 【1474cc15c80bf7bbff610e7cce0b0c90】图片合成...
+2026-12-17 01:36:36 [INFO] [ImageTool] 【d3196325851e925478a6e1d6a0c9076a】计算内容高度
+2026-12-17 01:36:36 [INFO] [ImageTool] 【d3196325851e925478a6e1d6a0c9076a】生成背景图
+2026-12-17 01:36:36 [INFO] [ImageTool] 【1474cc15c80bf7bbff610e7cce0b0c90】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/dens-u3-100.jpg
+2026-12-17 01:36:36 [INFO] [ImageTool] 【0257843890122d6d14a913338ad97004】初始化基础数据
+2026-12-17 01:36:37 [INFO] [ImageTool] 【0257843890122d6d14a913338ad97004】初步计算背景图片大小
+2026-12-17 01:36:37 [INFO] [ImageTool] 【0257843890122d6d14a913338ad97004】生成文本图片
+2026-12-17 01:36:37 [INFO] [ImageTool] 【0257843890122d6d14a913338ad97004】生成主图
+2026-12-17 01:36:37 [INFO] [ImageTool] 【d3196325851e925478a6e1d6a0c9076a】生成主图阴影遮罩
+2026-12-17 01:36:37 [INFO] [ImageTool] 【d3196325851e925478a6e1d6a0c9076a】图片合成...
+2026-12-17 01:36:37 [INFO] [ImageTool] 【0257843890122d6d14a913338ad97004】计算内容高度
+2026-12-17 01:36:37 [INFO] [ImageTool] 【0257843890122d6d14a913338ad97004】生成背景图
+2026-12-17 01:36:37 [INFO] [ImageTool] 【d3196325851e925478a6e1d6a0c9076a】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/dens-u3-300.jpg
+2026-12-17 01:36:37 [INFO] [ImageTool] 【6b35cdf325d049fea2f5cb09be5c6dd5】初始化基础数据
+2026-12-17 01:36:37 [INFO] [ImageTool] 【0257843890122d6d14a913338ad97004】生成主图阴影遮罩
+2026-12-17 01:36:37 [INFO] [ImageTool] 【6b35cdf325d049fea2f5cb09be5c6dd5】初步计算背景图片大小
+2026-12-17 01:36:37 [INFO] [ImageTool] 【6b35cdf325d049fea2f5cb09be5c6dd5】生成文本图片
+2026-12-17 01:36:37 [INFO] [ImageTool] 【6b35cdf325d049fea2f5cb09be5c6dd5】生成主图
+2026-12-17 01:36:37 [INFO] [ImageTool] 【0257843890122d6d14a913338ad97004】图片合成...
+2026-12-17 01:36:37 [INFO] [ImageTool] 【0257843890122d6d14a913338ad97004】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/dens-xy.jpg
+2026-12-17 01:36:37 [INFO] [ImageTool] 【c8edc829dd5ea12767a7a94c3faf0b20】初始化基础数据
+2026-12-17 01:36:37 [INFO] [ImageTool] 【c8edc829dd5ea12767a7a94c3faf0b20】初步计算背景图片大小
+2026-12-17 01:36:37 [INFO] [ImageTool] 【c8edc829dd5ea12767a7a94c3faf0b20】生成文本图片
+2026-12-17 01:36:37 [INFO] [ImageTool] 【6b35cdf325d049fea2f5cb09be5c6dd5】计算内容高度
+2026-12-17 01:36:37 [INFO] [ImageTool] 【6b35cdf325d049fea2f5cb09be5c6dd5】生成背景图
+2026-12-17 01:36:37 [INFO] [ImageTool] 【c8edc829dd5ea12767a7a94c3faf0b20】生成主图
+2026-12-17 01:36:38 [INFO] [ImageTool] 【c8edc829dd5ea12767a7a94c3faf0b20】计算内容高度
+2026-12-17 01:36:38 [INFO] [ImageTool] 【c8edc829dd5ea12767a7a94c3faf0b20】生成背景图
+2026-12-17 01:36:38 [INFO] [ImageTool] 【6b35cdf325d049fea2f5cb09be5c6dd5】生成主图阴影遮罩
+2026-12-17 01:36:38 [INFO] [ImageTool] 【6b35cdf325d049fea2f5cb09be5c6dd5】图片合成...
+2026-12-17 01:36:38 [INFO] [ImageTool] 【6b35cdf325d049fea2f5cb09be5c6dd5】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/dens-yx.jpg
+2026-12-17 01:36:38 [INFO] [ImageTool] 【f3b006df171f7cc96f022ddb296356ae】初始化基础数据
+2026-12-17 01:36:38 [INFO] [ImageTool] 【f3b006df171f7cc96f022ddb296356ae】初步计算背景图片大小
+2026-12-17 01:36:38 [INFO] [ImageTool] 【f3b006df171f7cc96f022ddb296356ae】生成文本图片
+2026-12-17 01:36:38 [INFO] [ImageTool] 【c8edc829dd5ea12767a7a94c3faf0b20】生成主图阴影遮罩
+2026-12-17 01:36:38 [INFO] [ImageTool] 【f3b006df171f7cc96f022ddb296356ae】生成主图
+2026-12-17 01:36:38 [INFO] [ImageTool] 【c8edc829dd5ea12767a7a94c3faf0b20】图片合成...
+2026-12-17 01:36:38 [INFO] [ImageTool] 【c8edc829dd5ea12767a7a94c3faf0b20】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ec-0.jpg
+2026-12-17 01:36:38 [INFO] [ImageTool] 【31109e7657dcd5acf73254039f6e7b19】初始化基础数据
+2026-12-17 01:36:38 [INFO] [ImageTool] 【31109e7657dcd5acf73254039f6e7b19】初步计算背景图片大小
+2026-12-17 01:36:38 [INFO] [ImageTool] 【31109e7657dcd5acf73254039f6e7b19】生成文本图片
+2026-12-17 01:36:38 [INFO] [ImageTool] 【f3b006df171f7cc96f022ddb296356ae】计算内容高度
+2026-12-17 01:36:38 [INFO] [ImageTool] 【f3b006df171f7cc96f022ddb296356ae】生成背景图
+2026-12-17 01:36:38 [INFO] [ImageTool] 【31109e7657dcd5acf73254039f6e7b19】生成主图
+2026-12-17 01:36:38 [INFO] [ImageTool] 【f3b006df171f7cc96f022ddb296356ae】生成主图阴影遮罩
+2026-12-17 01:36:38 [INFO] [ImageTool] 【31109e7657dcd5acf73254039f6e7b19】计算内容高度
+2026-12-17 01:36:38 [INFO] [ImageTool] 【31109e7657dcd5acf73254039f6e7b19】生成背景图
+2026-12-17 01:36:38 [INFO] [ImageTool] 【f3b006df171f7cc96f022ddb296356ae】图片合成...
+2026-12-17 01:36:39 [INFO] [ImageTool] 【f3b006df171f7cc96f022ddb296356ae】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ec-m0.jpg
+2026-12-17 01:36:39 [INFO] [ImageTool] 【f4f037913e33f3082b3e4cf1e6b987ed】初始化基础数据
+2026-12-17 01:36:39 [INFO] [ImageTool] 【f4f037913e33f3082b3e4cf1e6b987ed】初步计算背景图片大小
+2026-12-17 01:36:39 [INFO] [ImageTool] 【f4f037913e33f3082b3e4cf1e6b987ed】生成文本图片
+2026-12-17 01:36:39 [INFO] [ImageTool] 【31109e7657dcd5acf73254039f6e7b19】生成主图阴影遮罩
+2026-12-17 01:36:39 [INFO] [ImageTool] 【f4f037913e33f3082b3e4cf1e6b987ed】生成主图
+2026-12-17 01:36:39 [INFO] [ImageTool] 【31109e7657dcd5acf73254039f6e7b19】图片合成...
+2026-12-17 01:36:39 [INFO] [ImageTool] 【f4f037913e33f3082b3e4cf1e6b987ed】计算内容高度
+2026-12-17 01:36:39 [INFO] [ImageTool] 【f4f037913e33f3082b3e4cf1e6b987ed】生成背景图
+2026-12-17 01:36:39 [INFO] [ImageTool] 【31109e7657dcd5acf73254039f6e7b19】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ec-m0_3.jpg
+2026-12-17 01:36:39 [INFO] [ImageTool] 【8f6f1b277bfe25d66e89d19cd1501fe2】初始化基础数据
+2026-12-17 01:36:39 [INFO] [ImageTool] 【8f6f1b277bfe25d66e89d19cd1501fe2】初步计算背景图片大小
+2026-12-17 01:36:39 [INFO] [ImageTool] 【8f6f1b277bfe25d66e89d19cd1501fe2】生成文本图片
+2026-12-17 01:36:39 [INFO] [ImageTool] 【8f6f1b277bfe25d66e89d19cd1501fe2】生成主图
+2026-12-17 01:36:39 [INFO] [ImageTool] 【f4f037913e33f3082b3e4cf1e6b987ed】生成主图阴影遮罩
+2026-12-17 01:36:39 [INFO] [ImageTool] 【f4f037913e33f3082b3e4cf1e6b987ed】图片合成...
+2026-12-17 01:36:39 [INFO] [ImageTool] 【f4f037913e33f3082b3e4cf1e6b987ed】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ec-m1.jpg
+2026-12-17 01:36:39 [INFO] [ImageTool] 【4d3f6861f92bd67c0410e15b87bd16dd】初始化基础数据
+2026-12-17 01:36:39 [INFO] [ImageTool] 【4d3f6861f92bd67c0410e15b87bd16dd】初步计算背景图片大小
+2026-12-17 01:36:39 [INFO] [ImageTool] 【4d3f6861f92bd67c0410e15b87bd16dd】生成文本图片
+2026-12-17 01:36:39 [INFO] [ImageTool] 【8f6f1b277bfe25d66e89d19cd1501fe2】计算内容高度
+2026-12-17 01:36:39 [INFO] [ImageTool] 【8f6f1b277bfe25d66e89d19cd1501fe2】生成背景图
+2026-12-17 01:36:39 [INFO] [ImageTool] 【4d3f6861f92bd67c0410e15b87bd16dd】生成主图
+2026-12-17 01:36:39 [INFO] [ImageTool] 【4d3f6861f92bd67c0410e15b87bd16dd】计算内容高度
+2026-12-17 01:36:39 [INFO] [ImageTool] 【4d3f6861f92bd67c0410e15b87bd16dd】生成背景图
+2026-12-17 01:36:39 [INFO] [ImageTool] 【8f6f1b277bfe25d66e89d19cd1501fe2】生成主图阴影遮罩
+2026-12-17 01:36:39 [INFO] [ImageTool] 【8f6f1b277bfe25d66e89d19cd1501fe2】图片合成...
+2026-12-17 01:36:39 [INFO] [ImageTool] 【8f6f1b277bfe25d66e89d19cd1501fe2】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ec-m1_7.jpg
+2026-12-17 01:36:39 [INFO] [ImageTool] 【fd74e98c743dad24af7029fd567bc5cb】初始化基础数据
+2026-12-17 01:36:39 [INFO] [ImageTool] 【fd74e98c743dad24af7029fd567bc5cb】初步计算背景图片大小
+2026-12-17 01:36:39 [INFO] [ImageTool] 【fd74e98c743dad24af7029fd567bc5cb】生成文本图片
+2026-12-17 01:36:39 [INFO] [ImageTool] 【fd74e98c743dad24af7029fd567bc5cb】生成主图
+2026-12-17 01:36:39 [INFO] [ImageTool] 【4d3f6861f92bd67c0410e15b87bd16dd】生成主图阴影遮罩
+2026-12-17 01:36:39 [INFO] [ImageTool] 【4d3f6861f92bd67c0410e15b87bd16dd】图片合成...
+2026-12-17 01:36:40 [INFO] [ImageTool] 【4d3f6861f92bd67c0410e15b87bd16dd】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ec-m2.jpg
+2026-12-17 01:36:40 [INFO] [ImageTool] 【6aa120178d06773857a621e2ebc5c024】初始化基础数据
+2026-12-17 01:36:40 [INFO] [ImageTool] 【fd74e98c743dad24af7029fd567bc5cb】计算内容高度
+2026-12-17 01:36:40 [INFO] [ImageTool] 【fd74e98c743dad24af7029fd567bc5cb】生成背景图
+2026-12-17 01:36:40 [INFO] [ImageTool] 【6aa120178d06773857a621e2ebc5c024】初步计算背景图片大小
+2026-12-17 01:36:40 [INFO] [ImageTool] 【6aa120178d06773857a621e2ebc5c024】生成文本图片
+2026-12-17 01:36:40 [INFO] [ImageTool] 【6aa120178d06773857a621e2ebc5c024】生成主图
+2026-12-17 01:36:40 [INFO] [ImageTool] 【6aa120178d06773857a621e2ebc5c024】计算内容高度
+2026-12-17 01:36:40 [INFO] [ImageTool] 【6aa120178d06773857a621e2ebc5c024】生成背景图
+2026-12-17 01:36:40 [INFO] [ImageTool] 【fd74e98c743dad24af7029fd567bc5cb】生成主图阴影遮罩
+2026-12-17 01:36:40 [INFO] [ImageTool] 【6aa120178d06773857a621e2ebc5c024】生成主图阴影遮罩
+2026-12-17 01:36:40 [INFO] [ImageTool] 【fd74e98c743dad24af7029fd567bc5cb】图片合成...
+2026-12-17 01:36:40 [INFO] [ImageTool] 【fd74e98c743dad24af7029fd567bc5cb】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ec-p0_3.jpg
+2026-12-17 01:36:40 [INFO] [ImageTool] 【2fb88b103d4318c48b34f8a5459e5a28】初始化基础数据
+2026-12-17 01:36:41 [INFO] [ImageTool] 【6aa120178d06773857a621e2ebc5c024】图片合成...
+2026-12-17 01:36:41 [INFO] [ImageTool] 【2fb88b103d4318c48b34f8a5459e5a28】初步计算背景图片大小
+2026-12-17 01:36:41 [INFO] [ImageTool] 【2fb88b103d4318c48b34f8a5459e5a28】生成文本图片
+2026-12-17 01:36:41 [INFO] [ImageTool] 【6aa120178d06773857a621e2ebc5c024】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ec-p1.jpg
+2026-12-17 01:36:41 [INFO] [ImageTool] 【f325da020770bcb6e26d2e832d7f11bf】初始化基础数据
+2026-12-17 01:36:41 [INFO] [ImageTool] 【2fb88b103d4318c48b34f8a5459e5a28】生成主图
+2026-12-17 01:36:41 [INFO] [ImageTool] 【f325da020770bcb6e26d2e832d7f11bf】初步计算背景图片大小
+2026-12-17 01:36:41 [INFO] [ImageTool] 【f325da020770bcb6e26d2e832d7f11bf】生成文本图片
+2026-12-17 01:36:41 [INFO] [ImageTool] 【f325da020770bcb6e26d2e832d7f11bf】生成主图
+2026-12-17 01:36:41 [INFO] [ImageTool] 【2fb88b103d4318c48b34f8a5459e5a28】计算内容高度
+2026-12-17 01:36:41 [INFO] [ImageTool] 【2fb88b103d4318c48b34f8a5459e5a28】生成背景图
+2026-12-17 01:36:41 [INFO] [ImageTool] 【f325da020770bcb6e26d2e832d7f11bf】计算内容高度
+2026-12-17 01:36:41 [INFO] [ImageTool] 【f325da020770bcb6e26d2e832d7f11bf】生成背景图
+2026-12-17 01:36:41 [INFO] [ImageTool] 【2fb88b103d4318c48b34f8a5459e5a28】生成主图阴影遮罩
+2026-12-17 01:36:41 [INFO] [ImageTool] 【2fb88b103d4318c48b34f8a5459e5a28】图片合成...
+2026-12-17 01:36:41 [INFO] [ImageTool] 【2fb88b103d4318c48b34f8a5459e5a28】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ec-p1_7.jpg
+2026-12-17 01:36:41 [INFO] [ImageTool] 【741970c44ee817eb02a0c76e2c26d748】初始化基础数据
+2026-12-17 01:36:41 [INFO] [ImageTool] 【741970c44ee817eb02a0c76e2c26d748】初步计算背景图片大小
+2026-12-17 01:36:41 [INFO] [ImageTool] 【741970c44ee817eb02a0c76e2c26d748】生成文本图片
+2026-12-17 01:36:41 [INFO] [ImageTool] 【741970c44ee817eb02a0c76e2c26d748】生成主图
+2026-12-17 01:36:41 [INFO] [ImageTool] 【f325da020770bcb6e26d2e832d7f11bf】生成主图阴影遮罩
+2026-12-17 01:36:41 [INFO] [ImageTool] 【f325da020770bcb6e26d2e832d7f11bf】图片合成...
+2026-12-17 01:36:41 [INFO] [ImageTool] 【f325da020770bcb6e26d2e832d7f11bf】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ec-p2.jpg
+2026-12-17 01:36:41 [INFO] [ImageTool] 【57eee84947d4e2b28477825585634812】初始化基础数据
+2026-12-17 01:36:41 [INFO] [ImageTool] 【57eee84947d4e2b28477825585634812】初步计算背景图片大小
+2026-12-17 01:36:41 [INFO] [ImageTool] 【57eee84947d4e2b28477825585634812】生成文本图片
+2026-12-17 01:36:41 [INFO] [ImageTool] 【57eee84947d4e2b28477825585634812】生成主图
+2026-12-17 01:36:41 [INFO] [ImageTool] 【741970c44ee817eb02a0c76e2c26d748】计算内容高度
+2026-12-17 01:36:41 [INFO] [ImageTool] 【741970c44ee817eb02a0c76e2c26d748】生成背景图
+2026-12-17 01:36:41 [INFO] [ImageTool] 【57eee84947d4e2b28477825585634812】计算内容高度
+2026-12-17 01:36:41 [INFO] [ImageTool] 【57eee84947d4e2b28477825585634812】生成背景图
+2026-12-17 01:36:41 [INFO] [ImageTool] 【741970c44ee817eb02a0c76e2c26d748】生成主图阴影遮罩
+2026-12-17 01:36:41 [INFO] [ImageTool] 【741970c44ee817eb02a0c76e2c26d748】图片合成...
+2026-12-17 01:36:41 [INFO] [ImageTool] 【741970c44ee817eb02a0c76e2c26d748】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ec2-1_2.jpg
+2026-12-17 01:36:42 [INFO] [ImageTool] 【ac9394b8a1ee4dc64e62ab6675971e64】初始化基础数据
+2026-12-17 01:36:42 [INFO] [ImageTool] 【ac9394b8a1ee4dc64e62ab6675971e64】初步计算背景图片大小
+2026-12-17 01:36:42 [INFO] [ImageTool] 【ac9394b8a1ee4dc64e62ab6675971e64】生成文本图片
+2026-12-17 01:36:42 [INFO] [ImageTool] 【ac9394b8a1ee4dc64e62ab6675971e64】生成主图
+2026-12-17 01:36:42 [INFO] [ImageTool] 【57eee84947d4e2b28477825585634812】生成主图阴影遮罩
+2026-12-17 01:36:42 [INFO] [ImageTool] 【57eee84947d4e2b28477825585634812】图片合成...
+2026-12-17 01:36:42 [INFO] [ImageTool] 【57eee84947d4e2b28477825585634812】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ec2-1_3.jpg
+2026-12-17 01:36:42 [INFO] [ImageTool] 【e78700f58ae553933c5a6dd0db7ea742】初始化基础数据
+2026-12-17 01:36:42 [INFO] [ImageTool] 【e78700f58ae553933c5a6dd0db7ea742】初步计算背景图片大小
+2026-12-17 01:36:42 [INFO] [ImageTool] 【e78700f58ae553933c5a6dd0db7ea742】生成文本图片
+2026-12-17 01:36:42 [INFO] [ImageTool] 【e78700f58ae553933c5a6dd0db7ea742】生成主图
+2026-12-17 01:36:42 [INFO] [ImageTool] 【ac9394b8a1ee4dc64e62ab6675971e64】计算内容高度
+2026-12-17 01:36:42 [INFO] [ImageTool] 【ac9394b8a1ee4dc64e62ab6675971e64】生成背景图
+2026-12-17 01:36:42 [INFO] [ImageTool] 【e78700f58ae553933c5a6dd0db7ea742】计算内容高度
+2026-12-17 01:36:42 [INFO] [ImageTool] 【e78700f58ae553933c5a6dd0db7ea742】生成背景图
+2026-12-17 01:36:42 [INFO] [ImageTool] 【ac9394b8a1ee4dc64e62ab6675971e64】生成主图阴影遮罩
+2026-12-17 01:36:42 [INFO] [ImageTool] 【ac9394b8a1ee4dc64e62ab6675971e64】图片合成...
+2026-12-17 01:36:42 [INFO] [ImageTool] 【ac9394b8a1ee4dc64e62ab6675971e64】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ec2-1_4.jpg
+2026-12-17 01:36:42 [INFO] [ImageTool] 【f2cb4d98833ccadabe4dfdf4cfed74eb】初始化基础数据
+2026-12-17 01:36:42 [INFO] [ImageTool] 【f2cb4d98833ccadabe4dfdf4cfed74eb】初步计算背景图片大小
+2026-12-17 01:36:42 [INFO] [ImageTool] 【f2cb4d98833ccadabe4dfdf4cfed74eb】生成文本图片
+2026-12-17 01:36:42 [INFO] [ImageTool] 【f2cb4d98833ccadabe4dfdf4cfed74eb】生成主图
+2026-12-17 01:36:42 [INFO] [ImageTool] 【e78700f58ae553933c5a6dd0db7ea742】生成主图阴影遮罩
+2026-12-17 01:36:42 [INFO] [ImageTool] 【e78700f58ae553933c5a6dd0db7ea742】图片合成...
+2026-12-17 01:36:42 [INFO] [ImageTool] 【f2cb4d98833ccadabe4dfdf4cfed74eb】计算内容高度
+2026-12-17 01:36:42 [INFO] [ImageTool] 【f2cb4d98833ccadabe4dfdf4cfed74eb】生成背景图
+2026-12-17 01:36:42 [INFO] [ImageTool] 【e78700f58ae553933c5a6dd0db7ea742】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ec2-1_6.jpg
+2026-12-17 01:36:42 [INFO] [ImageTool] 【3846ca1859c6790cb9469bb67daed72c】初始化基础数据
+2026-12-17 01:36:43 [INFO] [ImageTool] 【3846ca1859c6790cb9469bb67daed72c】初步计算背景图片大小
+2026-12-17 01:36:43 [INFO] [ImageTool] 【3846ca1859c6790cb9469bb67daed72c】生成文本图片
+2026-12-17 01:36:43 [INFO] [ImageTool] 【3846ca1859c6790cb9469bb67daed72c】生成主图
+2026-12-17 01:36:43 [INFO] [ImageTool] 【3846ca1859c6790cb9469bb67daed72c】计算内容高度
+2026-12-17 01:36:43 [INFO] [ImageTool] 【3846ca1859c6790cb9469bb67daed72c】生成背景图
+2026-12-17 01:36:43 [INFO] [ImageTool] 【f2cb4d98833ccadabe4dfdf4cfed74eb】生成主图阴影遮罩
+2026-12-17 01:36:43 [INFO] [ImageTool] 【f2cb4d98833ccadabe4dfdf4cfed74eb】图片合成...
+2026-12-17 01:36:43 [INFO] [ImageTool] 【f2cb4d98833ccadabe4dfdf4cfed74eb】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ec2-2_3.jpg
+2026-12-17 01:36:43 [INFO] [ImageTool] 【1ce142132d988b3eca4904267800b9fb】初始化基础数据
+2026-12-17 01:36:43 [INFO] [ImageTool] 【3846ca1859c6790cb9469bb67daed72c】生成主图阴影遮罩
+2026-12-17 01:36:43 [INFO] [ImageTool] 【1ce142132d988b3eca4904267800b9fb】初步计算背景图片大小
+2026-12-17 01:36:43 [INFO] [ImageTool] 【1ce142132d988b3eca4904267800b9fb】生成文本图片
+2026-12-17 01:36:43 [INFO] [ImageTool] 【3846ca1859c6790cb9469bb67daed72c】图片合成...
+2026-12-17 01:36:43 [INFO] [ImageTool] 【3846ca1859c6790cb9469bb67daed72c】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ec2-3_2.jpg
+2026-12-17 01:36:43 [INFO] [ImageTool] 【3a98c50211ca1252e04e59b612f197b6】初始化基础数据
+2026-12-17 01:36:44 [INFO] [ImageTool] 【3a98c50211ca1252e04e59b612f197b6】初步计算背景图片大小
+2026-12-17 01:36:44 [INFO] [ImageTool] 【3a98c50211ca1252e04e59b612f197b6】生成文本图片
+2026-12-17 01:36:44 [INFO] [ImageTool] 【1ce142132d988b3eca4904267800b9fb】生成主图
+2026-12-17 01:36:44 [INFO] [ImageTool] 【3a98c50211ca1252e04e59b612f197b6】生成主图
+2026-12-17 01:36:44 [INFO] [ImageTool] 【1ce142132d988b3eca4904267800b9fb】计算内容高度
+2026-12-17 01:36:44 [INFO] [ImageTool] 【1ce142132d988b3eca4904267800b9fb】生成背景图
+2026-12-17 01:36:44 [INFO] [ImageTool] 【3a98c50211ca1252e04e59b612f197b6】计算内容高度
+2026-12-17 01:36:44 [INFO] [ImageTool] 【3a98c50211ca1252e04e59b612f197b6】生成背景图
+2026-12-17 01:36:44 [INFO] [ImageTool] 【1ce142132d988b3eca4904267800b9fb】生成主图阴影遮罩
+2026-12-17 01:36:44 [INFO] [ImageTool] 【1ce142132d988b3eca4904267800b9fb】图片合成...
+2026-12-17 01:36:44 [INFO] [ImageTool] 【1ce142132d988b3eca4904267800b9fb】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ec2-4_3.jpg
+2026-12-17 01:36:44 [INFO] [ImageTool] 【b1ada3db4f814e90baf54b1331d94a7e】初始化基础数据
+2026-12-17 01:36:44 [INFO] [ImageTool] 【b1ada3db4f814e90baf54b1331d94a7e】初步计算背景图片大小
+2026-12-17 01:36:44 [INFO] [ImageTool] 【b1ada3db4f814e90baf54b1331d94a7e】生成文本图片
+2026-12-17 01:36:44 [INFO] [ImageTool] 【3a98c50211ca1252e04e59b612f197b6】生成主图阴影遮罩
+2026-12-17 01:36:44 [INFO] [ImageTool] 【b1ada3db4f814e90baf54b1331d94a7e】生成主图
+2026-12-17 01:36:44 [INFO] [ImageTool] 【3a98c50211ca1252e04e59b612f197b6】图片合成...
+2026-12-17 01:36:44 [INFO] [ImageTool] 【3a98c50211ca1252e04e59b612f197b6】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ec2-5_3.jpg
+2026-12-17 01:36:44 [INFO] [ImageTool] 【b11a0ed5b1b3d979b8549d8d3a5a069f】初始化基础数据
+2026-12-17 01:36:44 [INFO] [ImageTool] 【b11a0ed5b1b3d979b8549d8d3a5a069f】初步计算背景图片大小
+2026-12-17 01:36:44 [INFO] [ImageTool] 【b11a0ed5b1b3d979b8549d8d3a5a069f】生成文本图片
+2026-12-17 01:36:44 [INFO] [ImageTool] 【b11a0ed5b1b3d979b8549d8d3a5a069f】生成主图
+2026-12-17 01:36:44 [INFO] [ImageTool] 【b1ada3db4f814e90baf54b1331d94a7e】计算内容高度
+2026-12-17 01:36:44 [INFO] [ImageTool] 【b1ada3db4f814e90baf54b1331d94a7e】生成背景图
+2026-12-17 01:36:44 [INFO] [ImageTool] 【b1ada3db4f814e90baf54b1331d94a7e】生成主图阴影遮罩
+2026-12-17 01:36:44 [INFO] [ImageTool] 【b11a0ed5b1b3d979b8549d8d3a5a069f】计算内容高度
+2026-12-17 01:36:44 [INFO] [ImageTool] 【b11a0ed5b1b3d979b8549d8d3a5a069f】生成背景图
+2026-12-17 01:36:44 [INFO] [ImageTool] 【b1ada3db4f814e90baf54b1331d94a7e】图片合成...
+2026-12-17 01:36:44 [INFO] [ImageTool] 【b1ada3db4f814e90baf54b1331d94a7e】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ec2-7_3.jpg
+2026-12-17 01:36:44 [INFO] [ImageTool] 【a243823d7c4d42b101b3feb7e92b5416】初始化基础数据
+2026-12-17 01:36:44 [INFO] [ImageTool] 【a243823d7c4d42b101b3feb7e92b5416】初步计算背景图片大小
+2026-12-17 01:36:44 [INFO] [ImageTool] 【a243823d7c4d42b101b3feb7e92b5416】生成文本图片
+2026-12-17 01:36:44 [INFO] [ImageTool] 【a243823d7c4d42b101b3feb7e92b5416】生成主图
+2026-12-17 01:36:45 [INFO] [ImageTool] 【b11a0ed5b1b3d979b8549d8d3a5a069f】生成主图阴影遮罩
+2026-12-17 01:36:45 [INFO] [ImageTool] 【b11a0ed5b1b3d979b8549d8d3a5a069f】图片合成...
+2026-12-17 01:36:45 [INFO] [ImageTool] 【a243823d7c4d42b101b3feb7e92b5416】计算内容高度
+2026-12-17 01:36:45 [INFO] [ImageTool] 【a243823d7c4d42b101b3feb7e92b5416】生成背景图
+2026-12-17 01:36:45 [INFO] [ImageTool] 【b11a0ed5b1b3d979b8549d8d3a5a069f】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ec2-m1_2.jpg
+2026-12-17 01:36:45 [INFO] [ImageTool] 【6e70b0beca0612ad1a3104978e68e97d】初始化基础数据
+2026-12-17 01:36:45 [INFO] [ImageTool] 【6e70b0beca0612ad1a3104978e68e97d】初步计算背景图片大小
+2026-12-17 01:36:45 [INFO] [ImageTool] 【6e70b0beca0612ad1a3104978e68e97d】生成文本图片
+2026-12-17 01:36:45 [INFO] [ImageTool] 【6e70b0beca0612ad1a3104978e68e97d】生成主图
+2026-12-17 01:36:45 [INFO] [ImageTool] 【a243823d7c4d42b101b3feb7e92b5416】生成主图阴影遮罩
+2026-12-17 01:36:45 [INFO] [ImageTool] 【a243823d7c4d42b101b3feb7e92b5416】图片合成...
+2026-12-17 01:36:45 [INFO] [ImageTool] 【a243823d7c4d42b101b3feb7e92b5416】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ec2-m1_3.jpg
+2026-12-17 01:36:45 [INFO] [ImageTool] 【28e5b30a0fff7e494ed89bbea98db416】初始化基础数据
+2026-12-17 01:36:45 [INFO] [ImageTool] 【6e70b0beca0612ad1a3104978e68e97d】计算内容高度
+2026-12-17 01:36:45 [INFO] [ImageTool] 【6e70b0beca0612ad1a3104978e68e97d】生成背景图
+2026-12-17 01:36:45 [INFO] [ImageTool] 【28e5b30a0fff7e494ed89bbea98db416】初步计算背景图片大小
+2026-12-17 01:36:45 [INFO] [ImageTool] 【28e5b30a0fff7e494ed89bbea98db416】生成文本图片
+2026-12-17 01:36:45 [INFO] [ImageTool] 【28e5b30a0fff7e494ed89bbea98db416】生成主图
+2026-12-17 01:36:45 [INFO] [ImageTool] 【6e70b0beca0612ad1a3104978e68e97d】生成主图阴影遮罩
+2026-12-17 01:36:45 [INFO] [ImageTool] 【6e70b0beca0612ad1a3104978e68e97d】图片合成...
+2026-12-17 01:36:45 [INFO] [ImageTool] 【28e5b30a0fff7e494ed89bbea98db416】计算内容高度
+2026-12-17 01:36:45 [INFO] [ImageTool] 【28e5b30a0fff7e494ed89bbea98db416】生成背景图
+2026-12-17 01:36:45 [INFO] [ImageTool] 【6e70b0beca0612ad1a3104978e68e97d】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ec2-m2_3.jpg
+2026-12-17 01:36:45 [INFO] [ImageTool] 【2a79277284bf4ce61366009ebad2f48b】初始化基础数据
+2026-12-17 01:36:45 [INFO] [ImageTool] 【2a79277284bf4ce61366009ebad2f48b】初步计算背景图片大小
+2026-12-17 01:36:45 [INFO] [ImageTool] 【2a79277284bf4ce61366009ebad2f48b】生成文本图片
+2026-12-17 01:36:45 [INFO] [ImageTool] 【2a79277284bf4ce61366009ebad2f48b】生成主图
+2026-12-17 01:36:45 [INFO] [ImageTool] 【28e5b30a0fff7e494ed89bbea98db416】生成主图阴影遮罩
+2026-12-17 01:36:45 [INFO] [ImageTool] 【28e5b30a0fff7e494ed89bbea98db416】图片合成...
+2026-12-17 01:36:45 [INFO] [ImageTool] 【2a79277284bf4ce61366009ebad2f48b】计算内容高度
+2026-12-17 01:36:45 [INFO] [ImageTool] 【2a79277284bf4ce61366009ebad2f48b】生成背景图
+2026-12-17 01:36:45 [INFO] [ImageTool] 【28e5b30a0fff7e494ed89bbea98db416】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/eprog-0.jpg
+2026-12-17 01:36:45 [INFO] [ImageTool] 【0611f3f95da2e7c1f9315c19dbcc13ff】初始化基础数据
+2026-12-17 01:36:45 [INFO] [ImageTool] 【0611f3f95da2e7c1f9315c19dbcc13ff】初步计算背景图片大小
+2026-12-17 01:36:45 [INFO] [ImageTool] 【0611f3f95da2e7c1f9315c19dbcc13ff】生成文本图片
+2026-12-17 01:36:45 [INFO] [ImageTool] 【0611f3f95da2e7c1f9315c19dbcc13ff】生成主图
+2026-12-17 01:36:46 [INFO] [ImageTool] 【2a79277284bf4ce61366009ebad2f48b】生成主图阴影遮罩
+2026-12-17 01:36:46 [INFO] [ImageTool] 【0611f3f95da2e7c1f9315c19dbcc13ff】计算内容高度
+2026-12-17 01:36:46 [INFO] [ImageTool] 【0611f3f95da2e7c1f9315c19dbcc13ff】生成背景图
+2026-12-17 01:36:46 [INFO] [ImageTool] 【2a79277284bf4ce61366009ebad2f48b】图片合成...
+2026-12-17 01:36:46 [INFO] [ImageTool] 【2a79277284bf4ce61366009ebad2f48b】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/eprog-1.jpg
+2026-12-17 01:36:46 [INFO] [ImageTool] 【f386b38a1146b57097fd811d613d541f】初始化基础数据
+2026-12-17 01:36:46 [INFO] [ImageTool] 【f386b38a1146b57097fd811d613d541f】初步计算背景图片大小
+2026-12-17 01:36:46 [INFO] [ImageTool] 【f386b38a1146b57097fd811d613d541f】生成文本图片
+2026-12-17 01:36:46 [INFO] [ImageTool] 【f386b38a1146b57097fd811d613d541f】生成主图
+2026-12-17 01:36:46 [INFO] [ImageTool] 【0611f3f95da2e7c1f9315c19dbcc13ff】生成主图阴影遮罩
+2026-12-17 01:36:46 [INFO] [ImageTool] 【0611f3f95da2e7c1f9315c19dbcc13ff】图片合成...
+2026-12-17 01:36:46 [INFO] [ImageTool] 【0611f3f95da2e7c1f9315c19dbcc13ff】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/eprog-2.jpg
+2026-12-17 01:36:46 [INFO] [ImageTool] 【e79475cc435d14f95123d06ba48fa318】初始化基础数据
+2026-12-17 01:36:46 [INFO] [ImageTool] 【e79475cc435d14f95123d06ba48fa318】初步计算背景图片大小
+2026-12-17 01:36:46 [INFO] [ImageTool] 【e79475cc435d14f95123d06ba48fa318】生成文本图片
+2026-12-17 01:36:46 [INFO] [ImageTool] 【f386b38a1146b57097fd811d613d541f】计算内容高度
+2026-12-17 01:36:46 [INFO] [ImageTool] 【f386b38a1146b57097fd811d613d541f】生成背景图
+2026-12-17 01:36:46 [INFO] [ImageTool] 【e79475cc435d14f95123d06ba48fa318】生成主图
+2026-12-17 01:36:46 [INFO] [ImageTool] 【e79475cc435d14f95123d06ba48fa318】计算内容高度
+2026-12-17 01:36:46 [INFO] [ImageTool] 【e79475cc435d14f95123d06ba48fa318】生成背景图
+2026-12-17 01:36:46 [INFO] [ImageTool] 【f386b38a1146b57097fd811d613d541f】生成主图阴影遮罩
+2026-12-17 01:36:46 [INFO] [ImageTool] 【f386b38a1146b57097fd811d613d541f】图片合成...
+2026-12-17 01:36:46 [INFO] [ImageTool] 【f386b38a1146b57097fd811d613d541f】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/eprog-3.jpg
+2026-12-17 01:36:46 [INFO] [ImageTool] 【1d2bc1bddf32b7a12e2634bf24047c24】初始化基础数据
+2026-12-17 01:36:46 [INFO] [ImageTool] 【1d2bc1bddf32b7a12e2634bf24047c24】初步计算背景图片大小
+2026-12-17 01:36:46 [INFO] [ImageTool] 【1d2bc1bddf32b7a12e2634bf24047c24】生成文本图片
+2026-12-17 01:36:46 [INFO] [ImageTool] 【1d2bc1bddf32b7a12e2634bf24047c24】生成主图
+2026-12-17 01:36:46 [INFO] [ImageTool] 【e79475cc435d14f95123d06ba48fa318】生成主图阴影遮罩
+2026-12-17 01:36:46 [INFO] [ImageTool] 【e79475cc435d14f95123d06ba48fa318】图片合成...
+2026-12-17 01:36:46 [INFO] [ImageTool] 【e79475cc435d14f95123d06ba48fa318】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/eprog-4.jpg
+2026-12-17 01:36:46 [INFO] [ImageTool] 【6198f6f20e4a58e6cbb71f4dcffcce44】初始化基础数据
+2026-12-17 01:36:46 [INFO] [ImageTool] 【6198f6f20e4a58e6cbb71f4dcffcce44】初步计算背景图片大小
+2026-12-17 01:36:46 [INFO] [ImageTool] 【6198f6f20e4a58e6cbb71f4dcffcce44】生成文本图片
+2026-12-17 01:36:46 [INFO] [ImageTool] 【1d2bc1bddf32b7a12e2634bf24047c24】计算内容高度
+2026-12-17 01:36:46 [INFO] [ImageTool] 【1d2bc1bddf32b7a12e2634bf24047c24】生成背景图
+2026-12-17 01:36:46 [INFO] [ImageTool] 【6198f6f20e4a58e6cbb71f4dcffcce44】生成主图
+2026-12-17 01:36:46 [INFO] [ImageTool] 【6198f6f20e4a58e6cbb71f4dcffcce44】计算内容高度
+2026-12-17 01:36:46 [INFO] [ImageTool] 【6198f6f20e4a58e6cbb71f4dcffcce44】生成背景图
+2026-12-17 01:36:47 [INFO] [ImageTool] 【1d2bc1bddf32b7a12e2634bf24047c24】生成主图阴影遮罩
+2026-12-17 01:36:47 [INFO] [ImageTool] 【1d2bc1bddf32b7a12e2634bf24047c24】图片合成...
+2026-12-17 01:36:47 [INFO] [ImageTool] 【1d2bc1bddf32b7a12e2634bf24047c24】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/eprog-5.jpg
+2026-12-17 01:36:47 [INFO] [ImageTool] 【f55c881fa0d4c14544cdf4ffe075a068】初始化基础数据
+2026-12-17 01:36:47 [INFO] [ImageTool] 【f55c881fa0d4c14544cdf4ffe075a068】初步计算背景图片大小
+2026-12-17 01:36:47 [INFO] [ImageTool] 【f55c881fa0d4c14544cdf4ffe075a068】生成文本图片
+2026-12-17 01:36:47 [INFO] [ImageTool] 【f55c881fa0d4c14544cdf4ffe075a068】生成主图
+2026-12-17 01:36:47 [INFO] [ImageTool] 【6198f6f20e4a58e6cbb71f4dcffcce44】生成主图阴影遮罩
+2026-12-17 01:36:47 [INFO] [ImageTool] 【6198f6f20e4a58e6cbb71f4dcffcce44】图片合成...
+2026-12-17 01:36:47 [INFO] [ImageTool] 【6198f6f20e4a58e6cbb71f4dcffcce44】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/eprog-6.jpg
+2026-12-17 01:36:47 [INFO] [ImageTool] 【5d3d00ac1ee96c3000c669480957dc7a】初始化基础数据
+2026-12-17 01:36:47 [INFO] [ImageTool] 【5d3d00ac1ee96c3000c669480957dc7a】初步计算背景图片大小
+2026-12-17 01:36:47 [INFO] [ImageTool] 【5d3d00ac1ee96c3000c669480957dc7a】生成文本图片
+2026-12-17 01:36:47 [INFO] [ImageTool] 【5d3d00ac1ee96c3000c669480957dc7a】生成主图
+2026-12-17 01:36:47 [INFO] [ImageTool] 【f55c881fa0d4c14544cdf4ffe075a068】计算内容高度
+2026-12-17 01:36:47 [INFO] [ImageTool] 【f55c881fa0d4c14544cdf4ffe075a068】生成背景图
+2026-12-17 01:36:47 [INFO] [ImageTool] 【5d3d00ac1ee96c3000c669480957dc7a】计算内容高度
+2026-12-17 01:36:47 [INFO] [ImageTool] 【5d3d00ac1ee96c3000c669480957dc7a】生成背景图
+2026-12-17 01:36:47 [INFO] [ImageTool] 【f55c881fa0d4c14544cdf4ffe075a068】生成主图阴影遮罩
+2026-12-17 01:36:47 [INFO] [ImageTool] 【f55c881fa0d4c14544cdf4ffe075a068】图片合成...
+2026-12-17 01:36:47 [INFO] [ImageTool] 【f55c881fa0d4c14544cdf4ffe075a068】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/eprog-7.jpg
+2026-12-17 01:36:47 [INFO] [ImageTool] 【90b32fc0bed1cfe5f8eed05fbcfb76af】初始化基础数据
+2026-12-17 01:36:47 [INFO] [ImageTool] 【90b32fc0bed1cfe5f8eed05fbcfb76af】初步计算背景图片大小
+2026-12-17 01:36:47 [INFO] [ImageTool] 【90b32fc0bed1cfe5f8eed05fbcfb76af】生成文本图片
+2026-12-17 01:36:47 [INFO] [ImageTool] 【90b32fc0bed1cfe5f8eed05fbcfb76af】生成主图
+2026-12-17 01:36:47 [INFO] [ImageTool] 【5d3d00ac1ee96c3000c669480957dc7a】生成主图阴影遮罩
+2026-12-17 01:36:47 [INFO] [ImageTool] 【5d3d00ac1ee96c3000c669480957dc7a】图片合成...
+2026-12-17 01:36:47 [INFO] [ImageTool] 【5d3d00ac1ee96c3000c669480957dc7a】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/eprog-8.jpg
+2026-12-17 01:36:47 [INFO] [ImageTool] 【f89abc7430d233e7b79cfb4cf40a4e17】初始化基础数据
+2026-12-17 01:36:47 [INFO] [ImageTool] 【f89abc7430d233e7b79cfb4cf40a4e17】初步计算背景图片大小
+2026-12-17 01:36:47 [INFO] [ImageTool] 【f89abc7430d233e7b79cfb4cf40a4e17】生成文本图片
+2026-12-17 01:36:47 [INFO] [ImageTool] 【90b32fc0bed1cfe5f8eed05fbcfb76af】计算内容高度
+2026-12-17 01:36:47 [INFO] [ImageTool] 【90b32fc0bed1cfe5f8eed05fbcfb76af】生成背景图
+2026-12-17 01:36:47 [INFO] [ImageTool] 【f89abc7430d233e7b79cfb4cf40a4e17】生成主图
+2026-12-17 01:36:48 [INFO] [ImageTool] 【f89abc7430d233e7b79cfb4cf40a4e17】计算内容高度
+2026-12-17 01:36:48 [INFO] [ImageTool] 【f89abc7430d233e7b79cfb4cf40a4e17】生成背景图
+2026-12-17 01:36:48 [INFO] [ImageTool] 【90b32fc0bed1cfe5f8eed05fbcfb76af】生成主图阴影遮罩
+2026-12-17 01:36:48 [INFO] [ImageTool] 【90b32fc0bed1cfe5f8eed05fbcfb76af】图片合成...
+2026-12-17 01:36:48 [INFO] [ImageTool] 【90b32fc0bed1cfe5f8eed05fbcfb76af】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/eprog-9.jpg
+2026-12-17 01:36:48 [INFO] [ImageTool] 【51ba7c45f4554a799b79746a4ebc2c80】初始化基础数据
+2026-12-17 01:36:48 [INFO] [ImageTool] 【f89abc7430d233e7b79cfb4cf40a4e17】生成主图阴影遮罩
+2026-12-17 01:36:48 [INFO] [ImageTool] 【51ba7c45f4554a799b79746a4ebc2c80】初步计算背景图片大小
+2026-12-17 01:36:48 [INFO] [ImageTool] 【51ba7c45f4554a799b79746a4ebc2c80】生成文本图片
+2026-12-17 01:36:48 [INFO] [ImageTool] 【f89abc7430d233e7b79cfb4cf40a4e17】图片合成...
+2026-12-17 01:36:48 [INFO] [ImageTool] 【51ba7c45f4554a799b79746a4ebc2c80】生成主图
+2026-12-17 01:36:48 [INFO] [ImageTool] 【f89abc7430d233e7b79cfb4cf40a4e17】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et-0_3.jpg
+2026-12-17 01:36:48 [INFO] [ImageTool] 【6261ca52b9ba8b5a691734b4bb773825】初始化基础数据
+2026-12-17 01:36:48 [INFO] [ImageTool] 【6261ca52b9ba8b5a691734b4bb773825】初步计算背景图片大小
+2026-12-17 01:36:48 [INFO] [ImageTool] 【6261ca52b9ba8b5a691734b4bb773825】生成文本图片
+2026-12-17 01:36:48 [INFO] [ImageTool] 【6261ca52b9ba8b5a691734b4bb773825】生成主图
+2026-12-17 01:36:48 [INFO] [ImageTool] 【51ba7c45f4554a799b79746a4ebc2c80】计算内容高度
+2026-12-17 01:36:48 [INFO] [ImageTool] 【51ba7c45f4554a799b79746a4ebc2c80】生成背景图
+2026-12-17 01:36:48 [INFO] [ImageTool] 【6261ca52b9ba8b5a691734b4bb773825】计算内容高度
+2026-12-17 01:36:48 [INFO] [ImageTool] 【6261ca52b9ba8b5a691734b4bb773825】生成背景图
+2026-12-17 01:36:48 [INFO] [ImageTool] 【51ba7c45f4554a799b79746a4ebc2c80】生成主图阴影遮罩
+2026-12-17 01:36:48 [INFO] [ImageTool] 【51ba7c45f4554a799b79746a4ebc2c80】图片合成...
+2026-12-17 01:36:48 [INFO] [ImageTool] 【51ba7c45f4554a799b79746a4ebc2c80】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et-1.jpg
+2026-12-17 01:36:48 [INFO] [ImageTool] 【5bac64479ba8aba46373f834e536e9e1】初始化基础数据
+2026-12-17 01:36:48 [INFO] [ImageTool] 【5bac64479ba8aba46373f834e536e9e1】初步计算背景图片大小
+2026-12-17 01:36:48 [INFO] [ImageTool] 【5bac64479ba8aba46373f834e536e9e1】生成文本图片
+2026-12-17 01:36:48 [INFO] [ImageTool] 【5bac64479ba8aba46373f834e536e9e1】生成主图
+2026-12-17 01:36:48 [INFO] [ImageTool] 【6261ca52b9ba8b5a691734b4bb773825】生成主图阴影遮罩
+2026-12-17 01:36:48 [INFO] [ImageTool] 【6261ca52b9ba8b5a691734b4bb773825】图片合成...
+2026-12-17 01:36:48 [INFO] [ImageTool] 【6261ca52b9ba8b5a691734b4bb773825】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et-1_250.jpg
+2026-12-17 01:36:48 [INFO] [ImageTool] 【e5af69963dc392bebd10fc6bae3d9bc5】初始化基础数据
+2026-12-17 01:36:48 [INFO] [ImageTool] 【e5af69963dc392bebd10fc6bae3d9bc5】初步计算背景图片大小
+2026-12-17 01:36:48 [INFO] [ImageTool] 【e5af69963dc392bebd10fc6bae3d9bc5】生成文本图片
+2026-12-17 01:36:48 [INFO] [ImageTool] 【e5af69963dc392bebd10fc6bae3d9bc5】生成主图
+2026-12-17 01:36:48 [INFO] [ImageTool] 【5bac64479ba8aba46373f834e536e9e1】计算内容高度
+2026-12-17 01:36:48 [INFO] [ImageTool] 【5bac64479ba8aba46373f834e536e9e1】生成背景图
+2026-12-17 01:36:48 [INFO] [ImageTool] 【e5af69963dc392bebd10fc6bae3d9bc5】计算内容高度
+2026-12-17 01:36:48 [INFO] [ImageTool] 【e5af69963dc392bebd10fc6bae3d9bc5】生成背景图
+2026-12-17 01:36:48 [INFO] [ImageTool] 【5bac64479ba8aba46373f834e536e9e1】生成主图阴影遮罩
+2026-12-17 01:36:48 [INFO] [ImageTool] 【5bac64479ba8aba46373f834e536e9e1】图片合成...
+2026-12-17 01:36:48 [INFO] [ImageTool] 【5bac64479ba8aba46373f834e536e9e1】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et-1_60.jpg
+2026-12-17 01:36:48 [INFO] [ImageTool] 【bbb144b99ae1108eaf2f3e5e6eeb72e8】初始化基础数据
+2026-12-17 01:36:49 [INFO] [ImageTool] 【bbb144b99ae1108eaf2f3e5e6eeb72e8】初步计算背景图片大小
+2026-12-17 01:36:49 [INFO] [ImageTool] 【bbb144b99ae1108eaf2f3e5e6eeb72e8】生成文本图片
+2026-12-17 01:36:49 [INFO] [ImageTool] 【bbb144b99ae1108eaf2f3e5e6eeb72e8】生成主图
+2026-12-17 01:36:49 [INFO] [ImageTool] 【e5af69963dc392bebd10fc6bae3d9bc5】生成主图阴影遮罩
+2026-12-17 01:36:49 [INFO] [ImageTool] 【e5af69963dc392bebd10fc6bae3d9bc5】图片合成...
+2026-12-17 01:36:49 [INFO] [ImageTool] 【e5af69963dc392bebd10fc6bae3d9bc5】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et-1_8000.jpg
+2026-12-17 01:36:49 [INFO] [ImageTool] 【669885ab565fe1d5d2eab3304a4d7695】初始化基础数据
+2026-12-17 01:36:49 [INFO] [ImageTool] 【669885ab565fe1d5d2eab3304a4d7695】初步计算背景图片大小
+2026-12-17 01:36:49 [INFO] [ImageTool] 【669885ab565fe1d5d2eab3304a4d7695】生成文本图片
+2026-12-17 01:36:49 [INFO] [ImageTool] 【bbb144b99ae1108eaf2f3e5e6eeb72e8】计算内容高度
+2026-12-17 01:36:49 [INFO] [ImageTool] 【bbb144b99ae1108eaf2f3e5e6eeb72e8】生成背景图
+2026-12-17 01:36:49 [INFO] [ImageTool] 【669885ab565fe1d5d2eab3304a4d7695】生成主图
+2026-12-17 01:36:49 [INFO] [ImageTool] 【669885ab565fe1d5d2eab3304a4d7695】计算内容高度
+2026-12-17 01:36:49 [INFO] [ImageTool] 【669885ab565fe1d5d2eab3304a4d7695】生成背景图
+2026-12-17 01:36:49 [INFO] [ImageTool] 【bbb144b99ae1108eaf2f3e5e6eeb72e8】生成主图阴影遮罩
+2026-12-17 01:36:49 [INFO] [ImageTool] 【bbb144b99ae1108eaf2f3e5e6eeb72e8】图片合成...
+2026-12-17 01:36:49 [INFO] [ImageTool] 【bbb144b99ae1108eaf2f3e5e6eeb72e8】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et-2_5.jpg
+2026-12-17 01:36:49 [INFO] [ImageTool] 【03d43e96301299556150db325aeaa4df】初始化基础数据
+2026-12-17 01:36:49 [INFO] [ImageTool] 【03d43e96301299556150db325aeaa4df】初步计算背景图片大小
+2026-12-17 01:36:49 [INFO] [ImageTool] 【03d43e96301299556150db325aeaa4df】生成文本图片
+2026-12-17 01:36:49 [INFO] [ImageTool] 【03d43e96301299556150db325aeaa4df】生成主图
+2026-12-17 01:36:49 [INFO] [ImageTool] 【669885ab565fe1d5d2eab3304a4d7695】生成主图阴影遮罩
+2026-12-17 01:36:49 [INFO] [ImageTool] 【669885ab565fe1d5d2eab3304a4d7695】图片合成...
+2026-12-17 01:36:49 [INFO] [ImageTool] 【669885ab565fe1d5d2eab3304a4d7695】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et-30.jpg
+2026-12-17 01:36:49 [INFO] [ImageTool] 【76dd2c9cf2dada937b31c7082ea6f2b4】初始化基础数据
+2026-12-17 01:36:49 [INFO] [ImageTool] 【76dd2c9cf2dada937b31c7082ea6f2b4】初步计算背景图片大小
+2026-12-17 01:36:49 [INFO] [ImageTool] 【76dd2c9cf2dada937b31c7082ea6f2b4】生成文本图片
+2026-12-17 01:36:49 [INFO] [ImageTool] 【03d43e96301299556150db325aeaa4df】计算内容高度
+2026-12-17 01:36:49 [INFO] [ImageTool] 【03d43e96301299556150db325aeaa4df】生成背景图
+2026-12-17 01:36:49 [INFO] [ImageTool] 【76dd2c9cf2dada937b31c7082ea6f2b4】生成主图
+2026-12-17 01:36:49 [INFO] [ImageTool] 【76dd2c9cf2dada937b31c7082ea6f2b4】计算内容高度
+2026-12-17 01:36:49 [INFO] [ImageTool] 【76dd2c9cf2dada937b31c7082ea6f2b4】生成背景图
+2026-12-17 01:36:49 [INFO] [ImageTool] 【03d43e96301299556150db325aeaa4df】生成主图阴影遮罩
+2026-12-17 01:36:49 [INFO] [ImageTool] 【03d43e96301299556150db325aeaa4df】图片合成...
+2026-12-17 01:36:49 [INFO] [ImageTool] 【03d43e96301299556150db325aeaa4df】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et2-0_000125.jpg
+2026-12-17 01:36:49 [INFO] [ImageTool] 【ab0a53ecf4177fdd290cee66772e66c4】初始化基础数据
+2026-12-17 01:36:49 [INFO] [ImageTool] 【ab0a53ecf4177fdd290cee66772e66c4】初步计算背景图片大小
+2026-12-17 01:36:49 [INFO] [ImageTool] 【ab0a53ecf4177fdd290cee66772e66c4】生成文本图片
+2026-12-17 01:36:49 [INFO] [ImageTool] 【ab0a53ecf4177fdd290cee66772e66c4】生成主图
+2026-12-17 01:36:49 [INFO] [ImageTool] 【76dd2c9cf2dada937b31c7082ea6f2b4】生成主图阴影遮罩
+2026-12-17 01:36:49 [INFO] [ImageTool] 【76dd2c9cf2dada937b31c7082ea6f2b4】图片合成...
+2026-12-17 01:36:49 [INFO] [ImageTool] 【76dd2c9cf2dada937b31c7082ea6f2b4】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et2-0_000333333.jpg
+2026-12-17 01:36:49 [INFO] [ImageTool] 【bd739d7e83b0c8a84fef736bb977fe16】初始化基础数据
+2026-12-17 01:36:49 [INFO] [ImageTool] 【bd739d7e83b0c8a84fef736bb977fe16】初步计算背景图片大小
+2026-12-17 01:36:49 [INFO] [ImageTool] 【bd739d7e83b0c8a84fef736bb977fe16】生成文本图片
+2026-12-17 01:36:49 [INFO] [ImageTool] 【ab0a53ecf4177fdd290cee66772e66c4】计算内容高度
+2026-12-17 01:36:49 [INFO] [ImageTool] 【ab0a53ecf4177fdd290cee66772e66c4】生成背景图
+2026-12-17 01:36:49 [INFO] [ImageTool] 【bd739d7e83b0c8a84fef736bb977fe16】生成主图
+2026-12-17 01:36:49 [INFO] [ImageTool] 【bd739d7e83b0c8a84fef736bb977fe16】计算内容高度
+2026-12-17 01:36:49 [INFO] [ImageTool] 【bd739d7e83b0c8a84fef736bb977fe16】生成背景图
+2026-12-17 01:36:50 [INFO] [ImageTool] 【ab0a53ecf4177fdd290cee66772e66c4】生成主图阴影遮罩
+2026-12-17 01:36:50 [INFO] [ImageTool] 【ab0a53ecf4177fdd290cee66772e66c4】图片合成...
+2026-12-17 01:36:50 [INFO] [ImageTool] 【ab0a53ecf4177fdd290cee66772e66c4】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et2-0_002.jpg
+2026-12-17 01:36:50 [INFO] [ImageTool] 【96a376ce9196f4fbabb974d15d1753a7】初始化基础数据
+2026-12-17 01:36:50 [INFO] [ImageTool] 【bd739d7e83b0c8a84fef736bb977fe16】生成主图阴影遮罩
+2026-12-17 01:36:50 [INFO] [ImageTool] 【bd739d7e83b0c8a84fef736bb977fe16】图片合成...
+2026-12-17 01:36:50 [INFO] [ImageTool] 【bd739d7e83b0c8a84fef736bb977fe16】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et2-0_00625.jpg
+2026-12-17 01:36:50 [INFO] [ImageTool] 【62e7ac4eb3380b885b6214ead3fac268】初始化基础数据
+2026-12-17 01:36:50 [INFO] [ImageTool] 【96a376ce9196f4fbabb974d15d1753a7】初步计算背景图片大小
+2026-12-17 01:36:50 [INFO] [ImageTool] 【96a376ce9196f4fbabb974d15d1753a7】生成文本图片
+2026-12-17 01:36:50 [INFO] [ImageTool] 【96a376ce9196f4fbabb974d15d1753a7】生成主图
+2026-12-17 01:36:50 [INFO] [ImageTool] 【62e7ac4eb3380b885b6214ead3fac268】初步计算背景图片大小
+2026-12-17 01:36:50 [INFO] [ImageTool] 【62e7ac4eb3380b885b6214ead3fac268】生成文本图片
+2026-12-17 01:36:50 [INFO] [ImageTool] 【62e7ac4eb3380b885b6214ead3fac268】生成主图
+2026-12-17 01:36:50 [INFO] [ImageTool] 【96a376ce9196f4fbabb974d15d1753a7】计算内容高度
+2026-12-17 01:36:50 [INFO] [ImageTool] 【96a376ce9196f4fbabb974d15d1753a7】生成背景图
+2026-12-17 01:36:50 [INFO] [ImageTool] 【62e7ac4eb3380b885b6214ead3fac268】计算内容高度
+2026-12-17 01:36:50 [INFO] [ImageTool] 【62e7ac4eb3380b885b6214ead3fac268】生成背景图
+2026-12-17 01:36:50 [INFO] [ImageTool] 【96a376ce9196f4fbabb974d15d1753a7】生成主图阴影遮罩
+2026-12-17 01:36:50 [INFO] [ImageTool] 【96a376ce9196f4fbabb974d15d1753a7】图片合成...
+2026-12-17 01:36:51 [INFO] [ImageTool] 【96a376ce9196f4fbabb974d15d1753a7】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et2-0_0125.jpg
+2026-12-17 01:36:51 [INFO] [ImageTool] 【a487a766828efc8c902bbb6f66d4c3bd】初始化基础数据
+2026-12-17 01:36:51 [INFO] [ImageTool] 【a487a766828efc8c902bbb6f66d4c3bd】初步计算背景图片大小
+2026-12-17 01:36:51 [INFO] [ImageTool] 【a487a766828efc8c902bbb6f66d4c3bd】生成文本图片
+2026-12-17 01:36:51 [INFO] [ImageTool] 【a487a766828efc8c902bbb6f66d4c3bd】生成主图
+2026-12-17 01:36:51 [INFO] [ImageTool] 【62e7ac4eb3380b885b6214ead3fac268】生成主图阴影遮罩
+2026-12-17 01:36:51 [INFO] [ImageTool] 【62e7ac4eb3380b885b6214ead3fac268】图片合成...
+2026-12-17 01:36:51 [INFO] [ImageTool] 【62e7ac4eb3380b885b6214ead3fac268】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et2-0_03333333.jpg
+2026-12-17 01:36:51 [INFO] [ImageTool] 【167a8798969dfb07bdf6ed5383f33eee】初始化基础数据
+2026-12-17 01:36:51 [INFO] [ImageTool] 【167a8798969dfb07bdf6ed5383f33eee】初步计算背景图片大小
+2026-12-17 01:36:51 [INFO] [ImageTool] 【167a8798969dfb07bdf6ed5383f33eee】生成文本图片
+2026-12-17 01:36:51 [INFO] [ImageTool] 【a487a766828efc8c902bbb6f66d4c3bd】计算内容高度
+2026-12-17 01:36:51 [INFO] [ImageTool] 【a487a766828efc8c902bbb6f66d4c3bd】生成背景图
+2026-12-17 01:36:51 [INFO] [ImageTool] 【167a8798969dfb07bdf6ed5383f33eee】生成主图
+2026-12-17 01:36:51 [INFO] [ImageTool] 【167a8798969dfb07bdf6ed5383f33eee】计算内容高度
+2026-12-17 01:36:51 [INFO] [ImageTool] 【167a8798969dfb07bdf6ed5383f33eee】生成背景图
+2026-12-17 01:36:51 [INFO] [ImageTool] 【a487a766828efc8c902bbb6f66d4c3bd】生成主图阴影遮罩
+2026-12-17 01:36:51 [INFO] [ImageTool] 【a487a766828efc8c902bbb6f66d4c3bd】图片合成...
+2026-12-17 01:36:51 [INFO] [ImageTool] 【a487a766828efc8c902bbb6f66d4c3bd】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et2-0_06666667.jpg
+2026-12-17 01:36:51 [INFO] [ImageTool] 【195433eadc48294275e5ab3c579fcf0e】初始化基础数据
+2026-12-17 01:36:51 [INFO] [ImageTool] 【195433eadc48294275e5ab3c579fcf0e】初步计算背景图片大小
+2026-12-17 01:36:51 [INFO] [ImageTool] 【195433eadc48294275e5ab3c579fcf0e】生成文本图片
+2026-12-17 01:36:51 [INFO] [ImageTool] 【195433eadc48294275e5ab3c579fcf0e】生成主图
+2026-12-17 01:36:51 [INFO] [ImageTool] 【167a8798969dfb07bdf6ed5383f33eee】生成主图阴影遮罩
+2026-12-17 01:36:51 [INFO] [ImageTool] 【167a8798969dfb07bdf6ed5383f33eee】图片合成...
+2026-12-17 01:36:51 [INFO] [ImageTool] 【195433eadc48294275e5ab3c579fcf0e】计算内容高度
+2026-12-17 01:36:51 [INFO] [ImageTool] 【195433eadc48294275e5ab3c579fcf0e】生成背景图
+2026-12-17 01:36:51 [INFO] [ImageTool] 【167a8798969dfb07bdf6ed5383f33eee】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et2-0_1.jpg
+2026-12-17 01:36:51 [INFO] [ImageTool] 【e4b998266d32b0fb495c3a0bc0624a94】初始化基础数据
+2026-12-17 01:36:51 [INFO] [ImageTool] 【e4b998266d32b0fb495c3a0bc0624a94】初步计算背景图片大小
+2026-12-17 01:36:51 [INFO] [ImageTool] 【e4b998266d32b0fb495c3a0bc0624a94】生成文本图片
+2026-12-17 01:36:51 [INFO] [ImageTool] 【e4b998266d32b0fb495c3a0bc0624a94】生成主图
+2026-12-17 01:36:52 [INFO] [ImageTool] 【e4b998266d32b0fb495c3a0bc0624a94】计算内容高度
+2026-12-17 01:36:52 [INFO] [ImageTool] 【e4b998266d32b0fb495c3a0bc0624a94】生成背景图
+2026-12-17 01:36:52 [INFO] [ImageTool] 【195433eadc48294275e5ab3c579fcf0e】生成主图阴影遮罩
+2026-12-17 01:36:52 [INFO] [ImageTool] 【195433eadc48294275e5ab3c579fcf0e】图片合成...
+2026-12-17 01:36:52 [INFO] [ImageTool] 【195433eadc48294275e5ab3c579fcf0e】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et2-0_142857.jpg
+2026-12-17 01:36:52 [INFO] [ImageTool] 【faf3af97905883f320b8a272e46fe2a1】初始化基础数据
+2026-12-17 01:36:52 [INFO] [ImageTool] 【faf3af97905883f320b8a272e46fe2a1】初步计算背景图片大小
+2026-12-17 01:36:52 [INFO] [ImageTool] 【faf3af97905883f320b8a272e46fe2a1】生成文本图片
+2026-12-17 01:36:52 [INFO] [ImageTool] 【e4b998266d32b0fb495c3a0bc0624a94】生成主图阴影遮罩
+2026-12-17 01:36:52 [INFO] [ImageTool] 【e4b998266d32b0fb495c3a0bc0624a94】图片合成...
+2026-12-17 01:36:52 [INFO] [ImageTool] 【e4b998266d32b0fb495c3a0bc0624a94】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et2-0_2.jpg
+2026-12-17 01:36:52 [INFO] [ImageTool] 【f3ecc40ea47d2d825855df035056cc91】初始化基础数据
+2026-12-17 01:36:52 [INFO] [ImageTool] 【f3ecc40ea47d2d825855df035056cc91】初步计算背景图片大小
+2026-12-17 01:36:52 [INFO] [ImageTool] 【f3ecc40ea47d2d825855df035056cc91】生成文本图片
+2026-12-17 01:36:52 [INFO] [ImageTool] 【faf3af97905883f320b8a272e46fe2a1】生成主图
+2026-12-17 01:36:53 [INFO] [ImageTool] 【f3ecc40ea47d2d825855df035056cc91】生成主图
+2026-12-17 01:36:53 [INFO] [ImageTool] 【faf3af97905883f320b8a272e46fe2a1】计算内容高度
+2026-12-17 01:36:53 [INFO] [ImageTool] 【faf3af97905883f320b8a272e46fe2a1】生成背景图
+2026-12-17 01:36:53 [INFO] [ImageTool] 【f3ecc40ea47d2d825855df035056cc91】计算内容高度
+2026-12-17 01:36:53 [INFO] [ImageTool] 【f3ecc40ea47d2d825855df035056cc91】生成背景图
+2026-12-17 01:36:53 [INFO] [ImageTool] 【faf3af97905883f320b8a272e46fe2a1】生成主图阴影遮罩
+2026-12-17 01:36:53 [INFO] [ImageTool] 【faf3af97905883f320b8a272e46fe2a1】图片合成...
+2026-12-17 01:36:53 [INFO] [ImageTool] 【faf3af97905883f320b8a272e46fe2a1】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et2-0_24.jpg
+2026-12-17 01:36:53 [INFO] [ImageTool] 【bad48644217112a3962a238457197769】初始化基础数据
+2026-12-17 01:36:53 [INFO] [ImageTool] 【bad48644217112a3962a238457197769】初步计算背景图片大小
+2026-12-17 01:36:53 [INFO] [ImageTool] 【bad48644217112a3962a238457197769】生成文本图片
+2026-12-17 01:36:53 [INFO] [ImageTool] 【bad48644217112a3962a238457197769】生成主图
+2026-12-17 01:36:53 [INFO] [ImageTool] 【f3ecc40ea47d2d825855df035056cc91】生成主图阴影遮罩
+2026-12-17 01:36:53 [INFO] [ImageTool] 【f3ecc40ea47d2d825855df035056cc91】图片合成...
+2026-12-17 01:36:53 [INFO] [ImageTool] 【f3ecc40ea47d2d825855df035056cc91】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et2-0_25.jpg
+2026-12-17 01:36:53 [INFO] [ImageTool] 【288e7606772311ff47753a99cd3e8c70】初始化基础数据
+2026-12-17 01:36:53 [INFO] [ImageTool] 【288e7606772311ff47753a99cd3e8c70】初步计算背景图片大小
+2026-12-17 01:36:53 [INFO] [ImageTool] 【288e7606772311ff47753a99cd3e8c70】生成文本图片
+2026-12-17 01:36:53 [INFO] [ImageTool] 【288e7606772311ff47753a99cd3e8c70】生成主图
+2026-12-17 01:36:53 [INFO] [ImageTool] 【bad48644217112a3962a238457197769】计算内容高度
+2026-12-17 01:36:53 [INFO] [ImageTool] 【bad48644217112a3962a238457197769】生成背景图
+2026-12-17 01:36:53 [INFO] [ImageTool] 【288e7606772311ff47753a99cd3e8c70】计算内容高度
+2026-12-17 01:36:53 [INFO] [ImageTool] 【288e7606772311ff47753a99cd3e8c70】生成背景图
+2026-12-17 01:36:53 [INFO] [ImageTool] 【bad48644217112a3962a238457197769】生成主图阴影遮罩
+2026-12-17 01:36:53 [INFO] [ImageTool] 【bad48644217112a3962a238457197769】图片合成...
+2026-12-17 01:36:53 [INFO] [ImageTool] 【bad48644217112a3962a238457197769】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et2-0_25001.jpg
+2026-12-17 01:36:53 [INFO] [ImageTool] 【ba23d27b9872a9fc0419ccab9abe188b】初始化基础数据
+2026-12-17 01:36:53 [INFO] [ImageTool] 【288e7606772311ff47753a99cd3e8c70】生成主图阴影遮罩
+2026-12-17 01:36:53 [INFO] [ImageTool] 【ba23d27b9872a9fc0419ccab9abe188b】初步计算背景图片大小
+2026-12-17 01:36:53 [INFO] [ImageTool] 【ba23d27b9872a9fc0419ccab9abe188b】生成文本图片
+2026-12-17 01:36:53 [INFO] [ImageTool] 【288e7606772311ff47753a99cd3e8c70】图片合成...
+2026-12-17 01:36:53 [INFO] [ImageTool] 【ba23d27b9872a9fc0419ccab9abe188b】生成主图
+2026-12-17 01:36:53 [INFO] [ImageTool] 【288e7606772311ff47753a99cd3e8c70】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et2-0_3333333333.jpg
+2026-12-17 01:36:53 [INFO] [ImageTool] 【e3ee1a6e1f746ae4c0d8bac887623fe0】初始化基础数据
+2026-12-17 01:36:54 [INFO] [ImageTool] 【e3ee1a6e1f746ae4c0d8bac887623fe0】初步计算背景图片大小
+2026-12-17 01:36:54 [INFO] [ImageTool] 【e3ee1a6e1f746ae4c0d8bac887623fe0】生成文本图片
+2026-12-17 01:36:54 [INFO] [ImageTool] 【e3ee1a6e1f746ae4c0d8bac887623fe0】生成主图
+2026-12-17 01:36:54 [INFO] [ImageTool] 【ba23d27b9872a9fc0419ccab9abe188b】计算内容高度
+2026-12-17 01:36:54 [INFO] [ImageTool] 【ba23d27b9872a9fc0419ccab9abe188b】生成背景图
+2026-12-17 01:36:54 [INFO] [ImageTool] 【e3ee1a6e1f746ae4c0d8bac887623fe0】计算内容高度
+2026-12-17 01:36:54 [INFO] [ImageTool] 【e3ee1a6e1f746ae4c0d8bac887623fe0】生成背景图
+2026-12-17 01:36:54 [INFO] [ImageTool] 【ba23d27b9872a9fc0419ccab9abe188b】生成主图阴影遮罩
+2026-12-17 01:36:54 [INFO] [ImageTool] 【ba23d27b9872a9fc0419ccab9abe188b】图片合成...
+2026-12-17 01:36:54 [INFO] [ImageTool] 【ba23d27b9872a9fc0419ccab9abe188b】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et2-0_4.jpg
+2026-12-17 01:36:54 [INFO] [ImageTool] 【ebebc14a1494b7e5741d646e052348eb】初始化基础数据
+2026-12-17 01:36:54 [INFO] [ImageTool] 【ebebc14a1494b7e5741d646e052348eb】初步计算背景图片大小
+2026-12-17 01:36:54 [INFO] [ImageTool] 【ebebc14a1494b7e5741d646e052348eb】生成文本图片
+2026-12-17 01:36:54 [INFO] [ImageTool] 【ebebc14a1494b7e5741d646e052348eb】生成主图
+2026-12-17 01:36:54 [INFO] [ImageTool] 【e3ee1a6e1f746ae4c0d8bac887623fe0】生成主图阴影遮罩
+2026-12-17 01:36:54 [INFO] [ImageTool] 【e3ee1a6e1f746ae4c0d8bac887623fe0】图片合成...
+2026-12-17 01:36:54 [INFO] [ImageTool] 【e3ee1a6e1f746ae4c0d8bac887623fe0】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et2-0_5.jpg
+2026-12-17 01:36:54 [INFO] [ImageTool] 【3139ebba2909108c714695f1e53338f3】初始化基础数据
+2026-12-17 01:36:54 [INFO] [ImageTool] 【3139ebba2909108c714695f1e53338f3】初步计算背景图片大小
+2026-12-17 01:36:54 [INFO] [ImageTool] 【3139ebba2909108c714695f1e53338f3】生成文本图片
+2026-12-17 01:36:54 [INFO] [ImageTool] 【3139ebba2909108c714695f1e53338f3】生成主图
+2026-12-17 01:36:54 [INFO] [ImageTool] 【ebebc14a1494b7e5741d646e052348eb】计算内容高度
+2026-12-17 01:36:54 [INFO] [ImageTool] 【ebebc14a1494b7e5741d646e052348eb】生成背景图
+2026-12-17 01:36:54 [INFO] [ImageTool] 【3139ebba2909108c714695f1e53338f3】计算内容高度
+2026-12-17 01:36:54 [INFO] [ImageTool] 【3139ebba2909108c714695f1e53338f3】生成背景图
+2026-12-17 01:36:54 [INFO] [ImageTool] 【ebebc14a1494b7e5741d646e052348eb】生成主图阴影遮罩
+2026-12-17 01:36:54 [INFO] [ImageTool] 【ebebc14a1494b7e5741d646e052348eb】图片合成...
+2026-12-17 01:36:54 [INFO] [ImageTool] 【ebebc14a1494b7e5741d646e052348eb】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et2-0_7.jpg
+2026-12-17 01:36:54 [INFO] [ImageTool] 【f65a2d9243903314afd9b500a38c7c00】初始化基础数据
+2026-12-17 01:36:54 [INFO] [ImageTool] 【f65a2d9243903314afd9b500a38c7c00】初步计算背景图片大小
+2026-12-17 01:36:54 [INFO] [ImageTool] 【f65a2d9243903314afd9b500a38c7c00】生成文本图片
+2026-12-17 01:36:54 [INFO] [ImageTool] 【f65a2d9243903314afd9b500a38c7c00】生成主图
+2026-12-17 01:36:54 [INFO] [ImageTool] 【3139ebba2909108c714695f1e53338f3】生成主图阴影遮罩
+2026-12-17 01:36:54 [INFO] [ImageTool] 【3139ebba2909108c714695f1e53338f3】图片合成...
+2026-12-17 01:36:54 [INFO] [ImageTool] 【3139ebba2909108c714695f1e53338f3】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et2-1_3.jpg
+2026-12-17 01:36:54 [INFO] [ImageTool] 【86eb35367e91058b2c1d8da5b0ee5596】初始化基础数据
+2026-12-17 01:36:54 [INFO] [ImageTool] 【f65a2d9243903314afd9b500a38c7c00】计算内容高度
+2026-12-17 01:36:54 [INFO] [ImageTool] 【f65a2d9243903314afd9b500a38c7c00】生成背景图
+2026-12-17 01:36:54 [INFO] [ImageTool] 【86eb35367e91058b2c1d8da5b0ee5596】初步计算背景图片大小
+2026-12-17 01:36:54 [INFO] [ImageTool] 【86eb35367e91058b2c1d8da5b0ee5596】生成文本图片
+2026-12-17 01:36:54 [INFO] [ImageTool] 【86eb35367e91058b2c1d8da5b0ee5596】生成主图
+2026-12-17 01:36:54 [INFO] [ImageTool] 【f65a2d9243903314afd9b500a38c7c00】生成主图阴影遮罩
+2026-12-17 01:36:54 [INFO] [ImageTool] 【f65a2d9243903314afd9b500a38c7c00】图片合成...
+2026-12-17 01:36:54 [INFO] [ImageTool] 【f65a2d9243903314afd9b500a38c7c00】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et2-1_6.jpg
+2026-12-17 01:36:54 [INFO] [ImageTool] 【adbfc0c979eff768391ae44427c0691b】初始化基础数据
+2026-12-17 01:36:54 [INFO] [ImageTool] 【86eb35367e91058b2c1d8da5b0ee5596】计算内容高度
+2026-12-17 01:36:54 [INFO] [ImageTool] 【86eb35367e91058b2c1d8da5b0ee5596】生成背景图
+2026-12-17 01:36:55 [INFO] [ImageTool] 【adbfc0c979eff768391ae44427c0691b】初步计算背景图片大小
+2026-12-17 01:36:55 [INFO] [ImageTool] 【adbfc0c979eff768391ae44427c0691b】生成文本图片
+2026-12-17 01:36:55 [INFO] [ImageTool] 【adbfc0c979eff768391ae44427c0691b】生成主图
+2026-12-17 01:36:55 [INFO] [ImageTool] 【86eb35367e91058b2c1d8da5b0ee5596】生成主图阴影遮罩
+2026-12-17 01:36:55 [INFO] [ImageTool] 【86eb35367e91058b2c1d8da5b0ee5596】图片合成...
+2026-12-17 01:36:55 [INFO] [ImageTool] 【86eb35367e91058b2c1d8da5b0ee5596】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/et2-4.jpg
+2026-12-17 01:36:55 [INFO] [ImageTool] 【850fef92d2ebec4bc0a855bf4e5b287a】初始化基础数据
+2026-12-17 01:36:55 [INFO] [ImageTool] 【adbfc0c979eff768391ae44427c0691b】计算内容高度
+2026-12-17 01:36:55 [INFO] [ImageTool] 【adbfc0c979eff768391ae44427c0691b】生成背景图
+2026-12-17 01:36:55 [INFO] [ImageTool] 【850fef92d2ebec4bc0a855bf4e5b287a】初步计算背景图片大小
+2026-12-17 01:36:55 [INFO] [ImageTool] 【850fef92d2ebec4bc0a855bf4e5b287a】生成文本图片
+2026-12-17 01:36:55 [INFO] [ImageTool] 【850fef92d2ebec4bc0a855bf4e5b287a】生成主图
+2026-12-17 01:36:55 [INFO] [ImageTool] 【adbfc0c979eff768391ae44427c0691b】生成主图阴影遮罩
+2026-12-17 01:36:55 [INFO] [ImageTool] 【adbfc0c979eff768391ae44427c0691b】图片合成...
+2026-12-17 01:36:55 [INFO] [ImageTool] 【adbfc0c979eff768391ae44427c0691b】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/fl-105_5.jpg
+2026-12-17 01:36:55 [INFO] [ImageTool] 【4a37856fc6a214f3dcdecb9fd3fbc24c】初始化基础数据
+2026-12-17 01:36:55 [INFO] [ImageTool] 【4a37856fc6a214f3dcdecb9fd3fbc24c】初步计算背景图片大小
+2026-12-17 01:36:55 [INFO] [ImageTool] 【4a37856fc6a214f3dcdecb9fd3fbc24c】生成文本图片
+2026-12-17 01:36:55 [INFO] [ImageTool] 【850fef92d2ebec4bc0a855bf4e5b287a】计算内容高度
+2026-12-17 01:36:55 [INFO] [ImageTool] 【850fef92d2ebec4bc0a855bf4e5b287a】生成背景图
+2026-12-17 01:36:55 [INFO] [ImageTool] 【4a37856fc6a214f3dcdecb9fd3fbc24c】生成主图
+2026-12-17 01:36:55 [INFO] [ImageTool] 【850fef92d2ebec4bc0a855bf4e5b287a】生成主图阴影遮罩
+2026-12-17 01:36:55 [INFO] [ImageTool] 【4a37856fc6a214f3dcdecb9fd3fbc24c】计算内容高度
+2026-12-17 01:36:55 [INFO] [ImageTool] 【4a37856fc6a214f3dcdecb9fd3fbc24c】生成背景图
+2026-12-17 01:36:55 [INFO] [ImageTool] 【850fef92d2ebec4bc0a855bf4e5b287a】图片合成...
+2026-12-17 01:36:55 [INFO] [ImageTool] 【850fef92d2ebec4bc0a855bf4e5b287a】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/fl-12.jpg
+2026-12-17 01:36:55 [INFO] [ImageTool] 【dc332b07fde68d1eced1819901906edd】初始化基础数据
+2026-12-17 01:36:55 [INFO] [ImageTool] 【dc332b07fde68d1eced1819901906edd】初步计算背景图片大小
+2026-12-17 01:36:55 [INFO] [ImageTool] 【dc332b07fde68d1eced1819901906edd】生成文本图片
+2026-12-17 01:36:55 [INFO] [ImageTool] 【dc332b07fde68d1eced1819901906edd】生成主图
+2026-12-17 01:36:55 [INFO] [ImageTool] 【4a37856fc6a214f3dcdecb9fd3fbc24c】生成主图阴影遮罩
+2026-12-17 01:36:55 [INFO] [ImageTool] 【4a37856fc6a214f3dcdecb9fd3fbc24c】图片合成...
+2026-12-17 01:36:55 [INFO] [ImageTool] 【4a37856fc6a214f3dcdecb9fd3fbc24c】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/fl-12_5.jpg
+2026-12-17 01:36:55 [INFO] [ImageTool] 【65b05f4ac9207e9a213839e51dc1bb15】初始化基础数据
+2026-12-17 01:36:55 [INFO] [ImageTool] 【dc332b07fde68d1eced1819901906edd】计算内容高度
+2026-12-17 01:36:55 [INFO] [ImageTool] 【dc332b07fde68d1eced1819901906edd】生成背景图
+2026-12-17 01:36:55 [INFO] [ImageTool] 【65b05f4ac9207e9a213839e51dc1bb15】初步计算背景图片大小
+2026-12-17 01:36:55 [INFO] [ImageTool] 【65b05f4ac9207e9a213839e51dc1bb15】生成文本图片
+2026-12-17 01:36:55 [INFO] [ImageTool] 【65b05f4ac9207e9a213839e51dc1bb15】生成主图
+2026-12-17 01:36:55 [INFO] [ImageTool] 【dc332b07fde68d1eced1819901906edd】生成主图阴影遮罩
+2026-12-17 01:36:56 [INFO] [ImageTool] 【dc332b07fde68d1eced1819901906edd】图片合成...
+2026-12-17 01:36:56 [INFO] [ImageTool] 【dc332b07fde68d1eced1819901906edd】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/fl35-0.jpg
+2026-12-17 01:36:56 [INFO] [ImageTool] 【799a39815e57b649f9a5481aa2b566de】初始化基础数据
+2026-12-17 01:36:56 [INFO] [ImageTool] 【65b05f4ac9207e9a213839e51dc1bb15】计算内容高度
+2026-12-17 01:36:56 [INFO] [ImageTool] 【65b05f4ac9207e9a213839e51dc1bb15】生成背景图
+2026-12-17 01:36:56 [INFO] [ImageTool] 【799a39815e57b649f9a5481aa2b566de】初步计算背景图片大小
+2026-12-17 01:36:56 [INFO] [ImageTool] 【799a39815e57b649f9a5481aa2b566de】生成文本图片
+2026-12-17 01:36:56 [INFO] [ImageTool] 【799a39815e57b649f9a5481aa2b566de】生成主图
+2026-12-17 01:36:56 [INFO] [ImageTool] 【65b05f4ac9207e9a213839e51dc1bb15】生成主图阴影遮罩
+2026-12-17 01:36:56 [INFO] [ImageTool] 【65b05f4ac9207e9a213839e51dc1bb15】图片合成...
+2026-12-17 01:36:56 [INFO] [ImageTool] 【65b05f4ac9207e9a213839e51dc1bb15】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/fl35-36.jpg
+2026-12-17 01:36:56 [INFO] [ImageTool] 【576536274c48f31ad10c5845feaac565】初始化基础数据
+2026-12-17 01:36:56 [INFO] [ImageTool] 【576536274c48f31ad10c5845feaac565】初步计算背景图片大小
+2026-12-17 01:36:56 [INFO] [ImageTool] 【576536274c48f31ad10c5845feaac565】生成文本图片
+2026-12-17 01:36:56 [INFO] [ImageTool] 【799a39815e57b649f9a5481aa2b566de】计算内容高度
+2026-12-17 01:36:56 [INFO] [ImageTool] 【799a39815e57b649f9a5481aa2b566de】生成背景图
+2026-12-17 01:36:56 [INFO] [ImageTool] 【576536274c48f31ad10c5845feaac565】生成主图
+2026-12-17 01:36:56 [INFO] [ImageTool] 【576536274c48f31ad10c5845feaac565】计算内容高度
+2026-12-17 01:36:56 [INFO] [ImageTool] 【576536274c48f31ad10c5845feaac565】生成背景图
+2026-12-17 01:36:56 [INFO] [ImageTool] 【799a39815e57b649f9a5481aa2b566de】生成主图阴影遮罩
+2026-12-17 01:36:56 [INFO] [ImageTool] 【799a39815e57b649f9a5481aa2b566de】图片合成...
+2026-12-17 01:36:56 [INFO] [ImageTool] 【799a39815e57b649f9a5481aa2b566de】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/fl35-absent.jpg
+2026-12-17 01:36:56 [INFO] [ImageTool] 【8721ba26f10a7d5e4b3710ad75843f38】初始化基础数据
+2026-12-17 01:36:56 [INFO] [ImageTool] 【8721ba26f10a7d5e4b3710ad75843f38】初步计算背景图片大小
+2026-12-17 01:36:56 [INFO] [ImageTool] 【8721ba26f10a7d5e4b3710ad75843f38】生成文本图片
+2026-12-17 01:36:56 [INFO] [ImageTool] 【8721ba26f10a7d5e4b3710ad75843f38】生成主图
+2026-12-17 01:36:56 [INFO] [ImageTool] 【576536274c48f31ad10c5845feaac565】生成主图阴影遮罩
+2026-12-17 01:36:56 [INFO] [ImageTool] 【576536274c48f31ad10c5845feaac565】图片合成...
+2026-12-17 01:36:56 [INFO] [ImageTool] 【576536274c48f31ad10c5845feaac565】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/fn-11.jpg
+2026-12-17 01:36:56 [INFO] [ImageTool] 【9ddf6a7c6c4a8ccc8b68d9fed6ebf0b5】初始化基础数据
+2026-12-17 01:36:56 [INFO] [ImageTool] 【9ddf6a7c6c4a8ccc8b68d9fed6ebf0b5】初步计算背景图片大小
+2026-12-17 01:36:56 [INFO] [ImageTool] 【9ddf6a7c6c4a8ccc8b68d9fed6ebf0b5】生成文本图片
+2026-12-17 01:36:56 [INFO] [ImageTool] 【9ddf6a7c6c4a8ccc8b68d9fed6ebf0b5】生成主图
+2026-12-17 01:36:56 [INFO] [ImageTool] 【8721ba26f10a7d5e4b3710ad75843f38】计算内容高度
+2026-12-17 01:36:56 [INFO] [ImageTool] 【8721ba26f10a7d5e4b3710ad75843f38】生成背景图
+2026-12-17 01:36:56 [INFO] [ImageTool] 【9ddf6a7c6c4a8ccc8b68d9fed6ebf0b5】计算内容高度
+2026-12-17 01:36:56 [INFO] [ImageTool] 【9ddf6a7c6c4a8ccc8b68d9fed6ebf0b5】生成背景图
+2026-12-17 01:36:56 [INFO] [ImageTool] 【8721ba26f10a7d5e4b3710ad75843f38】生成主图阴影遮罩
+2026-12-17 01:36:56 [INFO] [ImageTool] 【8721ba26f10a7d5e4b3710ad75843f38】图片合成...
+2026-12-17 01:36:56 [INFO] [ImageTool] 【8721ba26f10a7d5e4b3710ad75843f38】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/fn-16.jpg
+2026-12-17 01:36:56 [INFO] [ImageTool] 【8d3c0459e65a51c6580f88f60ff7aa87】初始化基础数据
+2026-12-17 01:36:56 [INFO] [ImageTool] 【9ddf6a7c6c4a8ccc8b68d9fed6ebf0b5】生成主图阴影遮罩
+2026-12-17 01:36:57 [INFO] [ImageTool] 【8d3c0459e65a51c6580f88f60ff7aa87】初步计算背景图片大小
+2026-12-17 01:36:57 [INFO] [ImageTool] 【8d3c0459e65a51c6580f88f60ff7aa87】生成文本图片
+2026-12-17 01:36:57 [INFO] [ImageTool] 【8d3c0459e65a51c6580f88f60ff7aa87】生成主图
+2026-12-17 01:36:57 [INFO] [ImageTool] 【9ddf6a7c6c4a8ccc8b68d9fed6ebf0b5】图片合成...
+2026-12-17 01:36:57 [INFO] [ImageTool] 【9ddf6a7c6c4a8ccc8b68d9fed6ebf0b5】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/fn-1_2.jpg
+2026-12-17 01:36:57 [INFO] [ImageTool] 【13ec668e4daa734d74ff53250bdbd61b】初始化基础数据
+2026-12-17 01:36:57 [INFO] [ImageTool] 【13ec668e4daa734d74ff53250bdbd61b】初步计算背景图片大小
+2026-12-17 01:36:57 [INFO] [ImageTool] 【13ec668e4daa734d74ff53250bdbd61b】生成文本图片
+2026-12-17 01:36:57 [INFO] [ImageTool] 【8d3c0459e65a51c6580f88f60ff7aa87】计算内容高度
+2026-12-17 01:36:57 [INFO] [ImageTool] 【8d3c0459e65a51c6580f88f60ff7aa87】生成背景图
+2026-12-17 01:36:57 [INFO] [ImageTool] 【13ec668e4daa734d74ff53250bdbd61b】生成主图
+2026-12-17 01:36:57 [INFO] [ImageTool] 【13ec668e4daa734d74ff53250bdbd61b】计算内容高度
+2026-12-17 01:36:57 [INFO] [ImageTool] 【13ec668e4daa734d74ff53250bdbd61b】生成背景图
+2026-12-17 01:36:57 [INFO] [ImageTool] 【8d3c0459e65a51c6580f88f60ff7aa87】生成主图阴影遮罩
+2026-12-17 01:36:57 [INFO] [ImageTool] 【8d3c0459e65a51c6580f88f60ff7aa87】图片合成...
+2026-12-17 01:36:57 [INFO] [ImageTool] 【8d3c0459e65a51c6580f88f60ff7aa87】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/fn-1_8.jpg
+2026-12-17 01:36:57 [INFO] [ImageTool] 【0c042c7b37cc0568dacad943fd8033c8】初始化基础数据
+2026-12-17 01:36:57 [INFO] [ImageTool] 【0c042c7b37cc0568dacad943fd8033c8】初步计算背景图片大小
+2026-12-17 01:36:57 [INFO] [ImageTool] 【0c042c7b37cc0568dacad943fd8033c8】生成文本图片
+2026-12-17 01:36:57 [INFO] [ImageTool] 【0c042c7b37cc0568dacad943fd8033c8】生成主图
+2026-12-17 01:36:57 [INFO] [ImageTool] 【0c042c7b37cc0568dacad943fd8033c8】计算内容高度
+2026-12-17 01:36:57 [INFO] [ImageTool] 【0c042c7b37cc0568dacad943fd8033c8】生成背景图
+2026-12-17 01:36:57 [INFO] [ImageTool] 【13ec668e4daa734d74ff53250bdbd61b】生成主图阴影遮罩
+2026-12-17 01:36:57 [INFO] [ImageTool] 【13ec668e4daa734d74ff53250bdbd61b】图片合成...
+2026-12-17 01:36:57 [INFO] [ImageTool] 【13ec668e4daa734d74ff53250bdbd61b】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/fn-2_8.jpg
+2026-12-17 01:36:57 [INFO] [ImageTool] 【edfe168607b39388038fb43ccdead171】初始化基础数据
+2026-12-17 01:36:57 [INFO] [ImageTool] 【edfe168607b39388038fb43ccdead171】初步计算背景图片大小
+2026-12-17 01:36:57 [INFO] [ImageTool] 【edfe168607b39388038fb43ccdead171】生成文本图片
+2026-12-17 01:36:57 [INFO] [ImageTool] 【edfe168607b39388038fb43ccdead171】生成主图
+2026-12-17 01:36:57 [INFO] [ImageTool] 【0c042c7b37cc0568dacad943fd8033c8】生成主图阴影遮罩
+2026-12-17 01:36:57 [INFO] [ImageTool] 【0c042c7b37cc0568dacad943fd8033c8】图片合成...
+2026-12-17 01:36:57 [INFO] [ImageTool] 【0c042c7b37cc0568dacad943fd8033c8】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/fn-4.jpg
+2026-12-17 01:36:57 [INFO] [ImageTool] 【52201e50754f63629248700968da48b3】初始化基础数据
+2026-12-17 01:36:58 [INFO] [ImageTool] 【52201e50754f63629248700968da48b3】初步计算背景图片大小
+2026-12-17 01:36:58 [INFO] [ImageTool] 【52201e50754f63629248700968da48b3】生成文本图片
+2026-12-17 01:36:58 [INFO] [ImageTool] 【52201e50754f63629248700968da48b3】生成主图
+2026-12-17 01:36:58 [INFO] [ImageTool] 【edfe168607b39388038fb43ccdead171】计算内容高度
+2026-12-17 01:36:58 [INFO] [ImageTool] 【edfe168607b39388038fb43ccdead171】生成背景图
+2026-12-17 01:36:58 [INFO] [ImageTool] 【52201e50754f63629248700968da48b3】计算内容高度
+2026-12-17 01:36:58 [INFO] [ImageTool] 【52201e50754f63629248700968da48b3】生成背景图
+2026-12-17 01:36:58 [INFO] [ImageTool] 【edfe168607b39388038fb43ccdead171】生成主图阴影遮罩
+2026-12-17 01:36:58 [INFO] [ImageTool] 【edfe168607b39388038fb43ccdead171】图片合成...
+2026-12-17 01:36:58 [INFO] [ImageTool] 【edfe168607b39388038fb43ccdead171】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/fn2-0_95.jpg
+2026-12-17 01:36:58 [INFO] [ImageTool] 【0a75d09fa73660b463ca62e27fb34c48】初始化基础数据
+2026-12-17 01:36:58 [INFO] [ImageTool] 【0a75d09fa73660b463ca62e27fb34c48】初步计算背景图片大小
+2026-12-17 01:36:58 [INFO] [ImageTool] 【0a75d09fa73660b463ca62e27fb34c48】生成文本图片
+2026-12-17 01:36:58 [INFO] [ImageTool] 【0a75d09fa73660b463ca62e27fb34c48】生成主图
+2026-12-17 01:36:58 [INFO] [ImageTool] 【52201e50754f63629248700968da48b3】生成主图阴影遮罩
+2026-12-17 01:36:58 [INFO] [ImageTool] 【52201e50754f63629248700968da48b3】图片合成...
+2026-12-17 01:36:58 [INFO] [ImageTool] 【52201e50754f63629248700968da48b3】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/fn2-10.jpg
+2026-12-17 01:36:58 [INFO] [ImageTool] 【ce1d2035c68e0d31440f1bc1d0019636】初始化基础数据
+2026-12-17 01:36:58 [INFO] [ImageTool] 【ce1d2035c68e0d31440f1bc1d0019636】初步计算背景图片大小
+2026-12-17 01:36:58 [INFO] [ImageTool] 【ce1d2035c68e0d31440f1bc1d0019636】生成文本图片
+2026-12-17 01:36:58 [INFO] [ImageTool] 【ce1d2035c68e0d31440f1bc1d0019636】生成主图
+2026-12-17 01:36:58 [INFO] [ImageTool] 【0a75d09fa73660b463ca62e27fb34c48】计算内容高度
+2026-12-17 01:36:58 [INFO] [ImageTool] 【0a75d09fa73660b463ca62e27fb34c48】生成背景图
+2026-12-17 01:36:58 [INFO] [ImageTool] 【ce1d2035c68e0d31440f1bc1d0019636】计算内容高度
+2026-12-17 01:36:58 [INFO] [ImageTool] 【ce1d2035c68e0d31440f1bc1d0019636】生成背景图
+2026-12-17 01:36:58 [INFO] [ImageTool] 【0a75d09fa73660b463ca62e27fb34c48】生成主图阴影遮罩
+2026-12-17 01:36:58 [INFO] [ImageTool] 【0a75d09fa73660b463ca62e27fb34c48】图片合成...
+2026-12-17 01:36:58 [INFO] [ImageTool] 【0a75d09fa73660b463ca62e27fb34c48】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/fn2-14.jpg
+2026-12-17 01:36:58 [INFO] [ImageTool] 【32af6c44e85708febefca79544bb1a28】初始化基础数据
+2026-12-17 01:36:58 [INFO] [ImageTool] 【32af6c44e85708febefca79544bb1a28】初步计算背景图片大小
+2026-12-17 01:36:58 [INFO] [ImageTool] 【32af6c44e85708febefca79544bb1a28】生成文本图片
+2026-12-17 01:36:58 [INFO] [ImageTool] 【32af6c44e85708febefca79544bb1a28】生成主图
+2026-12-17 01:36:58 [INFO] [ImageTool] 【ce1d2035c68e0d31440f1bc1d0019636】生成主图阴影遮罩
+2026-12-17 01:36:58 [INFO] [ImageTool] 【ce1d2035c68e0d31440f1bc1d0019636】图片合成...
+2026-12-17 01:36:58 [INFO] [ImageTool] 【ce1d2035c68e0d31440f1bc1d0019636】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/fn2-1_0.jpg
+2026-12-17 01:36:58 [INFO] [ImageTool] 【5cdfe33ba1963d2c289021bec6790651】初始化基础数据
+2026-12-17 01:36:58 [INFO] [ImageTool] 【5cdfe33ba1963d2c289021bec6790651】初步计算背景图片大小
+2026-12-17 01:36:58 [INFO] [ImageTool] 【5cdfe33ba1963d2c289021bec6790651】生成文本图片
+2026-12-17 01:36:58 [INFO] [ImageTool] 【5cdfe33ba1963d2c289021bec6790651】生成主图
+2026-12-17 01:36:58 [INFO] [ImageTool] 【32af6c44e85708febefca79544bb1a28】计算内容高度
+2026-12-17 01:36:58 [INFO] [ImageTool] 【32af6c44e85708febefca79544bb1a28】生成背景图
+2026-12-17 01:36:58 [INFO] [ImageTool] 【5cdfe33ba1963d2c289021bec6790651】计算内容高度
+2026-12-17 01:36:58 [INFO] [ImageTool] 【5cdfe33ba1963d2c289021bec6790651】生成背景图
+2026-12-17 01:36:59 [INFO] [ImageTool] 【32af6c44e85708febefca79544bb1a28】生成主图阴影遮罩
+2026-12-17 01:36:59 [INFO] [ImageTool] 【32af6c44e85708febefca79544bb1a28】图片合成...
+2026-12-17 01:36:59 [INFO] [ImageTool] 【32af6c44e85708febefca79544bb1a28】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/fn2-1_7.jpg
+2026-12-17 01:36:59 [INFO] [ImageTool] 【e69156d6c6053bfec41411ba0ef0790d】初始化基础数据
+2026-12-17 01:36:59 [INFO] [ImageTool] 【e69156d6c6053bfec41411ba0ef0790d】初步计算背景图片大小
+2026-12-17 01:36:59 [INFO] [ImageTool] 【e69156d6c6053bfec41411ba0ef0790d】生成文本图片
+2026-12-17 01:36:59 [INFO] [ImageTool] 【e69156d6c6053bfec41411ba0ef0790d】生成主图
+2026-12-17 01:36:59 [INFO] [ImageTool] 【5cdfe33ba1963d2c289021bec6790651】生成主图阴影遮罩
+2026-12-17 01:36:59 [INFO] [ImageTool] 【5cdfe33ba1963d2c289021bec6790651】图片合成...
+2026-12-17 01:36:59 [INFO] [ImageTool] 【5cdfe33ba1963d2c289021bec6790651】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/fn2-22.jpg
+2026-12-17 01:36:59 [INFO] [ImageTool] 【6cee771ff60f49bdfa33d503edffacc9】初始化基础数据
+2026-12-17 01:36:59 [INFO] [ImageTool] 【6cee771ff60f49bdfa33d503edffacc9】初步计算背景图片大小
+2026-12-17 01:36:59 [INFO] [ImageTool] 【6cee771ff60f49bdfa33d503edffacc9】生成文本图片
+2026-12-17 01:36:59 [INFO] [ImageTool] 【e69156d6c6053bfec41411ba0ef0790d】计算内容高度
+2026-12-17 01:36:59 [INFO] [ImageTool] 【e69156d6c6053bfec41411ba0ef0790d】生成背景图
+2026-12-17 01:36:59 [INFO] [ImageTool] 【6cee771ff60f49bdfa33d503edffacc9】生成主图
+2026-12-17 01:36:59 [INFO] [ImageTool] 【6cee771ff60f49bdfa33d503edffacc9】计算内容高度
+2026-12-17 01:36:59 [INFO] [ImageTool] 【6cee771ff60f49bdfa33d503edffacc9】生成背景图
+2026-12-17 01:36:59 [INFO] [ImageTool] 【e69156d6c6053bfec41411ba0ef0790d】生成主图阴影遮罩
+2026-12-17 01:36:59 [INFO] [ImageTool] 【e69156d6c6053bfec41411ba0ef0790d】图片合成...
+2026-12-17 01:36:59 [INFO] [ImageTool] 【e69156d6c6053bfec41411ba0ef0790d】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/fn2-2_0.jpg
+2026-12-17 01:36:59 [INFO] [ImageTool] 【20a56d1df50cc7a97fd6a178e23edea5】初始化基础数据
+2026-12-17 01:36:59 [INFO] [ImageTool] 【20a56d1df50cc7a97fd6a178e23edea5】初步计算背景图片大小
+2026-12-17 01:36:59 [INFO] [ImageTool] 【20a56d1df50cc7a97fd6a178e23edea5】生成文本图片
+2026-12-17 01:36:59 [INFO] [ImageTool] 【20a56d1df50cc7a97fd6a178e23edea5】生成主图
+2026-12-17 01:36:59 [INFO] [ImageTool] 【6cee771ff60f49bdfa33d503edffacc9】生成主图阴影遮罩
+2026-12-17 01:36:59 [INFO] [ImageTool] 【6cee771ff60f49bdfa33d503edffacc9】图片合成...
+2026-12-17 01:36:59 [INFO] [ImageTool] 【6cee771ff60f49bdfa33d503edffacc9】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/fn2-2_2.jpg
+2026-12-17 01:36:59 [INFO] [ImageTool] 【d236aaf38cadfdd6bd633d6b6b16badd】初始化基础数据
+2026-12-17 01:36:59 [INFO] [ImageTool] 【20a56d1df50cc7a97fd6a178e23edea5】计算内容高度
+2026-12-17 01:36:59 [INFO] [ImageTool] 【20a56d1df50cc7a97fd6a178e23edea5】生成背景图
+2026-12-17 01:36:59 [INFO] [ImageTool] 【d236aaf38cadfdd6bd633d6b6b16badd】初步计算背景图片大小
+2026-12-17 01:36:59 [INFO] [ImageTool] 【d236aaf38cadfdd6bd633d6b6b16badd】生成文本图片
+2026-12-17 01:36:59 [INFO] [ImageTool] 【d236aaf38cadfdd6bd633d6b6b16badd】生成主图
+2026-12-17 01:36:59 [INFO] [ImageTool] 【20a56d1df50cc7a97fd6a178e23edea5】生成主图阴影遮罩
+2026-12-17 01:36:59 [INFO] [ImageTool] 【20a56d1df50cc7a97fd6a178e23edea5】图片合成...
+2026-12-17 01:36:59 [INFO] [ImageTool] 【20a56d1df50cc7a97fd6a178e23edea5】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/fn2-32.jpg
+2026-12-17 01:36:59 [INFO] [ImageTool] 【c6dd656c73508d4c45f9134bbf9d5dfe】初始化基础数据
+2026-12-17 01:36:59 [INFO] [ImageTool] 【d236aaf38cadfdd6bd633d6b6b16badd】计算内容高度
+2026-12-17 01:36:59 [INFO] [ImageTool] 【d236aaf38cadfdd6bd633d6b6b16badd】生成背景图
+2026-12-17 01:36:59 [INFO] [ImageTool] 【c6dd656c73508d4c45f9134bbf9d5dfe】初步计算背景图片大小
+2026-12-17 01:36:59 [INFO] [ImageTool] 【c6dd656c73508d4c45f9134bbf9d5dfe】生成文本图片
+2026-12-17 01:36:59 [INFO] [ImageTool] 【c6dd656c73508d4c45f9134bbf9d5dfe】生成主图
+2026-12-17 01:37:00 [INFO] [ImageTool] 【c6dd656c73508d4c45f9134bbf9d5dfe】计算内容高度
+2026-12-17 01:37:00 [INFO] [ImageTool] 【c6dd656c73508d4c45f9134bbf9d5dfe】生成背景图
+2026-12-17 01:37:00 [INFO] [ImageTool] 【d236aaf38cadfdd6bd633d6b6b16badd】生成主图阴影遮罩
+2026-12-17 01:37:00 [INFO] [ImageTool] 【d236aaf38cadfdd6bd633d6b6b16badd】图片合成...
+2026-12-17 01:37:00 [INFO] [ImageTool] 【d236aaf38cadfdd6bd633d6b6b16badd】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/fn2-3_5.jpg
+2026-12-17 01:37:00 [INFO] [ImageTool] 【1e21134252b0fed8026f9a9a9bdf02b2】初始化基础数据
+2026-12-17 01:37:00 [INFO] [ImageTool] 【1e21134252b0fed8026f9a9a9bdf02b2】初步计算背景图片大小
+2026-12-17 01:37:00 [INFO] [ImageTool] 【1e21134252b0fed8026f9a9a9bdf02b2】生成文本图片
+2026-12-17 01:37:00 [INFO] [ImageTool] 【1e21134252b0fed8026f9a9a9bdf02b2】生成主图
+2026-12-17 01:37:00 [INFO] [ImageTool] 【c6dd656c73508d4c45f9134bbf9d5dfe】生成主图阴影遮罩
+2026-12-17 01:37:00 [INFO] [ImageTool] 【c6dd656c73508d4c45f9134bbf9d5dfe】图片合成...
+2026-12-17 01:37:00 [INFO] [ImageTool] 【c6dd656c73508d4c45f9134bbf9d5dfe】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/fn2-5_6.jpg
+2026-12-17 01:37:00 [INFO] [ImageTool] 【6133ae00df1f49d4ac70ae271dff6c26】初始化基础数据
+2026-12-17 01:37:00 [INFO] [ImageTool] 【6133ae00df1f49d4ac70ae271dff6c26】初步计算背景图片大小
+2026-12-17 01:37:00 [INFO] [ImageTool] 【6133ae00df1f49d4ac70ae271dff6c26】生成文本图片
+2026-12-17 01:37:00 [INFO] [ImageTool] 【6133ae00df1f49d4ac70ae271dff6c26】生成主图
+2026-12-17 01:37:00 [INFO] [ImageTool] 【1e21134252b0fed8026f9a9a9bdf02b2】计算内容高度
+2026-12-17 01:37:00 [INFO] [ImageTool] 【1e21134252b0fed8026f9a9a9bdf02b2】生成背景图
+2026-12-17 01:37:00 [INFO] [ImageTool] 【6133ae00df1f49d4ac70ae271dff6c26】计算内容高度
+2026-12-17 01:37:00 [INFO] [ImageTool] 【6133ae00df1f49d4ac70ae271dff6c26】生成背景图
+2026-12-17 01:37:00 [INFO] [ImageTool] 【1e21134252b0fed8026f9a9a9bdf02b2】生成主图阴影遮罩
+2026-12-17 01:37:00 [INFO] [ImageTool] 【1e21134252b0fed8026f9a9a9bdf02b2】图片合成...
+2026-12-17 01:37:00 [INFO] [ImageTool] 【1e21134252b0fed8026f9a9a9bdf02b2】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/fn2-8.jpg
+2026-12-17 01:37:00 [INFO] [ImageTool] 【1de7af6251af14275dfeda5ccd06681e】初始化基础数据
+2026-12-17 01:37:00 [INFO] [ImageTool] 【1de7af6251af14275dfeda5ccd06681e】初步计算背景图片大小
+2026-12-17 01:37:00 [INFO] [ImageTool] 【1de7af6251af14275dfeda5ccd06681e】生成文本图片
+2026-12-17 01:37:00 [INFO] [ImageTool] 【6133ae00df1f49d4ac70ae271dff6c26】生成主图阴影遮罩
+2026-12-17 01:37:00 [INFO] [ImageTool] 【1de7af6251af14275dfeda5ccd06681e】生成主图
+2026-12-17 01:37:00 [INFO] [ImageTool] 【6133ae00df1f49d4ac70ae271dff6c26】图片合成...
+2026-12-17 01:37:00 [INFO] [ImageTool] 【6133ae00df1f49d4ac70ae271dff6c26】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/iso-100.jpg
+2026-12-17 01:37:00 [INFO] [ImageTool] 【10b2454942dc8f64e84f69693c4d30c0】初始化基础数据
+2026-12-17 01:37:01 [INFO] [ImageTool] 【10b2454942dc8f64e84f69693c4d30c0】初步计算背景图片大小
+2026-12-17 01:37:01 [INFO] [ImageTool] 【10b2454942dc8f64e84f69693c4d30c0】生成文本图片
+2026-12-17 01:37:01 [INFO] [ImageTool] 【1de7af6251af14275dfeda5ccd06681e】计算内容高度
+2026-12-17 01:37:01 [INFO] [ImageTool] 【1de7af6251af14275dfeda5ccd06681e】生成背景图
+2026-12-17 01:37:01 [INFO] [ImageTool] 【10b2454942dc8f64e84f69693c4d30c0】生成主图
+2026-12-17 01:37:01 [INFO] [ImageTool] 【1de7af6251af14275dfeda5ccd06681e】生成主图阴影遮罩
+2026-12-17 01:37:01 [INFO] [ImageTool] 【10b2454942dc8f64e84f69693c4d30c0】计算内容高度
+2026-12-17 01:37:01 [INFO] [ImageTool] 【10b2454942dc8f64e84f69693c4d30c0】生成背景图
+2026-12-17 01:37:01 [INFO] [ImageTool] 【1de7af6251af14275dfeda5ccd06681e】图片合成...
+2026-12-17 01:37:01 [INFO] [ImageTool] 【1de7af6251af14275dfeda5ccd06681e】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/iso-6400.jpg
+2026-12-17 01:37:01 [INFO] [ImageTool] 【5114a6f3002d9b331cff4631a697c98e】初始化基础数据
+2026-12-17 01:37:01 [INFO] [ImageTool] 【5114a6f3002d9b331cff4631a697c98e】初步计算背景图片大小
+2026-12-17 01:37:01 [INFO] [ImageTool] 【5114a6f3002d9b331cff4631a697c98e】生成文本图片
+2026-12-17 01:37:01 [INFO] [ImageTool] 【5114a6f3002d9b331cff4631a697c98e】生成主图
+2026-12-17 01:37:01 [INFO] [ImageTool] 【10b2454942dc8f64e84f69693c4d30c0】生成主图阴影遮罩
+2026-12-17 01:37:01 [INFO] [ImageTool] 【10b2454942dc8f64e84f69693c4d30c0】图片合成...
+2026-12-17 01:37:01 [INFO] [ImageTool] 【10b2454942dc8f64e84f69693c4d30c0】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/iso-absent.jpg
+2026-12-17 01:37:01 [INFO] [ImageTool] 【b3e54f643ef893197b5a6751faccd8b4】初始化基础数据
+2026-12-17 01:37:01 [INFO] [ImageTool] 【5114a6f3002d9b331cff4631a697c98e】计算内容高度
+2026-12-17 01:37:01 [INFO] [ImageTool] 【5114a6f3002d9b331cff4631a697c98e】生成背景图
+2026-12-17 01:37:01 [INFO] [ImageTool] 【b3e54f643ef893197b5a6751faccd8b4】初步计算背景图片大小
+2026-12-17 01:37:01 [INFO] [ImageTool] 【b3e54f643ef893197b5a6751faccd8b4】生成文本图片
+2026-12-17 01:37:01 [INFO] [ImageTool] 【b3e54f643ef893197b5a6751faccd8b4】生成主图
+2026-12-17 01:37:01 [INFO] [ImageTool] 【5114a6f3002d9b331cff4631a697c98e】生成主图阴影遮罩
+2026-12-17 01:37:01 [INFO] [ImageTool] 【5114a6f3002d9b331cff4631a697c98e】图片合成...
+2026-12-17 01:37:01 [INFO] [ImageTool] 【5114a6f3002d9b331cff4631a697c98e】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/iso2-102400.jpg
+2026-12-17 01:37:01 [INFO] [ImageTool] 【ed538e1ebd10d292b8b6998e0e9924bc】初始化基础数据
+2026-12-17 01:37:01 [INFO] [ImageTool] 【ed538e1ebd10d292b8b6998e0e9924bc】初步计算背景图片大小
+2026-12-17 01:37:01 [INFO] [ImageTool] 【ed538e1ebd10d292b8b6998e0e9924bc】生成文本图片
+2026-12-17 01:37:01 [INFO] [ImageTool] 【b3e54f643ef893197b5a6751faccd8b4】计算内容高度
+2026-12-17 01:37:01 [INFO] [ImageTool] 【b3e54f643ef893197b5a6751faccd8b4】生成背景图
+2026-12-17 01:37:01 [INFO] [ImageTool] 【ed538e1ebd10d292b8b6998e0e9924bc】生成主图
+2026-12-17 01:37:01 [INFO] [ImageTool] 【ed538e1ebd10d292b8b6998e0e9924bc】计算内容高度
+2026-12-17 01:37:01 [INFO] [ImageTool] 【ed538e1ebd10d292b8b6998e0e9924bc】生成背景图
+2026-12-17 01:37:01 [INFO] [ImageTool] 【b3e54f643ef893197b5a6751faccd8b4】生成主图阴影遮罩
+2026-12-17 01:37:01 [INFO] [ImageTool] 【b3e54f643ef893197b5a6751faccd8b4】图片合成...
+2026-12-17 01:37:01 [INFO] [ImageTool] 【b3e54f643ef893197b5a6751faccd8b4】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/iso2-12800.jpg
+2026-12-17 01:37:01 [INFO] [ImageTool] 【4d2ac23ddaead2ccec0498f42973425f】初始化基础数据
+2026-12-17 01:37:01 [INFO] [ImageTool] 【4d2ac23ddaead2ccec0498f42973425f】初步计算背景图片大小
+2026-12-17 01:37:01 [INFO] [ImageTool] 【4d2ac23ddaead2ccec0498f42973425f】生成文本图片
+2026-12-17 01:37:01 [INFO] [ImageTool] 【4d2ac23ddaead2ccec0498f42973425f】生成主图
+2026-12-17 01:37:01 [INFO] [ImageTool] 【ed538e1ebd10d292b8b6998e0e9924bc】生成主图阴影遮罩
+2026-12-17 01:37:01 [INFO] [ImageTool] 【ed538e1ebd10d292b8b6998e0e9924bc】图片合成...
+2026-12-17 01:37:01 [INFO] [ImageTool] 【ed538e1ebd10d292b8b6998e0e9924bc】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/iso2-204800.jpg
+2026-12-17 01:37:01 [INFO] [ImageTool] 【121a321fc98c13ac615857d816bc9680】初始化基础数据
+2026-12-17 01:37:01 [INFO] [ImageTool] 【4d2ac23ddaead2ccec0498f42973425f】计算内容高度
+2026-12-17 01:37:01 [INFO] [ImageTool] 【4d2ac23ddaead2ccec0498f42973425f】生成背景图
+2026-12-17 01:37:02 [INFO] [ImageTool] 【121a321fc98c13ac615857d816bc9680】初步计算背景图片大小
+2026-12-17 01:37:02 [INFO] [ImageTool] 【121a321fc98c13ac615857d816bc9680】生成文本图片
+2026-12-17 01:37:02 [INFO] [ImageTool] 【121a321fc98c13ac615857d816bc9680】生成主图
+2026-12-17 01:37:02 [INFO] [ImageTool] 【121a321fc98c13ac615857d816bc9680】计算内容高度
+2026-12-17 01:37:02 [INFO] [ImageTool] 【121a321fc98c13ac615857d816bc9680】生成背景图
+2026-12-17 01:37:02 [INFO] [ImageTool] 【4d2ac23ddaead2ccec0498f42973425f】生成主图阴影遮罩
+2026-12-17 01:37:02 [INFO] [ImageTool] 【4d2ac23ddaead2ccec0498f42973425f】图片合成...
+2026-12-17 01:37:02 [INFO] [ImageTool] 【4d2ac23ddaead2ccec0498f42973425f】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/iso2-320.jpg
+2026-12-17 01:37:02 [INFO] [ImageTool] 【4bf437ad9dc02c4a09e4fbbe531890f2】初始化基础数据
+2026-12-17 01:37:02 [INFO] [ImageTool] 【4bf437ad9dc02c4a09e4fbbe531890f2】初步计算背景图片大小
+2026-12-17 01:37:02 [INFO] [ImageTool] 【4bf437ad9dc02c4a09e4fbbe531890f2】生成文本图片
+2026-12-17 01:37:02 [INFO] [ImageTool] 【4bf437ad9dc02c4a09e4fbbe531890f2】生成主图
+2026-12-17 01:37:02 [INFO] [ImageTool] 【121a321fc98c13ac615857d816bc9680】生成主图阴影遮罩
+2026-12-17 01:37:02 [INFO] [ImageTool] 【4bf437ad9dc02c4a09e4fbbe531890f2】计算内容高度
+2026-12-17 01:37:02 [INFO] [ImageTool] 【4bf437ad9dc02c4a09e4fbbe531890f2】生成背景图
+2026-12-17 01:37:02 [INFO] [ImageTool] 【121a321fc98c13ac615857d816bc9680】图片合成...
+2026-12-17 01:37:02 [INFO] [ImageTool] 【121a321fc98c13ac615857d816bc9680】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/iso2-50.jpg
+2026-12-17 01:37:03 [INFO] [ImageTool] 【84bd48577c159322691bf243b632f36b】初始化基础数据
+2026-12-17 01:37:03 [INFO] [ImageTool] 【4bf437ad9dc02c4a09e4fbbe531890f2】生成主图阴影遮罩
+2026-12-17 01:37:03 [INFO] [ImageTool] 【84bd48577c159322691bf243b632f36b】初步计算背景图片大小
+2026-12-17 01:37:03 [INFO] [ImageTool] 【84bd48577c159322691bf243b632f36b】生成文本图片
+2026-12-17 01:37:03 [INFO] [ImageTool] 【4bf437ad9dc02c4a09e4fbbe531890f2】图片合成...
+2026-12-17 01:37:03 [INFO] [ImageTool] 【84bd48577c159322691bf243b632f36b】生成主图
+2026-12-17 01:37:03 [INFO] [ImageTool] 【4bf437ad9dc02c4a09e4fbbe531890f2】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/iso2-51200.jpg
+2026-12-17 01:37:03 [INFO] [ImageTool] 【86bbecde49e83c265bd00116aab1c054】初始化基础数据
+2026-12-17 01:37:03 [INFO] [ImageTool] 【86bbecde49e83c265bd00116aab1c054】初步计算背景图片大小
+2026-12-17 01:37:03 [INFO] [ImageTool] 【86bbecde49e83c265bd00116aab1c054】生成文本图片
+2026-12-17 01:37:03 [INFO] [ImageTool] 【86bbecde49e83c265bd00116aab1c054】生成主图
+2026-12-17 01:37:03 [INFO] [ImageTool] 【84bd48577c159322691bf243b632f36b】计算内容高度
+2026-12-17 01:37:03 [INFO] [ImageTool] 【84bd48577c159322691bf243b632f36b】生成背景图
+2026-12-17 01:37:03 [INFO] [ImageTool] 【86bbecde49e83c265bd00116aab1c054】计算内容高度
+2026-12-17 01:37:03 [INFO] [ImageTool] 【86bbecde49e83c265bd00116aab1c054】生成背景图
+2026-12-17 01:37:03 [INFO] [ImageTool] 【84bd48577c159322691bf243b632f36b】生成主图阴影遮罩
+2026-12-17 01:37:03 [INFO] [ImageTool] 【84bd48577c159322691bf243b632f36b】图片合成...
+2026-12-17 01:37:03 [INFO] [ImageTool] 【84bd48577c159322691bf243b632f36b】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/iso2-65535.jpg
+2026-12-17 01:37:03 [INFO] [ImageTool] 【d4908d3e1832bf2d07e004e6fa046173】初始化基础数据
+2026-12-17 01:37:03 [INFO] [ImageTool] 【d4908d3e1832bf2d07e004e6fa046173】初步计算背景图片大小
+2026-12-17 01:37:03 [INFO] [ImageTool] 【d4908d3e1832bf2d07e004e6fa046173】生成文本图片
+2026-12-17 01:37:03 [INFO] [ImageTool] 【d4908d3e1832bf2d07e004e6fa046173】生成主图
+2026-12-17 01:37:03 [INFO] [ImageTool] 【86bbecde49e83c265bd00116aab1c054】生成主图阴影遮罩
+2026-12-17 01:37:03 [INFO] [ImageTool] 【86bbecde49e83c265bd00116aab1c054】图片合成...
+2026-12-17 01:37:03 [INFO] [ImageTool] 【86bbecde49e83c265bd00116aab1c054】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/lens-absent.jpg
+2026-12-17 01:37:03 [INFO] [ImageTool] 【74a046c6d0f7836d7a69ab0c8b609855】初始化基础数据
+2026-12-17 01:37:04 [INFO] [ImageTool] 【74a046c6d0f7836d7a69ab0c8b609855】初步计算背景图片大小
+2026-12-17 01:37:04 [INFO] [ImageTool] 【74a046c6d0f7836d7a69ab0c8b609855】生成文本图片
+2026-12-17 01:37:04 [INFO] [ImageTool] 【d4908d3e1832bf2d07e004e6fa046173】计算内容高度
+2026-12-17 01:37:04 [INFO] [ImageTool] 【d4908d3e1832bf2d07e004e6fa046173】生成背景图
+2026-12-17 01:37:04 [INFO] [ImageTool] 【74a046c6d0f7836d7a69ab0c8b609855】生成主图
+2026-12-17 01:37:04 [INFO] [ImageTool] 【74a046c6d0f7836d7a69ab0c8b609855】计算内容高度
+2026-12-17 01:37:04 [INFO] [ImageTool] 【74a046c6d0f7836d7a69ab0c8b609855】生成背景图
+2026-12-17 01:37:04 [INFO] [ImageTool] 【d4908d3e1832bf2d07e004e6fa046173】生成主图阴影遮罩
+2026-12-17 01:37:04 [INFO] [ImageTool] 【d4908d3e1832bf2d07e004e6fa046173】图片合成...
+2026-12-17 01:37:04 [INFO] [ImageTool] 【d4908d3e1832bf2d07e004e6fa046173】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/lens-make-only.jpg
+2026-12-17 01:37:04 [INFO] [ImageTool] 【21ca94ec1342919a5053c97efd13224e】初始化基础数据
+2026-12-17 01:37:04 [INFO] [ImageTool] 【21ca94ec1342919a5053c97efd13224e】初步计算背景图片大小
+2026-12-17 01:37:04 [INFO] [ImageTool] 【21ca94ec1342919a5053c97efd13224e】生成文本图片
+2026-12-17 01:37:04 [INFO] [ImageTool] 【21ca94ec1342919a5053c97efd13224e】生成主图
+2026-12-17 01:37:04 [INFO] [ImageTool] 【74a046c6d0f7836d7a69ab0c8b609855】生成主图阴影遮罩
+2026-12-17 01:37:04 [INFO] [ImageTool] 【74a046c6d0f7836d7a69ab0c8b609855】图片合成...
+2026-12-17 01:37:04 [INFO] [ImageTool] 【74a046c6d0f7836d7a69ab0c8b609855】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/lens-model-only.jpg
+2026-12-17 01:37:04 [INFO] [ImageTool] 【2e5b5f2f141b367f3c5500044530a7b4】初始化基础数据
+2026-12-17 01:37:04 [INFO] [ImageTool] 【21ca94ec1342919a5053c97efd13224e】计算内容高度
+2026-12-17 01:37:04 [INFO] [ImageTool] 【21ca94ec1342919a5053c97efd13224e】生成背景图
+2026-12-17 01:37:04 [INFO] [ImageTool] 【2e5b5f2f141b367f3c5500044530a7b4】初步计算背景图片大小
+2026-12-17 01:37:04 [INFO] [ImageTool] 【2e5b5f2f141b367f3c5500044530a7b4】生成文本图片
+2026-12-17 01:37:04 [INFO] [ImageTool] 【2e5b5f2f141b367f3c5500044530a7b4】生成主图
+2026-12-17 01:37:04 [INFO] [ImageTool] 【21ca94ec1342919a5053c97efd13224e】生成主图阴影遮罩
+2026-12-17 01:37:04 [INFO] [ImageTool] 【21ca94ec1342919a5053c97efd13224e】图片合成...
+2026-12-17 01:37:04 [INFO] [ImageTool] 【21ca94ec1342919a5053c97efd13224e】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/make-apple.jpg
+2026-12-17 01:37:04 [INFO] [ImageTool] 【dca35d2a50ab4292d5674430c310ecdc】初始化基础数据
+2026-12-17 01:37:04 [INFO] [ImageTool] 【dca35d2a50ab4292d5674430c310ecdc】初步计算背景图片大小
+2026-12-17 01:37:04 [INFO] [ImageTool] 【dca35d2a50ab4292d5674430c310ecdc】生成文本图片
+2026-12-17 01:37:04 [INFO] [ImageTool] 【2e5b5f2f141b367f3c5500044530a7b4】计算内容高度
+2026-12-17 01:37:04 [INFO] [ImageTool] 【2e5b5f2f141b367f3c5500044530a7b4】生成背景图
+2026-12-17 01:37:04 [INFO] [ImageTool] 【dca35d2a50ab4292d5674430c310ecdc】生成主图
+2026-12-17 01:37:04 [INFO] [ImageTool] 【2e5b5f2f141b367f3c5500044530a7b4】生成主图阴影遮罩
+2026-12-17 01:37:04 [INFO] [ImageTool] 【2e5b5f2f141b367f3c5500044530a7b4】图片合成...
+2026-12-17 01:37:04 [INFO] [ImageTool] 【2e5b5f2f141b367f3c5500044530a7b4】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/make-canon.jpg
+2026-12-17 01:37:04 [INFO] [ImageTool] 【2f6ddc54a06c3e239614a1b71d127622】初始化基础数据
+2026-12-17 01:37:04 [INFO] [ImageTool] 【dca35d2a50ab4292d5674430c310ecdc】计算内容高度
+2026-12-17 01:37:04 [INFO] [ImageTool] 【dca35d2a50ab4292d5674430c310ecdc】生成背景图
+2026-12-17 01:37:05 [INFO] [ImageTool] 【2f6ddc54a06c3e239614a1b71d127622】初步计算背景图片大小
+2026-12-17 01:37:05 [INFO] [ImageTool] 【2f6ddc54a06c3e239614a1b71d127622】生成文本图片
+2026-12-17 01:37:05 [INFO] [ImageTool] 【dca35d2a50ab4292d5674430c310ecdc】生成主图阴影遮罩
+2026-12-17 01:37:05 [INFO] [ImageTool] 【dca35d2a50ab4292d5674430c310ecdc】图片合成...
+2026-12-17 01:37:05 [INFO] [ImageTool] 【dca35d2a50ab4292d5674430c310ecdc】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/make-dji.jpg
+2026-12-17 01:37:05 [INFO] [ImageTool] 【c99d9a05d03761c040e1a569a5f98031】初始化基础数据
+2026-12-17 01:37:05 [INFO] [ImageTool] 【2f6ddc54a06c3e239614a1b71d127622】生成主图
+2026-12-17 01:37:05 [INFO] [ImageTool] 【c99d9a05d03761c040e1a569a5f98031】初步计算背景图片大小
+2026-12-17 01:37:05 [INFO] [ImageTool] 【c99d9a05d03761c040e1a569a5f98031】生成文本图片
+2026-12-17 01:37:05 [INFO] [ImageTool] 【c99d9a05d03761c040e1a569a5f98031】生成主图
+2026-12-17 01:37:05 [INFO] [ImageTool] 【2f6ddc54a06c3e239614a1b71d127622】计算内容高度
+2026-12-17 01:37:05 [INFO] [ImageTool] 【2f6ddc54a06c3e239614a1b71d127622】生成背景图
+2026-12-17 01:37:05 [INFO] [ImageTool] 【c99d9a05d03761c040e1a569a5f98031】计算内容高度
+2026-12-17 01:37:05 [INFO] [ImageTool] 【c99d9a05d03761c040e1a569a5f98031】生成背景图
+2026-12-17 01:37:05 [INFO] [ImageTool] 【2f6ddc54a06c3e239614a1b71d127622】生成主图阴影遮罩
+2026-12-17 01:37:05 [INFO] [ImageTool] 【2f6ddc54a06c3e239614a1b71d127622】图片合成...
+2026-12-17 01:37:05 [INFO] [ImageTool] 【2f6ddc54a06c3e239614a1b71d127622】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/make-fuji.jpg
+2026-12-17 01:37:05 [INFO] [ImageTool] 【39b50928fa69e0c321e23b09a61b7f0f】初始化基础数据
+2026-12-17 01:37:05 [INFO] [ImageTool] 【39b50928fa69e0c321e23b09a61b7f0f】初步计算背景图片大小
+2026-12-17 01:37:05 [INFO] [ImageTool] 【39b50928fa69e0c321e23b09a61b7f0f】生成文本图片
+2026-12-17 01:37:05 [INFO] [ImageTool] 【39b50928fa69e0c321e23b09a61b7f0f】生成主图
+2026-12-17 01:37:05 [INFO] [ImageTool] 【c99d9a05d03761c040e1a569a5f98031】生成主图阴影遮罩
+2026-12-17 01:37:05 [INFO] [ImageTool] 【c99d9a05d03761c040e1a569a5f98031】图片合成...
+2026-12-17 01:37:05 [INFO] [ImageTool] 【c99d9a05d03761c040e1a569a5f98031】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/make-nikon-d850.jpg
+2026-12-17 01:37:05 [INFO] [ImageTool] 【d34b646c475289fc6090f8490a0c79e1】初始化基础数据
+2026-12-17 01:37:05 [INFO] [ImageTool] 【d34b646c475289fc6090f8490a0c79e1】初步计算背景图片大小
+2026-12-17 01:37:05 [INFO] [ImageTool] 【d34b646c475289fc6090f8490a0c79e1】生成文本图片
+2026-12-17 01:37:05 [INFO] [ImageTool] 【39b50928fa69e0c321e23b09a61b7f0f】计算内容高度
+2026-12-17 01:37:05 [INFO] [ImageTool] 【39b50928fa69e0c321e23b09a61b7f0f】生成背景图
+2026-12-17 01:37:05 [INFO] [ImageTool] 【d34b646c475289fc6090f8490a0c79e1】生成主图
+2026-12-17 01:37:05 [INFO] [ImageTool] 【39b50928fa69e0c321e23b09a61b7f0f】生成主图阴影遮罩
+2026-12-17 01:37:05 [INFO] [ImageTool] 【39b50928fa69e0c321e23b09a61b7f0f】图片合成...
+2026-12-17 01:37:05 [INFO] [ImageTool] 【39b50928fa69e0c321e23b09a61b7f0f】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/make-nikon.jpg
+2026-12-17 01:37:05 [INFO] [ImageTool] 【d0dcc445b084d5b0b482da31cbcb1ff7】初始化基础数据
+2026-12-17 01:37:05 [INFO] [ImageTool] 【d0dcc445b084d5b0b482da31cbcb1ff7】初步计算背景图片大小
+2026-12-17 01:37:05 [INFO] [ImageTool] 【d0dcc445b084d5b0b482da31cbcb1ff7】生成文本图片
+2026-12-17 01:37:05 [INFO] [ImageTool] 【d34b646c475289fc6090f8490a0c79e1】计算内容高度
+2026-12-17 01:37:05 [INFO] [ImageTool] 【d34b646c475289fc6090f8490a0c79e1】生成背景图
+2026-12-17 01:37:05 [INFO] [ImageTool] 【d0dcc445b084d5b0b482da31cbcb1ff7】生成主图
+2026-12-17 01:37:05 [INFO] [ImageTool] 【d34b646c475289fc6090f8490a0c79e1】生成主图阴影遮罩
+2026-12-17 01:37:05 [INFO] [ImageTool] 【d34b646c475289fc6090f8490a0c79e1】图片合成...
+2026-12-17 01:37:05 [INFO] [ImageTool] 【d0dcc445b084d5b0b482da31cbcb1ff7】计算内容高度
+2026-12-17 01:37:05 [INFO] [ImageTool] 【d0dcc445b084d5b0b482da31cbcb1ff7】生成背景图
+2026-12-17 01:37:05 [INFO] [ImageTool] 【d34b646c475289fc6090f8490a0c79e1】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/make-sony-a9m3.jpg
+2026-12-17 01:37:05 [INFO] [ImageTool] 【a67ed2e6a9d21b0902d164befdd8d93c】初始化基础数据
+2026-12-17 01:37:06 [INFO] [ImageTool] 【a67ed2e6a9d21b0902d164befdd8d93c】初步计算背景图片大小
+2026-12-17 01:37:06 [INFO] [ImageTool] 【a67ed2e6a9d21b0902d164befdd8d93c】生成文本图片
+2026-12-17 01:37:06 [INFO] [ImageTool] 【a67ed2e6a9d21b0902d164befdd8d93c】生成主图
+2026-12-17 01:37:06 [INFO] [ImageTool] 【d0dcc445b084d5b0b482da31cbcb1ff7】生成主图阴影遮罩
+2026-12-17 01:37:06 [INFO] [ImageTool] 【d0dcc445b084d5b0b482da31cbcb1ff7】图片合成...
+2026-12-17 01:37:06 [INFO] [ImageTool] 【d0dcc445b084d5b0b482da31cbcb1ff7】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/make-sony.jpg
+2026-12-17 01:37:06 [INFO] [ImageTool] 【e80dcf6ce2b8db844d2811ae93ddce81】初始化基础数据
+2026-12-17 01:37:06 [INFO] [ImageTool] 【e80dcf6ce2b8db844d2811ae93ddce81】初步计算背景图片大小
+2026-12-17 01:37:06 [INFO] [ImageTool] 【e80dcf6ce2b8db844d2811ae93ddce81】生成文本图片
+2026-12-17 01:37:06 [INFO] [ImageTool] 【a67ed2e6a9d21b0902d164befdd8d93c】计算内容高度
+2026-12-17 01:37:06 [INFO] [ImageTool] 【a67ed2e6a9d21b0902d164befdd8d93c】生成背景图
+2026-12-17 01:37:06 [INFO] [ImageTool] 【e80dcf6ce2b8db844d2811ae93ddce81】生成主图
+2026-12-17 01:37:06 [INFO] [ImageTool] 【e80dcf6ce2b8db844d2811ae93ddce81】计算内容高度
+2026-12-17 01:37:06 [INFO] [ImageTool] 【e80dcf6ce2b8db844d2811ae93ddce81】生成背景图
+2026-12-17 01:37:06 [INFO] [ImageTool] 【a67ed2e6a9d21b0902d164befdd8d93c】生成主图阴影遮罩
+2026-12-17 01:37:06 [INFO] [ImageTool] 【a67ed2e6a9d21b0902d164befdd8d93c】图片合成...
+2026-12-17 01:37:06 [INFO] [ImageTool] 【e80dcf6ce2b8db844d2811ae93ddce81】生成主图阴影遮罩
+2026-12-17 01:37:06 [INFO] [ImageTool] 【e80dcf6ce2b8db844d2811ae93ddce81】图片合成...
+2026-12-17 01:37:06 [INFO] [ImageTool] 【a67ed2e6a9d21b0902d164befdd8d93c】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-canon-0.jpg
+2026-12-17 01:37:06 [INFO] [ImageTool] 【54ef56db3fa245d9ccec543c52ec08d6】初始化基础数据
+2026-12-17 01:37:06 [INFO] [ImageTool] 【e80dcf6ce2b8db844d2811ae93ddce81】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-canon-1.jpg
+2026-12-17 01:37:06 [INFO] [ImageTool] 【bf46ddd451e9cbcdec2b7814f386bfed】初始化基础数据
+2026-12-17 01:37:06 [INFO] [ImageTool] 【bf46ddd451e9cbcdec2b7814f386bfed】初步计算背景图片大小
+2026-12-17 01:37:06 [INFO] [ImageTool] 【bf46ddd451e9cbcdec2b7814f386bfed】生成文本图片
+2026-12-17 01:37:06 [INFO] [ImageTool] 【bf46ddd451e9cbcdec2b7814f386bfed】生成主图
+2026-12-17 01:37:06 [INFO] [ImageTool] 【54ef56db3fa245d9ccec543c52ec08d6】初步计算背景图片大小
+2026-12-17 01:37:06 [INFO] [ImageTool] 【54ef56db3fa245d9ccec543c52ec08d6】生成文本图片
+2026-12-17 01:37:06 [INFO] [ImageTool] 【54ef56db3fa245d9ccec543c52ec08d6】生成主图
+2026-12-17 01:37:06 [INFO] [ImageTool] 【bf46ddd451e9cbcdec2b7814f386bfed】计算内容高度
+2026-12-17 01:37:06 [INFO] [ImageTool] 【bf46ddd451e9cbcdec2b7814f386bfed】生成背景图
+2026-12-17 01:37:07 [INFO] [ImageTool] 【54ef56db3fa245d9ccec543c52ec08d6】计算内容高度
+2026-12-17 01:37:07 [INFO] [ImageTool] 【54ef56db3fa245d9ccec543c52ec08d6】生成背景图
+2026-12-17 01:37:07 [INFO] [ImageTool] 【bf46ddd451e9cbcdec2b7814f386bfed】生成主图阴影遮罩
+2026-12-17 01:37:07 [INFO] [ImageTool] 【bf46ddd451e9cbcdec2b7814f386bfed】图片合成...
+2026-12-17 01:37:07 [INFO] [ImageTool] 【54ef56db3fa245d9ccec543c52ec08d6】生成主图阴影遮罩
+2026-12-17 01:37:07 [INFO] [ImageTool] 【bf46ddd451e9cbcdec2b7814f386bfed】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-canon-3.jpg
+2026-12-17 01:37:07 [INFO] [ImageTool] 【6c438ff9f7e1afb46f512eee51f3bc3a】初始化基础数据
+2026-12-17 01:37:07 [INFO] [ImageTool] 【54ef56db3fa245d9ccec543c52ec08d6】图片合成...
+2026-12-17 01:37:07 [INFO] [ImageTool] 【6c438ff9f7e1afb46f512eee51f3bc3a】初步计算背景图片大小
+2026-12-17 01:37:07 [INFO] [ImageTool] 【6c438ff9f7e1afb46f512eee51f3bc3a】生成文本图片
+2026-12-17 01:37:07 [INFO] [ImageTool] 【54ef56db3fa245d9ccec543c52ec08d6】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-canon-2.jpg
+2026-12-17 01:37:07 [INFO] [ImageTool] 【9e6f62b51b8263b622bed025e139519b】初始化基础数据
+2026-12-17 01:37:07 [INFO] [ImageTool] 【6c438ff9f7e1afb46f512eee51f3bc3a】生成主图
+2026-12-17 01:37:07 [INFO] [ImageTool] 【9e6f62b51b8263b622bed025e139519b】初步计算背景图片大小
+2026-12-17 01:37:07 [INFO] [ImageTool] 【9e6f62b51b8263b622bed025e139519b】生成文本图片
+2026-12-17 01:37:07 [INFO] [ImageTool] 【9e6f62b51b8263b622bed025e139519b】生成主图
+2026-12-17 01:37:07 [INFO] [ImageTool] 【6c438ff9f7e1afb46f512eee51f3bc3a】计算内容高度
+2026-12-17 01:37:07 [INFO] [ImageTool] 【6c438ff9f7e1afb46f512eee51f3bc3a】生成背景图
+2026-12-17 01:37:07 [INFO] [ImageTool] 【9e6f62b51b8263b622bed025e139519b】计算内容高度
+2026-12-17 01:37:07 [INFO] [ImageTool] 【9e6f62b51b8263b622bed025e139519b】生成背景图
+2026-12-17 01:37:07 [INFO] [ImageTool] 【6c438ff9f7e1afb46f512eee51f3bc3a】生成主图阴影遮罩
+2026-12-17 01:37:07 [INFO] [ImageTool] 【6c438ff9f7e1afb46f512eee51f3bc3a】图片合成...
+2026-12-17 01:37:07 [INFO] [ImageTool] 【6c438ff9f7e1afb46f512eee51f3bc3a】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-canon-4.jpg
+2026-12-17 01:37:07 [INFO] [ImageTool] 【e2b0e1c9723b182d8a03962b2c429a53】初始化基础数据
+2026-12-17 01:37:07 [INFO] [ImageTool] 【e2b0e1c9723b182d8a03962b2c429a53】初步计算背景图片大小
+2026-12-17 01:37:07 [INFO] [ImageTool] 【e2b0e1c9723b182d8a03962b2c429a53】生成文本图片
+2026-12-17 01:37:07 [INFO] [ImageTool] 【e2b0e1c9723b182d8a03962b2c429a53】生成主图
+2026-12-17 01:37:07 [INFO] [ImageTool] 【9e6f62b51b8263b622bed025e139519b】生成主图阴影遮罩
+2026-12-17 01:37:07 [INFO] [ImageTool] 【9e6f62b51b8263b622bed025e139519b】图片合成...
+2026-12-17 01:37:07 [INFO] [ImageTool] 【9e6f62b51b8263b622bed025e139519b】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-canon-5.jpg
+2026-12-17 01:37:07 [INFO] [ImageTool] 【a06bcf206bd2ce26ba5f02273baebaf8】初始化基础数据
+2026-12-17 01:37:07 [INFO] [ImageTool] 【a06bcf206bd2ce26ba5f02273baebaf8】初步计算背景图片大小
+2026-12-17 01:37:07 [INFO] [ImageTool] 【a06bcf206bd2ce26ba5f02273baebaf8】生成文本图片
+2026-12-17 01:37:07 [INFO] [ImageTool] 【e2b0e1c9723b182d8a03962b2c429a53】计算内容高度
+2026-12-17 01:37:07 [INFO] [ImageTool] 【e2b0e1c9723b182d8a03962b2c429a53】生成背景图
+2026-12-17 01:37:07 [INFO] [ImageTool] 【a06bcf206bd2ce26ba5f02273baebaf8】生成主图
+2026-12-17 01:37:08 [INFO] [ImageTool] 【e2b0e1c9723b182d8a03962b2c429a53】生成主图阴影遮罩
+2026-12-17 01:37:08 [INFO] [ImageTool] 【a06bcf206bd2ce26ba5f02273baebaf8】计算内容高度
+2026-12-17 01:37:08 [INFO] [ImageTool] 【a06bcf206bd2ce26ba5f02273baebaf8】生成背景图
+2026-12-17 01:37:08 [INFO] [ImageTool] 【e2b0e1c9723b182d8a03962b2c429a53】图片合成...
+2026-12-17 01:37:08 [INFO] [ImageTool] 【e2b0e1c9723b182d8a03962b2c429a53】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-canon-6.jpg
+2026-12-17 01:37:08 [INFO] [ImageTool] 【e57f96b0114bbd8e0c1102b3bb3ae694】初始化基础数据
+2026-12-17 01:37:08 [INFO] [ImageTool] 【e57f96b0114bbd8e0c1102b3bb3ae694】初步计算背景图片大小
+2026-12-17 01:37:08 [INFO] [ImageTool] 【e57f96b0114bbd8e0c1102b3bb3ae694】生成文本图片
+2026-12-17 01:37:08 [INFO] [ImageTool] 【e57f96b0114bbd8e0c1102b3bb3ae694】生成主图
+2026-12-17 01:37:08 [INFO] [ImageTool] 【a06bcf206bd2ce26ba5f02273baebaf8】生成主图阴影遮罩
+2026-12-17 01:37:08 [INFO] [ImageTool] 【a06bcf206bd2ce26ba5f02273baebaf8】图片合成...
+2026-12-17 01:37:08 [INFO] [ImageTool] 【a06bcf206bd2ce26ba5f02273baebaf8】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-canon-7.jpg
+2026-12-17 01:37:08 [INFO] [ImageTool] 【2022faac64ca9501d686c4dc7d99ee22】初始化基础数据
+2026-12-17 01:37:08 [INFO] [ImageTool] 【e57f96b0114bbd8e0c1102b3bb3ae694】计算内容高度
+2026-12-17 01:37:08 [INFO] [ImageTool] 【e57f96b0114bbd8e0c1102b3bb3ae694】生成背景图
+2026-12-17 01:37:08 [INFO] [ImageTool] 【2022faac64ca9501d686c4dc7d99ee22】初步计算背景图片大小
+2026-12-17 01:37:08 [INFO] [ImageTool] 【2022faac64ca9501d686c4dc7d99ee22】生成文本图片
+2026-12-17 01:37:08 [INFO] [ImageTool] 【2022faac64ca9501d686c4dc7d99ee22】生成主图
+2026-12-17 01:37:08 [INFO] [ImageTool] 【e57f96b0114bbd8e0c1102b3bb3ae694】生成主图阴影遮罩
+2026-12-17 01:37:08 [INFO] [ImageTool] 【e57f96b0114bbd8e0c1102b3bb3ae694】图片合成...
+2026-12-17 01:37:08 [INFO] [ImageTool] 【e57f96b0114bbd8e0c1102b3bb3ae694】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-fuji-0.jpg
+2026-12-17 01:37:08 [INFO] [ImageTool] 【779cdf95c56d70e33dcba5f19e34ab94】初始化基础数据
+2026-12-17 01:37:08 [INFO] [ImageTool] 【2022faac64ca9501d686c4dc7d99ee22】计算内容高度
+2026-12-17 01:37:08 [INFO] [ImageTool] 【2022faac64ca9501d686c4dc7d99ee22】生成背景图
+2026-12-17 01:37:08 [INFO] [ImageTool] 【779cdf95c56d70e33dcba5f19e34ab94】初步计算背景图片大小
+2026-12-17 01:37:08 [INFO] [ImageTool] 【779cdf95c56d70e33dcba5f19e34ab94】生成文本图片
+2026-12-17 01:37:08 [INFO] [ImageTool] 【779cdf95c56d70e33dcba5f19e34ab94】生成主图
+2026-12-17 01:37:08 [INFO] [ImageTool] 【2022faac64ca9501d686c4dc7d99ee22】生成主图阴影遮罩
+2026-12-17 01:37:08 [INFO] [ImageTool] 【2022faac64ca9501d686c4dc7d99ee22】图片合成...
+2026-12-17 01:37:08 [INFO] [ImageTool] 【2022faac64ca9501d686c4dc7d99ee22】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-fuji-1.jpg
+2026-12-17 01:37:08 [INFO] [ImageTool] 【a1c6cffb2b5595ad197f68ab4a5bec13】初始化基础数据
+2026-12-17 01:37:08 [INFO] [ImageTool] 【779cdf95c56d70e33dcba5f19e34ab94】计算内容高度
+2026-12-17 01:37:08 [INFO] [ImageTool] 【779cdf95c56d70e33dcba5f19e34ab94】生成背景图
+2026-12-17 01:37:08 [INFO] [ImageTool] 【a1c6cffb2b5595ad197f68ab4a5bec13】初步计算背景图片大小
+2026-12-17 01:37:08 [INFO] [ImageTool] 【a1c6cffb2b5595ad197f68ab4a5bec13】生成文本图片
+2026-12-17 01:37:08 [INFO] [ImageTool] 【a1c6cffb2b5595ad197f68ab4a5bec13】生成主图
+2026-12-17 01:37:08 [INFO] [ImageTool] 【779cdf95c56d70e33dcba5f19e34ab94】生成主图阴影遮罩
+2026-12-17 01:37:08 [INFO] [ImageTool] 【779cdf95c56d70e33dcba5f19e34ab94】图片合成...
+2026-12-17 01:37:08 [INFO] [ImageTool] 【779cdf95c56d70e33dcba5f19e34ab94】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-fuji-2.jpg
+2026-12-17 01:37:08 [INFO] [ImageTool] 【1dcf283f26e9ecfe1f425bd48f83f699】初始化基础数据
+2026-12-17 01:37:08 [INFO] [ImageTool] 【1dcf283f26e9ecfe1f425bd48f83f699】初步计算背景图片大小
+2026-12-17 01:37:08 [INFO] [ImageTool] 【1dcf283f26e9ecfe1f425bd48f83f699】生成文本图片
+2026-12-17 01:37:08 [INFO] [ImageTool] 【a1c6cffb2b5595ad197f68ab4a5bec13】计算内容高度
+2026-12-17 01:37:08 [INFO] [ImageTool] 【a1c6cffb2b5595ad197f68ab4a5bec13】生成背景图
+2026-12-17 01:37:08 [INFO] [ImageTool] 【1dcf283f26e9ecfe1f425bd48f83f699】生成主图
+2026-12-17 01:37:09 [INFO] [ImageTool] 【a1c6cffb2b5595ad197f68ab4a5bec13】生成主图阴影遮罩
+2026-12-17 01:37:09 [INFO] [ImageTool] 【1dcf283f26e9ecfe1f425bd48f83f699】计算内容高度
+2026-12-17 01:37:09 [INFO] [ImageTool] 【1dcf283f26e9ecfe1f425bd48f83f699】生成背景图
+2026-12-17 01:37:09 [INFO] [ImageTool] 【a1c6cffb2b5595ad197f68ab4a5bec13】图片合成...
+2026-12-17 01:37:09 [INFO] [ImageTool] 【a1c6cffb2b5595ad197f68ab4a5bec13】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-fuji-3.jpg
+2026-12-17 01:37:09 [INFO] [ImageTool] 【9218b40dbd1e95ef349367da591c5fe1】初始化基础数据
+2026-12-17 01:37:09 [INFO] [ImageTool] 【9218b40dbd1e95ef349367da591c5fe1】初步计算背景图片大小
+2026-12-17 01:37:09 [INFO] [ImageTool] 【9218b40dbd1e95ef349367da591c5fe1】生成文本图片
+2026-12-17 01:37:09 [INFO] [ImageTool] 【9218b40dbd1e95ef349367da591c5fe1】生成主图
+2026-12-17 01:37:09 [INFO] [ImageTool] 【1dcf283f26e9ecfe1f425bd48f83f699】生成主图阴影遮罩
+2026-12-17 01:37:09 [INFO] [ImageTool] 【1dcf283f26e9ecfe1f425bd48f83f699】图片合成...
+2026-12-17 01:37:09 [INFO] [ImageTool] 【1dcf283f26e9ecfe1f425bd48f83f699】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-fuji-4.jpg
+2026-12-17 01:37:09 [INFO] [ImageTool] 【414d650800cb359af66aeff0440f5d2e】初始化基础数据
+2026-12-17 01:37:09 [INFO] [ImageTool] 【414d650800cb359af66aeff0440f5d2e】初步计算背景图片大小
+2026-12-17 01:37:09 [INFO] [ImageTool] 【414d650800cb359af66aeff0440f5d2e】生成文本图片
+2026-12-17 01:37:09 [INFO] [ImageTool] 【9218b40dbd1e95ef349367da591c5fe1】计算内容高度
+2026-12-17 01:37:09 [INFO] [ImageTool] 【9218b40dbd1e95ef349367da591c5fe1】生成背景图
+2026-12-17 01:37:09 [INFO] [ImageTool] 【414d650800cb359af66aeff0440f5d2e】生成主图
+2026-12-17 01:37:09 [INFO] [ImageTool] 【9218b40dbd1e95ef349367da591c5fe1】生成主图阴影遮罩
+2026-12-17 01:37:09 [INFO] [ImageTool] 【414d650800cb359af66aeff0440f5d2e】计算内容高度
+2026-12-17 01:37:09 [INFO] [ImageTool] 【414d650800cb359af66aeff0440f5d2e】生成背景图
+2026-12-17 01:37:09 [INFO] [ImageTool] 【9218b40dbd1e95ef349367da591c5fe1】图片合成...
+2026-12-17 01:37:09 [INFO] [ImageTool] 【9218b40dbd1e95ef349367da591c5fe1】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-fuji-5.jpg
+2026-12-17 01:37:09 [INFO] [ImageTool] 【48282c314cc90c9ac34fc7a02ea20be0】初始化基础数据
+2026-12-17 01:37:09 [INFO] [ImageTool] 【48282c314cc90c9ac34fc7a02ea20be0】初步计算背景图片大小
+2026-12-17 01:37:09 [INFO] [ImageTool] 【48282c314cc90c9ac34fc7a02ea20be0】生成文本图片
+2026-12-17 01:37:09 [INFO] [ImageTool] 【48282c314cc90c9ac34fc7a02ea20be0】生成主图
+2026-12-17 01:37:09 [INFO] [ImageTool] 【414d650800cb359af66aeff0440f5d2e】生成主图阴影遮罩
+2026-12-17 01:37:09 [INFO] [ImageTool] 【414d650800cb359af66aeff0440f5d2e】图片合成...
+2026-12-17 01:37:09 [INFO] [ImageTool] 【414d650800cb359af66aeff0440f5d2e】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-fuji-6.jpg
+2026-12-17 01:37:09 [INFO] [ImageTool] 【b63e2854be43f8fcda762e708ace6dc4】初始化基础数据
+2026-12-17 01:37:09 [INFO] [ImageTool] 【48282c314cc90c9ac34fc7a02ea20be0】计算内容高度
+2026-12-17 01:37:09 [INFO] [ImageTool] 【48282c314cc90c9ac34fc7a02ea20be0】生成背景图
+2026-12-17 01:37:09 [INFO] [ImageTool] 【b63e2854be43f8fcda762e708ace6dc4】初步计算背景图片大小
+2026-12-17 01:37:09 [INFO] [ImageTool] 【b63e2854be43f8fcda762e708ace6dc4】生成文本图片
+2026-12-17 01:37:09 [INFO] [ImageTool] 【b63e2854be43f8fcda762e708ace6dc4】生成主图
+2026-12-17 01:37:09 [INFO] [ImageTool] 【48282c314cc90c9ac34fc7a02ea20be0】生成主图阴影遮罩
+2026-12-17 01:37:09 [INFO] [ImageTool] 【48282c314cc90c9ac34fc7a02ea20be0】图片合成...
+2026-12-17 01:37:09 [INFO] [ImageTool] 【48282c314cc90c9ac34fc7a02ea20be0】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-fuji-7.jpg
+2026-12-17 01:37:09 [INFO] [ImageTool] 【b28fddf7618ba3138373441ad3ce2574】初始化基础数据
+2026-12-17 01:37:09 [INFO] [ImageTool] 【b63e2854be43f8fcda762e708ace6dc4】计算内容高度
+2026-12-17 01:37:09 [INFO] [ImageTool] 【b63e2854be43f8fcda762e708ace6dc4】生成背景图
+2026-12-17 01:37:09 [INFO] [ImageTool] 【b28fddf7618ba3138373441ad3ce2574】初步计算背景图片大小
+2026-12-17 01:37:09 [INFO] [ImageTool] 【b28fddf7618ba3138373441ad3ce2574】生成文本图片
+2026-12-17 01:37:09 [INFO] [ImageTool] 【b28fddf7618ba3138373441ad3ce2574】生成主图
+2026-12-17 01:37:09 [INFO] [ImageTool] 【b63e2854be43f8fcda762e708ace6dc4】生成主图阴影遮罩
+2026-12-17 01:37:09 [INFO] [ImageTool] 【b63e2854be43f8fcda762e708ace6dc4】图片合成...
+2026-12-17 01:37:09 [INFO] [ImageTool] 【b63e2854be43f8fcda762e708ace6dc4】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-nikon-0.jpg
+2026-12-17 01:37:09 [INFO] [ImageTool] 【944509f253d8ec49940af06e65708e5e】初始化基础数据
+2026-12-17 01:37:10 [INFO] [ImageTool] 【b28fddf7618ba3138373441ad3ce2574】计算内容高度
+2026-12-17 01:37:10 [INFO] [ImageTool] 【b28fddf7618ba3138373441ad3ce2574】生成背景图
+2026-12-17 01:37:10 [INFO] [ImageTool] 【944509f253d8ec49940af06e65708e5e】初步计算背景图片大小
+2026-12-17 01:37:10 [INFO] [ImageTool] 【944509f253d8ec49940af06e65708e5e】生成文本图片
+2026-12-17 01:37:10 [INFO] [ImageTool] 【944509f253d8ec49940af06e65708e5e】生成主图
+2026-12-17 01:37:10 [INFO] [ImageTool] 【b28fddf7618ba3138373441ad3ce2574】生成主图阴影遮罩
+2026-12-17 01:37:10 [INFO] [ImageTool] 【b28fddf7618ba3138373441ad3ce2574】图片合成...
+2026-12-17 01:37:10 [INFO] [ImageTool] 【b28fddf7618ba3138373441ad3ce2574】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-nikon-1.jpg
+2026-12-17 01:37:10 [INFO] [ImageTool] 【de7fddafc81040e0a22fcdcee6a82d38】初始化基础数据
+2026-12-17 01:37:10 [INFO] [ImageTool] 【944509f253d8ec49940af06e65708e5e】计算内容高度
+2026-12-17 01:37:10 [INFO] [ImageTool] 【944509f253d8ec49940af06e65708e5e】生成背景图
+2026-12-17 01:37:10 [INFO] [ImageTool] 【de7fddafc81040e0a22fcdcee6a82d38】初步计算背景图片大小
+2026-12-17 01:37:10 [INFO] [ImageTool] 【de7fddafc81040e0a22fcdcee6a82d38】生成文本图片
+2026-12-17 01:37:10 [INFO] [ImageTool] 【de7fddafc81040e0a22fcdcee6a82d38】生成主图
+2026-12-17 01:37:10 [INFO] [ImageTool] 【944509f253d8ec49940af06e65708e5e】生成主图阴影遮罩
+2026-12-17 01:37:10 [INFO] [ImageTool] 【944509f253d8ec49940af06e65708e5e】图片合成...
+2026-12-17 01:37:10 [INFO] [ImageTool] 【944509f253d8ec49940af06e65708e5e】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-nikon-2.jpg
+2026-12-17 01:37:10 [INFO] [ImageTool] 【24f62620e7e3ffb7aebef5dfda744742】初始化基础数据
+2026-12-17 01:37:10 [INFO] [ImageTool] 【de7fddafc81040e0a22fcdcee6a82d38】计算内容高度
+2026-12-17 01:37:10 [INFO] [ImageTool] 【de7fddafc81040e0a22fcdcee6a82d38】生成背景图
+2026-12-17 01:37:10 [INFO] [ImageTool] 【24f62620e7e3ffb7aebef5dfda744742】初步计算背景图片大小
+2026-12-17 01:37:10 [INFO] [ImageTool] 【24f62620e7e3ffb7aebef5dfda744742】生成文本图片
+2026-12-17 01:37:10 [INFO] [ImageTool] 【24f62620e7e3ffb7aebef5dfda744742】生成主图
+2026-12-17 01:37:10 [INFO] [ImageTool] 【de7fddafc81040e0a22fcdcee6a82d38】生成主图阴影遮罩
+2026-12-17 01:37:10 [INFO] [ImageTool] 【de7fddafc81040e0a22fcdcee6a82d38】图片合成...
+2026-12-17 01:37:10 [INFO] [ImageTool] 【de7fddafc81040e0a22fcdcee6a82d38】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-nikon-3.jpg
+2026-12-17 01:37:10 [INFO] [ImageTool] 【c6f2736f95f00b0e89c55a0d37809dcf】初始化基础数据
+2026-12-17 01:37:10 [INFO] [ImageTool] 【24f62620e7e3ffb7aebef5dfda744742】计算内容高度
+2026-12-17 01:37:10 [INFO] [ImageTool] 【24f62620e7e3ffb7aebef5dfda744742】生成背景图
+2026-12-17 01:37:10 [INFO] [ImageTool] 【c6f2736f95f00b0e89c55a0d37809dcf】初步计算背景图片大小
+2026-12-17 01:37:10 [INFO] [ImageTool] 【c6f2736f95f00b0e89c55a0d37809dcf】生成文本图片
+2026-12-17 01:37:10 [INFO] [ImageTool] 【c6f2736f95f00b0e89c55a0d37809dcf】生成主图
+2026-12-17 01:37:10 [INFO] [ImageTool] 【24f62620e7e3ffb7aebef5dfda744742】生成主图阴影遮罩
+2026-12-17 01:37:10 [INFO] [ImageTool] 【c6f2736f95f00b0e89c55a0d37809dcf】计算内容高度
+2026-12-17 01:37:10 [INFO] [ImageTool] 【c6f2736f95f00b0e89c55a0d37809dcf】生成背景图
+2026-12-17 01:37:10 [INFO] [ImageTool] 【24f62620e7e3ffb7aebef5dfda744742】图片合成...
+2026-12-17 01:37:10 [INFO] [ImageTool] 【24f62620e7e3ffb7aebef5dfda744742】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-nikon-4.jpg
+2026-12-17 01:37:10 [INFO] [ImageTool] 【50f35b55a9c067e64f1f8fac8eb0c269】初始化基础数据
+2026-12-17 01:37:11 [INFO] [ImageTool] 【50f35b55a9c067e64f1f8fac8eb0c269】初步计算背景图片大小
+2026-12-17 01:37:11 [INFO] [ImageTool] 【50f35b55a9c067e64f1f8fac8eb0c269】生成文本图片
+2026-12-17 01:37:11 [INFO] [ImageTool] 【50f35b55a9c067e64f1f8fac8eb0c269】生成主图
+2026-12-17 01:37:11 [INFO] [ImageTool] 【c6f2736f95f00b0e89c55a0d37809dcf】生成主图阴影遮罩
+2026-12-17 01:37:11 [INFO] [ImageTool] 【50f35b55a9c067e64f1f8fac8eb0c269】计算内容高度
+2026-12-17 01:37:11 [INFO] [ImageTool] 【50f35b55a9c067e64f1f8fac8eb0c269】生成背景图
+2026-12-17 01:37:11 [INFO] [ImageTool] 【c6f2736f95f00b0e89c55a0d37809dcf】图片合成...
+2026-12-17 01:37:11 [INFO] [ImageTool] 【c6f2736f95f00b0e89c55a0d37809dcf】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-nikon-5.jpg
+2026-12-17 01:37:11 [INFO] [ImageTool] 【d2eea3dd65cc109940690d8140dfab62】初始化基础数据
+2026-12-17 01:37:11 [INFO] [ImageTool] 【d2eea3dd65cc109940690d8140dfab62】初步计算背景图片大小
+2026-12-17 01:37:11 [INFO] [ImageTool] 【d2eea3dd65cc109940690d8140dfab62】生成文本图片
+2026-12-17 01:37:11 [INFO] [ImageTool] 【50f35b55a9c067e64f1f8fac8eb0c269】生成主图阴影遮罩
+2026-12-17 01:37:11 [INFO] [ImageTool] 【d2eea3dd65cc109940690d8140dfab62】生成主图
+2026-12-17 01:37:11 [INFO] [ImageTool] 【50f35b55a9c067e64f1f8fac8eb0c269】图片合成...
+2026-12-17 01:37:11 [INFO] [ImageTool] 【50f35b55a9c067e64f1f8fac8eb0c269】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-nikon-6.jpg
+2026-12-17 01:37:11 [INFO] [ImageTool] 【63544ac035545cc4b62d4c42dff84399】初始化基础数据
+2026-12-17 01:37:12 [INFO] [ImageTool] 【63544ac035545cc4b62d4c42dff84399】初步计算背景图片大小
+2026-12-17 01:37:12 [INFO] [ImageTool] 【63544ac035545cc4b62d4c42dff84399】生成文本图片
+2026-12-17 01:37:12 [INFO] [ImageTool] 【63544ac035545cc4b62d4c42dff84399】生成主图
+2026-12-17 01:37:12 [INFO] [ImageTool] 【d2eea3dd65cc109940690d8140dfab62】计算内容高度
+2026-12-17 01:37:12 [INFO] [ImageTool] 【d2eea3dd65cc109940690d8140dfab62】生成背景图
+2026-12-17 01:37:12 [INFO] [ImageTool] 【d2eea3dd65cc109940690d8140dfab62】生成主图阴影遮罩
+2026-12-17 01:37:12 [INFO] [ImageTool] 【63544ac035545cc4b62d4c42dff84399】计算内容高度
+2026-12-17 01:37:12 [INFO] [ImageTool] 【63544ac035545cc4b62d4c42dff84399】生成背景图
+2026-12-17 01:37:12 [INFO] [ImageTool] 【d2eea3dd65cc109940690d8140dfab62】图片合成...
+2026-12-17 01:37:12 [INFO] [ImageTool] 【d2eea3dd65cc109940690d8140dfab62】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-nikon-7.jpg
+2026-12-17 01:37:12 [INFO] [ImageTool] 【fb86bd9afc0e897c4428f50d203d9637】初始化基础数据
+2026-12-17 01:37:12 [INFO] [ImageTool] 【fb86bd9afc0e897c4428f50d203d9637】初步计算背景图片大小
+2026-12-17 01:37:12 [INFO] [ImageTool] 【fb86bd9afc0e897c4428f50d203d9637】生成文本图片
+2026-12-17 01:37:12 [INFO] [ImageTool] 【fb86bd9afc0e897c4428f50d203d9637】生成主图
+2026-12-17 01:37:12 [INFO] [ImageTool] 【63544ac035545cc4b62d4c42dff84399】生成主图阴影遮罩
+2026-12-17 01:37:12 [INFO] [ImageTool] 【63544ac035545cc4b62d4c42dff84399】图片合成...
+2026-12-17 01:37:12 [INFO] [ImageTool] 【63544ac035545cc4b62d4c42dff84399】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-sony-0.jpg
+2026-12-17 01:37:12 [INFO] [ImageTool] 【b080ec1f24716fffc6cd269a52d2b3c7】初始化基础数据
+2026-12-17 01:37:12 [INFO] [ImageTool] 【b080ec1f24716fffc6cd269a52d2b3c7】初步计算背景图片大小
+2026-12-17 01:37:12 [INFO] [ImageTool] 【b080ec1f24716fffc6cd269a52d2b3c7】生成文本图片
+2026-12-17 01:37:12 [INFO] [ImageTool] 【fb86bd9afc0e897c4428f50d203d9637】计算内容高度
+2026-12-17 01:37:12 [INFO] [ImageTool] 【fb86bd9afc0e897c4428f50d203d9637】生成背景图
+2026-12-17 01:37:12 [INFO] [ImageTool] 【b080ec1f24716fffc6cd269a52d2b3c7】生成主图
+2026-12-17 01:37:12 [INFO] [ImageTool] 【b080ec1f24716fffc6cd269a52d2b3c7】计算内容高度
+2026-12-17 01:37:12 [INFO] [ImageTool] 【b080ec1f24716fffc6cd269a52d2b3c7】生成背景图
+2026-12-17 01:37:12 [INFO] [ImageTool] 【fb86bd9afc0e897c4428f50d203d9637】生成主图阴影遮罩
+2026-12-17 01:37:12 [INFO] [ImageTool] 【fb86bd9afc0e897c4428f50d203d9637】图片合成...
+2026-12-17 01:37:12 [INFO] [ImageTool] 【fb86bd9afc0e897c4428f50d203d9637】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-sony-1.jpg
+2026-12-17 01:37:12 [INFO] [ImageTool] 【3229cf7df93ddaa63d4ffeb6c7c366a6】初始化基础数据
+2026-12-17 01:37:12 [INFO] [ImageTool] 【3229cf7df93ddaa63d4ffeb6c7c366a6】初步计算背景图片大小
+2026-12-17 01:37:12 [INFO] [ImageTool] 【3229cf7df93ddaa63d4ffeb6c7c366a6】生成文本图片
+2026-12-17 01:37:12 [INFO] [ImageTool] 【3229cf7df93ddaa63d4ffeb6c7c366a6】生成主图
+2026-12-17 01:37:12 [INFO] [ImageTool] 【b080ec1f24716fffc6cd269a52d2b3c7】生成主图阴影遮罩
+2026-12-17 01:37:12 [INFO] [ImageTool] 【b080ec1f24716fffc6cd269a52d2b3c7】图片合成...
+2026-12-17 01:37:12 [INFO] [ImageTool] 【b080ec1f24716fffc6cd269a52d2b3c7】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-sony-2.jpg
+2026-12-17 01:37:12 [INFO] [ImageTool] 【94616f72c6bcd3e76c0f449e0b255c13】初始化基础数据
+2026-12-17 01:37:12 [INFO] [ImageTool] 【3229cf7df93ddaa63d4ffeb6c7c366a6】计算内容高度
+2026-12-17 01:37:12 [INFO] [ImageTool] 【3229cf7df93ddaa63d4ffeb6c7c366a6】生成背景图
+2026-12-17 01:37:13 [INFO] [ImageTool] 【94616f72c6bcd3e76c0f449e0b255c13】初步计算背景图片大小
+2026-12-17 01:37:13 [INFO] [ImageTool] 【94616f72c6bcd3e76c0f449e0b255c13】生成文本图片
+2026-12-17 01:37:13 [INFO] [ImageTool] 【94616f72c6bcd3e76c0f449e0b255c13】生成主图
+2026-12-17 01:37:13 [INFO] [ImageTool] 【94616f72c6bcd3e76c0f449e0b255c13】计算内容高度
+2026-12-17 01:37:13 [INFO] [ImageTool] 【94616f72c6bcd3e76c0f449e0b255c13】生成背景图
+2026-12-17 01:37:13 [INFO] [ImageTool] 【3229cf7df93ddaa63d4ffeb6c7c366a6】生成主图阴影遮罩
+2026-12-17 01:37:13 [INFO] [ImageTool] 【3229cf7df93ddaa63d4ffeb6c7c366a6】图片合成...
+2026-12-17 01:37:13 [INFO] [ImageTool] 【3229cf7df93ddaa63d4ffeb6c7c366a6】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-sony-3.jpg
+2026-12-17 01:37:13 [INFO] [ImageTool] 【4130e16379ff3539689e970aaaaab019】初始化基础数据
+2026-12-17 01:37:13 [INFO] [ImageTool] 【4130e16379ff3539689e970aaaaab019】初步计算背景图片大小
+2026-12-17 01:37:13 [INFO] [ImageTool] 【4130e16379ff3539689e970aaaaab019】生成文本图片
+2026-12-17 01:37:13 [INFO] [ImageTool] 【4130e16379ff3539689e970aaaaab019】生成主图
+2026-12-17 01:37:13 [INFO] [ImageTool] 【94616f72c6bcd3e76c0f449e0b255c13】生成主图阴影遮罩
+2026-12-17 01:37:13 [INFO] [ImageTool] 【94616f72c6bcd3e76c0f449e0b255c13】图片合成...
+2026-12-17 01:37:13 [INFO] [ImageTool] 【94616f72c6bcd3e76c0f449e0b255c13】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-sony-4.jpg
+2026-12-17 01:37:13 [INFO] [ImageTool] 【02b3c477cd3b98f1999824ea7cfc4e71】初始化基础数据
+2026-12-17 01:37:13 [INFO] [ImageTool] 【02b3c477cd3b98f1999824ea7cfc4e71】初步计算背景图片大小
+2026-12-17 01:37:13 [INFO] [ImageTool] 【02b3c477cd3b98f1999824ea7cfc4e71】生成文本图片
+2026-12-17 01:37:13 [INFO] [ImageTool] 【02b3c477cd3b98f1999824ea7cfc4e71】生成主图
+2026-12-17 01:37:13 [INFO] [ImageTool] 【4130e16379ff3539689e970aaaaab019】计算内容高度
+2026-12-17 01:37:13 [INFO] [ImageTool] 【4130e16379ff3539689e970aaaaab019】生成背景图
+2026-12-17 01:37:13 [INFO] [ImageTool] 【02b3c477cd3b98f1999824ea7cfc4e71】计算内容高度
+2026-12-17 01:37:13 [INFO] [ImageTool] 【02b3c477cd3b98f1999824ea7cfc4e71】生成背景图
+2026-12-17 01:37:14 [INFO] [ImageTool] 【4130e16379ff3539689e970aaaaab019】生成主图阴影遮罩
+2026-12-17 01:37:14 [INFO] [ImageTool] 【4130e16379ff3539689e970aaaaab019】图片合成...
+2026-12-17 01:37:14 [INFO] [ImageTool] 【4130e16379ff3539689e970aaaaab019】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-sony-5.jpg
+2026-12-17 01:37:14 [INFO] [ImageTool] 【4e481816bbf00711d3ad8956047cc99a】初始化基础数据
+2026-12-17 01:37:14 [INFO] [ImageTool] 【4e481816bbf00711d3ad8956047cc99a】初步计算背景图片大小
+2026-12-17 01:37:14 [INFO] [ImageTool] 【4e481816bbf00711d3ad8956047cc99a】生成文本图片
+2026-12-17 01:37:14 [INFO] [ImageTool] 【4e481816bbf00711d3ad8956047cc99a】生成主图
+2026-12-17 01:37:14 [INFO] [ImageTool] 【02b3c477cd3b98f1999824ea7cfc4e71】生成主图阴影遮罩
+2026-12-17 01:37:14 [INFO] [ImageTool] 【02b3c477cd3b98f1999824ea7cfc4e71】图片合成...
+2026-12-17 01:37:14 [INFO] [ImageTool] 【02b3c477cd3b98f1999824ea7cfc4e71】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-sony-6.jpg
+2026-12-17 01:37:14 [INFO] [ImageTool] 【2bb4dbe7f907fff3a00c711d2d191b84】初始化基础数据
+2026-12-17 01:37:14 [INFO] [ImageTool] 【2bb4dbe7f907fff3a00c711d2d191b84】初步计算背景图片大小
+2026-12-17 01:37:14 [INFO] [ImageTool] 【2bb4dbe7f907fff3a00c711d2d191b84】生成文本图片
+2026-12-17 01:37:14 [INFO] [ImageTool] 【2bb4dbe7f907fff3a00c711d2d191b84】生成主图
+2026-12-17 01:37:14 [INFO] [ImageTool] 【4e481816bbf00711d3ad8956047cc99a】计算内容高度
+2026-12-17 01:37:14 [INFO] [ImageTool] 【4e481816bbf00711d3ad8956047cc99a】生成背景图
+2026-12-17 01:37:14 [INFO] [ImageTool] 【2bb4dbe7f907fff3a00c711d2d191b84】计算内容高度
+2026-12-17 01:37:14 [INFO] [ImageTool] 【2bb4dbe7f907fff3a00c711d2d191b84】生成背景图
+2026-12-17 01:37:14 [INFO] [ImageTool] 【4e481816bbf00711d3ad8956047cc99a】生成主图阴影遮罩
+2026-12-17 01:37:14 [INFO] [ImageTool] 【4e481816bbf00711d3ad8956047cc99a】图片合成...
+2026-12-17 01:37:14 [INFO] [ImageTool] 【4e481816bbf00711d3ad8956047cc99a】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/meter-sony-7.jpg
+2026-12-17 01:37:14 [INFO] [ImageTool] 【9d7c04383a55b158d3b8cc002927620f】初始化基础数据
+2026-12-17 01:37:14 [INFO] [ImageTool] 【9d7c04383a55b158d3b8cc002927620f】初步计算背景图片大小
+2026-12-17 01:37:14 [INFO] [ImageTool] 【9d7c04383a55b158d3b8cc002927620f】生成文本图片
+2026-12-17 01:37:14 [INFO] [ImageTool] 【9d7c04383a55b158d3b8cc002927620f】生成主图
+2026-12-17 01:37:14 [INFO] [ImageTool] 【2bb4dbe7f907fff3a00c711d2d191b84】生成主图阴影遮罩
+2026-12-17 01:37:14 [INFO] [ImageTool] 【2bb4dbe7f907fff3a00c711d2d191b84】图片合成...
+2026-12-17 01:37:14 [INFO] [ImageTool] 【2bb4dbe7f907fff3a00c711d2d191b84】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/noexif.jpg
+2026-12-17 01:37:14 [INFO] [ImageTool] 【1a6093a22d8ffdb60f6a808ec4c84566】初始化基础数据
+2026-12-17 01:37:14 [INFO] [ImageTool] 【9d7c04383a55b158d3b8cc002927620f】计算内容高度
+2026-12-17 01:37:14 [INFO] [ImageTool] 【9d7c04383a55b158d3b8cc002927620f】生成背景图
+2026-12-17 01:37:14 [INFO] [ImageTool] 【1a6093a22d8ffdb60f6a808ec4c84566】初步计算背景图片大小
+2026-12-17 01:37:14 [INFO] [ImageTool] 【1a6093a22d8ffdb60f6a808ec4c84566】生成文本图片
+2026-12-17 01:37:14 [INFO] [ImageTool] 【1a6093a22d8ffdb60f6a808ec4c84566】生成主图
+2026-12-17 01:37:14 [INFO] [ImageTool] 【9d7c04383a55b158d3b8cc002927620f】生成主图阴影遮罩
+2026-12-17 01:37:14 [INFO] [ImageTool] 【9d7c04383a55b158d3b8cc002927620f】图片合成...
+2026-12-17 01:37:14 [INFO] [ImageTool] 【9d7c04383a55b158d3b8cc002927620f】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ori-1.jpg
+2026-12-17 01:37:14 [INFO] [ImageTool] 【5609a14ee1bc09150dd7af8f80274b7b】初始化基础数据
+2026-12-17 01:37:14 [INFO] [ImageTool] 【5609a14ee1bc09150dd7af8f80274b7b】初步计算背景图片大小
+2026-12-17 01:37:14 [INFO] [ImageTool] 【5609a14ee1bc09150dd7af8f80274b7b】生成文本图片
+2026-12-17 01:37:14 [INFO] [ImageTool] 【1a6093a22d8ffdb60f6a808ec4c84566】计算内容高度
+2026-12-17 01:37:14 [INFO] [ImageTool] 【1a6093a22d8ffdb60f6a808ec4c84566】生成背景图
+2026-12-17 01:37:14 [INFO] [ImageTool] 【5609a14ee1bc09150dd7af8f80274b7b】生成主图
+2026-12-17 01:37:14 [INFO] [ImageTool] 【1a6093a22d8ffdb60f6a808ec4c84566】生成主图阴影遮罩
+2026-12-17 01:37:14 [INFO] [ImageTool] 【1a6093a22d8ffdb60f6a808ec4c84566】图片合成...
+2026-12-17 01:37:14 [INFO] [ImageTool] 【5609a14ee1bc09150dd7af8f80274b7b】计算内容高度
+2026-12-17 01:37:14 [INFO] [ImageTool] 【5609a14ee1bc09150dd7af8f80274b7b】生成背景图
+2026-12-17 01:37:15 [INFO] [ImageTool] 【1a6093a22d8ffdb60f6a808ec4c84566】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ori-2.jpg
+2026-12-17 01:37:15 [INFO] [ImageTool] 【d5c00682832f33bdcfdb14d7651a25d9】初始化基础数据
+2026-12-17 01:37:15 [INFO] [ImageTool] 【d5c00682832f33bdcfdb14d7651a25d9】初步计算背景图片大小
+2026-12-17 01:37:15 [INFO] [ImageTool] 【d5c00682832f33bdcfdb14d7651a25d9】生成文本图片
+2026-12-17 01:37:15 [INFO] [ImageTool] 【d5c00682832f33bdcfdb14d7651a25d9】生成主图
+2026-12-17 01:37:15 [INFO] [ImageTool] 【5609a14ee1bc09150dd7af8f80274b7b】生成主图阴影遮罩
+2026-12-17 01:37:15 [INFO] [ImageTool] 【5609a14ee1bc09150dd7af8f80274b7b】图片合成...
+2026-12-17 01:37:15 [INFO] [ImageTool] 【5609a14ee1bc09150dd7af8f80274b7b】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ori-3.jpg
+2026-12-17 01:37:15 [INFO] [ImageTool] 【a674ffaa3da18ee8bb6b528baec58ec6】初始化基础数据
+2026-12-17 01:37:15 [INFO] [ImageTool] 【a674ffaa3da18ee8bb6b528baec58ec6】初步计算背景图片大小
+2026-12-17 01:37:15 [INFO] [ImageTool] 【a674ffaa3da18ee8bb6b528baec58ec6】生成文本图片
+2026-12-17 01:37:15 [INFO] [ImageTool] 【d5c00682832f33bdcfdb14d7651a25d9】计算内容高度
+2026-12-17 01:37:15 [INFO] [ImageTool] 【d5c00682832f33bdcfdb14d7651a25d9】生成背景图
+2026-12-17 01:37:15 [INFO] [ImageTool] 【a674ffaa3da18ee8bb6b528baec58ec6】生成主图
+2026-12-17 01:37:15 [INFO] [ImageTool] 【d5c00682832f33bdcfdb14d7651a25d9】生成主图阴影遮罩
+2026-12-17 01:37:15 [INFO] [ImageTool] 【d5c00682832f33bdcfdb14d7651a25d9】图片合成...
+2026-12-17 01:37:15 [INFO] [ImageTool] 【a674ffaa3da18ee8bb6b528baec58ec6】计算内容高度
+2026-12-17 01:37:15 [INFO] [ImageTool] 【a674ffaa3da18ee8bb6b528baec58ec6】生成背景图
+2026-12-17 01:37:15 [INFO] [ImageTool] 【d5c00682832f33bdcfdb14d7651a25d9】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ori-4.jpg
+2026-12-17 01:37:15 [INFO] [ImageTool] 【7b6af323d481bdfa099ec94085d624b8】初始化基础数据
+2026-12-17 01:37:15 [INFO] [ImageTool] 【7b6af323d481bdfa099ec94085d624b8】初步计算背景图片大小
+2026-12-17 01:37:15 [INFO] [ImageTool] 【7b6af323d481bdfa099ec94085d624b8】生成文本图片
+2026-12-17 01:37:15 [INFO] [ImageTool] 【7b6af323d481bdfa099ec94085d624b8】生成主图
+2026-12-17 01:37:15 [INFO] [ImageTool] 【a674ffaa3da18ee8bb6b528baec58ec6】生成主图阴影遮罩
+2026-12-17 01:37:15 [INFO] [ImageTool] 【a674ffaa3da18ee8bb6b528baec58ec6】图片合成...
+2026-12-17 01:37:15 [INFO] [ImageTool] 【a674ffaa3da18ee8bb6b528baec58ec6】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ori-5.jpg
+2026-12-17 01:37:15 [INFO] [ImageTool] 【032d7d1f69f9d3e18e63f4410334b27c】初始化基础数据
+2026-12-17 01:37:15 [INFO] [ImageTool] 【032d7d1f69f9d3e18e63f4410334b27c】初步计算背景图片大小
+2026-12-17 01:37:15 [INFO] [ImageTool] 【032d7d1f69f9d3e18e63f4410334b27c】生成文本图片
+2026-12-17 01:37:15 [INFO] [ImageTool] 【7b6af323d481bdfa099ec94085d624b8】计算内容高度
+2026-12-17 01:37:15 [INFO] [ImageTool] 【7b6af323d481bdfa099ec94085d624b8】生成背景图
+2026-12-17 01:37:15 [INFO] [ImageTool] 【032d7d1f69f9d3e18e63f4410334b27c】生成主图
+2026-12-17 01:37:15 [INFO] [ImageTool] 【7b6af323d481bdfa099ec94085d624b8】生成主图阴影遮罩
+2026-12-17 01:37:15 [INFO] [ImageTool] 【032d7d1f69f9d3e18e63f4410334b27c】计算内容高度
+2026-12-17 01:37:15 [INFO] [ImageTool] 【032d7d1f69f9d3e18e63f4410334b27c】生成背景图
+2026-12-17 01:37:15 [INFO] [ImageTool] 【7b6af323d481bdfa099ec94085d624b8】图片合成...
+2026-12-17 01:37:15 [INFO] [ImageTool] 【7b6af323d481bdfa099ec94085d624b8】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ori-6.jpg
+2026-12-17 01:37:15 [INFO] [ImageTool] 【7fdb6834d6cfc22854698795976673aa】初始化基础数据
+2026-12-17 01:37:15 [INFO] [ImageTool] 【7fdb6834d6cfc22854698795976673aa】初步计算背景图片大小
+2026-12-17 01:37:15 [INFO] [ImageTool] 【7fdb6834d6cfc22854698795976673aa】生成文本图片
+2026-12-17 01:37:15 [INFO] [ImageTool] 【7fdb6834d6cfc22854698795976673aa】生成主图
+2026-12-17 01:37:15 [INFO] [ImageTool] 【032d7d1f69f9d3e18e63f4410334b27c】生成主图阴影遮罩
+2026-12-17 01:37:15 [INFO] [ImageTool] 【032d7d1f69f9d3e18e63f4410334b27c】图片合成...
+2026-12-17 01:37:16 [INFO] [ImageTool] 【032d7d1f69f9d3e18e63f4410334b27c】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ori-7.jpg
+2026-12-17 01:37:16 [INFO] [ImageTool] 【1da2d9685ac52ac186f5eac1af401cc9】初始化基础数据
+2026-12-17 01:37:16 [INFO] [ImageTool] 【1da2d9685ac52ac186f5eac1af401cc9】初步计算背景图片大小
+2026-12-17 01:37:16 [INFO] [ImageTool] 【1da2d9685ac52ac186f5eac1af401cc9】生成文本图片
+2026-12-17 01:37:16 [INFO] [ImageTool] 【1da2d9685ac52ac186f5eac1af401cc9】生成主图
+2026-12-17 01:37:16 [INFO] [ImageTool] 【7fdb6834d6cfc22854698795976673aa】计算内容高度
+2026-12-17 01:37:16 [INFO] [ImageTool] 【7fdb6834d6cfc22854698795976673aa】生成背景图
+2026-12-17 01:37:16 [INFO] [ImageTool] 【1da2d9685ac52ac186f5eac1af401cc9】计算内容高度
+2026-12-17 01:37:16 [INFO] [ImageTool] 【1da2d9685ac52ac186f5eac1af401cc9】生成背景图
+2026-12-17 01:37:16 [INFO] [ImageTool] 【7fdb6834d6cfc22854698795976673aa】生成主图阴影遮罩
+2026-12-17 01:37:16 [INFO] [ImageTool] 【7fdb6834d6cfc22854698795976673aa】图片合成...
+2026-12-17 01:37:16 [INFO] [ImageTool] 【7fdb6834d6cfc22854698795976673aa】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/ori-8.jpg
+2026-12-17 01:37:16 [INFO] [ImageTool] 【41dcca291030540e50705ec43944d5e8】初始化基础数据
+2026-12-17 01:37:16 [INFO] [ImageTool] 【41dcca291030540e50705ec43944d5e8】初步计算背景图片大小
+2026-12-17 01:37:16 [INFO] [ImageTool] 【41dcca291030540e50705ec43944d5e8】生成文本图片
+2026-12-17 01:37:16 [INFO] [ImageTool] 【41dcca291030540e50705ec43944d5e8】生成主图
+2026-12-17 01:37:16 [INFO] [ImageTool] 【1da2d9685ac52ac186f5eac1af401cc9】生成主图阴影遮罩
+2026-12-17 01:37:16 [INFO] [ImageTool] 【1da2d9685ac52ac186f5eac1af401cc9】图片合成...
+2026-12-17 01:37:16 [INFO] [ImageTool] 【1da2d9685ac52ac186f5eac1af401cc9】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/res-300.jpg
+2026-12-17 01:37:16 [INFO] [ImageTool] 【8a407aeb9c8189d0a70ee92e80ff33f1】初始化基础数据
+2026-12-17 01:37:16 [INFO] [ImageTool] 【41dcca291030540e50705ec43944d5e8】计算内容高度
+2026-12-17 01:37:16 [INFO] [ImageTool] 【41dcca291030540e50705ec43944d5e8】生成背景图
+2026-12-17 01:37:16 [INFO] [ImageTool] 【8a407aeb9c8189d0a70ee92e80ff33f1】初步计算背景图片大小
+2026-12-17 01:37:16 [INFO] [ImageTool] 【8a407aeb9c8189d0a70ee92e80ff33f1】生成文本图片
+2026-12-17 01:37:16 [INFO] [ImageTool] 【8a407aeb9c8189d0a70ee92e80ff33f1】生成主图
+2026-12-17 01:37:16 [INFO] [ImageTool] 【41dcca291030540e50705ec43944d5e8】生成主图阴影遮罩
+2026-12-17 01:37:16 [INFO] [ImageTool] 【41dcca291030540e50705ec43944d5e8】图片合成...
+2026-12-17 01:37:16 [INFO] [ImageTool] 【41dcca291030540e50705ec43944d5e8】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/res-absent.jpg
+2026-12-17 01:37:16 [INFO] [ImageTool] 【f705cb864370e0bd84b3fc7083849585】初始化基础数据
+2026-12-17 01:37:16 [INFO] [ImageTool] 【f705cb864370e0bd84b3fc7083849585】初步计算背景图片大小
+2026-12-17 01:37:16 [INFO] [ImageTool] 【f705cb864370e0bd84b3fc7083849585】生成文本图片
+2026-12-17 01:37:16 [INFO] [ImageTool] 【8a407aeb9c8189d0a70ee92e80ff33f1】计算内容高度
+2026-12-17 01:37:16 [INFO] [ImageTool] 【8a407aeb9c8189d0a70ee92e80ff33f1】生成背景图
+2026-12-17 01:37:16 [INFO] [ImageTool] 【f705cb864370e0bd84b3fc7083849585】生成主图
+2026-12-17 01:37:16 [INFO] [ImageTool] 【f705cb864370e0bd84b3fc7083849585】计算内容高度
+2026-12-17 01:37:16 [INFO] [ImageTool] 【f705cb864370e0bd84b3fc7083849585】生成背景图
+2026-12-17 01:37:16 [INFO] [ImageTool] 【8a407aeb9c8189d0a70ee92e80ff33f1】生成主图阴影遮罩
+2026-12-17 01:37:16 [INFO] [ImageTool] 【8a407aeb9c8189d0a70ee92e80ff33f1】图片合成...
+2026-12-17 01:37:16 [INFO] [ImageTool] 【8a407aeb9c8189d0a70ee92e80ff33f1】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/unit-1.jpg
+2026-12-17 01:37:16 [INFO] [ImageTool] 【9965fb5c3a5cd6497dad49fd1155eec0】初始化基础数据
+2026-12-17 01:37:17 [INFO] [ImageTool] 【9965fb5c3a5cd6497dad49fd1155eec0】初步计算背景图片大小
+2026-12-17 01:37:17 [INFO] [ImageTool] 【9965fb5c3a5cd6497dad49fd1155eec0】生成文本图片
+2026-12-17 01:37:17 [INFO] [ImageTool] 【9965fb5c3a5cd6497dad49fd1155eec0】生成主图
+2026-12-17 01:37:17 [INFO] [ImageTool] 【f705cb864370e0bd84b3fc7083849585】生成主图阴影遮罩
+2026-12-17 01:37:17 [INFO] [ImageTool] 【f705cb864370e0bd84b3fc7083849585】图片合成...
+2026-12-17 01:37:17 [INFO] [ImageTool] 【f705cb864370e0bd84b3fc7083849585】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/unit-3.jpg
+2026-12-17 01:37:17 [INFO] [ImageTool] 【2ef082c018966c0671cdc2ead72b766f】初始化基础数据
+2026-12-17 01:37:17 [INFO] [ImageTool] 【2ef082c018966c0671cdc2ead72b766f】初步计算背景图片大小
+2026-12-17 01:37:17 [INFO] [ImageTool] 【2ef082c018966c0671cdc2ead72b766f】生成文本图片
+2026-12-17 01:37:17 [INFO] [ImageTool] 【2ef082c018966c0671cdc2ead72b766f】生成主图
+2026-12-17 01:37:17 [INFO] [ImageTool] 【9965fb5c3a5cd6497dad49fd1155eec0】计算内容高度
+2026-12-17 01:37:17 [INFO] [ImageTool] 【9965fb5c3a5cd6497dad49fd1155eec0】生成背景图
+2026-12-17 01:37:17 [INFO] [ImageTool] 【2ef082c018966c0671cdc2ead72b766f】计算内容高度
+2026-12-17 01:37:17 [INFO] [ImageTool] 【2ef082c018966c0671cdc2ead72b766f】生成背景图
+2026-12-17 01:37:17 [INFO] [ImageTool] 【9965fb5c3a5cd6497dad49fd1155eec0】生成主图阴影遮罩
+2026-12-17 01:37:17 [INFO] [ImageTool] 【9965fb5c3a5cd6497dad49fd1155eec0】图片合成...
+2026-12-17 01:37:17 [INFO] [ImageTool] 【9965fb5c3a5cd6497dad49fd1155eec0】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/wb-0.jpg
+2026-12-17 01:37:17 [INFO] [ImageTool] 【8cdcf6366c65fb430d3bfb07d3ec8478】初始化基础数据
+2026-12-17 01:37:17 [INFO] [ImageTool] 【8cdcf6366c65fb430d3bfb07d3ec8478】初步计算背景图片大小
+2026-12-17 01:37:17 [INFO] [ImageTool] 【8cdcf6366c65fb430d3bfb07d3ec8478】生成文本图片
+2026-12-17 01:37:17 [INFO] [ImageTool] 【8cdcf6366c65fb430d3bfb07d3ec8478】生成主图
+2026-12-17 01:37:17 [INFO] [ImageTool] 【2ef082c018966c0671cdc2ead72b766f】生成主图阴影遮罩
+2026-12-17 01:37:17 [INFO] [ImageTool] 【2ef082c018966c0671cdc2ead72b766f】图片合成...
+2026-12-17 01:37:17 [INFO] [ImageTool] 【2ef082c018966c0671cdc2ead72b766f】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/wb-1.jpg
+2026-12-17 01:37:17 [INFO] [ImageTool] 【8cdcf6366c65fb430d3bfb07d3ec8478】计算内容高度
+2026-12-17 01:37:17 [INFO] [ImageTool] 【8cdcf6366c65fb430d3bfb07d3ec8478】生成背景图
+2026-12-17 01:37:17 [INFO] [ImageTool] 【8cdcf6366c65fb430d3bfb07d3ec8478】生成主图阴影遮罩
+2026-12-17 01:37:17 [INFO] [ImageTool] 【8cdcf6366c65fb430d3bfb07d3ec8478】图片合成...
+2026-12-17 01:37:17 [INFO] [ImageTool] 【8cdcf6366c65fb430d3bfb07d3ec8478】图片合成完毕，输出到文件:  /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/output/wb-2.jpg

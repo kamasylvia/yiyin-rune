@@ -1,0 +1,9 @@
+{"fn":"roundDecimalPlaces","args":[1.2345,2]}
+{"fn":"roundDecimalPlaces","args":[1.005,2]}
+{"fn":"roundDecimalPlaces","args":[2.5,0]}
+{"fn":"roundDecimalPlaces","args":[-2.5,0]}
+{"fn":"roundDecimalPlaces","args":[1234.5678,-2]}
+{"fn":"roundDecimalPlaces","args":[0,0]}
+{"fn":"roundDecimalPlaces","args":[1e-7,8]}
+{"fn":"roundDecimalPlaces","args":[0.30000000000000004,1]}
+{"fn":"roundDecimalPlaces","args":[1.5]}

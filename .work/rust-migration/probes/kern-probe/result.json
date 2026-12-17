@@ -1,0 +1,1537 @@
+{
+  "chromium": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) kern-probe/24.8.8 Chrome/112.0.5615.204 Electron/24.8.8 Safari/537.36",
+  "defaultFontKerning": "auto",
+  "neoneonLoaded": true,
+  "rows": [
+    {
+      "font": "Helvetica",
+      "setting": "auto",
+      "text": "canon eos r5",
+      "width": 578.173828125,
+      "charSum": 578.173828125,
+      "left": -2.880859375,
+      "right": 573.92578125,
+      "pairs": {}
+    },
+    {
+      "font": "Helvetica",
+      "setting": "auto",
+      "text": "s ISO",
+      "width": 250.048828125,
+      "charSum": 250.048828125,
+      "left": -3.22265625,
+      "right": 246.09375,
+      "pairs": {}
+    },
+    {
+      "font": "Helvetica",
+      "setting": "auto",
+      "text": "AVAWA",
+      "width": 339.111328125,
+      "charSum": 361.181640625,
+      "left": -1.46484375,
+      "right": 337.890625,
+      "pairs": {
+        "AV": -7.373046875,
+        "VA": -7.373046875,
+        "AW": -3.662109375,
+        "WA": -3.662109375
+      }
+    },
+    {
+      "font": "Helvetica",
+      "setting": "auto",
+      "text": "ToTA",
+      "width": 226.025390625,
+      "charSum": 244.482421875,
+      "left": -1.611328125,
+      "right": 224.8046875,
+      "pairs": {
+        "To": -11.083984375,
+        "TA": -7.373046875
+      }
+    },
+    {
+      "font": "Helvetica",
+      "setting": "auto",
+      "text": "r5",
+      "width": 88.916015625,
+      "charSum": 88.916015625,
+      "left": -6.689453125,
+      "right": 84.66796875,
+      "pairs": {}
+    },
+    {
+      "font": "Helvetica",
+      "setting": "auto",
+      "text": "ca",
+      "width": 105.615234375,
+      "charSum": 105.615234375,
+      "left": -2.880859375,
+      "right": 103.466796875,
+      "pairs": {}
+    },
+    {
+      "font": "Helvetica",
+      "setting": "normal",
+      "text": "canon eos r5",
+      "width": 578.173828125,
+      "charSum": 578.173828125,
+      "left": -2.880859375,
+      "right": 573.92578125,
+      "pairs": {}
+    },
+    {
+      "font": "Helvetica",
+      "setting": "normal",
+      "text": "s ISO",
+      "width": 250.048828125,
+      "charSum": 250.048828125,
+      "left": -3.22265625,
+      "right": 246.09375,
+      "pairs": {}
+    },
+    {
+      "font": "Helvetica",
+      "setting": "normal",
+      "text": "AVAWA",
+      "width": 339.111328125,
+      "charSum": 361.181640625,
+      "left": -1.46484375,
+      "right": 337.890625,
+      "pairs": {
+        "AV": -7.373046875,
+        "VA": -7.373046875,
+        "AW": -3.662109375,
+        "WA": -3.662109375
+      }
+    },
+    {
+      "font": "Helvetica",
+      "setting": "normal",
+      "text": "ToTA",
+      "width": 226.025390625,
+      "charSum": 244.482421875,
+      "left": -1.611328125,
+      "right": 224.8046875,
+      "pairs": {
+        "To": -11.083984375,
+        "TA": -7.373046875
+      }
+    },
+    {
+      "font": "Helvetica",
+      "setting": "normal",
+      "text": "r5",
+      "width": 88.916015625,
+      "charSum": 88.916015625,
+      "left": -6.689453125,
+      "right": 84.66796875,
+      "pairs": {}
+    },
+    {
+      "font": "Helvetica",
+      "setting": "normal",
+      "text": "ca",
+      "width": 105.615234375,
+      "charSum": 105.615234375,
+      "left": -2.880859375,
+      "right": 103.466796875,
+      "pairs": {}
+    },
+    {
+      "font": "Helvetica",
+      "setting": "none",
+      "text": "canon eos r5",
+      "width": 578.173828125,
+      "charSum": 578.173828125,
+      "left": -2.880859375,
+      "right": 573.92578125,
+      "pairs": {}
+    },
+    {
+      "font": "Helvetica",
+      "setting": "none",
+      "text": "s ISO",
+      "width": 250.048828125,
+      "charSum": 250.048828125,
+      "left": -3.22265625,
+      "right": 246.09375,
+      "pairs": {}
+    },
+    {
+      "font": "Helvetica",
+      "setting": "none",
+      "text": "AVAWA",
+      "width": 361.181640625,
+      "charSum": 361.181640625,
+      "left": -1.46484375,
+      "right": 359.9609375,
+      "pairs": {}
+    },
+    {
+      "font": "Helvetica",
+      "setting": "none",
+      "text": "ToTA",
+      "width": 244.482421875,
+      "charSum": 244.482421875,
+      "left": -1.611328125,
+      "right": 243.26171875,
+      "pairs": {}
+    },
+    {
+      "font": "Helvetica",
+      "setting": "none",
+      "text": "r5",
+      "width": 88.916015625,
+      "charSum": 88.916015625,
+      "left": -6.689453125,
+      "right": 84.66796875,
+      "pairs": {}
+    },
+    {
+      "font": "Helvetica",
+      "setting": "none",
+      "text": "ca",
+      "width": 105.615234375,
+      "charSum": 105.615234375,
+      "left": -2.880859375,
+      "right": 103.466796875,
+      "pairs": {}
+    },
+    {
+      "font": "Helvetica",
+      "setting": "auto+kern0",
+      "text": "canon eos r5",
+      "width": 578.173828125,
+      "charSum": 578.173828125,
+      "left": -2.880859375,
+      "right": 573.92578125,
+      "pairs": {}
+    },
+    {
+      "font": "Helvetica",
+      "setting": "auto+kern0",
+      "text": "s ISO",
+      "width": 250.048828125,
+      "charSum": 250.048828125,
+      "left": -3.22265625,
+      "right": 246.09375,
+      "pairs": {}
+    },
+    {
+      "font": "Helvetica",
+      "setting": "auto+kern0",
+      "text": "AVAWA",
+      "width": 339.111328125,
+      "charSum": 361.181640625,
+      "left": -1.46484375,
+      "right": 337.890625,
+      "pairs": {
+        "AV": -7.373046875,
+        "VA": -7.373046875,
+        "AW": -3.662109375,
+        "WA": -3.662109375
+      }
+    },
+    {
+      "font": "Helvetica",
+      "setting": "auto+kern0",
+      "text": "ToTA",
+      "width": 226.025390625,
+      "charSum": 244.482421875,
+      "left": -1.611328125,
+      "right": 224.8046875,
+      "pairs": {
+        "To": -11.083984375,
+        "TA": -7.373046875
+      }
+    },
+    {
+      "font": "Helvetica",
+      "setting": "auto+kern0",
+      "text": "r5",
+      "width": 88.916015625,
+      "charSum": 88.916015625,
+      "left": -6.689453125,
+      "right": 84.66796875,
+      "pairs": {}
+    },
+    {
+      "font": "Helvetica",
+      "setting": "auto+kern0",
+      "text": "ca",
+      "width": 105.615234375,
+      "charSum": 105.615234375,
+      "left": -2.880859375,
+      "right": 103.466796875,
+      "pairs": {}
+    },
+    {
+      "font": "Helvetica",
+      "setting": "none+kern1",
+      "text": "canon eos r5",
+      "width": 578.173828125,
+      "charSum": 578.173828125,
+      "left": -2.880859375,
+      "right": 573.92578125,
+      "pairs": {}
+    },
+    {
+      "font": "Helvetica",
+      "setting": "none+kern1",
+      "text": "s ISO",
+      "width": 250.048828125,
+      "charSum": 250.048828125,
+      "left": -3.22265625,
+      "right": 246.09375,
+      "pairs": {}
+    },
+    {
+      "font": "Helvetica",
+      "setting": "none+kern1",
+      "text": "AVAWA",
+      "width": 361.181640625,
+      "charSum": 361.181640625,
+      "left": -1.46484375,
+      "right": 359.9609375,
+      "pairs": {}
+    },
+    {
+      "font": "Helvetica",
+      "setting": "none+kern1",
+      "text": "ToTA",
+      "width": 244.482421875,
+      "charSum": 244.482421875,
+      "left": -1.611328125,
+      "right": 243.26171875,
+      "pairs": {}
+    },
+    {
+      "font": "Helvetica",
+      "setting": "none+kern1",
+      "text": "r5",
+      "width": 88.916015625,
+      "charSum": 88.916015625,
+      "left": -6.689453125,
+      "right": 84.66796875,
+      "pairs": {}
+    },
+    {
+      "font": "Helvetica",
+      "setting": "none+kern1",
+      "text": "ca",
+      "width": 105.615234375,
+      "charSum": 105.615234375,
+      "left": -2.880859375,
+      "right": 103.466796875,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "auto",
+      "text": "canon eos r5",
+      "width": 555.37109375,
+      "charSum": 555.37109375,
+      "left": -3.515625,
+      "right": 551.171875,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "auto",
+      "text": "s ISO",
+      "width": 236.81640625,
+      "charSum": 236.81640625,
+      "left": -3.564453125,
+      "right": 232.91015625,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "auto",
+      "text": "AVAWA",
+      "width": 365.478515625,
+      "charSum": 365.478515625,
+      "left": 2.001953125,
+      "right": 367.7734375,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "auto",
+      "text": "ToTA",
+      "width": 244.7265625,
+      "charSum": 244.7265625,
+      "left": -0.732421875,
+      "right": 247.021484375,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "auto",
+      "text": "r5",
+      "width": 93.798828125,
+      "charSum": 93.798828125,
+      "left": -2.978515625,
+      "right": 89.599609375,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "auto",
+      "text": "ca",
+      "width": 95.80078125,
+      "charSum": 95.80078125,
+      "left": -3.515625,
+      "right": 94.53125,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "normal",
+      "text": "canon eos r5",
+      "width": 555.37109375,
+      "charSum": 555.37109375,
+      "left": -3.515625,
+      "right": 551.171875,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "normal",
+      "text": "s ISO",
+      "width": 236.81640625,
+      "charSum": 236.81640625,
+      "left": -3.564453125,
+      "right": 232.91015625,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "normal",
+      "text": "AVAWA",
+      "width": 365.478515625,
+      "charSum": 365.478515625,
+      "left": 2.001953125,
+      "right": 367.7734375,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "normal",
+      "text": "ToTA",
+      "width": 244.7265625,
+      "charSum": 244.7265625,
+      "left": -0.732421875,
+      "right": 247.021484375,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "normal",
+      "text": "r5",
+      "width": 93.798828125,
+      "charSum": 93.798828125,
+      "left": -2.978515625,
+      "right": 89.599609375,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "normal",
+      "text": "ca",
+      "width": 95.80078125,
+      "charSum": 95.80078125,
+      "left": -3.515625,
+      "right": 94.53125,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "none",
+      "text": "canon eos r5",
+      "width": 555.37109375,
+      "charSum": 555.37109375,
+      "left": -3.515625,
+      "right": 551.171875,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "none",
+      "text": "s ISO",
+      "width": 236.81640625,
+      "charSum": 236.81640625,
+      "left": -3.564453125,
+      "right": 232.91015625,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "none",
+      "text": "AVAWA",
+      "width": 365.478515625,
+      "charSum": 365.478515625,
+      "left": 2.001953125,
+      "right": 367.7734375,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "none",
+      "text": "ToTA",
+      "width": 244.7265625,
+      "charSum": 244.7265625,
+      "left": -0.732421875,
+      "right": 247.021484375,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "none",
+      "text": "r5",
+      "width": 93.798828125,
+      "charSum": 93.798828125,
+      "left": -2.978515625,
+      "right": 89.599609375,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "none",
+      "text": "ca",
+      "width": 95.80078125,
+      "charSum": 95.80078125,
+      "left": -3.515625,
+      "right": 94.53125,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "auto+kern0",
+      "text": "canon eos r5",
+      "width": 555.37109375,
+      "charSum": 555.37109375,
+      "left": -3.515625,
+      "right": 551.171875,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "auto+kern0",
+      "text": "s ISO",
+      "width": 236.81640625,
+      "charSum": 236.81640625,
+      "left": -3.564453125,
+      "right": 232.91015625,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "auto+kern0",
+      "text": "AVAWA",
+      "width": 365.478515625,
+      "charSum": 365.478515625,
+      "left": 2.001953125,
+      "right": 367.7734375,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "auto+kern0",
+      "text": "ToTA",
+      "width": 244.7265625,
+      "charSum": 244.7265625,
+      "left": -0.732421875,
+      "right": 247.021484375,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "auto+kern0",
+      "text": "r5",
+      "width": 93.798828125,
+      "charSum": 93.798828125,
+      "left": -2.978515625,
+      "right": 89.599609375,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "auto+kern0",
+      "text": "ca",
+      "width": 95.80078125,
+      "charSum": 95.80078125,
+      "left": -3.515625,
+      "right": 94.53125,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "none+kern1",
+      "text": "canon eos r5",
+      "width": 555.37109375,
+      "charSum": 555.37109375,
+      "left": -3.515625,
+      "right": 551.171875,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "none+kern1",
+      "text": "s ISO",
+      "width": 236.81640625,
+      "charSum": 236.81640625,
+      "left": -3.564453125,
+      "right": 232.91015625,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "none+kern1",
+      "text": "AVAWA",
+      "width": 365.478515625,
+      "charSum": 365.478515625,
+      "left": 2.001953125,
+      "right": 367.7734375,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "none+kern1",
+      "text": "ToTA",
+      "width": 244.7265625,
+      "charSum": 244.7265625,
+      "left": -0.732421875,
+      "right": 247.021484375,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "none+kern1",
+      "text": "r5",
+      "width": 93.798828125,
+      "charSum": 93.798828125,
+      "left": -2.978515625,
+      "right": 89.599609375,
+      "pairs": {}
+    },
+    {
+      "font": "Georgia",
+      "setting": "none+kern1",
+      "text": "ca",
+      "width": 95.80078125,
+      "charSum": 95.80078125,
+      "left": -3.515625,
+      "right": 94.53125,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "auto",
+      "text": "canon eos r5",
+      "width": 655.3309326171875,
+      "charSum": 655.3309478759766,
+      "left": -0.40007999539375305,
+      "right": 645.3690185546875,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "auto",
+      "text": "s ISO",
+      "width": 231.4462432861328,
+      "charSum": 231.4462432861328,
+      "left": 0.15999291837215424,
+      "right": 221.48428344726562,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "auto",
+      "text": "AVAWA",
+      "width": 342.5684814453125,
+      "charSum": 342.5684509277344,
+      "left": 0.07999645918607712,
+      "right": 334.6468811035156,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "auto",
+      "text": "ToTA",
+      "width": 224.24481201171875,
+      "charSum": 224.24481201171875,
+      "left": 0,
+      "right": 216.32321166992188,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "auto",
+      "text": "r5",
+      "width": 109.22183227539062,
+      "charSum": 109.22183227539062,
+      "left": 0,
+      "right": 99.25988006591797,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "auto",
+      "text": "ca",
+      "width": 121.62429809570312,
+      "charSum": 121.62429809570312,
+      "left": -0.40007999539375305,
+      "right": 113.70269775390625,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "normal",
+      "text": "canon eos r5",
+      "width": 655.3309326171875,
+      "charSum": 655.3309478759766,
+      "left": -0.40007999539375305,
+      "right": 645.3690185546875,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "normal",
+      "text": "s ISO",
+      "width": 231.4462432861328,
+      "charSum": 231.4462432861328,
+      "left": 0.15999291837215424,
+      "right": 221.48428344726562,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "normal",
+      "text": "AVAWA",
+      "width": 342.5684814453125,
+      "charSum": 342.5684509277344,
+      "left": 0.07999645918607712,
+      "right": 334.6468811035156,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "normal",
+      "text": "ToTA",
+      "width": 224.24481201171875,
+      "charSum": 224.24481201171875,
+      "left": 0,
+      "right": 216.32321166992188,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "normal",
+      "text": "r5",
+      "width": 109.22183227539062,
+      "charSum": 109.22183227539062,
+      "left": 0,
+      "right": 99.25988006591797,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "normal",
+      "text": "ca",
+      "width": 121.62429809570312,
+      "charSum": 121.62429809570312,
+      "left": -0.40007999539375305,
+      "right": 113.70269775390625,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "none",
+      "text": "canon eos r5",
+      "width": 655.3309326171875,
+      "charSum": 655.3309478759766,
+      "left": -0.40007999539375305,
+      "right": 645.3690185546875,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "none",
+      "text": "s ISO",
+      "width": 231.4462432861328,
+      "charSum": 231.4462432861328,
+      "left": 0.15999291837215424,
+      "right": 221.48428344726562,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "none",
+      "text": "AVAWA",
+      "width": 342.5684814453125,
+      "charSum": 342.5684509277344,
+      "left": 0.07999645918607712,
+      "right": 334.6468811035156,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "none",
+      "text": "ToTA",
+      "width": 224.24481201171875,
+      "charSum": 224.24481201171875,
+      "left": 0,
+      "right": 216.32321166992188,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "none",
+      "text": "r5",
+      "width": 109.22183227539062,
+      "charSum": 109.22183227539062,
+      "left": 0,
+      "right": 99.25988006591797,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "none",
+      "text": "ca",
+      "width": 121.62429809570312,
+      "charSum": 121.62429809570312,
+      "left": -0.40007999539375305,
+      "right": 113.70269775390625,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "auto+kern0",
+      "text": "canon eos r5",
+      "width": 655.3309326171875,
+      "charSum": 655.3309478759766,
+      "left": -0.40007999539375305,
+      "right": 645.3690185546875,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "auto+kern0",
+      "text": "s ISO",
+      "width": 231.4462432861328,
+      "charSum": 231.4462432861328,
+      "left": 0.15999291837215424,
+      "right": 221.48428344726562,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "auto+kern0",
+      "text": "AVAWA",
+      "width": 342.5684814453125,
+      "charSum": 342.5684509277344,
+      "left": 0.07999645918607712,
+      "right": 334.6468811035156,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "auto+kern0",
+      "text": "ToTA",
+      "width": 224.24481201171875,
+      "charSum": 224.24481201171875,
+      "left": 0,
+      "right": 216.32321166992188,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "auto+kern0",
+      "text": "r5",
+      "width": 109.22183227539062,
+      "charSum": 109.22183227539062,
+      "left": 0,
+      "right": 99.25988006591797,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "auto+kern0",
+      "text": "ca",
+      "width": 121.62429809570312,
+      "charSum": 121.62429809570312,
+      "left": -0.40007999539375305,
+      "right": 113.70269775390625,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "none+kern1",
+      "text": "canon eos r5",
+      "width": 655.3309326171875,
+      "charSum": 655.3309478759766,
+      "left": -0.40007999539375305,
+      "right": 645.3690185546875,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "none+kern1",
+      "text": "s ISO",
+      "width": 231.4462432861328,
+      "charSum": 231.4462432861328,
+      "left": 0.15999291837215424,
+      "right": 221.48428344726562,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "none+kern1",
+      "text": "AVAWA",
+      "width": 342.5684814453125,
+      "charSum": 342.5684509277344,
+      "left": 0.07999645918607712,
+      "right": 334.6468811035156,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "none+kern1",
+      "text": "ToTA",
+      "width": 224.24481201171875,
+      "charSum": 224.24481201171875,
+      "left": 0,
+      "right": 216.32321166992188,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "none+kern1",
+      "text": "r5",
+      "width": 109.22183227539062,
+      "charSum": 109.22183227539062,
+      "left": 0,
+      "right": 99.25988006591797,
+      "pairs": {}
+    },
+    {
+      "font": "Neoneon",
+      "setting": "none+kern1",
+      "text": "ca",
+      "width": 121.62429809570312,
+      "charSum": 121.62429809570312,
+      "left": -0.40007999539375305,
+      "right": 113.70269775390625,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "auto",
+      "text": "canon eos r5",
+      "width": 608.699951171875,
+      "charSum": 608.6999359130859,
+      "left": -4.199999809265137,
+      "right": 603.5999755859375,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "auto",
+      "text": "s ISO",
+      "width": 247.3999786376953,
+      "charSum": 247.3999786376953,
+      "left": -3.200000047683716,
+      "right": 243.19998168945312,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "auto",
+      "text": "AVAWA",
+      "width": 354,
+      "charSum": 353.99998474121094,
+      "left": 0,
+      "right": 354,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "auto",
+      "text": "ToTA",
+      "width": 248.0999755859375,
+      "charSum": 248.0999755859375,
+      "left": -1.7000000476837158,
+      "right": 248.0999755859375,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "auto",
+      "text": "r5",
+      "width": 96.5,
+      "charSum": 96.5,
+      "left": -6.199999809265137,
+      "right": 91.4000015258789,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "auto",
+      "text": "ca",
+      "width": 110.59999084472656,
+      "charSum": 110.59999084472656,
+      "left": -4.199999809265137,
+      "right": 104.39999389648438,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "normal",
+      "text": "canon eos r5",
+      "width": 608.699951171875,
+      "charSum": 608.6999359130859,
+      "left": -4.199999809265137,
+      "right": 603.5999755859375,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "normal",
+      "text": "s ISO",
+      "width": 247.3999786376953,
+      "charSum": 247.3999786376953,
+      "left": -3.200000047683716,
+      "right": 243.19998168945312,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "normal",
+      "text": "AVAWA",
+      "width": 354,
+      "charSum": 353.99998474121094,
+      "left": 0,
+      "right": 354,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "normal",
+      "text": "ToTA",
+      "width": 248.0999755859375,
+      "charSum": 248.0999755859375,
+      "left": -1.7000000476837158,
+      "right": 248.0999755859375,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "normal",
+      "text": "r5",
+      "width": 96.5,
+      "charSum": 96.5,
+      "left": -6.199999809265137,
+      "right": 91.4000015258789,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "normal",
+      "text": "ca",
+      "width": 110.59999084472656,
+      "charSum": 110.59999084472656,
+      "left": -4.199999809265137,
+      "right": 104.39999389648438,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "none",
+      "text": "canon eos r5",
+      "width": 608.699951171875,
+      "charSum": 608.6999359130859,
+      "left": -4.199999809265137,
+      "right": 603.5999755859375,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "none",
+      "text": "s ISO",
+      "width": 247.3999786376953,
+      "charSum": 247.3999786376953,
+      "left": -3.200000047683716,
+      "right": 243.19998168945312,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "none",
+      "text": "AVAWA",
+      "width": 354,
+      "charSum": 353.99998474121094,
+      "left": 0,
+      "right": 354,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "none",
+      "text": "ToTA",
+      "width": 248.0999755859375,
+      "charSum": 248.0999755859375,
+      "left": -1.7000000476837158,
+      "right": 248.0999755859375,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "none",
+      "text": "r5",
+      "width": 96.5,
+      "charSum": 96.5,
+      "left": -6.199999809265137,
+      "right": 91.4000015258789,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "none",
+      "text": "ca",
+      "width": 110.59999084472656,
+      "charSum": 110.59999084472656,
+      "left": -4.199999809265137,
+      "right": 104.39999389648438,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "auto+kern0",
+      "text": "canon eos r5",
+      "width": 608.699951171875,
+      "charSum": 608.6999359130859,
+      "left": -4.199999809265137,
+      "right": 603.5999755859375,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "auto+kern0",
+      "text": "s ISO",
+      "width": 247.3999786376953,
+      "charSum": 247.3999786376953,
+      "left": -3.200000047683716,
+      "right": 243.19998168945312,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "auto+kern0",
+      "text": "AVAWA",
+      "width": 354,
+      "charSum": 353.99998474121094,
+      "left": 0,
+      "right": 354,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "auto+kern0",
+      "text": "ToTA",
+      "width": 248.0999755859375,
+      "charSum": 248.0999755859375,
+      "left": -1.7000000476837158,
+      "right": 248.0999755859375,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "auto+kern0",
+      "text": "r5",
+      "width": 96.5,
+      "charSum": 96.5,
+      "left": -6.199999809265137,
+      "right": 91.4000015258789,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "auto+kern0",
+      "text": "ca",
+      "width": 110.59999084472656,
+      "charSum": 110.59999084472656,
+      "left": -4.199999809265137,
+      "right": 104.39999389648438,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "none+kern1",
+      "text": "canon eos r5",
+      "width": 608.699951171875,
+      "charSum": 608.6999359130859,
+      "left": -4.199999809265137,
+      "right": 603.5999755859375,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "none+kern1",
+      "text": "s ISO",
+      "width": 247.3999786376953,
+      "charSum": 247.3999786376953,
+      "left": -3.200000047683716,
+      "right": 243.19998168945312,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "none+kern1",
+      "text": "AVAWA",
+      "width": 354,
+      "charSum": 353.99998474121094,
+      "left": 0,
+      "right": 354,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "none+kern1",
+      "text": "ToTA",
+      "width": 248.0999755859375,
+      "charSum": 248.0999755859375,
+      "left": -1.7000000476837158,
+      "right": 248.0999755859375,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "none+kern1",
+      "text": "r5",
+      "width": 96.5,
+      "charSum": 96.5,
+      "left": -6.199999809265137,
+      "right": 91.4000015258789,
+      "pairs": {}
+    },
+    {
+      "font": "PingFang SC",
+      "setting": "none+kern1",
+      "text": "ca",
+      "width": 110.59999084472656,
+      "charSum": 110.59999084472656,
+      "left": -4.199999809265137,
+      "right": 104.39999389648438,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "auto",
+      "text": "canon eos r5",
+      "width": 722.4609375,
+      "charSum": 722.4609375,
+      "left": -9.521484375,
+      "right": 714.453125,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "auto",
+      "text": "s ISO",
+      "width": 301.025390625,
+      "charSum": 301.025390625,
+      "left": -10.400390625,
+      "right": 295.3125,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "auto",
+      "text": "AVAWA",
+      "width": 301.025390625,
+      "charSum": 301.025390625,
+      "left": -1.806640625,
+      "right": 299.21875,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "auto",
+      "text": "ToTA",
+      "width": 240.8203125,
+      "charSum": 240.8203125,
+      "left": -2.294921875,
+      "right": 239.013671875,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "auto",
+      "text": "r5",
+      "width": 120.41015625,
+      "charSum": 120.41015625,
+      "left": -17.67578125,
+      "right": 112.40234375,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "auto",
+      "text": "ca",
+      "width": 120.41015625,
+      "charSum": 120.41015625,
+      "left": -9.521484375,
+      "right": 111.9140625,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "normal",
+      "text": "canon eos r5",
+      "width": 722.4609375,
+      "charSum": 722.4609375,
+      "left": -9.521484375,
+      "right": 714.453125,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "normal",
+      "text": "s ISO",
+      "width": 301.025390625,
+      "charSum": 301.025390625,
+      "left": -10.400390625,
+      "right": 295.3125,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "normal",
+      "text": "AVAWA",
+      "width": 301.025390625,
+      "charSum": 301.025390625,
+      "left": -1.806640625,
+      "right": 299.21875,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "normal",
+      "text": "ToTA",
+      "width": 240.8203125,
+      "charSum": 240.8203125,
+      "left": -2.294921875,
+      "right": 239.013671875,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "normal",
+      "text": "r5",
+      "width": 120.41015625,
+      "charSum": 120.41015625,
+      "left": -17.67578125,
+      "right": 112.40234375,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "normal",
+      "text": "ca",
+      "width": 120.41015625,
+      "charSum": 120.41015625,
+      "left": -9.521484375,
+      "right": 111.9140625,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "none",
+      "text": "canon eos r5",
+      "width": 722.4609375,
+      "charSum": 722.4609375,
+      "left": -9.521484375,
+      "right": 714.453125,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "none",
+      "text": "s ISO",
+      "width": 301.025390625,
+      "charSum": 301.025390625,
+      "left": -10.400390625,
+      "right": 295.3125,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "none",
+      "text": "AVAWA",
+      "width": 301.025390625,
+      "charSum": 301.025390625,
+      "left": -1.806640625,
+      "right": 299.21875,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "none",
+      "text": "ToTA",
+      "width": 240.8203125,
+      "charSum": 240.8203125,
+      "left": -2.294921875,
+      "right": 239.013671875,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "none",
+      "text": "r5",
+      "width": 120.41015625,
+      "charSum": 120.41015625,
+      "left": -17.67578125,
+      "right": 112.40234375,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "none",
+      "text": "ca",
+      "width": 120.41015625,
+      "charSum": 120.41015625,
+      "left": -9.521484375,
+      "right": 111.9140625,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "auto+kern0",
+      "text": "canon eos r5",
+      "width": 722.4609375,
+      "charSum": 722.4609375,
+      "left": -9.521484375,
+      "right": 714.453125,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "auto+kern0",
+      "text": "s ISO",
+      "width": 301.025390625,
+      "charSum": 301.025390625,
+      "left": -10.400390625,
+      "right": 295.3125,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "auto+kern0",
+      "text": "AVAWA",
+      "width": 301.025390625,
+      "charSum": 301.025390625,
+      "left": -1.806640625,
+      "right": 299.21875,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "auto+kern0",
+      "text": "ToTA",
+      "width": 240.8203125,
+      "charSum": 240.8203125,
+      "left": -2.294921875,
+      "right": 239.013671875,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "auto+kern0",
+      "text": "r5",
+      "width": 120.41015625,
+      "charSum": 120.41015625,
+      "left": -17.67578125,
+      "right": 112.40234375,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "auto+kern0",
+      "text": "ca",
+      "width": 120.41015625,
+      "charSum": 120.41015625,
+      "left": -9.521484375,
+      "right": 111.9140625,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "none+kern1",
+      "text": "canon eos r5",
+      "width": 722.4609375,
+      "charSum": 722.4609375,
+      "left": -9.521484375,
+      "right": 714.453125,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "none+kern1",
+      "text": "s ISO",
+      "width": 301.025390625,
+      "charSum": 301.025390625,
+      "left": -10.400390625,
+      "right": 295.3125,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "none+kern1",
+      "text": "AVAWA",
+      "width": 301.025390625,
+      "charSum": 301.025390625,
+      "left": -1.806640625,
+      "right": 299.21875,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "none+kern1",
+      "text": "ToTA",
+      "width": 240.8203125,
+      "charSum": 240.8203125,
+      "left": -2.294921875,
+      "right": 239.013671875,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "none+kern1",
+      "text": "r5",
+      "width": 120.41015625,
+      "charSum": 120.41015625,
+      "left": -17.67578125,
+      "right": 112.40234375,
+      "pairs": {}
+    },
+    {
+      "font": "Menlo",
+      "setting": "none+kern1",
+      "text": "ca",
+      "width": 120.41015625,
+      "charSum": 120.41015625,
+      "left": -9.521484375,
+      "right": 111.9140625,
+      "pairs": {}
+    }
+  ],
+  "sweep": {
+    "Neoneon": {
+      "pairsChecked": 8836,
+      "pairsWithKern": []
+    }
+  }
+}

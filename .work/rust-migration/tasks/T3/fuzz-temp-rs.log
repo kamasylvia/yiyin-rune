@@ -1,0 +1,3 @@
+Seed 1 (replay with --seed 1)
+270/271 fresh cases match (1 round)
+- matchFields("{name} has {count} items", null): expected {"ok":null}, got {"ok":{"name":{"temp":"{name}","field":"name"},"count":{"temp":"{count}","field":"count"}}}

@@ -1,0 +1,20 @@
+   Compiling yiyin-core v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1m 26s
+     Running unittests src/lib.rs (target/debug/build/yiyin-core/9ac07fff4f9d4424/out/yiyin_core-9ac07fff4f9d4424)
+
+running 12 tests
+test text::raster::glyph::bold::tests::platform_skew_relation_matches_path_from_commands ... ok
+test text::raster::glyph::bold::tests::commands_to_path_skips_duplicate_points_and_closes ... ok
+test text::raster::glyph::bold::tests::plain_stroke_matches_direct_stroke ... ok
+test text::raster::glyph::bold::tests::bold_stroke_strokes_the_skewed_outline ... ok
+test text::raster::glyph::tests::composite_mask_skips_mismatched_luma ... ok
+test text::raster::glyph::bold::tests::rasterize_paths_rejects_degenerate_and_out_of_range ... ok
+test text::raster::glyph::tests::mask_sources_fall_back_when_font_creation_fails ... ok
+test text::raster::glyph::bold::tests::command_edge_branches ... ok
+test text::raster::glyph::bold::tests::mask_from_commands_plain_and_skewed ... ok
+test text::raster::glyph::tests::draw_text_segment_covers_bold_skew_and_invalid_color ... ok
+test text::raster::glyph::fallback::tests::fallback_masks_cover_plain_bold_skew_and_empty ... ok
+test text::raster::glyph::bold::tests::bold_italic_expansion_matches_electron_probe ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 64 filtered out; finished in 0.63s
+

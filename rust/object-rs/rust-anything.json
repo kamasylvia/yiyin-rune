@@ -1,0 +1,37 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "common/utils/object.ts",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "object-rs",
+  "exports": [
+    {
+      "name": "cpObj",
+      "file": "common/utils/object.ts",
+      "line": 36,
+      "params": [
+        {
+          "name": "obj",
+          "ts_type": "any",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "normalize",
+      "file": "common/utils/object.ts",
+      "line": 3,
+      "reason": "generic over `T`: values of any shape, functions included"
+    }
+  ]
+}

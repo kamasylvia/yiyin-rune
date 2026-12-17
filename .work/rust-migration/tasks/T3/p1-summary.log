@@ -1,0 +1,22 @@
+=== translate-rs build
+build translate-rs exit=0
+diff translate-rs exit=0 comparison: exact 36/36 cases match 
+=== util-rs build
+build util-rs exit=0
+diff util-rs exit=0 comparison: exact error messages not compared: 73 recorded errors checked by class only (`record --messages` compares the text too) 261/261 cases match 
+=== calc-rs build
+build calc-rs exit=0
+diff calc-rs exit=0 comparison loosened: float tolerance 0.000000001 Note: float tolerance 0.000000001 is on (saved by `record --float-tolerance`): 0 cases matched only within it 226/226 cases match 
+=== object-rs build
+build object-rs exit=0
+diff object-rs exit=2 error: /Volumes/UNITEK/Documents/Development/yiyin/rust/object-rs/object_rs.node is older than the crate's sources, so diff would test the previous port; run `rust-anything build /Volumes/UNITEK/Documents/Development/yiyin/rust/object-rs` first 
+=== common-rs build
+build common-rs exit=0
+diff common-rs exit=0 comparison: exact error messages not compared: 252 recorded errors checked by class only (`record --messages` compares the text too) 472/472 cases match 
+=== exif-format-rs build
+build exif-format-rs exit=0
+diff exif-format-rs exit=1   at return $.FocalLength (type), expected number, got string - formatAll({"Make":"Canon","Model":"M11","LensMake":"SONY","LensModel":"FE 24-70mm F2.8 GM II","FNumber":"2.8","ISO":"400","FocalLength":"50","FocalLengthIn35mmFormat":"50","ExposureTime":"1/125","DateTimeOriginal":"2024/01/02 03:04:05","ExposureCompensation":"0","WhiteBalance":"Auto","ExposureProgram":"M","MeteringMode":"评价测光"}): expected {"ok":{"Make":"Canon","Model":"m11","LensMake":"SONY","LensModel":"FE 24-70mm F2.8 GM II","FNumber":"2.8","ISO":"400","FocalLength":50,"FocalLengthIn35mmFormat":50,"ExposureTime":"1/125","DateTimeOriginal":"2024/01/02 03:04:05","ExposureCompensation":"0","WhiteBalance":"Auto","ExposureProgram":"M","MeteringMode":"评价测光"}}, got {"ok":{"Make":"Canon","Model":"m11","LensMake":"SONY","LensModel":"FE 24-70mm F2.8 GM II","FNumber":"2.8","ISO":"400","FocalLength":"50","FocalLengthIn35mmFormat":"50","ExposureTime":"1/125","DateTimeOriginal":"2024/01/02 03:04:05","ExposureCompensation":"0","WhiteBalance":"Auto","ExposureProgram":"M","MeteringMode":"评价测光"}}   at return $.FocalLength (type), expected number, got string 
+=== normalize-rs build
+build normalize-rs exit=0
+diff normalize-rs exit=0 comparison: exact 90/90 cases match 
+ALL_DONE

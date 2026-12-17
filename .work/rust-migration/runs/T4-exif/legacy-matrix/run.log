@@ -1,0 +1,5 @@
+yarn run v1.22.22
+$ node scripts/legacy-batch/cli.ts --job /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix/job.json
+Done in 107.99s.
+
+[run-legacy-job] exit=0 wall=108.2s

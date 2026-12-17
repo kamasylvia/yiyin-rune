@@ -1,0 +1,12 @@
+error: node failed (exit status: 1):
+file:///Volumes/UNITEK/Documents/Development/yiyin/web/util/util.ts:96
+const loadFonts             = [...(document.fonts       ).keys()]
+                              ^
+
+ReferenceError: document is not defined
+    at file:///Volumes/UNITEK/Documents/Development/yiyin/web/util/util.ts:96:31
+    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
+    at async node:internal/modules/esm/loader:650:26
+    at async file:///Volumes/UNITEK/Documents/Development/yiyin/rust/util-rs/.rust-anything/record.mjs:181:11
+
+Node.js v26.12.1

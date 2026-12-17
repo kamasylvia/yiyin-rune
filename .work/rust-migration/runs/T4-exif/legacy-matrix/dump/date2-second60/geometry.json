@@ -1,0 +1,179 @@
+{
+  "input": {
+    "width": 400,
+    "height": 300,
+    "orientation": 1,
+    "density": 72,
+    "orientedWidth": 400,
+    "orientedHeight": 300
+  },
+  "reset": {
+    "resetW": 400,
+    "resetH": 300
+  },
+  "bg": {
+    "w": 479,
+    "h": 359
+  },
+  "contentHeight": 359,
+  "main": {
+    "left": 40,
+    "top": 18,
+    "w": 400,
+    "h": 300
+  },
+  "texts": [
+    {
+      "left": 182,
+      "top": 328,
+      "w": 116,
+      "h": 12,
+      "segments": [
+        {
+          "type": "img",
+          "value": "",
+          "src": "file:///Volumes/UNITEK/Documents/Development/yiyin/dist-electron/web/logo/nikon-w.svg",
+          "x": 30,
+          "y": 2.24,
+          "w": 29,
+          "h": 8,
+          "font": "bold 10.02px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": " ",
+          "x": 59,
+          "y": 10,
+          "w": 3.3366546630859375,
+          "h": 0,
+          "font": "bold 10.02px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "ℤ 6 II",
+          "x": 62.33665466308594,
+          "y": 10,
+          "w": 24,
+          "h": 8,
+          "font": "bold 10.02px PingFang SC, PingFang SC",
+          "color": "#fff"
+        }
+      ]
+    },
+    {
+      "left": 162,
+      "top": 340,
+      "w": 155,
+      "h": 19.018,
+      "segments": [
+        {
+          "type": "text",
+          "value": "50",
+          "x": 30,
+          "y": 8.5,
+          "w": 9,
+          "h": 6,
+          "font": "bold 7.348000000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "mm f/",
+          "x": 39,
+          "y": 8.5,
+          "w": 22,
+          "h": 7,
+          "font": "bold 7.348000000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "2.8",
+          "x": 61,
+          "y": 8.5,
+          "w": 11,
+          "h": 6,
+          "font": "bold 7.348000000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": " ",
+          "x": 72,
+          "y": 8.5,
+          "w": 2.4442138671875,
+          "h": 0,
+          "font": "bold 7.348000000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "1/125",
+          "x": 74.4442138671875,
+          "y": 8.5,
+          "w": 18.496749877929688,
+          "h": 7,
+          "font": "bold 7.348000000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "s ISO",
+          "x": 92.94096374511719,
+          "y": 8.5,
+          "w": 19,
+          "h": 6,
+          "font": "bold 7.348000000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "400",
+          "x": 111.94096374511719,
+          "y": 8.5,
+          "w": 13.21197509765625,
+          "h": 6,
+          "font": "bold 7.348000000000001px PingFang SC, PingFang SC",
+          "color": "#fff"
+        }
+      ]
+    }
+  ],
+  "mask": {
+    "canvasWidth": 479,
+    "canvasHeight": 359,
+    "rate": 1,
+    "rectX": 41,
+    "rectY": 18,
+    "rectWidth": 398,
+    "rectHeight": 298,
+    "cornerRadius": 6.300000000000001,
+    "blur": 18,
+    "overlayColor": "rgba(0, 0, 0, 0.2)",
+    "averageBrightness": 129.92859039745295
+  },
+  "exif": {
+    "Make": "NIKON CORPORATION",
+    "Model": "NIKON Z 6_2",
+    "LensMake": "NIKON",
+    "LensModel": "NIKKOR Z 24-70mm f/2.8 S",
+    "FNumber": "2.8",
+    "ISO": "400",
+    "FocalLength": "50",
+    "FocalLengthIn35mmFormat": "50",
+    "ExposureTime": "1/125",
+    "DateTimeOriginal": "",
+    "ExposureCompensation": "0",
+    "WhiteBalance": "Auto",
+    "ExposureProgram": "M",
+    "MeteringMode": "评价测光"
+  },
+  "composite": {
+    "width": 479,
+    "height": 359,
+    "format": "jpeg",
+    "quality": 100
+  }
+}

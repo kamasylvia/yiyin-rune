@@ -1,0 +1,179 @@
+{
+  "input": {
+    "width": 3000,
+    "height": 3000,
+    "orientation": 1,
+    "density": 72,
+    "orientedWidth": 3000,
+    "orientedHeight": 3000
+  },
+  "reset": {
+    "resetW": 3000,
+    "resetH": 2000
+  },
+  "bg": {
+    "w": 5316,
+    "h": 3544
+  },
+  "contentHeight": 3544,
+  "main": {
+    "left": 1158,
+    "top": 180,
+    "w": 3000,
+    "h": 3000
+  },
+  "texts": [
+    {
+      "left": 2306,
+      "top": 3270,
+      "w": 704,
+      "h": 108,
+      "segments": [
+        {
+          "type": "img",
+          "value": "",
+          "src": "file:///Volumes/UNITEK/Documents/Development/yiyin/dist-electron/web/logo/sony-w.svg",
+          "x": 30,
+          "y": 22.98,
+          "w": 375,
+          "h": 66,
+          "font": "bold 90px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": " ",
+          "x": 405,
+          "y": 87,
+          "w": 29.969985961914062,
+          "h": 0,
+          "font": "bold 90px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "α7m4",
+          "x": 434.96998596191406,
+          "y": 87,
+          "w": 239.93997192382812,
+          "h": 66,
+          "font": "bold 90px PingFang SC, PingFang SC",
+          "color": "#fff"
+        }
+      ]
+    },
+    {
+      "left": 2205,
+      "top": 3378,
+      "w": 907,
+      "h": 166,
+      "segments": [
+        {
+          "type": "text",
+          "value": "50",
+          "x": 30,
+          "y": 70,
+          "w": 79.19998168945312,
+          "h": 49,
+          "font": "bold 66px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "mm f/",
+          "x": 109.19998168945312,
+          "y": 70,
+          "w": 196.61398315429688,
+          "h": 61,
+          "font": "bold 66px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "2.8",
+          "x": 305.81396484375,
+          "y": 70,
+          "w": 97.3499755859375,
+          "h": 49,
+          "font": "bold 66px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": " ",
+          "x": 403.1639404296875,
+          "y": 70,
+          "w": 21.977996826171875,
+          "h": 0,
+          "font": "bold 66px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "1/125",
+          "x": 425.1419372558594,
+          "y": 70,
+          "w": 166.31997680664062,
+          "h": 61,
+          "font": "bold 66px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "s ISO",
+          "x": 591.4619140625,
+          "y": 70,
+          "w": 167.70596313476562,
+          "h": 49,
+          "font": "bold 66px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "400",
+          "x": 759.1678771972656,
+          "y": 70,
+          "w": 118.79997253417969,
+          "h": 49,
+          "font": "bold 66px PingFang SC, PingFang SC",
+          "color": "#fff"
+        }
+      ]
+    }
+  ],
+  "mask": {
+    "canvasWidth": 5316,
+    "canvasHeight": 3544,
+    "rate": 1,
+    "rectX": 1159,
+    "rectY": 180,
+    "rectWidth": 2998,
+    "rectHeight": 2998,
+    "cornerRadius": 63.00000000000001,
+    "blur": 180,
+    "overlayColor": "rgba(0, 0, 0, 0.2)",
+    "averageBrightness": 127.87561920084853
+  },
+  "exif": {
+    "Make": "SONY",
+    "Model": "ILCE-7M4",
+    "LensMake": "SONY",
+    "LensModel": "FE 24-70mm F2.8 GM II",
+    "FNumber": "2.8",
+    "ISO": "400",
+    "FocalLength": "50",
+    "FocalLengthIn35mmFormat": "50",
+    "ExposureTime": "1/125",
+    "DateTimeOriginal": "2024/01/02 03:04:05",
+    "ExposureCompensation": "0",
+    "WhiteBalance": "Auto",
+    "ExposureProgram": "M",
+    "MeteringMode": "评价测光"
+  },
+  "composite": {
+    "width": 5316,
+    "height": 3544,
+    "format": "jpeg",
+    "quality": 100
+  }
+}

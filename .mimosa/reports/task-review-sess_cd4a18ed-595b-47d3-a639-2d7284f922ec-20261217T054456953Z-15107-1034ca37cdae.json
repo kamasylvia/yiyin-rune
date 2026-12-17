@@ -1,0 +1,611 @@
+{
+  "schema_version": "mimosa-task-review/v2",
+  "run_id": "20261217T054456953Z-15107-1034ca37cdae",
+  "run_status": "inconclusive",
+  "errors": [
+    {
+      "stage": "bash-discovery",
+      "target": ".work/rust-migration/tools/review-t8.sh",
+      "reason": "bash_discovery_incomplete: project enumeration exceeded 5000 reviewable files"
+    },
+    {
+      "stage": "baseline",
+      "target": ".",
+      "reason": "baseline_partial: baseline capture had enumeration or snapshot errors"
+    },
+    {
+      "stage": "scan",
+      "target": ".work/rust-migration/tools/compare-text-geometry.py",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": ".work/rust-migration/runs/t6b-prep/coretext-timing.py",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": ".work/rust-migration/runs/t6b-prep/coretext-tables-timing.py",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": ".work/rust-migration/runs/t6b-prep/coretext-exit-timing.py",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": ".work/rust-migration/runs/t6b-prep/verify-known.py",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": ".work/rust-migration/tools/review-t6b.sh",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": ".work/rust-migration/tools/compare-text-layers.py",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": ".work/rust-migration/tools/review-t6c.sh",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": ".work/rust-migration/tools/selftest-compare.py",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": ".work/rust-migration/runs/t6c-prep/q14-data-font-timing.py",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    }
+  ],
+  "coverage": {
+    "schema_version": "mimosa-hook-coverage/v1",
+    "status": "partial",
+    "scope": "hook_observed_diff",
+    "baseline": {
+      "complete": false,
+      "captured_files": 10,
+      "candidate_limit": 5000,
+      "truncated": false,
+      "enumeration_error_count": 0,
+      "snapshot_error_count": 0,
+      "compensated_target_count": 10
+    },
+    "change_tracking": {
+      "touched_observed": 10,
+      "touched_retained": 10,
+      "truncated": false,
+      "bash_mutation": true,
+      "bash_discovered": 4,
+      "bash_discovery_limit": 80,
+      "bash_discovery_truncated": false
+    },
+    "candidates": {
+      "eligible_files": 10,
+      "selected_files": 10,
+      "limit": 20,
+      "truncated": false
+    },
+    "scanning": {
+      "required_files": 10,
+      "scanned_files": 0,
+      "skipped_files": 0,
+      "failed_files": 10,
+      "project_checks_required": 0,
+      "project_checks_completed": 0
+    },
+    "notification": {
+      "eligible_findings": 0,
+      "detailed_findings": 0,
+      "detail_limit": 3,
+      "truncated": false
+    },
+    "reason_counts": {
+      "bash_discovery_incomplete": 1,
+      "baseline_partial": 1,
+      "scanner_failed": 10,
+      "project_check_failed": 12
+    },
+    "reasons": [
+      {
+        "code": "bash_discovery_incomplete",
+        "stage": "bash-discovery",
+        "target": ".work/rust-migration/tools/review-t8.sh",
+        "detail": "project enumeration exceeded 5000 reviewable files",
+        "affects_completion": true
+      },
+      {
+        "code": "baseline_partial",
+        "stage": "baseline",
+        "target": ".",
+        "detail": "baseline capture had enumeration or snapshot errors",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/compare-text-geometry.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/runs/t6b-prep/coretext-timing.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/runs/t6b-prep/coretext-tables-timing.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/runs/t6b-prep/coretext-exit-timing.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/runs/t6b-prep/verify-known.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/review-t6b.sh",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/compare-text-layers.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/review-t6c.sh",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/selftest-compare.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/runs/t6c-prep/q14-data-font-timing.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "bash-discovery",
+        "target": ".work/rust-migration/tools/review-t8.sh",
+        "detail": "bash_discovery_incomplete: project enumeration exceeded 5000 reviewable files",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "baseline",
+        "target": ".",
+        "detail": "baseline_partial: baseline capture had enumeration or snapshot errors",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/compare-text-geometry.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/runs/t6b-prep/coretext-timing.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/runs/t6b-prep/coretext-tables-timing.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/runs/t6b-prep/coretext-exit-timing.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/runs/t6b-prep/verify-known.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/review-t6b.sh",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/compare-text-layers.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/review-t6c.sh",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/selftest-compare.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/runs/t6c-prep/q14-data-font-timing.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      }
+    ],
+    "reasons_truncated": false
+  },
+  "generated_at": "2026-12-17T05:44:56.953Z",
+  "session_id": "sess_cd4a18ed-595b-47d3-a639-2d7284f922ec",
+  "target": ".",
+  "revision": "f8de57a9b04885c3619d18843a89bd504b3e585a",
+  "rules_version": "unavailable",
+  "diff_hash": "5bfad330e05b8c808ba146bf8b783414fb3cdc88ce91286956aff33748e698d9",
+  "diff": {
+    "algorithm": "sha256",
+    "changed_file_count": 10,
+    "changed_files": [
+      {
+        "file": ".work/rust-migration/runs/t6b-prep/coretext-exit-timing.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 54
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "4fe1a1c9fe592e41b4401ccc67dff0a42fb2f33c1afa22b451864cc7bf961ed9"
+      },
+      {
+        "file": ".work/rust-migration/runs/t6b-prep/coretext-tables-timing.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 42
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "9a853697c254d0c0b0ab53d3028a38294d4168f414f634eb7bcf9934ab425781"
+      },
+      {
+        "file": ".work/rust-migration/runs/t6b-prep/coretext-timing.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 66
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "14db09582389451ff6960686dc8c4cd6d7fe46d71f21d0a5b54417374b88b7e4"
+      },
+      {
+        "file": ".work/rust-migration/runs/t6b-prep/verify-known.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 65
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "0abdef550de1b4c4195b375e9a5a2dd196d6fc9bc1e5cce1aa6a33e3d0c6ee8d"
+      },
+      {
+        "file": ".work/rust-migration/runs/t6c-prep/q14-data-font-timing.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 166
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "de79224b1183470e859d62a71dbbdaa943202ee3d1548c8ab2af0ede9afdfe63"
+      },
+      {
+        "file": ".work/rust-migration/tools/compare-text-geometry.py",
+        "ranges": [
+          {
+            "start": 15,
+            "end": 19
+          },
+          {
+            "start": 23,
+            "end": 24
+          },
+          {
+            "start": 33,
+            "end": 33
+          },
+          {
+            "start": 43,
+            "end": 43
+          },
+          {
+            "start": 56,
+            "end": 99
+          },
+          {
+            "start": 140,
+            "end": 140
+          },
+          {
+            "start": 147,
+            "end": 148
+          },
+          {
+            "start": 175,
+            "end": 178
+          },
+          {
+            "start": 189,
+            "end": 189
+          },
+          {
+            "start": 192,
+            "end": 194
+          },
+          {
+            "start": 201,
+            "end": 205
+          },
+          {
+            "start": 209,
+            "end": 209
+          }
+        ],
+        "before_hash": "24aed1d6a5778de9ed0e3c9d800afd900f1968d0324300e493f864b041665fb5",
+        "after_hash": "bd0aa9d4077f1eb2c9788526034ffea9106f7662fda2ce22f17def96f914fdf2"
+      },
+      {
+        "file": ".work/rust-migration/tools/compare-text-layers.py",
+        "ranges": [
+          {
+            "start": 20,
+            "end": 24
+          },
+          {
+            "start": 27,
+            "end": 27
+          },
+          {
+            "start": 48,
+            "end": 49
+          },
+          {
+            "start": 82,
+            "end": 116
+          },
+          {
+            "start": 158,
+            "end": 161
+          },
+          {
+            "start": 166,
+            "end": 168
+          },
+          {
+            "start": 170,
+            "end": 171
+          },
+          {
+            "start": 173,
+            "end": 179
+          },
+          {
+            "start": 182,
+            "end": 182
+          },
+          {
+            "start": 190,
+            "end": 191
+          },
+          {
+            "start": 211,
+            "end": 213
+          },
+          {
+            "start": 228,
+            "end": 230
+          },
+          {
+            "start": 248,
+            "end": 248
+          },
+          {
+            "start": 253,
+            "end": 255
+          },
+          {
+            "start": 260,
+            "end": 266
+          },
+          {
+            "start": 268,
+            "end": 269
+          },
+          {
+            "start": 273,
+            "end": 281
+          },
+          {
+            "start": 287,
+            "end": 287
+          },
+          {
+            "start": 289,
+            "end": 290
+          },
+          {
+            "start": 296,
+            "end": 297
+          },
+          {
+            "start": 299,
+            "end": 299
+          },
+          {
+            "start": 303,
+            "end": 303
+          },
+          {
+            "start": 307,
+            "end": 307
+          },
+          {
+            "start": 311,
+            "end": 311
+          },
+          {
+            "start": 314,
+            "end": 317
+          },
+          {
+            "start": 325,
+            "end": 325
+          }
+        ],
+        "before_hash": "4e0bc7843c7f6cd37f18d61e3573aef3b7ab6466f4299e7e9bf653e5e1f0e77a",
+        "after_hash": "bb76bdf4aa43db8409d36595bf51504a03440e2532791796f3e727791d094e0f"
+      },
+      {
+        "file": ".work/rust-migration/tools/review-t6b.sh",
+        "ranges": [
+          {
+            "start": 30,
+            "end": 33
+          }
+        ],
+        "before_hash": "df35b73a32e3597d6bed7e49681eb9ab63f41e77bcc00921375b86936cc0574d",
+        "after_hash": "55b2fcfa1c8268488ebacdc5689184e9b1ae5160b35c5204659f60fd8b567088"
+      },
+      {
+        "file": ".work/rust-migration/tools/review-t6c.sh",
+        "ranges": [
+          {
+            "start": 44,
+            "end": 46
+          },
+          {
+            "start": 70,
+            "end": 71
+          },
+          {
+            "start": 77,
+            "end": 77
+          }
+        ],
+        "before_hash": "c6bdaf76e294f0a1e8f6ebffabfb015547da76e9eb52f521dd918564f00b3a87",
+        "after_hash": "8c1fdf63c05a15f302467ca8a04635ccbcf583834c5609acc7eaaf5d62f89069"
+      },
+      {
+        "file": ".work/rust-migration/tools/selftest-compare.py",
+        "ranges": [
+          {
+            "start": 121,
+            "end": 171
+          }
+        ],
+        "before_hash": "6d6606e0c7c64f83d2685b534988ab33b71a3c3f6c7e7847be6284c10e784999",
+        "after_hash": "23141638e5b8b2e4c4ed65772d1b7a627fb32f3e030b8749ab30122be9b9ba8d"
+      }
+    ]
+  },
+  "timing": {
+    "started_at": "2026-12-17T05:44:42.595Z",
+    "completed_at": "2026-12-17T05:44:56.953Z",
+    "duration_ms": 14358,
+    "measurement": "hook_wall_clock"
+  },
+  "tokens": {
+    "input": 0,
+    "output": 0,
+    "total": 0,
+    "model_calls": 0,
+    "measurement": "known-zero"
+  },
+  "telemetry": {
+    "schemaVersion": "mimosa-gate-telemetry/v1",
+    "profile": "gate",
+    "operation": "Stop",
+    "outcome": "partial/INCONCLUSIVE",
+    "latencyMs": 14358,
+    "peakMemoryBytes": 109412352,
+    "memoryMeasurement": "max-observed-process-rss",
+    "scannedFiles": 0,
+    "cache": {
+      "hits": 0,
+      "misses": 0,
+      "measurement": "not-applicable"
+    },
+    "denyCount": 0,
+    "tokens": {
+      "input": 0,
+      "output": 0,
+      "total": 0,
+      "modelCalls": 0,
+      "measurement": "known-zero"
+    }
+  },
+  "finding_count": 0,
+  "rewake_finding_count": 0,
+  "evidence_boundary": {
+    "scan": "candidate",
+    "static_fix_verification": "observed_static_only",
+    "runtime_verification": "not_performed"
+  },
+  "finding_events": [],
+  "findings": [],
+  "artifacts": {
+    "immutable_report": ".mimosa/reports/task-review-sess_cd4a18ed-595b-47d3-a639-2d7284f922ec-20261217T054456953Z-15107-1034ca37cdae.json",
+    "latest_report": ".mimosa/reports/task-review-sess_cd4a18ed-595b-47d3-a639-2d7284f922ec.json",
+    "history_summary": ".mimosa/history/run-20261217T054456953Z-15107-1034ca37cdae.json"
+  }
+}

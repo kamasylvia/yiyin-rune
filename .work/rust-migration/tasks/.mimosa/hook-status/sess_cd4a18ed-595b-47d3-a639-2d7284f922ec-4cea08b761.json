@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "mimosa-hook-status/v1",
+  "recordedAt": "2026-12-16T15:58:11.492Z",
+  "sessionId": "sess_cd4a18ed-595b-47d3-a639-2d7284f922ec",
+  "event": "PostToolUse",
+  "toolName": "Edit",
+  "file": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tools/omp-preamble.md",
+  "outcome": "clear",
+  "coverage": "complete",
+  "findingCount": 0,
+  "durationMs": 3,
+  "hostState": "hook_complete",
+  "reportHint": ".mimosa/reports/"
+}

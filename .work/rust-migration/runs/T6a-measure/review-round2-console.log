@@ -1,0 +1,115 @@
+toolchain: cargo 1.100.1 (3acc79c0c 2026-11-05) | active: 1.100.1-aarch64-apple-darwin (overridden by '/Volumes/UNITEK/Documents/Development/yiyin/rust-toolchain.toml')
+BUILD_LOCKED EXIT=0
+NEXTEST EXIT=100
+TEST_DOC EXIT=0
+CLIPPY EXIT=101
+FMT EXIT=1
+DENY EXIT=1
+MACHETE EXIT=0
+== 分支覆盖率 ==
+COV_EXIT=101
+COV_JSON_MISSING（llvm-cov 末尾输出如下）
+
+thread 'font::resolve::tests::cluster_ranges_cover_mn_mc_me' (76284734) panicked at crates/yiyin-core/src/font/resolve_tests.rs:160:5:
+assertion `left == right` failed
+  left: None
+ right: Some('\u{200b}')
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    font::resolve::tests::cluster_ranges_cover_mn_mc_me
+
+test result: FAILED. 31 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.39s
+
+error: test failed, to rerun pass `-p yiyin-core --lib`
+error: process didn't exit successfully: `/Volumes/UNITEK/.rustup/toolchains/1.100.1-aarch64-apple-darwin/bin/cargo test --tests --manifest-path /Volumes/UNITEK/Documents/Development/yiyin/Cargo.toml --target-dir /Volumes/UNITEK/Documents/Development/yiyin/target/llvm-cov-target` (exit status: 101)
+== release 构建（对照用）==
+BUILD_RELEASE EXIT=0
+== crate 内的测量对照测试：单独再跑一遍并显示输出，确认没有走跳过分支 ==
+MEASURE_PARITY_EXIT=0
+5:        PASS [  17.915s] (1/1) yiyin-core::measure_parity measure_matches_golden
+9:    比较了 537 对：宽度逐位相同 537，其中不走系统回退的 510 对里逐位相同 510；系统回退 27 对宽度最大差 0.000e0；墨迹框最大差（非合成粗体 6.104e-5，合成粗体 228 对 1.878e-1）
+16:     Summary [  18.342s] 1 test run: 1 passed, 0 skipped
+== 独立对照：yiyin-cli measure 对 measureText 黄金表（537 对，system_fallback 标记决定宽度是否按容差）==
+宽度逐位相同 510/510（不交给系统字体的对）
+交给系统字体的 27 对：宽度在 0.01 像素内的 27/27，最大差 0
+墨迹框最大差（像素，309 对按 0.01 验收）：left 0  right 0  ascent 0  descent 0
+合成粗体字面的墨迹框最大差（像素，228 对按 0.25 验收）：left 0  right 0  ascent 0  descent 0
+未量的对：0
+RESULT: PASS
+COMPARE_MEASURE_EXIT=0
+== 改动范围 ==
+内容变了    .work/rust-migration/tools/compare-text-layers.py
+PROTECTED_CHECK FAIL（受保护文件 895 个）
+PROTECTED_EXIT=1
+-- 根 Cargo.toml 相对派遣前的差异（0 相同，1 有差异，2 找不到快照）--
+ROOT_CARGO_DIFF_EXIT=0
+ M .gitignore
+ M electron/main/app.ts
+ M electron/main/index.ts
+ M electron/preload/index.ts
+ M electron/src/common/queue.ts
+ M electron/src/modules/image-tool/index.ts
+ M electron/src/modules/image-tool/interface.ts
+ M package.json
+ M web/main/app.svelte
+ M web/modules/image-tool/index.ts
+ M web/modules/text-tool/index.ts
+ M web/store/config.ts
+ M web/util/util.ts
+?? .github/workflows/rust.yml
+?? .mimosa/
+?? .ohmyrust/
+?? .work/
+?? .zcode/
+?? Cargo.lock
+?? Cargo.toml
+?? clippy.toml
+?? crates/
+?? deny.toml
+?? probes/
+?? rust-toolchain.toml
+?? rust/
+?? rustfmt.toml
+?? scripts/legacy-batch/
+== 报告与产物是否在盘上 ==
+HAVE tasks/T6a/omp-report.md (120 行)
+== 行数上限 ==
+   10984 total
+     513 crates/yiyin-core/src/font/book.rs
+     462 crates/yiyin-core/src/font/resolve.rs
+     430 crates/yiyin-core/src/text/word.rs
+     382 crates/yiyin-core/tests/template_exif.rs
+     369 crates/yiyin-core/tests/exif_normalize.rs
+     357 crates/yiyin-core/tests/geometry_units.rs
+     337 crates/yiyin-platform/src/macos.rs
+== 生产代码里的 unwrap / expect（供人工辨认，doctest 里的算合法）==
+crates/yiyin-core/src/text/shape.rs:159:            .expect("Helvetica 是系统字体");
+crates/yiyin-core/src/text/shape.rs:167:            .expect("内置字体");
+crates/yiyin-core/src/font/sfnt.rs:187:        .expect("有可用表");
+crates/yiyin-core/src/font/glyph.rs:167:        let (face, _) = book.select_face("FrederickatheGreat", false).expect("内置字体");
+crates/yiyin-core/src/font/glyph.rs:168:        let parsed = face.parsed().expect("内置字体可解析");
+crates/yiyin-core/src/font/glyph.rs:169:        let m = parsed.glyph_index('m').expect("m 有字形").0;
+crates/yiyin-core/src/font/glyph.rs:180:        let space = parsed.glyph_index(' ').expect("空格有字形").0;
+crates/yiyin-core/src/font/book.rs:374:        let bytes = fs::read(font_dir().join("FrederickatheGreat.ttf")).expect("读字体");
+crates/yiyin-core/src/font/book.rs:405:            .expect("添加自定义字体");
+crates/yiyin-core/src/font/book.rs:418:        let bytes = fs::read(font_dir().join("FrederickatheGreat.ttf")).expect("读字体");
+crates/yiyin-core/src/font/book.rs:434:        let (bold_face, synthetic) = book.select_face("FrederickatheGreat", true).expect("粗体选中");
+crates/yiyin-core/src/font/book.rs:437:        let (pf_bold, synthetic) = book.select_face("PingFang SC", true).expect("粗体选中");
+crates/yiyin-core/src/font/book.rs:441:        let bytes = fs::read(font_dir().join("FrederickatheGreat.ttf")).expect("读字体");
+crates/yiyin-core/src/font/book.rs:445:        assert_eq!(custom.select_face("Only700", false).expect("回落").0.weight, 700);
+crates/yiyin-core/src/font/book.rs:448:        assert_eq!(custom.select_face("Heavy", true).expect("选最重").0.weight, 800);
+crates/yiyin-core/src/font/book.rs:458:            .expect("Menlo");
+crates/yiyin-core/src/font/book.rs:461:            .expect("Menlo");
+crates/yiyin-core/src/font/book.rs:465:        let bold = book.fallback_face("Menlo-Bold", "Menlo").expect("Menlo Bold");
+crates/yiyin-core/src/font/book.rs:470:            .expect("Menlo Italic");
+crates/yiyin-core/src/font/book.rs:480:                .expect("系统字体");
+crates/yiyin-core/src/font/book.rs:498:        let face = book.select_face("Bad", false).expect("插入空数据").0;
+crates/yiyin-core/src/font/book.rs:507:            let _guard = book.fallback.lock().expect("锁可用");
+crates/yiyin-platform/src/macos.rs:272:        let tables = font_tables("Menlo-Regular").expect("Menlo 是系统字体");
+crates/yiyin-platform/src/macos.rs:280:        let menlo = fallback_font("PingFangSC-Regular", "ℤ").expect("ℤ 有系统回退");
+crates/yiyin-platform/src/macos.rs:285:        let korean = fallback_font("PingFangSC-Semibold", "한").expect("한 有系统回退");
+crates/yiyin-platform/src/macos.rs:290:        let emoji = fallback_font("PingFangSC-Regular", "\u{1F600}").expect("emoji 回退");
+REVIEW_DONE
+review exit 0

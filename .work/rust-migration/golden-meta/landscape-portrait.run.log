@@ -1,0 +1,5 @@
+yarn run v1.22.22
+$ node scripts/legacy-batch/cli.ts --job /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/golden/jobs/landscape-portrait.json
+Done in 27.49s.
+
+[make-corpus] exit=0 wall=27.6s

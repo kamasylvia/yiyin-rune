@@ -1,0 +1,179 @@
+{
+  "input": {
+    "width": 8000,
+    "height": 2000,
+    "orientation": 1,
+    "density": 72,
+    "orientedWidth": 8000,
+    "orientedHeight": 2000
+  },
+  "reset": {
+    "resetW": 8000,
+    "resetH": 2000
+  },
+  "bg": {
+    "w": 9584,
+    "h": 2396
+  },
+  "contentHeight": 2396,
+  "main": {
+    "left": 792,
+    "top": 120,
+    "w": 8000,
+    "h": 2000
+  },
+  "texts": [
+    {
+      "left": 4511,
+      "top": 2181,
+      "w": 563,
+      "h": 97,
+      "segments": [
+        {
+          "type": "img",
+          "value": "",
+          "src": "file:///Volumes/UNITEK/Documents/Development/yiyin/dist-electron/web/logo/fujifilm-w.svg",
+          "x": 30,
+          "y": 24.53,
+          "w": 305,
+          "h": 51,
+          "font": "bold 66.69px 春风楷, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": " ",
+          "x": 335,
+          "y": 74,
+          "w": 66.69000244140625,
+          "h": 0,
+          "font": "bold 66.69px 春风楷, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "x-t5",
+          "x": 401.69000244140625,
+          "y": 74,
+          "w": 131.8461151123047,
+          "h": 44,
+          "font": "bold 66.69px 春风楷, PingFang SC",
+          "color": "#fff"
+        }
+      ]
+    },
+    {
+      "left": 4408,
+      "top": 2278,
+      "w": 768,
+      "h": 118.021,
+      "segments": [
+        {
+          "type": "text",
+          "value": "50",
+          "x": 30,
+          "y": 45.5,
+          "w": 56.18608093261719,
+          "h": 29,
+          "font": "bold 48.906000000000006px 春风楷, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "mm f/",
+          "x": 86.18608093261719,
+          "y": 45.5,
+          "w": 175.69764709472656,
+          "h": 40,
+          "font": "bold 48.906000000000006px 春风楷, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "2.8",
+          "x": 261.88372802734375,
+          "y": 45.5,
+          "w": 69.68247985839844,
+          "h": 31,
+          "font": "bold 48.906000000000006px 春风楷, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": " ",
+          "x": 331.5662078857422,
+          "y": 45.5,
+          "w": 48.899993896484375,
+          "h": 0,
+          "font": "bold 48.906000000000006px 春风楷, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "1/125",
+          "x": 380.46620178222656,
+          "y": 45.5,
+          "w": 124.59715270996094,
+          "h": 31,
+          "font": "bold 48.906000000000006px 春风楷, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "s ISO",
+          "x": 505.0633544921875,
+          "y": 45.5,
+          "w": 144.4505615234375,
+          "h": 30,
+          "font": "bold 48.906000000000006px 春风楷, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "400",
+          "x": 649.513916015625,
+          "y": 45.5,
+          "w": 89.14468383789062,
+          "h": 32,
+          "font": "bold 48.906000000000006px 春风楷, PingFang SC",
+          "color": "#fff"
+        }
+      ]
+    }
+  ],
+  "mask": {
+    "canvasWidth": 9584,
+    "canvasHeight": 2396,
+    "rate": 1,
+    "rectX": 793,
+    "rectY": 120,
+    "rectWidth": 7998,
+    "rectHeight": 1998,
+    "cornerRadius": 42,
+    "blur": 120,
+    "overlayColor": "rgba(158, 158, 158, 0.2)",
+    "averageBrightness": 16.767993609270878
+  },
+  "exif": {
+    "Make": "FUJIFILM",
+    "Model": "X-T5",
+    "LensMake": "FUJIFILM",
+    "LensModel": "XF33mmF1.4 R LM WR",
+    "FNumber": "2.8",
+    "ISO": "400",
+    "FocalLength": "50",
+    "FocalLengthIn35mmFormat": "50",
+    "ExposureTime": "1/125",
+    "DateTimeOriginal": "2024/01/02 03:04:05",
+    "ExposureCompensation": "0",
+    "WhiteBalance": "Auto",
+    "ExposureProgram": "M",
+    "MeteringMode": "评价测光"
+  },
+  "composite": {
+    "width": 9584,
+    "height": 2396,
+    "format": "jpeg",
+    "quality": 100
+  }
+}

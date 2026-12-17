@@ -1,0 +1,1064 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 47.39s
+────────────
+ Nextest run ID dad8bd2a-f337-4c77-9ecc-220130f454fe with nextest profile: default
+    Starting 186 tests across 24 binaries
+        PASS [   0.348s] (  1/186) yiyin-core font::book::tests::weight_traits_and_helpers
+  stdout ───
+
+    running 1 test
+    test font::book::tests::weight_traits_and_helpers ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.24s
+
+
+        PASS [   0.348s] (  2/186) yiyin-core font::book::tests::empty_book_and_invalid_face_data
+  stdout ───
+
+    running 1 test
+    test font::book::tests::empty_book_and_invalid_face_data ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.24s
+
+
+        PASS [   0.348s] (  3/186) yiyin-core font::book::tests::insert_font_replaces_same_weight_and_sorts_new_faces
+  stdout ───
+
+    running 1 test
+    test font::book::tests::insert_font_replaces_same_weight_and_sorts_new_faces ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.24s
+
+
+        PASS [   0.349s] (  4/186) yiyin-core font::glyph::tests::bold_stroke_ratio_has_three_regions
+  stdout ───
+
+    running 1 test
+    test font::glyph::tests::bold_stroke_ratio_has_three_regions ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.348s] (  5/186) yiyin-core font::book::tests::add_font_keeps_custom_kern_and_reports_errors
+  stdout ───
+
+    running 1 test
+    test font::book::tests::add_font_keeps_custom_kern_and_reports_errors ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.25s
+
+
+        PASS [   0.392s] (  6/186) yiyin-core font::book::tests::load_skips_missing_files_and_renames_only_neoneon_kern
+  stdout ───
+
+    running 1 test
+    test font::book::tests::load_skips_missing_files_and_renames_only_neoneon_kern ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.10s
+
+
+        PASS [   0.402s] (  7/186) yiyin-core font::book::tests::select_face_covers_weight_fallback_branches
+  stdout ───
+
+    running 1 test
+    test font::book::tests::select_face_covers_weight_fallback_branches ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.36s
+
+
+        PASS [   0.087s] (  8/186) yiyin-core font::resolve::tests::choose_hint_gives_up_when_hint_already_asked
+  stdout ───
+
+    running 1 test
+    test font::resolve::tests::choose_hint_gives_up_when_hint_already_asked ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.07s
+
+
+        PASS [   0.103s] (  9/186) yiyin-core font::resolve::tests::cluster_ranges_cover_mn_mc_me
+  stdout ───
+
+    running 1 test
+    test font::resolve::tests::cluster_ranges_cover_mn_mc_me ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.09s
+
+
+        PASS [   0.016s] ( 10/186) yiyin-core font::resolve::tests::parse_font_edges_and_effective_sizes
+  stdout ───
+
+    running 1 test
+    test font::resolve::tests::parse_font_edges_and_effective_sizes ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.509s] ( 11/186) yiyin-core font::glyph::tests::glyph_bounds_covers_synthetic_bold_skew_and_missing_outlines
+  stdout ───
+
+    running 1 test
+    test font::glyph::tests::glyph_bounds_covers_synthetic_bold_skew_and_missing_outlines ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.46s
+
+
+        PASS [   0.149s] ( 12/186) yiyin-core font::resolve::tests::ideographic_space_skips_font_that_substitutes_space_glyph
+  stdout ───
+
+    running 1 test
+    test font::resolve::tests::ideographic_space_skips_font_that_substitutes_space_glyph ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.05s
+
+
+        PASS [   0.078s] ( 13/186) yiyin-core font::resolve::tests::parse_font_keeps_flags_size_and_families
+  stdout ───
+
+    running 1 test
+    test font::resolve::tests::parse_font_keeps_flags_size_and_families ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.06s
+
+
+        PASS [   0.111s] ( 14/186) yiyin-core font::resolve::tests::omicron_is_drawn_by_pingfang_without_system_fallback
+  stdout ───
+
+    running 1 test
+    test font::resolve::tests::omicron_is_drawn_by_pingfang_without_system_fallback ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.09s
+
+
+        PASS [   0.052s] ( 15/186) yiyin-core font::sfnt::tests::build_sfnt_filters_sorts_and_pads_tables
+  stdout ───
+
+    running 1 test
+    test font::sfnt::tests::build_sfnt_filters_sorts_and_pads_tables ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.04s
+
+
+        PASS [   0.027s] ( 16/186) yiyin-core font::sfnt::tests::without_legacy_kern_handles_truncated_ttc_header
+  stdout ───
+
+    running 1 test
+    test font::sfnt::tests::without_legacy_kern_handles_truncated_ttc_header ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.027s] ( 17/186) yiyin-core font::sfnt::tests::without_legacy_kern_leaves_malformed_input_untouched
+  stdout ───
+
+    running 1 test
+    test font::sfnt::tests::without_legacy_kern_leaves_malformed_input_untouched ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 18/186) yiyin-core font::sfnt::tests::without_legacy_kern_renames_single_font_and_ttc
+  stdout ───
+
+    running 1 test
+    test font::sfnt::tests::without_legacy_kern_renames_single_font_and_ttc ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 19/186) yiyin-core text::icon::tests::attribute_forms
+  stdout ───
+
+    running 1 test
+    test text::icon::tests::attribute_forms ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 20/186) yiyin-core text::icon::tests::css_px_all_forms
+  stdout ───
+
+    running 1 test
+    test text::icon::tests::css_px_all_forms ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 21/186) yiyin-core text::icon::tests::find_tag_boundary_branches
+  stdout ───
+
+    running 1 test
+    test text::icon::tests::find_tag_boundary_branches ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 22/186) yiyin-core text::icon::tests::find_tag_edges
+  stdout ───
+
+    running 1 test
+    test text::icon::tests::find_tag_edges ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 23/186) yiyin-core text::icon::tests::long_multibyte_content_still_finds_tag
+  stdout ───
+
+    running 1 test
+    test text::icon::tests::long_multibyte_content_still_finds_tag ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 24/186) yiyin-core text::icon::tests::malformed_css_px_and_attribute_branches
+  stdout ───
+
+    running 1 test
+    test text::icon::tests::malformed_css_px_and_attribute_branches ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 25/186) yiyin-core text::layout::tests::canvas_dim_edges
+  stdout ───
+
+    running 1 test
+    test text::layout::tests::canvas_dim_edges ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 26/186) yiyin-core text::icon::tests::natural_size_fallback_and_error_branches
+  stdout ───
+
+    running 1 test
+    test text::icon::tests::natural_size_fallback_and_error_branches ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 27/186) yiyin-core text::layout::tests::js_max_nan_and_order
+  stdout ───
+
+    running 1 test
+    test text::layout::tests::js_max_nan_and_order ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.008s] ( 28/186) yiyin-core text::measure::tests::rect_union_matches_empty_and_nonempty_rules
+  stdout ───
+
+    running 1 test
+    test text::measure::tests::rect_union_matches_empty_and_nonempty_rules ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.010s] ( 29/186) yiyin-core text::raster::canvas::tests::canvas_new_rejects_overflow_and_huge_allocation
+  stdout ───
+
+    running 1 test
+    test text::raster::canvas::tests::canvas_new_rejects_overflow_and_huge_allocation ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.021s] ( 30/186) yiyin-core text::measure::tests::empty_zero_width_and_unknown_family_measure_to_zero
+  stdout ───
+
+    running 1 test
+    test text::measure::tests::empty_zero_width_and_unknown_family_measure_to_zero ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.01s
+
+
+        PASS [   0.022s] ( 31/186) yiyin-core text::measure::tests::neoneon_av_matches_sum_of_single_glyph_advances
+  stdout ───
+
+    running 1 test
+    test text::measure::tests::neoneon_av_matches_sum_of_single_glyph_advances ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.01s
+
+
+        PASS [   0.007s] ( 32/186) yiyin-core text::raster::canvas::tests::unpremultiply_edges
+  stdout ───
+
+    running 1 test
+    test text::raster::canvas::tests::unpremultiply_edges ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.009s] ( 33/186) yiyin-core text::raster::canvas::tests::composite_lowp_formula_and_clipping
+  stdout ───
+
+    running 1 test
+    test text::raster::canvas::tests::composite_lowp_formula_and_clipping ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.025s] ( 34/186) yiyin-core text::raster::canvas::tests::png_roundtrip_size
+  stdout ───
+
+    running 1 test
+    test text::raster::canvas::tests::png_roundtrip_size ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.02s
+
+
+        PASS [   0.019s] ( 35/186) yiyin-core text::raster::gamma::tests::parse_color_rejects_invalid_forms
+  stdout ───
+
+    running 1 test
+    test text::raster::gamma::tests::parse_color_rejects_invalid_forms ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.019s] ( 36/186) yiyin-core text::raster::gamma::tests::parse_color_accepts_hex_and_rgba
+  stdout ───
+
+    running 1 test
+    test text::raster::gamma::tests::parse_color_accepts_hex_and_rgba ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 37/186) yiyin-core text::raster::gamma::tests::selection_rule_covers_primary_colors
+  stdout ───
+
+    running 1 test
+    test text::raster::gamma::tests::selection_rule_covers_primary_colors ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 38/186) yiyin-core text::raster::gamma::tests::to_luma_switches_at_srgb_threshold
+  stdout ───
+
+    running 1 test
+    test text::raster::gamma::tests::to_luma_switches_at_srgb_threshold ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 39/186) yiyin-core text::raster::gamma::tests::tables_are_built_for_all_eight_levels
+  stdout ───
+
+    running 1 test
+    test text::raster::gamma::tests::tables_are_built_for_all_eight_levels ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 40/186) yiyin-core text::raster::glyph::bold::tests::bold_stroke_runs_in_unskewed_space
+  stdout ───
+
+    running 1 test
+    test text::raster::glyph::bold::tests::bold_stroke_runs_in_unskewed_space ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 41/186) yiyin-core text::raster::glyph::bold::tests::commands_to_path_skips_duplicate_points_and_closes
+  stdout ───
+
+    running 1 test
+    test text::raster::glyph::bold::tests::commands_to_path_skips_duplicate_points_and_closes ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 42/186) yiyin-core text::raster::glyph::bold::tests::command_edge_branches
+  stdout ───
+
+    running 1 test
+    test text::raster::glyph::bold::tests::command_edge_branches ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.008s] ( 43/186) yiyin-core text::raster::glyph::bold::tests::mask_from_commands_plain_and_skewed
+  stdout ───
+
+    running 1 test
+    test text::raster::glyph::bold::tests::mask_from_commands_plain_and_skewed ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 44/186) yiyin-core text::raster::glyph::bold::tests::platform_skew_relation_matches_path_from_commands
+  stdout ───
+
+    running 1 test
+    test text::raster::glyph::bold::tests::platform_skew_relation_matches_path_from_commands ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 45/186) yiyin-core text::raster::glyph::bold::tests::plain_stroke_matches_direct_stroke
+  stdout ───
+
+    running 1 test
+    test text::raster::glyph::bold::tests::plain_stroke_matches_direct_stroke ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 46/186) yiyin-core text::raster::glyph::bold::tests::rasterize_paths_rejects_degenerate_and_out_of_range
+  stdout ───
+
+    running 1 test
+    test text::raster::glyph::bold::tests::rasterize_paths_rejects_degenerate_and_out_of_range ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 47/186) yiyin-core text::raster::glyph::tests::composite_mask_skips_mismatched_luma
+  stdout ───
+
+    running 1 test
+    test text::raster::glyph::tests::composite_mask_skips_mismatched_luma ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.008s] ( 48/186) yiyin-core text::raster::glyph::tests::mask_sources_fall_back_when_font_creation_fails
+  stdout ───
+
+    running 1 test
+    test text::raster::glyph::tests::mask_sources_fall_back_when_font_creation_fails ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.009s] ( 49/186) yiyin-core text::raster::icon::tests::aspect_ratio_and_view_box_parsing_branches
+  stdout ───
+
+    running 1 test
+    test text::raster::icon::tests::aspect_ratio_and_view_box_parsing_branches ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.008s] ( 50/186) yiyin-core text::raster::icon::tests::clip_coefficient_edges
+  stdout ───
+
+    running 1 test
+    test text::raster::icon::tests::clip_coefficient_edges ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.035s] ( 51/186) yiyin-core text::raster::glyph::tests::draw_text_segment_covers_bold_skew_and_invalid_color
+  stdout ───
+
+    running 1 test
+    test text::raster::glyph::tests::draw_text_segment_covers_bold_skew_and_invalid_color ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.03s
+
+
+        PASS [   0.007s] ( 52/186) yiyin-core text::raster::icon::tests::clip_fractions_handles_zero_and_negative
+  stdout ───
+
+    running 1 test
+    test text::raster::icon::tests::clip_fractions_handles_zero_and_negative ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 53/186) yiyin-core text::raster::icon::tests::mapping_none_corners
+  stdout ───
+
+    running 1 test
+    test text::raster::icon::tests::mapping_none_corners ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 54/186) yiyin-core text::raster::icon::tests::parse_root_attributes_edge_branches
+  stdout ───
+
+    running 1 test
+    test text::raster::icon::tests::parse_root_attributes_edge_branches ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.053s] ( 55/186) yiyin-core text::raster::glyph::fallback::tests::fallback_masks_cover_plain_bold_skew_and_empty
+  stdout ───
+
+    running 1 test
+    test text::raster::glyph::fallback::tests::fallback_masks_cover_plain_bold_skew_and_empty ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.04s
+
+
+        PASS [   0.007s] ( 56/186) yiyin-core text::raster::icon::tests::parse_view_box_rejects_each_bad_number
+  stdout ───
+
+    running 1 test
+    test text::raster::icon::tests::parse_view_box_rejects_each_bad_number ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 57/186) yiyin-core text::raster::icon::tests::render_icon_error_and_root_forms
+  stdout ───
+
+    running 1 test
+    test text::raster::icon::tests::render_icon_error_and_root_forms ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 58/186) yiyin-core text::raster::icon::tests::render_icon_rejects_bad_mapping_and_canvas
+  stdout ───
+
+    running 1 test
+    test text::raster::icon::tests::render_icon_rejects_bad_mapping_and_canvas ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.008s] ( 59/186) yiyin-core text::raster::icon::tests::render_icon_fractional_placement_and_errors
+  stdout ───
+
+    running 1 test
+    test text::raster::icon::tests::render_icon_fractional_placement_and_errors ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 60/186) yiyin-core text::raster::icon::tests::render_icon_rejects_malformed_svgs
+  stdout ───
+
+    running 1 test
+    test text::raster::icon::tests::render_icon_rejects_malformed_svgs ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 61/186) yiyin-core text::raster::icon::tests::root_attribute_parsing_branches
+  stdout ───
+
+    running 1 test
+    test text::raster::icon::tests::root_attribute_parsing_branches ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 62/186) yiyin-core text::raster::icon::tests::root_tag_with_quoted_gt_and_rewrite
+  stdout ───
+
+    running 1 test
+    test text::raster::icon::tests::root_tag_with_quoted_gt_and_rewrite ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.008s] ( 63/186) yiyin-core text::word::tests::normalize_space_maps_controls_and_zero_width_characters
+  stdout ───
+
+    running 1 test
+    test text::word::tests::normalize_space_maps_controls_and_zero_width_characters ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.208s] ( 64/186) yiyin-core text::word::tests::normalize_space_preserves_length
+  stdout ───
+
+    running 1 test
+    test text::word::tests::normalize_space_preserves_length ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.20s
+
+
+        PASS [   0.007s] ( 65/186) yiyin-core text::word::tests::word_end_covers_each_branch
+  stdout ───
+
+    running 1 test
+    test text::word::tests::word_end_covers_each_branch ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.00s
+
+
+        PASS [   0.215s] ( 66/186) yiyin-core text::word::tests::word_ranges_tile_the_original
+  stdout ───
+
+    running 1 test
+    test text::word::tests::word_ranges_tile_the_original ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 0.21s
+
+
+        PASS [   0.112s] ( 67/186) yiyin-core::config_basic default_config_matches_legacy_shape
+  stdout ───
+
+    running 1 test
+    test default_config_matches_legacy_shape ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.10s
+
+
+        PASS [   0.032s] ( 68/186) yiyin-core::config_basic default_serialization_matches_js_number_and_key_order
+  stdout ───
+
+    running 1 test
+    test default_serialization_matches_js_number_and_key_order ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.03s
+
+
+        PASS [   0.006s] ( 69/186) yiyin-core::config_basic normalization_rules_and_deep_copy
+  stdout ───
+
+    running 1 test
+    test normalization_rules_and_deep_copy ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s
+
+
+        PASS [   0.010s] ( 70/186) yiyin-core::config_basic parse_config_merges_and_appends_builtins
+  stdout ───
+
+    running 1 test
+    test parse_config_merges_and_appends_builtins ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s
+
+
+        PASS [   0.006s] ( 71/186) yiyin-core::config_basic parse_config_resets_on_invalid_or_missing_version
+  stdout ───
+
+    running 1 test
+    test parse_config_resets_on_invalid_or_missing_version ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s
+
+
+        PASS [   0.006s] ( 72/186) yiyin-core::config_basic serialization_escapes_and_nonfinite_numbers
+  stdout ───
+
+    running 1 test
+    test serialization_escapes_and_nonfinite_numbers ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s
+
+
+        PASS [   0.129s] ( 73/186) yiyin-core::config_coerce from_value_defaults_and_fallbacks
+  stdout ───
+
+    running 1 test
+    test from_value_defaults_and_fallbacks ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 0.12s
+
+
+        PASS [   0.007s] ( 74/186) yiyin-core::config_coerce from_value_numeric_coercion_and_output_format
+  stdout ───
+
+    running 1 test
+    test from_value_numeric_coercion_and_output_format ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 75/186) yiyin-core::config_coerce parse_config_numeric_string_coercion_reports_warnings
+  stdout ───
+
+    running 1 test
+    test parse_config_numeric_string_coercion_reports_warnings ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 0.00s
+
+
+        PASS [   0.015s] ( 76/186) yiyin-core::exif_enum_names enum_names_match_exiftool
+  stdout ───
+
+    running 1 test
+    test enum_names_match_exiftool ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+
+        PASS [   0.118s] ( 77/186) yiyin-core::exif_field_value exif_bool_values_pass_through
+  stdout ───
+
+    running 1 test
+    test exif_bool_values_pass_through ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 3 filtered out; finished in 0.11s
+
+
+        PASS [   0.006s] ( 78/186) yiyin-core::exif_field_value exif_field_value_types_and_errors
+  stdout ───
+
+    running 1 test
+    test exif_field_value_types_and_errors ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 3 filtered out; finished in 0.00s
+
+
+        PASS [   0.006s] ( 79/186) yiyin-core::exif_field_value exif_make_and_model_error_paths
+  stdout ───
+
+    running 1 test
+    test exif_make_and_model_error_paths ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 3 filtered out; finished in 0.00s
+
+
+        PASS [   0.005s] ( 80/186) yiyin-core::exif_field_value to_roman_and_nikon_model_huge_values_terminate
+  stdout ───
+
+    running 1 test
+    test to_roman_and_nikon_model_huge_values_terminate ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 3 filtered out; finished in 0.00s
+
+
+        PASS [   2.457s] ( 81/186) yiyin-core font::book::tests::fallback_face_caches_and_reads_weights_and_traits
+  stdout ───
+
+    running 1 test
+    test font::book::tests::fallback_face_caches_and_reads_weights_and_traits ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 2.41s
+
+
+        PASS [   0.106s] ( 82/186) yiyin-core::exif_normalize date_parsing_and_formatting
+  stdout ───
+
+    running 1 test
+    test date_parsing_and_formatting ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 3 filtered out; finished in 0.10s
+
+
+        PASS [   0.007s] ( 83/186) yiyin-core::exif_normalize normalize_covers_legacy_rules
+  stdout ───
+
+    running 1 test
+    test normalize_covers_legacy_rules ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 3 filtered out; finished in 0.00s
+
+
+        PASS [   0.007s] ( 84/186) yiyin-core::exif_normalize print_strings_match_exiftool
+  stdout ───
+
+    running 1 test
+    test print_strings_match_exiftool ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 3 filtered out; finished in 0.00s
+
+
+        PASS [   0.006s] ( 85/186) yiyin-core::exif_normalize raw_tags_print_and_normalize
+  stdout ───
+
+    running 1 test
+    test raw_tags_print_and_normalize ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 3 filtered out; finished in 0.00s
+
+
+        PASS [   0.123s] ( 86/186) yiyin-core::exif_parse image_meta_rejects_invalid_jpeg_shapes
+  stdout ───
+
+    running 1 test
+    test image_meta_rejects_invalid_jpeg_shapes ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 0.12s
+
+
+        PASS [   0.478s] ( 87/186) yiyin-core::exif_parse parse_reads_matrix_variants
+  stdout ───
+
+    running 1 test
+    test parse_reads_matrix_variants ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 0.47s
+
+
+        PASS [   0.207s] ( 88/186) yiyin-core::font_public load_handles_crafted_and_malformed_neoneon_files
+  stdout ───
+
+    running 1 test
+    test load_handles_crafted_and_malformed_neoneon_files ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 3 filtered out; finished in 0.20s
+
+
+        PASS [   2.643s] ( 89/186) yiyin-core::exif_image_meta image_meta_matches_matrix_manifest
+  stdout ───
+
+    running 1 test
+    比较了 174 张图、0 差异
+    test image_meta_matches_matrix_manifest ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.64s
+
+
+        PASS [   0.007s] ( 90/186) yiyin-core::font_public parse_font_public_edges
+  stdout ───
+
+    running 1 test
+    test parse_font_public_edges ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 3 filtered out; finished in 0.00s
+
+
+        PASS [   4.435s] ( 91/186) yiyin-core font::book::tests::poisoned_fallback_cache_still_loads
+  stdout ───
+
+    running 1 test
+    test font::book::tests::poisoned_fallback_cache_still_loads ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 4.39s
+
+  stderr ───
+
+    thread 'font::book::tests::poisoned_fallback_cache_still_loads' (77771447) panicked at crates/yiyin-core/src/font/book_tests.rs:197:9:
+    毒化缓存锁
+    note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+        PASS [   6.698s] ( 92/186) yiyin-core font::resolve::tests::emoji_fallback_does_not_get_synthetic_bold
+  stdout ───
+
+    running 1 test
+    test font::resolve::tests::emoji_fallback_does_not_get_synthetic_bold ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 6.66s
+
+
+        PASS [   0.187s] ( 93/186) yiyin-core::geometry_units bg_size_none_and_zero_share_falsy_branch_and_widen_width
+  stdout ───
+
+    running 1 test
+    test bg_size_none_and_zero_share_falsy_branch_and_widen_width ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.06s
+
+
+        PASS [   0.007s] ( 94/186) yiyin-core::geometry_units content_height_empty_and_nonempty_text_branches
+  stdout ───
+
+    running 1 test
+    test content_height_empty_and_nonempty_text_branches ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.00s
+
+
+        PASS [   0.006s] ( 95/186) yiyin-core::geometry_units floating_point_order_matches_legacy
+  stdout ───
+
+    running 1 test
+    test floating_point_order_matches_legacy ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.00s
+
+
+        PASS [   0.006s] ( 96/186) yiyin-core::geometry_units landscape_switches_portrait_image
+  stdout ───
+
+    running 1 test
+    test landscape_switches_portrait_image ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.00s
+
+
+        PASS [   0.006s] ( 97/186) yiyin-core::geometry_units layout_sony_square_and_empty_texts
+  stdout ───
+
+    running 1 test
+    test layout_sony_square_and_empty_texts ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.00s
+
+
+        PASS [   0.006s] ( 98/186) yiyin-core::geometry_units mask_geometry_branches_and_shadow_defaults
+  stdout ───
+
+    running 1 test
+    test mask_geometry_branches_and_shadow_defaults ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.00s
+
+
+        PASS [   0.006s] ( 99/186) yiyin-core::geometry_units mask_rate_below_one_when_background_width_exceeds_10240
+  stdout ───
+
+    running 1 test
+    test mask_rate_below_one_when_background_width_exceeds_10240 ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.00s
+
+
+        PASS [   0.006s] (100/186) yiyin-core::geometry_units place_main_and_place_texts_order_and_empty
+  stdout ───
+
+    running 1 test
+    test place_main_and_place_texts_order_and_empty ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.00s
+
+
+        PASS [   0.006s] (101/186) yiyin-core::geometry_units reset_size_bg_rate_and_truthiness_branches
+  stdout ───
+
+    running 1 test
+    test reset_size_bg_rate_and_truthiness_branches ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 8 filtered out; finished in 0.00s
+
+
+        PASS [   0.272s] (102/186) yiyin-core::jsnum_naming format_ext_maps_known_formats
+  stdout ───
+
+    running 1 test
+    test format_ext_maps_known_formats ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.23s
+
+
+        PASS [   0.007s] (103/186) yiyin-core::jsnum_naming math_round_handles_halves_and_negative_zero
+  stdout ───
+
+    running 1 test
+    test math_round_handles_halves_and_negative_zero ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s
+
+
+        PASS [   0.044s] (104/186) yiyin-core::jsnum_naming number_to_string_matches_js
+  stdout ───
+
+    running 1 test
+    test number_to_string_matches_js ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.04s
+
+
+        PASS [   0.007s] (105/186) yiyin-core::jsnum_naming output_file_name_matches_legacy_behavior
+  stdout ───
+
+    running 1 test
+    test output_file_name_matches_legacy_behavior ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s
+
+
+        PASS [   0.006s] (106/186) yiyin-core::jsnum_naming round_decimal_places_matches_js
+  stdout ───
+
+    running 1 test
+    test round_decimal_places_matches_js ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s
+
+
+        PASS [   0.006s] (107/186) yiyin-core::jsnum_naming unary_plus_matches_js_to_number
+  stdout ───
+
+    running 1 test
+    test unary_plus_matches_js_to_number ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.00s
+
+
+        PASS [   8.119s] (108/186) yiyin-core font::resolve::tests::fallback_queue_falls_back_to_first_candidate_for_uncovered_char
+  stdout ───
+
+    running 1 test
+    test font::resolve::tests::fallback_queue_falls_back_to_first_candidate_for_uncovered_char ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 74 filtered out; finished in 8.01s
+
+
+  Cancelling due to signal: 10 tests still running
+     SIGTERM [   0.004s] (109/186) yiyin-core::measure_props arbitrary_text_measurement_is_nonnegative_and_finite
+
+    (test aborted with signal 15: SIGTERM)
+
+     SIGTERM [   4.482s] (110/186) yiyin-core::geometry_parity geometry_parity
+  stdout ───
+
+    running 1 test
+
+    (test aborted with signal 15: SIGTERM)
+
+     SIGTERM [   5.525s] (111/186) yiyin-core::font_public measure_public_branches_stay_finite
+  stdout ───
+
+    running 1 test
+
+    (test aborted with signal 15: SIGTERM)
+
+     SIGTERM [   8.408s] (112/186) yiyin-core font::resolve::tests::single_candidate_uses_system_fallback_for_ideographic_space
+  stdout ───
+
+    running 1 test
+
+    (test aborted with signal 15: SIGTERM)
+
+     SIGTERM [   8.161s] (113/186) yiyin-core text::shape::tests::helvetica_av_is_narrower_than_single_glyphs_when_available
+  stdout ───
+
+    running 1 test
+
+    (test aborted with signal 15: SIGTERM)
+
+     SIGTERM [   8.525s] (114/186) yiyin-core font::resolve::tests::fallback_queue_finds_menlo_for_blackboard_z
+  stdout ───
+
+    running 1 test
+
+    (test aborted with signal 15: SIGTERM)
+
+     SIGTERM [   8.154s] (115/186) yiyin-core text::shape::tests::invalid_or_empty_text_never_renders_or_shapes
+  stdout ───
+
+    running 1 test
+
+    (test aborted with signal 15: SIGTERM)
+
+     SIGTERM [   4.599s] (116/186) yiyin-core::font_public public_font_book_paths_and_measure_edges
+  stdout ───
+
+    running 1 test
+
+    (test aborted with signal 15: SIGTERM)
+
+     SIGTERM [   1.258s] (117/186) yiyin-core::measure_parity measure_matches_golden
+  stdout ───
+
+    running 1 test
+
+    (test aborted with signal 15: SIGTERM)
+
+     SIGTERM [   8.536s] (118/186) yiyin-core font::resolve::tests::cluster_base_and_combining_mark_is_allocated_as_a_whole
+  stdout ───
+
+    running 1 test
+
+    (test aborted with signal 15: SIGTERM)
+
+────────────
+     Summary [   9.059s] 118/186 tests run: 108 passed, 10 failed, 0 skipped
+     SIGTERM [   0.004s] (109/186) yiyin-core::measure_props arbitrary_text_measurement_is_nonnegative_and_finite
+     SIGTERM [   4.482s] (110/186) yiyin-core::geometry_parity geometry_parity
+     SIGTERM [   5.525s] (111/186) yiyin-core::font_public measure_public_branches_stay_finite
+     SIGTERM [   8.408s] (112/186) yiyin-core font::resolve::tests::single_candidate_uses_system_fallback_for_ideographic_space
+     SIGTERM [   8.161s] (113/186) yiyin-core text::shape::tests::helvetica_av_is_narrower_than_single_glyphs_when_available
+     SIGTERM [   8.525s] (114/186) yiyin-core font::resolve::tests::fallback_queue_finds_menlo_for_blackboard_z
+     SIGTERM [   8.154s] (115/186) yiyin-core text::shape::tests::invalid_or_empty_text_never_renders_or_shapes
+     SIGTERM [   4.599s] (116/186) yiyin-core::font_public public_font_book_paths_and_measure_edges
+     SIGTERM [   1.258s] (117/186) yiyin-core::measure_parity measure_matches_golden
+     SIGTERM [   8.536s] (118/186) yiyin-core font::resolve::tests::cluster_base_and_combining_mark_is_allocated_as_a_whole
+warning: 68/186 tests were not run due to signal
+error: test run failed

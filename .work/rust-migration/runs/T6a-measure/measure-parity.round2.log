@@ -1,0 +1,16 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 11.73s
+────────────
+ Nextest run ID 5df62a90-c281-410a-8165-eb7686f7cacb with nextest profile: default
+    Starting 1 test across 1 binary (18 binaries skipped)
+        PASS [  17.915s] (1/1) yiyin-core::measure_parity measure_matches_golden
+  stdout ───
+
+    running 1 test
+    比较了 537 对：宽度逐位相同 537，其中不走系统回退的 510 对里逐位相同 510；系统回退 27 对宽度最大差 0.000e0；墨迹框最大差（非合成粗体 6.104e-5，合成粗体 228 对 1.878e-1）
+    test measure_matches_golden ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 17.80s
+
+
+────────────
+     Summary [  18.342s] 1 test run: 1 passed, 0 skipped

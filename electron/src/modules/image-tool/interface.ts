@@ -1,5 +1,6 @@
 import type { IConfig } from '@src/interface'
 import type { Buffer } from 'node:buffer'
+import type { BatchSegment } from '@/scripts/legacy-batch/runtime'
 
 export interface ImageToolOption {
   outputOption: OutputOption
@@ -192,6 +193,8 @@ export interface Material {
 
 export interface Img {
   path: string
+  /** 批量模式专用：文字图层的分段几何信息，由渲染进程回传。 */
+  segments?: BatchSegment[]
   buf?: Buffer
   w: number
   h: number

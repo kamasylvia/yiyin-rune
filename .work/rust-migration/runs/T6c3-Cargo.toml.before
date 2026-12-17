@@ -1,0 +1,55 @@
+[workspace]
+resolver = "2"
+members = ["crates/*"]
+exclude = ["probes", "rust"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-only"
+
+[workspace.dependencies]
+yiyin-core = { path = "crates/yiyin-core" }
+yiyin-platform = { path = "crates/yiyin-platform" }
+thiserror = "2"
+clap = { version = "4", features = ["derive"] }
+indexmap = { version = "2", features = ["serde"] }
+serde_json = { version = "1", features = ["preserve_order", "float_roundtrip"] }
+proptest = "1"
+kamadak-exif = "0.6.2"
+ttf-parser = { version = "0.25.1", default-features = false, features = ["std"] }
+rustybuzz = { version = "0.20.1", default-features = false, features = ["std"] }
+tiny-skia = "0.11.4"
+resvg = { version = "0.45", default-features = false }
+png = "0.17"
+objc2-core-graphics = { version = "0.3", default-features = false, features = ["CGAffineTransform", "CGBitmapContext", "CGColorSpace", "CGContext", "CGFont", "CGGeometry", "CGPath", "CGDataProvider", "CGImage", "CGColor"] }
+objc2-core-foundation = { version = "0.3.2", default-features = false, features = ["std", "CFArray", "CFCGTypes", "CFData", "CFDictionary", "CFNumber", "CFSet", "CFString", "CFURL"] }
+objc2-core-text = { version = "0.3.2", default-features = false, features = ["std", "CTFont", "CTFontDescriptor", "CTFontTraits", "CTFontManager", "objc2-core-graphics"] }
+unicode-script = "0.5.9"
+unicode-general-category = "1.1.0"
+
+[workspace.lints.rust]
+unsafe_code = "warn"
+missing_debug_implementations = "warn"
+
+[workspace.lints.clippy]
+# Safety & explicitness
+undocumented_unsafe_blocks = "deny"
+allow_attributes_without_reason = "deny"
+
+# No panics in production paths (tests exempted via clippy.toml)
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+
+# Prevent silent lossy casts
+cast_possible_truncation = "warn"
+cast_sign_loss = "warn"
+cast_lossless = "warn"
+
+# Readability, async safety & hygiene
+await_holding_lock = "deny"
+large_futures = "warn"
+fn_params_excessive_bools = "deny"
+dbg_macro = "deny"
+todo = "warn"

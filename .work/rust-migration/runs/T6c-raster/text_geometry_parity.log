@@ -1,0 +1,29 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 4.57s
+────────────
+ Nextest run ID 7e827f6a-39f2-4e64-85dc-e61833318aec with nextest profile: default
+    Starting 1 test across 24 binaries (168 tests skipped)
+        SLOW [> 60.000s] (───) yiyin-core::text_geometry_parity text_geometry_parity
+        SLOW [>120.000s] (───) yiyin-core::text_geometry_parity text_geometry_parity
+        SLOW [>180.000s] (───) yiyin-core::text_geometry_parity text_geometry_parity
+        PASS [ 194.548s] (1/1) yiyin-core::text_geometry_parity text_geometry_parity
+  stdout ───
+
+    running 1 test
+    test text_geometry_parity has been running for over 60 seconds
+    比较了 205 个夹具、353 个图层、1737 段：段全等 1730/1737（逐位精确 1730），图层全等 351/353（逐位精确 351）
+    钉死清单内的已知偏差 8 处（内置字族粗体合成墨迹框与 Chromium 相差不超过 0.19 像素，越过整数边界后 ceil 差 1）：
+      已知项 font-chunfeng/dji_fc3582_small_dark3 texts[1] segments[1] h: 期望 18，实际 19
+      已知项 font-chunfeng/dji_fc3582_small_dark3 texts[1] segments[2] h: 期望 14，实际 15
+      已知项 font-chunfeng/dji_fc3582_small_dark3 texts[1] segments[6] h: 期望 14，实际 15
+      已知项 font-fredericka/dji_fc3582_small_dark3 texts[1] w: 期望 323，实际 324
+      已知项 font-fredericka/dji_fc3582_small_dark3 texts[1] segments[2] h: 期望 18，实际 19
+      已知项 font-fredericka/dji_fc3582_small_dark3 texts[1] segments[4] w: 期望 49.07188415527344，实际 50
+      已知项 font-fredericka/dji_fc3582_small_dark3 texts[1] segments[5] x: 期望 200.2307586669922，实际 201.15887451171875
+      已知项 font-fredericka/dji_fc3582_small_dark3 texts[1] segments[6] x: 期望 257.2307586669922，实际 258.15887451171875
+    test text_geometry_parity ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 194.39s
+
+
+────────────
+     Summary [ 195.985s] 1 test run: 1 passed (1 slow), 168 skipped

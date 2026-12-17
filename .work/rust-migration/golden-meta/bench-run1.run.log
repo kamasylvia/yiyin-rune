@@ -1,0 +1,5 @@
+yarn run v1.22.22
+$ node scripts/legacy-batch/cli.ts --job /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/golden/jobs/bench.json
+Done in 13.42s.
+
+[make-corpus] exit=0 wall=13.6s

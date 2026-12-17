@@ -1,0 +1,78 @@
+== yarn build ==
+BUILD_EXIT=0
+== fixtures ==
+FIXTURES_EXIT=0
+== run 1 ==
+RUN1_EXIT=0
+RUN1_FILES=70
+USERDATA_UNCHANGED_RUN1
+== run 2 ==
+RUN2_EXIT=0
+RUN2_FILES=70
+OUTPUT_DUMP_IDENTICAL
+USERDATA_UNCHANGED_RUN2
+== fixtures determinism ==
+FIXTURES2_EXIT=0
+FIXTURES_IDENTICAL
+== out dir layout ==
+.
+./.cache
+./dump
+./dump/apple_iphone15pro_landscape
+./dump/canon_landscape_normal
+./dump/canon_r5_square_dark
+./dump/dji_fc3582_small_dark3
+./dump/dji_mavic3_pano
+./dump/fujifilm_x100vi_portrait
+./dump/fujifilm_xt5_pano_dark2
+./dump/nikon_z62_landscape
+./dump/nikon_z62_orientation6
+./dump/noexif_small_normal
+./dump/sony_a7m4_portrait
+./dump/sony_a7m4_square
+./output
+./output/apple_iphone15pro_landscape.jpg
+./output/canon_landscape_normal.jpg
+./output/canon_r5_square_dark.jpg
+./output/dji_fc3582_small_dark3.jpg
+./output/dji_mavic3_pano.jpg
+./output/fujifilm_x100vi_portrait.jpg
+./output/fujifilm_xt5_pano_dark2.jpg
+./output/nikon_z62_landscape.jpg
+./output/nikon_z62_orientation6.jpg
+./output/noexif_small_normal.jpg
+./output/sony_a7m4_portrait.jpg
+./output/sony_a7m4_square.jpg
+./timing.json
+./userdata
+./userdata/blob_storage
+./userdata/Cache
+./userdata/Code Cache
+./userdata/DawnCache
+./userdata/font
+./userdata/GPUCache
+./userdata/Local Storage
+./userdata/logs
+./userdata/Network Persistent State
+./userdata/Preferences
+./userdata/Session Storage
+./userdata/static
+== timing ==
+{
+  "tasks": [
+    6852,
+    2697,
+    771,
+    1049,
+    328,
+    2345,
+    2136,
+    2461,
+    5787,
+    1797,
+    1268,
+    533
+  ],
+  "total": 17153
+}
+REVIEW_DONE

@@ -1,0 +1,8 @@
+{"fn":"formatDate","args":["yyyy-MM-dd hh:mm:ss","2024-02-29T12:34:56"]}
+{"fn":"formatDate","args":["yy/M/d q","2023-12-31T23:59:59Z"]}
+{"fn":"formatDate","args":["yyyy年MM月dd日","2024-01-01T00:00:00Z"]}
+{"fn":"formatDate","args":["S","2024-01-01T00:00:00.123Z"]}
+{"fn":"formatDate","args":["M"]}
+{"fn":"formatDate","args":["",0]}
+{"fn":"formatDate","args":["y","2020-06-15T08:09:10Z"]}
+{"fn":"formatDate","args":["hh:mm:ss yyyy-MM-dd",1700000000000]}

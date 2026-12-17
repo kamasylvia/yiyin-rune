@@ -1,0 +1,81 @@
+# Port map: yiyin
+
+8 of 46 units have a Rust port; no original changed since it was recorded.
+
+## Ports
+
+| Unit | Crate | In Rust | Kept in the original | Cases | Last diff | Original | Last change |
+| --- | --- | --- | --- | ---: | ---: | --- | --- |
+| `common/utils/calc.ts` | `rust/calc-rs` | `roundDecimalPlaces` | - | 226 | not run | unchanged | none |
+| `common/utils/object.ts` | `rust/object-rs` | `cpObj` | `normalize` | 18 | not run | unchanged | none |
+| `common/utils/temp.ts` | `rust/temp-rs` | `matchFields`, `matchAnyStrFields` | - | 468 | not run | unchanged | none |
+| `common/utils/translate.ts` | `rust/translate-rs` | `toRoman` | - | 36 | not run | unchanged | none |
+| `electron/src/modules/exiftool/index.ts` | `rust/index-rs` | `ExifTool` | - | 0 | not run | not recorded | none |
+| `electron/src/utils/common.ts` | `rust/common-rs` | `getFormatExt`, `getFileName` | `hasNewVersion` | 472 | not run | unchanged | none |
+| `electron/src/utils/date.ts` | `rust/date-rs` | `formatDate` | - | 224 | not run | unchanged | none |
+| `web/util/util.ts` | `rust/util-rs` | `toRoman`, `charToNumberChar` | `loadImage`, `calcAverageBrightness`, `importFont`, `waitBatchFonts`, `createCanvas`, `smoothIncrement` | 261 | not run | unchanged | none |
+
+## Not ported yet
+
+In the order `analyze` suggests.
+
+| Unit | Status | Lines | Exports | Readiness |
+| --- | --- | ---: | ---: | ---: |
+| `electron/src/` | ready | 250 | 3 | 70 |
+| `electron/src/modules/logger/esm/src/` | caution | 296 | 7 | 38 |
+| `electron/src/modules/logger/cjs/src/` | caution | 324 | 5 | 32 |
+| `electron/src/modules/logger/esm/` | caution | 24 | 1 | 95 |
+| `web/modules/temp-field/` | caution | 81 | 2 | 84 |
+| `electron/src/modules/logger/cjs/` | caution | 34 | 1 | 90 |
+| `electron/src/modules/queue/` | caution | 102 | 1 | 78 |
+| `web/modules/image-tool/` | caution | 152 | 1 | 87 |
+| `common/const/` | caution | 157 | 1 | 89 |
+| `scripts/` | ready | 72 | 0 | 82 |
+| `electron/preload/` | ready | 43 | 0 | 85 |
+| `web/components/font-dialog/` | keep | 62 | 0 | 88 |
+| `web/modules/text-tool/` | caution | 330 | 1 | 75 |
+| `common/modules/exif-format/` | caution | 119 | 4 | 81 |
+| `electron/` | ready | 38 | 0 | 93 |
+| `electron/src/modules/router/` | caution | 52 | 1 | 81 |
+| `web/components/font-select/` | keep | 68 | 0 | 77 |
+| `web/main/components/` | ready | 5 | 0 | 98 |
+| `web/main/components/param-setting/` | keep | 137 | 0 | 79 |
+| `dev.js` | ready | 21 | 0 | 93 |
+| `electron/src/common/` | ready | 16 | 0 | 94 |
+| `web/components/font-setting/` | keep | 14 | 0 | 94 |
+| `web/main/components/footer/` | keep | 2 | 0 | 98 |
+| `web/main/components/header/` | keep | 16 | 0 | 94 |
+| `web/main/components/param-dialog/` | keep | 90 | 0 | 79 |
+| `web/main/components/temp-setting/` | keep | 165 | 0 | 74 |
+| `release.js` | ready | 103 | 0 | 72 |
+| `web/components/action-item/` | keep | 4 | 0 | 94 |
+| `web/components/field-select/` | keep | 15 | 0 | 92 |
+| `web/main/components/static-dialog/` | keep | 8 | 0 | 94 |
+| `electron/src/router/` | ready | 164 | 0 | 71 |
+| `web/components/` | ready | 5 | 0 | 91 |
+| `web/main/` | keep | 173 | 0 | 65 |
+| `electron/main/` | caution | 239 | 1 | 67 |
+| `web/main/components/actions/` | keep | 313 | 0 | 60 |
+| `web/store/` | blocked | 131 | 2 | 49 |
+| `electron/src/modules/image-tool/` | caution | 605 | 1 | 45 |
+| `scripts/legacy-batch/` | blocked | 705 | 5 | 24 |
+
+15 of these units have no port on purpose (2 blocked, 13 kept in the original), so 23 units are left to port:
+
+- `web/components/font-dialog/`: keep, UI code: keep in the original language
+- `web/components/font-select/`: keep, UI code: keep in the original language
+- `web/main/components/param-setting/`: keep, UI code: keep in the original language
+- `web/components/font-setting/`: keep, UI code: keep in the original language
+- `web/main/components/footer/`: keep, UI code: keep in the original language
+- `web/main/components/header/`: keep, UI code: keep in the original language
+- `web/main/components/param-dialog/`: keep, UI code: keep in the original language
+- `web/main/components/temp-setting/`: keep, UI code: keep in the original language
+- `web/components/action-item/`: keep, UI code: keep in the original language
+- `web/components/field-select/`: keep, UI code: keep in the original language
+- `web/main/components/static-dialog/`: keep, UI code: keep in the original language
+- `web/main/`: keep, UI code: keep in the original language
+- `web/main/components/actions/`: keep, UI code: keep in the original language
+- `web/store/`: blocked, `svelte` has no Rust equivalent
+- `scripts/legacy-batch/`: blocked, Uses dynamic code (eval, code built at runtime or computed imports)
+
+Write `rust/PORT_MAP.md` with `rust-anything map --write`: when the original changes upstream, the next map marks every port whose recording it outdated.

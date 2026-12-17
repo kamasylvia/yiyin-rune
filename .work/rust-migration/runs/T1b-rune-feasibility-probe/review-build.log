@@ -1,0 +1,9 @@
+   Compiling rune v0.0.1 (https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd)
+   Compiling rune-headless v0.0.1 (https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd)
+   Compiling rune-kit-core v0.0.1 (https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd)
+   Compiling rune-kit v0.0.1 (https://github.com/anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7#ef68f8bd)
+   Compiling rune-probe v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/probes/rune-probe)
+    Finished `release` profile [optimized] target(s) in 14m 02s
+real 842.81
+user 470.38
+sys 30.84

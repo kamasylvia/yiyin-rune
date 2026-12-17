@@ -1,0 +1,52 @@
+{
+  "chromium": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) lut-probe/24.8.8 Chrome/112.0.5615.204 Electron/24.8.8 Safari/537.36",
+  "width": 700,
+  "height": 360,
+  "text": "Wi 快捷 7ag 包 42",
+  "draws": [
+    {
+      "type": "text",
+      "value": "Wi 快捷 7ag 包 42",
+      "src": "",
+      "w": 0,
+      "h": 0,
+      "color": "",
+      "font": "bold 100.02px PingFang SC, PingFang SC",
+      "x": 20,
+      "y": 80
+    },
+    {
+      "type": "text",
+      "value": "Wi 快捷 7ag 包 42",
+      "src": "",
+      "w": 0,
+      "h": 0,
+      "color": "",
+      "font": "100.02px PingFang SC, PingFang SC",
+      "x": 20.3,
+      "y": 160
+    },
+    {
+      "type": "text",
+      "value": "Wi 快捷 7ag 包 42",
+      "src": "",
+      "w": 0,
+      "h": 0,
+      "color": "",
+      "font": "bold 100.02px PingFang SC, PingFang SC",
+      "x": 20.55,
+      "y": 240
+    },
+    {
+      "type": "text",
+      "value": "Wi 快捷 7ag 包 42",
+      "src": "",
+      "w": 0,
+      "h": 0,
+      "color": "",
+      "font": "100.02px PingFang SC, PingFang SC",
+      "x": 20.8,
+      "y": 320
+    }
+  ]
+}

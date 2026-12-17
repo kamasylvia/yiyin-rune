@@ -1,0 +1,5 @@
+2026-12-17T05:11:14.238 [info] [v=0.1.219] bili: proxy runtime resolved: /opt/homebrew/bin/node
+Working...
+Retrying (1/10): OpenCode Go: Account authentication is unavailable (HTTP 503, server_error) (server_error)
+410 OpenCode Go: Model muse-spark-1.3-contributor has been deprecated. Use muse-ember-1.1 instead. magpie serves it as opencode-go/muse-ember-1.1. (HTTP 410, ModelDeprecated) (type=ModelDeprecated)
+exit=1

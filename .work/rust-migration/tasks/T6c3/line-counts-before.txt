@@ -1,0 +1,5 @@
+  705 crates/yiyin-core/tests/text_raster_parity.rs
+  791 crates/yiyin-core/tests/text_geometry_units.rs
+  490 crates/yiyin-core/src/text/raster/glyph/bold.rs
+  109 crates/yiyin-core/src/text/raster/glyph/fallback.rs
+ 2095 total

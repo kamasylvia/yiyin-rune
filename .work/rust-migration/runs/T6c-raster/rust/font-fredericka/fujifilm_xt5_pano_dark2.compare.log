@@ -1,0 +1,5 @@
+layer 0 [icon]: size 514x88 vs 514x88 | IoU=0.9947 MAD=0.44 (nonzero 1.757) | rgb pm MAD=1.738 opaque max=64 | segments exact=3/3 worstXY=0.0000 worstWH=0.0000 | FAIL
+layer 1 [bold]: size 641x120.021 vs 641x120.021 | IoU=0.9865 MAD=2.04 (nonzero 6.043) | rgb pm MAD=6.043 opaque max=29 | segments exact=7/7 worstXY=0.0000 worstWH=0.0000 | FAIL
+bold: 1 层，逐像素全同 0，交并比最低 0.9865，平均差最大 2.042（按非零面积归一 6.043），要求 交并比 ≥ 0.9、平均差 ≤ 8.0
+icon: 1 层，逐像素全同 0，交并比最低 0.9947，平均差最大 0.437（按非零面积归一 1.757），要求 交并比 ≥ 0.985、平均差 ≤ 2.0
+RESULT: FAIL

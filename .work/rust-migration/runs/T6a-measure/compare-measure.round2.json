@@ -1,0 +1,5372 @@
+[
+  {
+    "index": 0,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": " 　 ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 1,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "AV",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 2,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "A⃝",
+    "system_fallback": true,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 3,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "LTa",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 4,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "Wa",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 5,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "ắ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 6,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "a　b",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 7,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "côté",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 8,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "é",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 9,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "ñ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 10,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "ọ́",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 11,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "q̃",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 12,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "ụ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 13,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "x　y　z",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 14,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "ż",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 15,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "ĵ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 16,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "ǘ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 17,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "Ǽ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 18,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "ǿ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 19,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "ȃ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 20,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "ȅ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 21,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "ș",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 22,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "ΆΈΉΊΌΎΏ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 23,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "ΐΰ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 24,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "άέήίύώ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 25,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "κόσμε",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 26,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "ό",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 27,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "ж",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 28,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "ḋ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 29,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "ḧ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 30,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "ấ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 31,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "ệ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 32,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "ợ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 33,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "ℤ",
+    "system_fallback": true,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 34,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "　",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 35,
+    "font": "100.02px FrederickatheGreat, PingFang SC",
+    "text": "한",
+    "system_fallback": true,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 36,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": " 　 ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 37,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "AV",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 38,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "A⃝",
+    "system_fallback": true,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 39,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "LTa",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 40,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "Wa",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 41,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "ắ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 42,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "a　b",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 43,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "côté",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 44,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "é",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 45,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "ñ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 46,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "ọ́",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 47,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "q̃",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 48,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "ụ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 49,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "x　y　z",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 50,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "ż",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 51,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "ĵ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 52,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "ǘ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 53,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "Ǽ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 54,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "ǿ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 55,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "ȃ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 56,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "ȅ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 57,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "ș",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 58,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "ΆΈΉΊΌΎΏ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 59,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "ΐΰ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 60,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "άέήίύώ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 61,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "κόσμε",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 62,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "ό",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 63,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "ж",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 64,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "ḋ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 65,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "ḧ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 66,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "ấ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 67,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "ệ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 68,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "ợ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 69,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "ℤ",
+    "system_fallback": true,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 70,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "　",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 71,
+    "font": "100.02px PingFang SC, PingFang SC",
+    "text": "한",
+    "system_fallback": true,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 72,
+    "font": "15.014999999999999px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 73,
+    "font": "25.025000000000002px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 74,
+    "font": "25.025000000000002px PingFang SC, PingFang SC",
+    "text": "Auto",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 75,
+    "font": "25.025000000000002px PingFang SC, PingFang SC",
+    "text": "M",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 76,
+    "font": "25.025000000000002px PingFang SC, PingFang SC",
+    "text": "评价测光",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 77,
+    "font": "33.345px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 78,
+    "font": "50.01px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 79,
+    "font": "55.575px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 80,
+    "font": "55.575px PingFang SC, PingFang SC",
+    "text": "Auto",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 81,
+    "font": "55.575px PingFang SC, PingFang SC",
+    "text": "M",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 82,
+    "font": "55.575px PingFang SC, PingFang SC",
+    "text": "评价测光",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 83,
+    "font": "83.35000000000001px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 84,
+    "font": "83.35000000000001px PingFang SC, PingFang SC",
+    "text": "Auto",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 85,
+    "font": "83.35000000000001px PingFang SC, PingFang SC",
+    "text": "M",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 86,
+    "font": "83.35000000000001px PingFang SC, PingFang SC",
+    "text": "评价测光",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 87,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 88,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "  ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 89,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": " fi fl",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 90,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": " first",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 91,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": " 　 ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 92,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "AV",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 93,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "A⃝",
+    "system_fallback": true,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 94,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "LTa",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 95,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "Wa",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 96,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "X",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 97,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "a\tb",
+    "system_fallback": true,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 98,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "a  b",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 99,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "ab",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 100,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "a b",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 101,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "a­b",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 102,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "ắ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 103,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "a​b",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 104,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "a　b",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 105,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "café",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 106,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "côté",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 107,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "é",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 108,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "f/ fi",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 109,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "ffl ffi ffl",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 110,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "fjord office fluff waffle",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 111,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "last ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 112,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "ñ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 113,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "ọ́",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 114,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "q̃",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 115,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "ụ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 116,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "w w",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 117,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "www",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 118,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "x",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 119,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "x　y　z",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 120,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "zj",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 121,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "ż",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 122,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "ĵ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 123,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "ǘ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 124,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "Ǽ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 125,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "ǿ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 126,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "ȃ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 127,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "ȅ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 128,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "ș",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 129,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "ΆΈΉΊΌΎΏ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 130,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "ΐΰ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 131,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "άέήίύώ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 132,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "κόσμε",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 133,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "ό",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 134,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "ж",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 135,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "ḋ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 136,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "ḧ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 137,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "ấ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 138,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "ệ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 139,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "ợ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 140,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "—–·",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 141,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "℃ ㎏ ㎡",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 142,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "ℤ",
+    "system_fallback": true,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 143,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "Ⅷ ⅷ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 144,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "① ②③",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 145,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "　",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 146,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "二〇二四 年",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 147,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "你好 世界",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 148,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "你好，世界！",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 149,
+    "font": "bold 100.02px FrederickatheGreat, PingFang SC",
+    "text": "한",
+    "system_fallback": true,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 150,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 151,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "  ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 152,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": " fi fl",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 153,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": " first",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 154,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": " 　 ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 155,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "AV",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 156,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "A⃝",
+    "system_fallback": true,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 157,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "LTa",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 158,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "Wa",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 159,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "X",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 160,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "a\tb",
+    "system_fallback": true,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 161,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "a  b",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 162,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "ab",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 163,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "a b",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 164,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "a­b",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 165,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "ắ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 166,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "a​b",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 167,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "a　b",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 168,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "café",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 169,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "côté",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 170,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "é",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 171,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "f/ fi",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 172,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "ffl ffi ffl",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 173,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "fjord office fluff waffle",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 174,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "last ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 175,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "ñ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 176,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "ọ́",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 177,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "q̃",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 178,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "ụ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 179,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "w w",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 180,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "www",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 181,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "x",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 182,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "x　y　z",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 183,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "zj",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 184,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "ż",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 185,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "ĵ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 186,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "ǘ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 187,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "Ǽ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 188,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "ǿ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 189,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "ȃ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 190,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "ȅ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 191,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "ș",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 192,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "ΆΈΉΊΌΎΏ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 193,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "ΐΰ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 194,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "άέήίύώ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 195,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "κόσμε",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 196,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "ό",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 197,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "ж",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 198,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "ḋ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 199,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "ḧ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 200,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "ấ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 201,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "ệ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 202,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "ợ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 203,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "—–·",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 204,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "℃ ㎏ ㎡",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 205,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "ℤ",
+    "system_fallback": true,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 206,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "Ⅷ ⅷ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 207,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "① ②③",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 208,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "　",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 209,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "二〇二四 年",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 210,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "你好 世界",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 211,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "你好，世界！",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 212,
+    "font": "bold 100.02px Neoneon, PingFang SC",
+    "text": "한",
+    "system_fallback": true,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 213,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 214,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": " 　 ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 215,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "AV",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 216,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "A⃝",
+    "system_fallback": true,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 217,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "LTa",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 218,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "Wa",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 219,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "ắ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 220,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "a　b",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 221,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "côté",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 222,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "é",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 223,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "ñ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 224,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "ọ́",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 225,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "q̃",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 226,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "ụ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 227,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "x　y　z",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 228,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "ż",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 229,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "ĵ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 230,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "ǘ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 231,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "Ǽ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 232,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "ǿ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 233,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "ȃ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 234,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "ȅ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 235,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "ș",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 236,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "ΆΈΉΊΌΎΏ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 237,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "ΐΰ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 238,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "άέήίύώ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 239,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "κόσμε",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 240,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "ό",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 241,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "ж",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 242,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "ḋ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 243,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "ḧ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 244,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "ấ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 245,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "ệ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 246,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "ợ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 247,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "ℤ",
+    "system_fallback": true,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 248,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "　",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 249,
+    "font": "bold 100.02px PingFang SC, PingFang SC",
+    "text": "한",
+    "system_fallback": true,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 250,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 251,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "  ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 252,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": " fi fl",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 253,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": " first",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 254,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "X",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 255,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "a\tb",
+    "system_fallback": true,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 256,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "a  b",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 257,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "ab",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 258,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "a b",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 259,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "a­b",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 260,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "a​b",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 261,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "café",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 262,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "f/ fi",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 263,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "ffl ffi ffl",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 264,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "fjord office fluff waffle",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 265,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "last ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 266,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "w w",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 267,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "www",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 268,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "x",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 269,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "zj",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 270,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "κόσμε",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 271,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "—–·",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 272,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "℃ ㎏ ㎡",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 273,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "ℤ",
+    "system_fallback": true,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 274,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "Ⅷ ⅷ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 275,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "① ②③",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 276,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "二〇二四 年",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 277,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "你好 世界",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 278,
+    "font": "bold 100.02px 千图小兔, PingFang SC",
+    "text": "你好，世界！",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 279,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 280,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "  ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 281,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": " fi fl",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 282,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": " first",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 283,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "X",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 284,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "a\tb",
+    "system_fallback": true,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 285,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "a  b",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 286,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "ab",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 287,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "a b",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 288,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "a­b",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 289,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "a​b",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 290,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "café",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 291,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "f/ fi",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 292,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "ffl ffi ffl",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 293,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "fjord office fluff waffle",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 294,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "last ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 295,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "w w",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 296,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "www",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 297,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "x",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 298,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "zj",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 299,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "κόσμε",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 300,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "—–·",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 301,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "℃ ㎏ ㎡",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 302,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "ℤ",
+    "system_fallback": true,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 303,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "Ⅷ ⅷ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 304,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "① ②③",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 305,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "二〇二四 年",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 306,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "你好 世界",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 307,
+    "font": "bold 100.02px 春风楷, PingFang SC",
+    "text": "你好，世界！",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 308,
+    "font": "bold 120px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 309,
+    "font": "bold 125.03999999999999px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 310,
+    "font": "bold 128.57999999999998px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 311,
+    "font": "bold 130.372px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 312,
+    "font": "bold 130.372px PingFang SC, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 313,
+    "font": "bold 130.372px PingFang SC, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 314,
+    "font": "bold 132px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 315,
+    "font": "bold 132px PingFang SC, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 316,
+    "font": "bold 132px PingFang SC, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 317,
+    "font": "bold 133.056px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 318,
+    "font": "bold 133.056px PingFang SC, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 319,
+    "font": "bold 133.056px PingFang SC, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 320,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 321,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "  ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 322,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": " fi fl",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 323,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": " first",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 324,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "Apple",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 325,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "X",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 326,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "a\tb",
+    "system_fallback": true,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 327,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "a  b",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 328,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "ab",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 329,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "a b",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 330,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "a­b",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 331,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "a​b",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 332,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "café",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 333,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "f/ fi",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 334,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "ffl ffi ffl",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 335,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "fjord office fluff waffle",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 336,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "last ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 337,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "w w",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 338,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "www",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 339,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "x",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 340,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "zj",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 341,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "κόσμε",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 342,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "—–·",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 343,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "℃ ㎏ ㎡",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 344,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "ℤ",
+    "system_fallback": true,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 345,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "Ⅷ ⅷ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 346,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "① ②③",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 347,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "二〇二四 年",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 348,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "你好 世界",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 349,
+    "font": "bold 134.16px PingFang SC, PingFang SC",
+    "text": "你好，世界！",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 350,
+    "font": "bold 147.88400000000001px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 351,
+    "font": "bold 147.88400000000001px PingFang SC, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 352,
+    "font": "bold 147.88400000000001px PingFang SC, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 353,
+    "font": "bold 177.78px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 354,
+    "font": "bold 180px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 355,
+    "font": "bold 181.44px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 356,
+    "font": "bold 19.8px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 357,
+    "font": "bold 19.8px PingFang SC, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 358,
+    "font": "bold 19.8px PingFang SC, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 359,
+    "font": "bold 195.55800000000002px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 360,
+    "font": "bold 195.55800000000002px PingFang SC, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 361,
+    "font": "bold 195.55800000000002px PingFang SC, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 362,
+    "font": "bold 201.66px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 363,
+    "font": "bold 20px PingFang SC, PingFang SC",
+    "text": "壹印 · 测试签名",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 364,
+    "font": "bold 22.022000000000002px FrederickatheGreat, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 365,
+    "font": "bold 22.022000000000002px FrederickatheGreat, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 366,
+    "font": "bold 22.022000000000002px FrederickatheGreat, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 367,
+    "font": "bold 22.022000000000002px Neoneon, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 368,
+    "font": "bold 22.022000000000002px Neoneon, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 369,
+    "font": "bold 22.022000000000002px Neoneon, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 370,
+    "font": "bold 22.022000000000002px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 371,
+    "font": "bold 22.022000000000002px PingFang SC, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 372,
+    "font": "bold 22.022000000000002px PingFang SC, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 373,
+    "font": "bold 22.022000000000002px PingFang SC, PingFang SC",
+    "text": "壹印 · 测试签名",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 374,
+    "font": "bold 22.022000000000002px 千图小兔, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 375,
+    "font": "bold 22.022000000000002px 千图小兔, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 376,
+    "font": "bold 22.022000000000002px 千图小兔, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 377,
+    "font": "bold 22.022000000000002px 春风楷, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 378,
+    "font": "bold 22.022000000000002px 春风楷, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 379,
+    "font": "bold 22.022000000000002px 春风楷, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 380,
+    "font": "bold 244.46400000000003px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 381,
+    "font": "bold 244.46400000000003px PingFang SC, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 382,
+    "font": "bold 244.46400000000003px PingFang SC, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 383,
+    "font": "bold 25.025px PingFang SC, PingFang SC",
+    "text": "壹印 · 测试签名",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 384,
+    "font": "bold 266.67px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 385,
+    "font": "bold 27px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 386,
+    "font": "bold 28.314000000000004px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 387,
+    "font": "bold 28.314000000000004px PingFang SC, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 388,
+    "font": "bold 28.314000000000004px PingFang SC, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 389,
+    "font": "bold 29.348000000000003px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 390,
+    "font": "bold 29.348000000000003px PingFang SC, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 391,
+    "font": "bold 29.348000000000003px PingFang SC, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 392,
+    "font": "bold 30.029999999999998px FrederickatheGreat, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 393,
+    "font": "bold 30.029999999999998px Neoneon, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 394,
+    "font": "bold 30.029999999999998px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 395,
+    "font": "bold 30.029999999999998px 千图小兔, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 396,
+    "font": "bold 30.029999999999998px 春风楷, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 397,
+    "font": "bold 30.03px PingFang SC, PingFang SC",
+    "text": "壹印 · 测试签名",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 398,
+    "font": "bold 333.36px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 399,
+    "font": "bold 36.696000000000005px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 400,
+    "font": "bold 36.696000000000005px PingFang SC, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 401,
+    "font": "bold 36.696000000000005px PingFang SC, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 402,
+    "font": "bold 38.61px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 403,
+    "font": "bold 39.6px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 404,
+    "font": "bold 39.6px PingFang SC, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 405,
+    "font": "bold 39.6px PingFang SC, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 406,
+    "font": "bold 40.019999999999996px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 407,
+    "font": "bold 44px PingFang SC, PingFang SC",
+    "text": "壹印 · 测试签名",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 408,
+    "font": "bold 48.906000000000006px FrederickatheGreat, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 409,
+    "font": "bold 48.906000000000006px FrederickatheGreat, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 410,
+    "font": "bold 48.906000000000006px FrederickatheGreat, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 411,
+    "font": "bold 48.906000000000006px Neoneon, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 412,
+    "font": "bold 48.906000000000006px Neoneon, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 413,
+    "font": "bold 48.906000000000006px Neoneon, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 414,
+    "font": "bold 48.906000000000006px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 415,
+    "font": "bold 48.906000000000006px PingFang SC, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 416,
+    "font": "bold 48.906000000000006px PingFang SC, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 417,
+    "font": "bold 48.906000000000006px 千图小兔, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 418,
+    "font": "bold 48.906000000000006px 千图小兔, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 419,
+    "font": "bold 48.906000000000006px 千图小兔, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 420,
+    "font": "bold 48.906000000000006px 春风楷, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 421,
+    "font": "bold 48.906000000000006px 春风楷, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 422,
+    "font": "bold 48.906000000000006px 春风楷, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 423,
+    "font": "bold 50.04px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 424,
+    "font": "bold 54px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 425,
+    "font": "bold 55.575px PingFang SC, PingFang SC",
+    "text": "壹印 · 测试签名",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 426,
+    "font": "bold 62.876000000000005px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 427,
+    "font": "bold 62.876000000000005px PingFang SC, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 428,
+    "font": "bold 62.876000000000005px PingFang SC, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 429,
+    "font": "bold 66.69px FrederickatheGreat, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 430,
+    "font": "bold 66.69px Neoneon, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 431,
+    "font": "bold 66.69px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 432,
+    "font": "bold 66.69px 千图小兔, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 433,
+    "font": "bold 66.69px 春风楷, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 434,
+    "font": "bold 66px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 435,
+    "font": "bold 66px PingFang SC, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 436,
+    "font": "bold 66px PingFang SC, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 437,
+    "font": "bold 67px PingFang SC, PingFang SC",
+    "text": "壹印 · 测试签名",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 438,
+    "font": "bold 73.34800000000001px FrederickatheGreat, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 439,
+    "font": "bold 73.34800000000001px FrederickatheGreat, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 440,
+    "font": "bold 73.34800000000001px FrederickatheGreat, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 441,
+    "font": "bold 73.34800000000001px Neoneon, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 442,
+    "font": "bold 73.34800000000001px Neoneon, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 443,
+    "font": "bold 73.34800000000001px Neoneon, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 444,
+    "font": "bold 73.34800000000001px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 445,
+    "font": "bold 73.34800000000001px PingFang SC, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 446,
+    "font": "bold 73.34800000000001px PingFang SC, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 447,
+    "font": "bold 73.34800000000001px 千图小兔, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 448,
+    "font": "bold 73.34800000000001px 千图小兔, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 449,
+    "font": "bold 73.34800000000001px 千图小兔, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 450,
+    "font": "bold 73.34800000000001px 春风楷, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 451,
+    "font": "bold 73.34800000000001px 春风楷, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 452,
+    "font": "bold 73.34800000000001px 春风楷, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": true,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 453,
+    "font": "bold 83.35px PingFang SC, PingFang SC",
+    "text": "壹印 · 测试签名",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 454,
+    "font": "bold 85.74px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 455,
+    "font": "bold 88.00000000000001px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 456,
+    "font": "bold 88.00000000000001px PingFang SC, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 457,
+    "font": "bold 88.00000000000001px PingFang SC, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 458,
+    "font": "bold 90px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 459,
+    "font": "bold 91.69600000000001px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 460,
+    "font": "bold 91.69600000000001px PingFang SC, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 461,
+    "font": "bold 91.69600000000001px PingFang SC, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 462,
+    "font": "bold 94.29200000000002px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 463,
+    "font": "bold 94.29200000000002px PingFang SC, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 464,
+    "font": "bold 94.29200000000002px PingFang SC, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 465,
+    "font": "bold 98.38400000000001px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 466,
+    "font": "bold 98.38400000000001px PingFang SC, PingFang SC",
+    "text": "mm f/",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 467,
+    "font": "bold 98.38400000000001px PingFang SC, PingFang SC",
+    "text": "s ISO",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 468,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 469,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "  ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 470,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": " fi fl",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 471,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": " first",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 472,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": " 　 ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 473,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "AV",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 474,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "A⃝",
+    "system_fallback": true,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 475,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "DJI",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 476,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "LTa",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 477,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "Wa",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 478,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "X",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 479,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "a\tb",
+    "system_fallback": true,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 480,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "a  b",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 481,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "ab",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 482,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "a b",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 483,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "a­b",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 484,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "ắ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 485,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "a​b",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 486,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "a　b",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 487,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "café",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 488,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "côté",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 489,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "é",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 490,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "f/ fi",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 491,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "ffl ffi ffl",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 492,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "fjord office fluff waffle",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 493,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "last ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 494,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "ñ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 495,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "ọ́",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 496,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "q̃",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 497,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "ụ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 498,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "w w",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 499,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "www",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 500,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "x",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 501,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "x　y　z",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 502,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "zj",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 503,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "ż",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 504,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "ĵ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 505,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "ǘ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 506,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "Ǽ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 507,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "ǿ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 508,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "ȃ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 509,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "ȅ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 510,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "ș",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 511,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "ΆΈΉΊΌΎΏ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 512,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "ΐΰ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 513,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "άέήίύώ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 514,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "κόσμε",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 515,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "ό",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 516,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "ж",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 517,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "ḋ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 518,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "ḧ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 519,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "ấ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 520,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "ệ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 521,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "ợ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 522,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "—–·",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 523,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "℃ ㎏ ㎡",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 524,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "ℤ",
+    "system_fallback": true,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 525,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "Ⅷ ⅷ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 526,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "① ②③",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 527,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "　",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 528,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "二〇二四 年",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 529,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "你好 世界",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 530,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "你好，世界！",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 531,
+    "font": "italic 18.018px PingFang SC, PingFang SC",
+    "text": "한",
+    "system_fallback": true,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 532,
+    "font": "italic 40.014px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 533,
+    "font": "italic 40.014px PingFang SC, PingFang SC",
+    "text": "FUJIFILM",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 534,
+    "font": "italic 60.01200000000001px PingFang SC, PingFang SC",
+    "text": " ",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 535,
+    "font": "italic 60.01200000000001px PingFang SC, PingFang SC",
+    "text": "Canon",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  },
+  {
+    "index": 536,
+    "font": "italic 60.01200000000001px PingFang SC, PingFang SC",
+    "text": "SONY",
+    "system_fallback": false,
+    "synthetic_bold": false,
+    "unmeasured": false,
+    "passed": true,
+    "diffs": []
+  }
+]

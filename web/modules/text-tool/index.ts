@@ -248,6 +248,21 @@ export class TextTool {
 
     can.width += 30
 
+    // 批量模式专用：导出每段实际绘制参数，供主进程写入 geometry.json。
+    const batchSegments = typeof window !== 'undefined' && (window as any).batchApi
+      ? textInfoList.map(info => ({
+          type: info.type,
+          value: info.type === 'text' ? String(info.value) : '',
+          ...(info.type === 'img' ? { src: (info.value as HTMLImageElement)?.src || '' } : {}),
+          x: info.x,
+          y: info.y,
+          w: info.w,
+          h: info.h,
+          font: info.font,
+          color: info.type === 'text' ? (info.color || opts.font.color || '#000') : (info.color || ''),
+        }))
+      : undefined
+
     for (const info of textInfoList) {
       if (info.type === 'text') {
         ctx.font = info.font
@@ -263,6 +278,8 @@ export class TextTool {
       w: can.width,
       h: can.height,
       data: can.toDataURL('image/png', 100),
+      // 批量模式专用：非批量模式保持原返回结构不变。
+      ...(batchSegments ? { segments: batchSegments } : {}),
     }
   }
 

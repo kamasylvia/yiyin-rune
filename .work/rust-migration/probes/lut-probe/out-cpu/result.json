@@ -1,0 +1,460 @@
+{
+ "chromium": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) lut-probe/24.8.8 Chrome/112.0.5615.204 Electron/24.8.8 Safari/537.36",
+ "rows": [
+  {
+   "color": "#000000",
+   "rgb": [
+    0,
+    0,
+    0
+   ],
+   "lum": 0,
+   "index": 0,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#0000ff",
+   "rgb": [
+    0,
+    0,
+    255
+   ],
+   "lum": 18,
+   "index": 0,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#00ccff",
+   "rgb": [
+    0,
+    204,
+    255
+   ],
+   "lum": 164,
+   "index": 2,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#00ff00",
+   "rgb": [
+    0,
+    255,
+    0
+   ],
+   "lum": 182,
+   "index": 2,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#00ffff",
+   "rgb": [
+    0,
+    255,
+    255
+   ],
+   "lum": 201,
+   "index": 2,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#111111",
+   "rgb": [
+    17,
+    17,
+    17
+   ],
+   "lum": 17,
+   "index": 0,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#222222",
+   "rgb": [
+    34,
+    34,
+    34
+   ],
+   "lum": 34,
+   "index": 0,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#333333",
+   "rgb": [
+    51,
+    51,
+    51
+   ],
+   "lum": 51,
+   "index": 0,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#404040",
+   "rgb": [
+    64,
+    64,
+    64
+   ],
+   "lum": 64,
+   "index": 1,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#4040ff",
+   "rgb": [
+    64,
+    64,
+    255
+   ],
+   "lum": 78,
+   "index": 1,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#444444",
+   "rgb": [
+    68,
+    68,
+    68
+   ],
+   "lum": 68,
+   "index": 1,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#555555",
+   "rgb": [
+    85,
+    85,
+    85
+   ],
+   "lum": 85,
+   "index": 1,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#606060",
+   "rgb": [
+    96,
+    96,
+    96
+   ],
+   "lum": 96,
+   "index": 1,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#666666",
+   "rgb": [
+    102,
+    102,
+    102
+   ],
+   "lum": 102,
+   "index": 1,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#777777",
+   "rgb": [
+    119,
+    119,
+    119
+   ],
+   "lum": 119,
+   "index": 1,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#7f7f7f",
+   "rgb": [
+    127,
+    127,
+    127
+   ],
+   "lum": 127,
+   "index": 1,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#7f807f",
+   "rgb": [
+    127,
+    128,
+    127
+   ],
+   "lum": 127,
+   "index": 1,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#808080",
+   "rgb": [
+    128,
+    128,
+    128
+   ],
+   "lum": 128,
+   "index": 2,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#888888",
+   "rgb": [
+    136,
+    136,
+    136
+   ],
+   "lum": 136,
+   "index": 2,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#999999",
+   "rgb": [
+    153,
+    153,
+    153
+   ],
+   "lum": 153,
+   "index": 2,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#a0a0a0",
+   "rgb": [
+    160,
+    160,
+    160
+   ],
+   "lum": 160,
+   "index": 2,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#aaaaaa",
+   "rgb": [
+    170,
+    170,
+    170
+   ],
+   "lum": 170,
+   "index": 2,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#bbbbbb",
+   "rgb": [
+    187,
+    187,
+    187
+   ],
+   "lum": 187,
+   "index": 2,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#c0c0c0",
+   "rgb": [
+    192,
+    192,
+    192
+   ],
+   "lum": 192,
+   "index": 3,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#cccccc",
+   "rgb": [
+    204,
+    204,
+    204
+   ],
+   "lum": 204,
+   "index": 3,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#ccff00",
+   "rgb": [
+    204,
+    255,
+    0
+   ],
+   "lum": 225,
+   "index": 3,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#dddddd",
+   "rgb": [
+    221,
+    221,
+    221
+   ],
+   "lum": 221,
+   "index": 3,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#e0e0e0",
+   "rgb": [
+    224,
+    224,
+    224
+   ],
+   "lum": 224,
+   "index": 3,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#eeeeee",
+   "rgb": [
+    238,
+    238,
+    238
+   ],
+   "lum": 238,
+   "index": 3,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#ff0000",
+   "rgb": [
+    255,
+    0,
+    0
+   ],
+   "lum": 53,
+   "index": 0,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#ff00ff",
+   "rgb": [
+    255,
+    0,
+    255
+   ],
+   "lum": 72,
+   "index": 0,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#ff4040",
+   "rgb": [
+    255,
+    64,
+    64
+   ],
+   "lum": 104,
+   "index": 1,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#ffcc00",
+   "rgb": [
+    255,
+    204,
+    0
+   ],
+   "lum": 199,
+   "index": 3,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#ffff00",
+   "rgb": [
+    255,
+    255,
+    0
+   ],
+   "lum": 236,
+   "index": 3,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  },
+  {
+   "color": "#ffffff",
+   "rgb": [
+    255,
+    255,
+    255
+   ],
+   "lum": 255,
+   "index": 3,
+   "deviation": 0,
+   "exact": true,
+   "samples": 192
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{"fn":"toRoman","args":[1]}
+{"fn":"toRoman","args":[1994]}
+{"fn":"toRoman","args":[2026]}
+{"fn":"toRoman","args":[4000]}
+{"fn":"toRoman","args":[0]}
+{"fn":"charToNumberChar","args":["Abc"]}
+{"fn":"charToNumberChar","args":[""]}
+{"fn":"charToNumberChar","args":["中文测试"]}
+{"fn":"charToNumberChar","args":["aA0!~"]}
+{"fn":"charToNumberChar","args":["xyzXYZ"]}
+{"fn":"charToNumberChar","args":["abc",119824]}
+{"fn":"charToNumberChar","args":["NIKON CORPORATION"]}
+{"fn":"charToNumberChar","args":["NIKON Z 6_2"]}
+{"fn":"charToNumberChar","args":["SONY"]}
+{"fn":"charToNumberChar","args":["ILCE-7M4"]}
+{"fn":"charToNumberChar","args":["Canon"]}
+{"fn":"charToNumberChar","args":["Fujifilm"]}

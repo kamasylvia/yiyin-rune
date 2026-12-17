@@ -1,0 +1,179 @@
+{
+  "input": {
+    "width": 1200,
+    "height": 900,
+    "orientation": 1,
+    "density": 72,
+    "orientedWidth": 1200,
+    "orientedHeight": 900
+  },
+  "reset": {
+    "resetW": 1200,
+    "resetH": 900
+  },
+  "bg": {
+    "w": 1446,
+    "h": 1084
+  },
+  "contentHeight": 1084,
+  "main": {
+    "left": 123,
+    "top": 61,
+    "w": 1200,
+    "h": 900
+  },
+  "texts": [
+    {
+      "left": 619,
+      "top": 992,
+      "w": 208,
+      "h": 36,
+      "segments": [
+        {
+          "type": "img",
+          "value": "",
+          "src": "file:///Volumes/UNITEK/Documents/Development/yiyin/dist-electron/web/logo/dji-w.svg",
+          "x": 30,
+          "y": 7.66,
+          "w": 38,
+          "h": 22,
+          "font": "bold 30.029999999999998px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": " ",
+          "x": 68,
+          "y": 29,
+          "w": 9.999984741210938,
+          "h": 0,
+          "font": "bold 30.029999999999998px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "fc3582",
+          "x": 77.99998474121094,
+          "y": 29,
+          "w": 100.27011108398438,
+          "h": 23,
+          "font": "bold 30.029999999999998px PingFang SC, PingFang SC",
+          "color": "#fff"
+        }
+      ]
+    },
+    {
+      "left": 552,
+      "top": 1028,
+      "w": 342,
+      "h": 56.027,
+      "segments": [
+        {
+          "type": "text",
+          "value": "50",
+          "x": 30,
+          "y": 24,
+          "w": 26.423980712890625,
+          "h": 17,
+          "font": "bold 22.022000000000002px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "mm f/",
+          "x": 56.423980712890625,
+          "y": 24,
+          "w": 65.59751892089844,
+          "h": 21,
+          "font": "bold 22.022000000000002px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "2.8",
+          "x": 122.02149963378906,
+          "y": 24,
+          "w": 32.47947692871094,
+          "h": 17,
+          "font": "bold 22.022000000000002px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": " ",
+          "x": 154.5009765625,
+          "y": 24,
+          "w": 7.3326416015625,
+          "h": 0,
+          "font": "bold 22.022000000000002px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "1/125",
+          "x": 161.8336181640625,
+          "y": 24,
+          "w": 55.49034118652344,
+          "h": 21,
+          "font": "bold 22.022000000000002px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "s ISO",
+          "x": 217.32395935058594,
+          "y": 24,
+          "w": 55.9527587890625,
+          "h": 17,
+          "font": "bold 22.022000000000002px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "400",
+          "x": 273.27671813964844,
+          "y": 24,
+          "w": 39.63597106933594,
+          "h": 17,
+          "font": "bold 22.022000000000002px PingFang SC, PingFang SC",
+          "color": "#fff"
+        }
+      ]
+    }
+  ],
+  "mask": {
+    "canvasWidth": 1446,
+    "canvasHeight": 1084,
+    "rate": 1,
+    "rectX": 124,
+    "rectY": 61,
+    "rectWidth": 1198,
+    "rectHeight": 898,
+    "cornerRadius": 18.900000000000002,
+    "blur": 54,
+    "overlayColor": "rgba(128, 128, 128, 0.2)",
+    "averageBrightness": 28.14881872885119
+  },
+  "exif": {
+    "Make": "DJI",
+    "Model": "FC3582",
+    "LensMake": "DJI",
+    "LensModel": "24.0 mm f/1.7",
+    "FNumber": "2.8",
+    "ISO": "400",
+    "FocalLength": "50",
+    "FocalLengthIn35mmFormat": "50",
+    "ExposureTime": "1/125",
+    "DateTimeOriginal": "2024/01/02 03:04:05",
+    "ExposureCompensation": "0",
+    "WhiteBalance": "Auto",
+    "ExposureProgram": "M",
+    "MeteringMode": "评价测光"
+  },
+  "composite": {
+    "width": 1446,
+    "height": 1084,
+    "format": "jpeg",
+    "quality": 100
+  }
+}

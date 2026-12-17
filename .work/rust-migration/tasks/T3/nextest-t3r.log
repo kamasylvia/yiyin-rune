@@ -1,0 +1,40 @@
+== nextest
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.13s
+────────────
+ Nextest run ID c2aa204b-4b22-47d5-890b-123243925207 with nextest profile: default
+    Starting 32 tests across 8 binaries
+        PASS [   0.069s] ( 1/32) yiyin-core::config_basic normalization_rules_and_deep_copy
+        PASS [   0.069s] ( 2/32) yiyin-core::config_basic default_config_matches_legacy_shape
+        PASS [   0.069s] ( 3/32) yiyin-core::config_basic parse_config_resets_on_invalid_or_missing_version
+        PASS [   0.070s] ( 4/32) yiyin-core::config_basic default_serialization_matches_js_number_and_key_order
+        PASS [   0.070s] ( 5/32) yiyin-core::config_basic serialization_escapes_and_nonfinite_numbers
+        PASS [   0.076s] ( 6/32) yiyin-core::config_coerce from_value_numeric_coercion_and_output_format
+        PASS [   0.076s] ( 7/32) yiyin-core::config_coerce from_value_defaults_and_fallbacks
+        PASS [   0.077s] ( 8/32) yiyin-core::config_basic parse_config_merges_and_appends_builtins
+        PASS [   0.077s] ( 9/32) yiyin-core::config_coerce parse_config_numeric_string_coercion_reports_warnings
+        PASS [   0.009s] (10/32) yiyin-core::jsnum_naming number_to_string_matches_js
+        PASS [   0.009s] (11/32) yiyin-core::jsnum_naming output_file_name_matches_legacy_behavior
+        PASS [   0.009s] (12/32) yiyin-core::jsnum_naming math_round_handles_halves_and_negative_zero
+        PASS [   0.011s] (13/32) yiyin-core::jsnum_naming format_ext_maps_known_formats
+        PASS [   0.011s] (14/32) yiyin-core::jsnum_naming unary_plus_matches_js_to_number
+        PASS [   0.011s] (15/32) yiyin-core::jsnum_naming round_decimal_places_matches_js
+        PASS [   0.008s] (16/32) yiyin-core::template_exif builtin_templates_and_default_temp
+        PASS [   0.008s] (17/32) yiyin-core::template_exif char_to_number_char_maps_and_errors
+        PASS [   0.006s] (18/32) yiyin-core::template_exif exif_base_and_specialized_formatting
+        PASS [   0.006s] (19/32) yiyin-core::template_exif exif_nikon_and_sony_models
+        PASS [   0.005s] (20/32) yiyin-core::template_exif field_temp_info_and_text_temps
+        PASS [   0.005s] (21/32) yiyin-core::template_exif match_any_str_fields_unicode_and_cases
+        PASS [   0.005s] (22/32) yiyin-core::template_exif match_fields_with_custom_matchers
+        PASS [   0.005s] (23/32) yiyin-core::template_exif match_fields_order_and_duplicates
+        PASS [   0.005s] (24/32) yiyin-core::template_exif to_roman_boundaries
+        PASS [   0.142s] (25/32) yiyin-core::exif_field_value exif_field_value_types_and_errors
+        PASS [   0.051s] (26/32) yiyin-core::exif_field_value exif_make_and_model_error_paths
+        PASS [   0.051s] (27/32) yiyin-core::exif_field_value to_roman_and_nikon_model_huge_values_terminate
+        PASS [   0.055s] (28/32) yiyin-core::proptest_core number_to_string_never_emits_negative_zero
+        PASS [   0.059s] (29/32) yiyin-core::proptest_core to_roman_reconstructs_nonnegative_integers
+        PASS [   0.064s] (30/32) yiyin-core::proptest_core numeric_string_coercion_roundtrip
+        PASS [   0.068s] (31/32) yiyin-core::proptest_core output_file_name_increments_sequence
+        PASS [   0.088s] (32/32) yiyin-core::proptest_core match_fields_preserves_js_key_order_and_duplicate_position
+────────────
+     Summary [   0.195s] 32 tests run: 32 passed, 0 skipped
+NEXTEST_EXIT=0

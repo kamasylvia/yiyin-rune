@@ -6,6 +6,11 @@ import { writable } from 'svelte/store'
 
 let initConfig = false
 let loadConfig = false
+// 批量模式专用：初始配置加载完成信号。
+let resolveConfigReady: () => void = () => {}
+export const configReady = new Promise<void>((resolve) => {
+  resolveConfigReady = resolve
+})
 
 export const config = writable<IConfig>({
   options: {
@@ -100,6 +105,8 @@ config.subscribe(async (v) => {
 
 getConfig().then(() => {
   initConfig = true
+  // 批量模式专用：初始配置已加载。
+  resolveConfigReady()
 })
 
 async function getPathInfo() {

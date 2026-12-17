@@ -1,0 +1,3 @@
+comparison: exact
+error messages not compared: 252 recorded errors checked by class only (`record --messages` compares the text too)
+472/472 cases match

@@ -1,0 +1,31 @@
+{
+  "_comment": "有意偏离的登记表。exif_fields 与 metadata 里的条目，只有当两边的值恰好等于登记的那一对时才豁免；一个字段可以是单个对象，也可以是对象数组；条目带 fixtures 时只对这些图生效。cases 里的条目只豁免点名的层。豁免项仍会在对照结果里单独列出，不计入达标。",
+  "exif_fields": {
+    "MeteringMode": {
+      "golden": "",
+      "rust": "中央重点测光",
+      "reason": "遗留的 switch 少写一个分支，exiftool 打印的 Center-weighted average 被置成空串；Rust 版按代码意图译出（T4 行为规格第 10 条）"
+    },
+    "DateTimeOriginal": [
+      {
+        "golden": "2024/01/03 00:00:00",
+        "rust": "",
+        "fixtures": ["date2-hour24"],
+        "reason": "原图写的是 2024:01:02 24:00:00；遗留用 new Date 宽松解析，滚到下一天；Rust 版严格解析判为无效后置空（蓝图 L8 修正，T4 行为规格第 7 条）"
+      },
+      {
+        "golden": "2023/03/01 12:00:00",
+        "rust": "",
+        "fixtures": ["date2-leap-bad"],
+        "reason": "原图写的是 2023:02:29，不是闰年；遗留用 new Date 宽松解析，滚到 3 月 1 日；Rust 版严格解析判为无效后置空（蓝图 L8 修正，T4 行为规格第 7 条）"
+      }
+    ]
+  },
+  "metadata": {},
+  "cases": {
+    "blur-0": {
+      "layers": ["bg", "composite", "encode"],
+      "reason": "遗留把 bg_blur 为 0 当成 100（bg_blur || 100）；Rust 版修正为 0 即不模糊，背景相关的三层必然与黄金不同"
+    }
+  }
+}

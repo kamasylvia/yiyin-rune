@@ -1,0 +1,248 @@
+toolchain: cargo 1.100.1 (3acc79c0c 2026-11-05) | active: 1.100.1-aarch64-apple-darwin (overridden by '/Volumes/UNITEK/Documents/Development/yiyin/rust-toolchain.toml')
+   Compiling yiyin-core v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core)
+   Compiling yiyin-cli v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 6m 01s
+BUILD_LOCKED EXIT=0
+   Compiling yiyin-core v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core)
+   Compiling yiyin-cli v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-cli)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 50.27s
+────────────
+ Nextest run ID 40baf416-7119-412a-8316-74f4f9a3f743 with nextest profile: default
+    Starting 29 tests across 7 binaries
+        PASS [   0.041s] ( 1/29) yiyin-core::config_coerce parse_config_numeric_string_coercion_reports_warnings
+        PASS [   0.041s] ( 2/29) yiyin-core::config_basic default_serialization_matches_js_number_and_key_order
+        PASS [   0.041s] ( 3/29) yiyin-core::config_coerce from_value_numeric_coercion_and_output_format
+        PASS [   0.041s] ( 4/29) yiyin-core::jsnum_naming format_ext_maps_known_formats
+        PASS [   0.041s] ( 5/29) yiyin-core::config_basic default_config_matches_legacy_shape
+        PASS [   0.042s] ( 6/29) yiyin-core::config_basic normalization_rules_and_deep_copy
+        PASS [   0.044s] ( 7/29) yiyin-core::config_basic serialization_escapes_and_nonfinite_numbers
+        PASS [   0.044s] ( 8/29) yiyin-core::config_coerce from_value_defaults_and_fallbacks
+        PASS [   0.044s] ( 9/29) yiyin-core::config_basic parse_config_resets_on_invalid_or_missing_version
+        PASS [   0.046s] (10/29) yiyin-core::config_basic parse_config_merges_and_appends_builtins
+        PASS [   0.011s] (11/29) yiyin-core::jsnum_naming math_round_handles_halves_and_negative_zero
+        PASS [   0.016s] (12/29) yiyin-core::jsnum_naming number_to_string_matches_js
+        PASS [   0.016s] (13/29) yiyin-core::jsnum_naming output_file_name_matches_legacy_behavior
+        PASS [   0.017s] (14/29) yiyin-core::jsnum_naming unary_plus_matches_js_to_number
+        PASS [   0.017s] (15/29) yiyin-core::jsnum_naming round_decimal_places_matches_js
+        PASS [   0.022s] (16/29) yiyin-core::proptest_core number_to_string_never_emits_negative_zero
+        PASS [   0.023s] (17/29) yiyin-core::proptest_core to_roman_reconstructs_nonnegative_integers
+        PASS [   0.024s] (18/29) yiyin-core::proptest_core numeric_string_coercion_roundtrip
+        PASS [   0.010s] (19/29) yiyin-core::template_exif char_to_number_char_maps_and_errors
+        PASS [   0.015s] (20/29) yiyin-core::template_exif builtin_templates_and_default_temp
+        PASS [   0.015s] (21/29) yiyin-core::template_exif exif_nikon_and_sony_models
+        PASS [   0.011s] (22/29) yiyin-core::template_exif match_any_str_fields_unicode_and_cases
+        PASS [   0.033s] (23/29) yiyin-core::proptest_core output_file_name_increments_sequence
+        PASS [   0.017s] (24/29) yiyin-core::template_exif exif_base_and_specialized_formatting
+        PASS [   0.017s] (25/29) yiyin-core::template_exif field_temp_info_and_text_temps
+        PASS [   0.011s] (26/29) yiyin-core::template_exif match_fields_order_and_duplicates
+        PASS [   0.013s] (27/29) yiyin-core::template_exif match_fields_with_custom_matchers
+        PASS [   0.011s] (28/29) yiyin-core::template_exif to_roman_boundaries
+        PASS [   0.051s] (29/29) yiyin-core::proptest_core match_fields_preserves_js_key_order_and_duplicate_position
+────────────
+     Summary [   0.176s] 29 tests run: 29 passed, 0 skipped
+NEXTEST EXIT=0
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 9.44s
+   Doc-tests yiyin_core
+
+running 34 tests
+test crates/yiyin-core/src/config/model.rs - config::model::ConfigPaths::new (line 30) ... ok
+test crates/yiyin-core/src/config/model.rs - config::model::Config::default_for (line 210) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat::format_all (line 223) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat (line 89) ... ok
+test crates/yiyin-core/src/config/normalize.rs - config::normalize::normalize (line 95) ... ok
+test crates/yiyin-core/src/config/normalize.rs - config::normalize::cp_obj (line 7) ... ok
+test crates/yiyin-core/src/config/serialize.rs - config::serialize::Config::to_json_value (line 271) ... ok
+test crates/yiyin-core/src/config/serialize.rs - config::serialize::Config::to_json_string (line 284) ... ok
+test crates/yiyin-core/src/config/typed.rs - config::typed::Config::from_value (line 147) ... ok
+test crates/yiyin-core/src/config/mod.rs - config::parse_config (line 29) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::to_roman (line 31) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat::format_field (line 192) ... ok
+test crates/yiyin-core/src/fields.rs - fields::FieldItem::default_option (line 147) ... ok
+test crates/yiyin-core/src/fields.rs - fields::FieldType::as_str (line 17) ... ok
+test crates/yiyin-core/src/fields.rs - fields::CaseType::parse (line 66) ... ok
+test crates/yiyin-core/src/exif/model.rs - exif::model::Exif::get (line 41) ... ok
+test crates/yiyin-core/src/fields.rs - fields::CaseType::as_str (line 53) ... ok
+test crates/yiyin-core/src/fields.rs - fields::default_fields (line 194) ... ok
+test crates/yiyin-core/src/fields.rs - fields::FieldType::parse (line 29) ... ok
+test crates/yiyin-core/src/jsnum.rs - jsnum::math_round (line 89) ... ok
+test crates/yiyin-core/src/jsnum.rs - jsnum::round_decimal_places (line 198) ... ok
+test crates/yiyin-core/src/jsnum.rs - jsnum::unary_plus (line 112) ... ok
+test crates/yiyin-core/src/jsnum.rs - jsnum::number_to_string (line 12) ... ok
+test crates/yiyin-core/src/template/field_info.rs - template::field_info::get_text_temp_list (line 96) ... ok
+test crates/yiyin-core/src/naming.rs - naming::output_file_name (line 49) ... ok
+test crates/yiyin-core/src/naming.rs - naming::format_ext (line 11) ... ok
+test crates/yiyin-core/src/template/field_info.rs - template::field_info::get_field_temp_info (line 25) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::char_to_number_char (line 314) ... ok
+test crates/yiyin-core/src/template/model.rs - template::model::builtin_templates (line 135) ... ok
+test crates/yiyin-core/src/template/model.rs - template::model::get_def_temp (line 96) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::char_to_number_char_units (line 264) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::match_fields (line 91) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::match_any_str_fields (line 131) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::match_fields_with (line 200) ... ok
+
+test result: ok. 34 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+all doctests ran in 3.97s; merged doctests compilation took 3.32s
+TEST_DOC EXIT=0
+    Checking yiyin-core v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core)
+    Checking yiyin-cli v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 16.04s
+CLIPPY EXIT=0
+FMT EXIT=0
+warning[license-not-encountered]: license was not encountered
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/deny.toml:14:4
+   │
+14 │   "Apache-2.0 WITH LLVM-exception",
+   │    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ unmatched license allowance
+
+warning[license-not-encountered]: license was not encountered
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/deny.toml:15:4
+   │
+15 │   "BSD-2-Clause",
+   │    ━━━━━━━━━━━━ unmatched license allowance
+
+warning[license-not-encountered]: license was not encountered
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/deny.toml:16:4
+   │
+16 │   "BSD-3-Clause",
+   │    ━━━━━━━━━━━━ unmatched license allowance
+
+warning[license-not-encountered]: license was not encountered
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/deny.toml:17:4
+   │
+17 │   "ISC",
+   │    ━━━ unmatched license allowance
+
+advisories ok, bans ok, licenses ok, sources ok
+DENY EXIT=0
+Analyzing dependencies of crates in this directory...
+cargo-machete didn't find any unused dependencies in this directory. Good job!
+Done!
+MACHETE EXIT=0
+== 分支覆盖率 ==
+COV_EXIT=101
+COV_JSON_MISSING
+ndency=/Volumes/UNITEK/Documents/Development/yiyin/target/llvm-cov-target/debug/build/thiserror-impl/0c5597592d599be7/out -L dependency=/Volumes/UNITEK/Documents/Development/yiyin/target/llvm-cov-target/debug/build/unarray/13754af8fc62ed4e/out -L dependency=/Volumes/UNITEK/Documents/Development/yiyin/target/llvm-cov-target/debug/build/wait-timeout/a16dcbe0adba2deb/out -L dependency=/Volumes/UNITEK/Documents/Development/yiyin/target/llvm-cov-target/debug/build/zmij/35dbf342eb9bfba1/out --extern indexmap=/Volumes/UNITEK/Documents/Development/yiyin/target/llvm-cov-target/debug/build/indexmap/545eb194990bdba7/out/libindexmap-545eb194990bdba7.rlib --extern proptest=/Volumes/UNITEK/Documents/Development/yiyin/target/llvm-cov-target/debug/build/proptest/c47bd1d7adaa4d17/out/libproptest-c47bd1d7adaa4d17.rlib --extern serde_json=/Volumes/UNITEK/Documents/Development/yiyin/target/llvm-cov-target/debug/build/serde_json/de608d33f7e7d258/out/libserde_json-de608d33f7e7d258.rlib --extern thiserror=/Volumes/UNITEK/Documents/Development/yiyin/target/llvm-cov-target/debug/build/thiserror/038cce37d5288c21/out/libthiserror-038cce37d5288c21.rlib --force-warn=unused_crate_dependencies` (exit status: 1)
+error: process didn't exit successfully: `/Volumes/UNITEK/.rustup/toolchains/1.100.1-aarch64-apple-darwin/bin/cargo test --tests --manifest-path /Volumes/UNITEK/Documents/Development/yiyin/Cargo.toml --target-dir /Volumes/UNITEK/Documents/Development/yiyin/target/llvm-cov-target` (exit status: 101)
+
+== 默认配置逐字节对照 ==
+   Compiling yiyin-core v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core)
+   Compiling yiyin-cli v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-cli)
+    Finished `release` profile [optimized] target(s) in 7.94s
+BUILD_RELEASE EXIT=0
+CONFIG_DEFAULT_EXIT=0
+一致：CLI 输出与遗留默认配置逐字节相同（路径字段按占位串比较）
+DEFAULT_CONFIG_CHECK_EXIT=0
+== P1 对照复跑 ==
+DIFF_temp-rs EXIT=0 
+DIFF_translate-rs EXIT=0 
+DIFF_util-rs EXIT=0 
+DIFF_calc-rs EXIT=0 
+DIFF_object-rs EXIT=0 
+DIFF_common-rs EXIT=0 
+DIFF_exif-format-rs EXIT=1 8 distinct differences in 272 cases:
+DIFF_normalize-rs EXIT=0 
+== 改动范围 ==
+Cargo.toml: FAILED
+Cargo.lock: FAILED
+deny.toml: OK
+shasum: WARNING: 2 computed checksums did NOT match
+ M .gitignore
+ M electron/main/app.ts
+ M electron/main/index.ts
+ M electron/preload/index.ts
+ M electron/src/common/queue.ts
+ M electron/src/modules/image-tool/index.ts
+ M electron/src/modules/image-tool/interface.ts
+ M package.json
+ M web/main/app.svelte
+ M web/modules/image-tool/index.ts
+ M web/modules/text-tool/index.ts
+ M web/store/config.ts
+ M web/util/util.ts
+?? .github/workflows/rust.yml
+?? .mimosa/
+?? .ohmyrust/
+?? .work/
+?? .zcode/
+?? Cargo.lock
+?? Cargo.toml
+?? clippy.toml
+?? crates/
+?? deny.toml
+?? probes/
+?? rust-toolchain.toml
+?? rust/
+?? rustfmt.toml
+?? scripts/legacy-batch/
+== 遗留文件 numstat（应与开工前一致）==
+10	0	.gitignore
+27	6	electron/main/app.ts
+22	1	electron/main/index.ts
+8	0	electron/preload/index.ts
+3	0	electron/src/common/queue.ts
+86	2	electron/src/modules/image-tool/index.ts
+3	0	electron/src/modules/image-tool/interface.ts
+2	1	package.json
+20	2	web/main/app.svelte
+34	0	web/modules/image-tool/index.ts
+17	0	web/modules/text-tool/index.ts
+7	0	web/store/config.ts
+13	0	web/util/util.ts
+== bridge 生成文件是否被改 ==
+rust/temp-rs/src/js.rs mtime 12-16 20:17
+rust/temp-rs/src/wire.rs mtime 12-16 20:17
+rust/temp-rs/index.cjs mtime 12-16 20:17
+rust/common-rs/src/wire.rs mtime 12-16 20:17
+rust/exif-format-rs/src/wire.rs mtime 12-16 20:49
+== 行数上限 ==
+    3827 total
+     382 crates/yiyin-core/tests/template_exif.rs
+     326 crates/yiyin-core/src/template/parsing.rs
+     295 crates/yiyin-core/src/config/serialize.rs
+     286 crates/yiyin-core/tests/config_basic.rs
+     254 crates/yiyin-core/src/exif/format.rs
+     240 crates/yiyin-core/src/config/model.rs
+     206 crates/yiyin-core/src/jsnum.rs
+== port.rs 是否只是薄适配（不得含第二份实现）==
+      10 rust/calc-rs/src/port.rs
+      53 rust/common-rs/src/port.rs
+      17 rust/date-rs/src/port.rs
+      67 rust/exif-format-rs/src/port.rs
+      24 rust/index-rs/src/port.rs
+      11 rust/normalize-rs/src/port.rs
+       8 rust/object-rs/src/port.rs
+     119 rust/temp-rs/src/port.rs
+      10 rust/translate-rs/src/port.rs
+      21 rust/util-rs/src/port.rs
+     340 total
+rust/calc-rs/src/port.rs:1://! Rust port of `common/utils/calc.ts`, delegating to `yiyin-core`.
+rust/calc-rs/src/port.rs:8:        yiyin_core::jsnum::round_decimal_places(n, place),
+rust/common-rs/src/port.rs:1://! Rust port of `electron/src/utils/common.ts`, delegating to `yiyin-core`.
+rust/common-rs/src/port.rs:24:        yiyin_core::naming::format_ext(fmt.as_deref()).to_string(),
+rust/common-rs/src/port.rs:47:    let output = yiyin_core::naming::output_file_name(
+rust/exif-format-rs/src/port.rs:1://! Rust port of `exif-format-entry.ts`, delegating to `yiyin-core`.
+rust/exif-format-rs/src/port.rs:7:use yiyin_core::exif::format::ExifFormat;
+rust/exif-format-rs/src/port.rs:8:use yiyin_core::exif::model::Exif;
+rust/exif-format-rs/src/port.rs:9:use yiyin_core::jsnum::number_to_string;
+rust/normalize-rs/src/port.rs:1://! Rust port of `normalize-entry.ts`, delegating to `yiyin-core`.
+rust/normalize-rs/src/port.rs:10:    Ok(yiyin_core::config::normalize(&origin, &model))
+rust/object-rs/src/port.rs:1://! Rust port of `common/utils/object.ts`, delegating to `yiyin-core`.
+rust/object-rs/src/port.rs:7:    Ok(yiyin_core::config::cp_obj(&obj))
+rust/temp-rs/src/port.rs:1://! Rust port of `common/utils/temp.ts`, delegating to `yiyin-core`.
+rust/temp-rs/src/port.rs:7:use yiyin_core::jsnum::number_to_string;
+rust/temp-rs/src/port.rs:8:use yiyin_core::template::{
+rust/translate-rs/src/port.rs:1://! Rust port of `common/utils/translate.ts`, delegating to `yiyin-core`.
+rust/translate-rs/src/port.rs:8:        yiyin_core::exif::format::to_roman(num),
+rust/util-rs/src/port.rs:1://! Rust port of `web/util/util.ts`, delegating to `yiyin-core`.
+rust/util-rs/src/port.rs:8:        yiyin_core::exif::format::to_roman(num),
+rust/util-rs/src/port.rs:18:        yiyin_core::template::char_to_number_char_units(&origin_str, mathematical_font_start
+rust/calc-rs/Cargo.toml:17:yiyin-core = { path = "../../crates/yiyin-core" }
+rust/common-rs/Cargo.toml:17:yiyin-core = { path = "../../crates/yiyin-core" }
+rust/exif-format-rs/Cargo.toml:17:yiyin-core = { path = "../../crates/yiyin-core" }
+rust/normalize-rs/Cargo.toml:17:yiyin-core = { path = "../../crates/yiyin-core" }
+rust/object-rs/Cargo.toml:17:yiyin-core = { path = "../../crates/yiyin-core" }
+rust/temp-rs/Cargo.toml:17:yiyin-core = { path = "../../crates/yiyin-core" }
+rust/translate-rs/Cargo.toml:17:yiyin-core = { path = "../../crates/yiyin-core" }
+rust/util-rs/Cargo.toml:17:yiyin-core = { path = "../../crates/yiyin-core" }
+REVIEW_DONE

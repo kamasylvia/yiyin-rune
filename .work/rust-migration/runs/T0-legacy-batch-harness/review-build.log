@@ -1,0 +1,700 @@
+yarn run v1.22.22
+$ vite build
+7:30:03 PM [vite-plugin-svelte] WARNING: The following packages have a svelte field in their package.json but no exports condition for svelte.
+
+@ggchivalrous/db-ui@1.3.1
+
+Please see https://github.com/sveltejs/vite-plugin-svelte/blob/main/docs/faq.md#missing-exports-condition for details.
+vite v5.4.21 building for production...
+
+(!) outDir /Volumes/UNITEK/Documents/Development/yiyin/dist-electron/web is not inside project root and will not be emptied.
+Use --emptyOutDir to override.
+
+transforming...
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/alert/index.svelte:64:4 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+62:       <p class="db-alert__description">{description}</p>
+63:     {/if}
+64:     <i
+        ^
+65:       class="db-alert__closebtn"
+66:       class:db-icon-close={closeText === ''}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/alert/index.svelte:64:4 A11y: <i> with click handler must have an ARIA role
+62:       <p class="db-alert__description">{description}</p>
+63:     {/if}
+64:     <i
+        ^
+65:       class="db-alert__closebtn"
+66:       class:db-icon-close={closeText === ''}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/autocomplete/index.svelte:262:6 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+260:   >
+261:     {#each suggestions as item, index (index)}
+262:       <li
+           ^
+263:         role="option"
+264:         id="{id}-item-{index}"
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/autocomplete/index.svelte:210:2 A11y: Elements with the ARIA role "combobox" must have the following attributes defined: "aria-controls", "aria-expanded"
+208: <div
+209:   aria-owns={id}
+210:   role="combobox"
+       ^
+211:   aria-haspopup="listbox"
+212:   use:clickoutside={close}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/backtop/index.svelte:91:2 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+89: 
+90: {#if visible}
+91:   <div
+      ^
+92:     on:click|stopPropagation={handleClick}
+93:     style="right: {styleRight}; bottom: {styleBottom}; {style}"
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/backtop/index.svelte:91:2 A11y: <div> with click handler must have an ARIA role
+89: 
+90: {#if visible}
+91:   <div
+      ^
+92:     on:click|stopPropagation={handleClick}
+93:     style="right: {styleRight}; bottom: {styleBottom}; {style}"
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/breadcrumb/breadcrumb-item.svelte:29:2 A11y: Elements with the 'link' interactive role must have a tabindex value.
+27: 
+28: <span class="db-breadcrumb__item {className}" name="db-breadcrumb-item" {style} bind:this={el}>
+29:   <span class="db-breadcrumb__inner" class:is-link={link} on:click role="link">
+      ^
+30:     <slot />
+31:   </span>
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/breadcrumb/breadcrumb-item.svelte:29:2 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+27: 
+28: <span class="db-breadcrumb__item {className}" name="db-breadcrumb-item" {style} bind:this={el}>
+29:   <span class="db-breadcrumb__inner" class:is-link={link} on:click role="link">
+      ^
+30:     <slot />
+31:   </span>
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/carousel/index.svelte:272:8 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+270:     <ul class={indicatorsClasses}>
+271:       {#each items as item, index (index)}
+272:         <li
+             ^
+273:           class="db-carousel__indicator db-carousel__indicator--{direction}"
+274:           class:is-active={index === activeIndex}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/carousel/index.svelte:272:8 A11y: Non-interactive element <li> should not be assigned mouse or keyboard event listeners.
+270:     <ul class={indicatorsClasses}>
+271:       {#each items as item, index (index)}
+272:         <li
+             ^
+273:           class="db-carousel__indicator db-carousel__indicator--{direction}"
+274:           class:is-active={index === activeIndex}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/carousel/index.svelte:231:0 A11y: <div> with mouseenter, mouseleave handlers must have an ARIA role
+229: </script>
+230: 
+231: <div
+     ^
+232:   class="{carouselClasses} {className}"
+233:   {style}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/carousel/carousel-item.svelte:128:0 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+126: </script>
+127: 
+128: <div
+     ^
+129:   use:show={!ready}
+130:   style="{itemStyle} {style}"
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/carousel/carousel-item.svelte:128:0 A11y: <div> with click handler must have an ARIA role
+126: </script>
+127: 
+128: <div
+     ^
+129:   use:show={!ready}
+130:   style="{itemStyle} {style}"
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/cascader/index.svelte:506:10 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+504:       <svelte:fragment slot="suffix">
+505:         {#if clearBtnVisible}
+506:           <i key="clear" class="db-input__icon db-icon-circle-close" on:click|stopPropagation={handleClear} />
+               ^
+507:         {:else}
+508:           <i
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/cascader/index.svelte:506:10 A11y: <i> with click handler must have an ARIA role
+504:       <svelte:fragment slot="suffix">
+505:         {#if clearBtnVisible}
+506:           <i key="clear" class="db-input__icon db-icon-circle-close" on:click|stopPropagation={handleClear} />
+               ^
+507:         {:else}
+508:           <i
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/cascader/index.svelte:508:10 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+506:           <i key="clear" class="db-input__icon db-icon-circle-close" on:click|stopPropagation={handleClear} />
+507:         {:else}
+508:           <i
+               ^
+509:             key="arrow-down"
+510:             class="db-input__icon db-icon-arrow-down"
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/cascader/index.svelte:508:10 A11y: <i> with click handler must have an ARIA role
+506:           <i key="clear" class="db-input__icon db-icon-circle-close" on:click|stopPropagation={handleClear} />
+507:         {:else}
+508:           <i
+               ^
+509:             key="arrow-down"
+510:             class="db-input__icon db-icon-arrow-down"
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/cascader/index.svelte:575:14 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+573:           {#if suggestions.length}
+574:             {#each suggestions as item, index (item.uid)}
+575:               <li
+                   ^
+576:                 class="db-cascader__suggestion-item"
+577:                 class:is-checked={item.checked}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/cascader/index.svelte:575:14 A11y: noninteractive element cannot have nonnegative tabIndex value
+573:           {#if suggestions.length}
+574:             {#each suggestions as item, index (item.uid)}
+575:               <li
+                   ^
+576:                 class="db-cascader__suggestion-item"
+577:                 class:is-checked={item.checked}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/cascader/index.svelte:575:14 A11y: Non-interactive element <li> should not be assigned mouse or keyboard event listeners.
+573:           {#if suggestions.length}
+574:             {#each suggestions as item, index (item.uid)}
+575:               <li
+                   ^
+576:                 class="db-cascader__suggestion-item"
+577:                 class:is-checked={item.checked}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/cascader/index.svelte:480:2 A11y: <div> with mouseenter, mouseleave, click, keydown handlers must have an ARIA role
+478: 
+479: <SveltePopper {placement} {popperDom} {referenceDom} bind:updatePopper>
+480:   <div
+       ^
+481:     bind:this={referenceDom}
+482:     class="db-cascader {realSize && 'db-cascader--' + realSize} {className}"
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/cascader/index.svelte:37:13 Cascader has unused export property 'visibleArrow'. If it is for external reference only, please consider using `export const visibleArrow`
+35:   export let popperClass = '';
+36:   export let placement = 'bottom-start';
+37:   export let visibleArrow = true;
+                 ^
+38:   export let el = null;
+39: 
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/cascader-panel/index.svelte:394:0 A11y: <div> with keydown handler must have an ARIA role
+392: </script>
+393: 
+394: <div
+     ^
+395:   bind:this={el}
+396:   {style}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/checkbox/checkbox-button.svelte:185:0 A11y: Non-interactive element <label> cannot have interactive role 'checkbox'
+183: </script>
+184: 
+185: <label
+     ^
+186:   for={null}
+187:   {style}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/checkbox/index.svelte:208:2 A11y: noninteractive element cannot have nonnegative tabIndex value
+206:   bind:this={el}
+207: >
+208:   <span
+       ^
+209:     class="db-checkbox__input"
+210:     class:is-disabled={isDisabled}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/drawer/index.svelte:336:18 A11y: Elements with the ARIA role "heading" must have the following attributes defined: "aria-level"
+334:         <header class="db-drawer__header" id="db-drawer__title">
+335:           <slot name="title">
+336:             <span role="heading" {title}>{title}</span>
+                       ^
+337:           </slot>
+338:           {#if showClose}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/drawer/index.svelte:316:2 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+314:   use:transition={'db-drawer-fade'}
+315: >
+316:   <div
+       ^
+317:     class="db-drawer__container"
+318:     class:db-drawer__open={visible}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/drawer/index.svelte:316:2 A11y: Non-interactive element <div> should not be assigned mouse or keyboard event listeners.
+314:   use:transition={'db-drawer-fade'}
+315: >
+316:   <div
+       ^
+317:     class="db-drawer__container"
+318:     class:db-drawer__open={visible}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/dialog/index.svelte:309:0 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+307: </script>
+308: 
+309: <div
+     ^
+310:   {style}
+311:   class="db-dialog__wrapper {className}"
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/dialog/index.svelte:309:0 A11y: <div> with click handler must have an ARIA role
+307: </script>
+308: 
+309: <div
+     ^
+310:   {style}
+311:   class="db-dialog__wrapper {className}"
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/color-picker/index.svelte:152:2 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+150:     <div class="db-color-picker__mask" />
+151:   {/if}
+152:   <div class="db-color-picker__trigger" on:click={handleTrigger}>
+       ^
+153:     <span class="db-color-picker__color" class:is-alpha={showAlpha}>
+154:       <span class="db-color-picker__color-inner" style="background-color: {displayedColor}" />
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/color-picker/index.svelte:152:2 A11y: <div> with click handler must have an ARIA role
+150:     <div class="db-color-picker__mask" />
+151:   {/if}
+152:   <div class="db-color-picker__trigger" on:click={handleTrigger}>
+       ^
+153:     <span class="db-color-picker__color" class:is-alpha={showAlpha}>
+154:       <span class="db-color-picker__color-inner" style="background-color: {displayedColor}" />
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/dropdown/dropdown-item.svelte:27:0 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+25: </script>
+26: 
+27: <li
+    ^
+28:   {style}
+29:   bind:this={el}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/dropdown/dropdown-item.svelte:27:0 A11y: noninteractive element cannot have nonnegative tabIndex value
+25: </script>
+26: 
+27: <li
+    ^
+28:   {style}
+29:   bind:this={el}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/dropdown/dropdown-item.svelte:35:2 A11y: The attribute 'aria-disabled' is not supported by the role 'listitem'. This role is implicit on the element <li>.
+33:   class:db-dropdown-menu__item={true}
+34:   class:db-dropdown-menu__item--divided={divided}
+35:   aria-disabled={disabled}
+      ^
+36:   tabindex={disabled ? null : -1}
+37: >
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/dropdown/dropdown-item.svelte:27:0 A11y: Non-interactive element <li> should not be assigned mouse or keyboard event listeners.
+25: </script>
+26: 
+27: <li
+    ^
+28:   {style}
+29:   bind:this={el}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/input/index.svelte:362:12 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+360:           <!-- clear 按钮 -->
+361:           {#if showClear}
+362:             <i
+                 ^
+363:               class="db-input__icon db-icon-circle-close db-input__clear"
+364:               on:mousedown|preventDefault
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/input/index.svelte:362:12 A11y: <i> with mousedown, click handlers must have an ARIA role
+360:           <!-- clear 按钮 -->
+361:           {#if showClear}
+362:             <i
+                 ^
+363:               class="db-input__icon db-icon-circle-close db-input__clear"
+364:               on:mousedown|preventDefault
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/input/index.svelte:371:12 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+369:           <!-- 密码显示按钮 -->
+370:           {#if showPwdVisible}
+371:             <i class="db-input__icon db-icon-view db-input__clear" on:click={handlePasswordVisible} />
+                 ^
+372:           {/if}
+373: 
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/input/index.svelte:371:12 A11y: <i> with click handler must have an ARIA role
+369:           <!-- 密码显示按钮 -->
+370:           {#if showPwdVisible}
+371:             <i class="db-input__icon db-icon-view db-input__clear" on:click={handlePasswordVisible} />
+                 ^
+372:           {/if}
+373: 
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/input/index.svelte:288:0 A11y: <div> with mouseenter, mouseleave, mouseenter, mouseleave handlers must have an ARIA role
+286: </script>
+287: 
+288: <div
+     ^
+289:   bind:this={el}
+290:   {style}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/menu/submenu.svelte:325:4 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+323:     bind:this={el}
+324:   >
+325:     <div
+         ^
+326:       class="db-submenu__title"
+327:       bind:this={titleDom}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/menu/submenu.svelte:325:4 A11y: <div> with click, mouseenter, mouseleave handlers must have an ARIA role
+323:     bind:this={el}
+324:   >
+325:     <div
+         ^
+326:       class="db-submenu__title"
+327:       bind:this={titleDom}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/menu/submenu.svelte:340:6 A11y: <div> with mouseenter, mouseleave handlers must have an ARIA role
+338:     {#if isMenuPopup}
+339:       <!-- <transition name={menuTransitionName}> -->
+340:       <div
+           ^
+341:         bind:this={menuDom}
+342:         use:show={opened}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/menu/submenu.svelte:14:13 Submenu has unused export property 'popperOptions'. If it is for external reference only, please consider using `export const popperOptions`
+12:   export let style = '';
+13:   export let visible = false;
+14:   export let popperOptions = null;
+                 ^
+15:   export let updatePopper = null;
+16:   export let index = '';
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/option/index.svelte:192:0 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+190: </script>
+191: 
+192: <li
+     ^
+193:   bind:this={el}
+194:   use:show={visible}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/option/index.svelte:192:0 A11y: Non-interactive element <li> should not be assigned mouse or keyboard event listeners.
+190: </script>
+191: 
+192: <li
+     ^
+193:   bind:this={el}
+194:   use:show={visible}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/popover/index.svelte:21:13 Popover has unused export property 'transition'. If it is for external reference only, please consider using `export const transition`
+19:   export let popperClass = '';
+20:   export let width = null;
+21:   export let transition = 'fade-in-linear';
+                 ^
+22:   export let tabindex = 0;
+23:   export let visible = false;
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/menu/menu-item.svelte:133:0 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+131: </script>
+132: 
+133: <li
+     ^
+134:   role="menuitem"
+135:   tabindex="-1"
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/menu/menu-item.svelte:13:13 Menu_item has unused export property 'route'. If it is for external reference only, please consider using `export const route`
+11:   export let style = '';
+12:   export let index = '';
+13:   export let route = '';
+                 ^
+14:   export let disabled = false;
+15:   export let el = null;
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/message/index.svelte:126:4 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+124:   </slot>
+125:   {#if showClose}
+126:     <i class="db-message__closeBtn db-icon-close" on:click={close} />
+         ^
+127:   {/if}
+128: </div>
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/message/index.svelte:126:4 A11y: <i> with click handler must have an ARIA role
+124:   </slot>
+125:   {#if showClose}
+126:     <i class="db-message__closeBtn db-icon-close" on:click={close} />
+         ^
+127:   {/if}
+128: </div>
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/message/index.svelte:18:13 Message has unused export property 'id'. If it is for external reference only, please consider using `export const id`
+16:   export let dangerouslyUseHTMLString = false;
+17:   export let center = false;
+18:   export let id = '';
+                 ^
+19:   export let zIndex = 1;
+20: 
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/notification/index.svelte:150:6 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+148:     </div>
+149:     {#if showClose}
+150:       <div class="db-notification__closeBtn db-icon-close" on:click|stopPropagation={close} />
+           ^
+151:     {/if}
+152:   </div>
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/notification/index.svelte:150:6 A11y: <div> with click handler must have an ARIA role
+148:     </div>
+149:     {#if showClose}
+150:       <div class="db-notification__closeBtn db-icon-close" on:click|stopPropagation={close} />
+           ^
+151:     {/if}
+152:   </div>
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/notification/index.svelte:123:0 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+121: </script>
+122: 
+123: <div
+     ^
+124:   class="db-notification {customClass} {horizontalClass} {className}"
+125:   style="{objToStyle(positionStyle)} {style}"
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/notification/index.svelte:123:0 A11y: Non-interactive element <div> should not be assigned mouse or keyboard event listeners.
+121: </script>
+122: 
+123: <div
+     ^
+124:   class="db-notification {customClass} {horizontalClass} {className}"
+125:   style="{objToStyle(positionStyle)} {style}"
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/notification/index.svelte:24:13 Notification has unused export property 'id'. If it is for external reference only, please consider using `export const id`
+22:   export let position = 'top-right';
+23:   export let el = null;
+24:   export let id = '';
+                 ^
+25:   export let zIndex = 1;
+26:   export let verticalProperty = '';
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/radio/index.svelte:143:2 A11y: <span> with keydown handler must have an ARIA role
+141:     />
+142:   </span>
+143:   <span class="db-radio__label" on:keydown|preventDefault>
+       ^
+144:     <slot />
+145:     {#if !$$slots.default}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/radio/index.svelte:106:0 A11y: Non-interactive element <label> cannot have interactive role 'radio'
+104: </script>
+105: 
+106: <label
+     ^
+107:   for={id}
+108:   role="radio"
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/radio/radio-button.svelte:133:2 A11y: <span> with keydown handler must have an ARIA role
+131:     on:blur={() => (focus = false)}
+132:   />
+133:   <span
+       ^
+134:     on:keydown|stopPropagation
+135:     class="db-radio-button__inner"
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/radio/radio-button.svelte:101:0 A11y: Non-interactive element <label> cannot have interactive role 'radio'
+ 99: </script>
+100: 
+101: <label
+     ^
+102:   for={id}
+103:   role="radio"
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/radio/radio-group.svelte:148:0 A11y: Elements with the 'radiogroup' interactive role must have a tabindex value.
+146: </script>
+147: 
+148: <div bind:this={el} class="db-radio-group {className}" {style} role="radiogroup" on:keydown={handleKeydown}>
+     ^
+149:   <slot />
+150: </div>
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/select/index.svelte:940:8 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+938:       <i use:show={!showClose} class="db-select__caret db-input__icon db-icon-{iconClass}" />
+939:       {#if showClose}
+940:         <i class="db-select__caret db-input__icon db-icon-circle-close" on:click={handleClearClick} />
+             ^
+941:       {/if}
+942:     </svelte:fragment>
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/select/index.svelte:940:8 A11y: <i> with click handler must have an ARIA role
+938:       <i use:show={!showClose} class="db-select__caret db-input__icon db-icon-{iconClass}" />
+939:       {#if showClose}
+940:         <i class="db-select__caret db-input__icon db-icon-circle-close" on:click={handleClearClick} />
+             ^
+941:       {/if}
+942:     </svelte:fragment>
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/select/index.svelte:798:0 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+796: </script>
+797: 
+798: <div
+     ^
+799:   class="db-select {selectSize ? 'db-select--' + selectSize : ''} {className}"
+800:   {style}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/select/index.svelte:798:0 A11y: <div> with click handler must have an ARIA role
+796: </script>
+797: 
+798: <div
+     ^
+799:   class="db-select {selectSize ? 'db-select--' + selectSize : ''} {className}"
+800:   {style}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/tag/index.svelte:67:4 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+65:   <slot />
+66:   {#if closable}
+67:     <i class="db-tag__close db-icon-close" on:click={handleClose} />
+        ^
+68:   {/if}
+69: </span>
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/tag/index.svelte:67:4 A11y: <i> with click handler must have an ARIA role
+65:   <slot />
+66:   {#if closable}
+67:     <i class="db-tag__close db-icon-close" on:click={handleClose} />
+        ^
+68:   {/if}
+69: </span>
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/tag/index.svelte:58:0 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+56: </script>
+57: 
+58: <span
+    ^
+59:   use:transition={disableTransitions ? '' : 'db-zoom-in-center'}
+60:   class="{classes} {className}"
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/tag/index.svelte:58:0 A11y: <span> with click handler must have an ARIA role
+56: </script>
+57: 
+58: <span
+    ^
+59:   use:transition={disableTransitions ? '' : 'db-zoom-in-center'}
+60:   class="{classes} {className}"
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/switch/index.svelte:100:0 A11y: Elements with the 'switch' interactive role must have a tabindex value.
+ 98: </script>
+ 99: 
+100: <div
+     ^
+101:   class="db-switch {className}"
+102:   class:is-disabled={switchDisabled}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/switch/index.svelte:100:0 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+ 98: </script>
+ 99: 
+100: <div
+     ^
+101:   class="db-switch {className}"
+102:   class:is-disabled={switchDisabled}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/scroll-bar/bar.svelte:138:2 A11y: <div> with mousedown handler must have an ARIA role
+136: 
+137: <div class="db-scrollbar__bar is-{bar.key} {className}" {style} bind:this={el} on:mousedown={clickTrackHandler}>
+138:   <div
+       ^
+139:     bind:this={thumbDom}
+140:     style={thnumbStyle}
+7:30:04 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/scroll-bar/bar.svelte:137:0 A11y: <div> with mousedown handler must have an ARIA role
+135: </script>
+136: 
+137: <div class="db-scrollbar__bar is-{bar.key} {className}" {style} bind:this={el} on:mousedown={clickTrackHandler}>
+     ^
+138:   <div
+139:     bind:this={thumbDom}
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import '../../../app.scss';
+  │         ^^^^^^^^^^^^^^^^^^^
+  ╵
+    web/main/components/actions/index.scss 1:9  root stylesheet
+
+7:30:05 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/color-picker/hue-slider.svelte:102:2 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+100: 
+101: <div class="db-color-hue-slider {className}" class:is-vertical={vertical} {style} bind:this={sliderDom}>
+102:   <div class="db-color-hue-slider__bar" on:click={handleClick} bind:this={barDom} />
+       ^
+103:   <div class="db-color-hue-slider__thumb" style="left: {thumbLeft}px; top: {thumbTop}px;" bind:this={thumbDom} />
+104: </div>
+7:30:05 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/color-picker/hue-slider.svelte:102:2 A11y: <div> with click handler must have an ARIA role
+100: 
+101: <div class="db-color-hue-slider {className}" class:is-vertical={vertical} {style} bind:this={sliderDom}>
+102:   <div class="db-color-hue-slider__bar" on:click={handleClick} bind:this={barDom} />
+       ^
+103:   <div class="db-color-hue-slider__thumb" style="left: {thumbLeft}px; top: {thumbTop}px;" bind:this={thumbDom} />
+104: </div>
+7:30:05 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/color-picker/alpha-slider.svelte:110:2 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+108: 
+109: <div class="db-color-alpha-slider {className}" class:is-vertical={vertical} {style} bind:this={slideDom}>
+110:   <div class="db-color-alpha-slider__bar" on:click={handleClick} bind:this={barDom} style="background: {background}" />
+       ^
+111:   <div class="db-color-alpha-slider__thumb" bind:this={thumbDom} style="left: {thumbLeft}px; top: {thumbTop}px;" />
+112: </div>
+7:30:05 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/color-picker/alpha-slider.svelte:110:2 A11y: <div> with click handler must have an ARIA role
+108: 
+109: <div class="db-color-alpha-slider {className}" class:is-vertical={vertical} {style} bind:this={slideDom}>
+110:   <div class="db-color-alpha-slider__bar" on:click={handleClick} bind:this={barDom} style="background: {background}" />
+       ^
+111:   <div class="db-color-alpha-slider__thumb" bind:this={thumbDom} style="left: {thumbLeft}px; top: {thumbTop}px;" />
+112: </div>
+7:30:05 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/color-picker/predefine.svelte:55:6 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+53:   <div class="db-color-predefine__colors">
+54:     {#each rgbaColors as item, index (colors[index])}
+55:       <div
+          ^
+56:         class="db-color-predefine__color-selector"
+57:         class:selected={item.selected}
+7:30:05 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/color-picker/predefine.svelte:55:6 A11y: <div> with click handler must have an ARIA role
+53:   <div class="db-color-predefine__colors">
+54:     {#each rgbaColors as item, index (colors[index])}
+55:       <div
+          ^
+56:         class="db-color-predefine__color-selector"
+57:         class:selected={item.selected}
+7:30:05 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/pagination/pager.svelte:127:0 A11y: visible, non-interactive elements with an on:click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as <button type="button"> or <a> might be more appropriate. See https://svelte.dev/docs/accessibility-warnings#a11y-click-events-have-key-events for more details.
+125: </script>
+126: 
+127: <ul on:click={onPagerClick} class="db-pager" bind:this={el}>
+     ^
+128:   {#if pageCount > 0}
+129:     <li class:active={currentPage === 1} class="number {disabled}">1</li>
+7:30:05 PM [vite-plugin-svelte] /Volumes/UNITEK/Documents/Development/yiyin/node_modules/@ggchivalrous/db-ui/components/packages/pagination/pager.svelte:127:0 A11y: Non-interactive element <ul> should not be assigned mouse or keyboard event listeners.
+125: </script>
+126: 
+127: <ul on:click={onPagerClick} class="db-pager" bind:this={el}>
+     ^
+128:   {#if pageCount > 0}
+129:     <li class:active={currentPage === 1} class="number {disabled}">1</li>
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+DEPRECATION WARNING [legacy-js-api]: The legacy JS API is deprecated and will be removed in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/legacy-js-api
+
+✓ 313 modules transformed.
+rendering chunks...
+computing gzip size...
+../dist-electron/web/main/index.html                             0.50 kB │ gzip:   0.31 kB
+../dist-electron/web/assets/db-icons-B-tDfklg.woff              28.20 kB
+../dist-electron/web/assets/db-icons-_lZGOqcG.ttf               55.96 kB
+../dist-electron/web/assets/Neoneon-DN_H93B7.otf                60.25 kB
+../dist-electron/web/assets/FrederickatheGreat-CeJ3RNFu.ttf    484.63 kB
+../dist-electron/web/assets/千图小兔体-Clcogs5k.ttf               5,507.10 kB
+../dist-electron/web/assets/春风楷-Bk4cSMMH.ttf                 9,673.86 kB
+../dist-electron/web/assets/main-ASdbYF11.css                  172.63 kB │ gzip:  27.35 kB
+../dist-electron/web/assets/main-JpKRkFRr.js                   379.29 kB │ gzip: 116.34 kB
+✓ built in 4.17s
+vite v5.4.21 building for production...
+transforming...
+✓ 250 modules transformed.
+rendering chunks...
+computing gzip size...
+dist-electron/main/index.js               0.17 kB │ gzip:  0.11 kB
+dist-electron/main/main-D_K1Jkzu.cjs      3.05 kB │ gzip:  1.32 kB
+dist-electron/main/config-BDGFS5Fl.cjs    4.79 kB │ gzip:  1.99 kB
+dist-electron/main/index-zNue8LRs.cjs     8.51 kB │ gzip:  3.57 kB
+dist-electron/main/app-DAHAC7Zg.cjs     300.97 kB │ gzip: 81.01 kB
+✓ built in 1.94s
+vite v5.4.21 building for production...
+transforming...
+✓ 2 modules transformed.
+rendering chunks...
+computing gzip size...
+dist-electron/preload/index.js  1.28 kB │ gzip: 0.62 kB
+✓ built in 23ms
+Done in 13.73s.

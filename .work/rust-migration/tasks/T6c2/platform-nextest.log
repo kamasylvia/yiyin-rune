@@ -1,0 +1,18 @@
+   Compiling yiyin-platform v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-platform)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1m 03s
+────────────
+ Nextest run ID eb239eb0-22a3-41b4-918a-3c00bb7cf3f7 with nextest profile: default
+    Starting 11 tests across 2 binaries
+        PASS [   0.059s] ( 1/11) yiyin-platform macos::tests::pingfang_outline_skew_shifts_x_by_y
+        PASS [   2.084s] ( 2/11) yiyin-platform macos::tests::font_lookup_and_tables
+        PASS [   4.095s] ( 3/11) yiyin-platform macos::tests::font_in_family_matches_traits_and_coverage
+        PASS [   6.097s] ( 4/11) yiyin-platform macos::tests::named_font_falls_back_for_non_pingfang
+        PASS [   8.211s] ( 5/11) yiyin-platform macos::tests::pingfang_descriptor_font_matches_named_font
+        PASS [  10.123s] ( 6/11) yiyin-platform macos::tests::named_font_falls_back_for_missing_pingfang_face
+        PASS [  12.236s] ( 7/11) yiyin-platform macos::tests::fallback_font_returns_traits_and_handles_no_coverage
+        PASS [  14.171s] ( 8/11) yiyin-platform::platform macos::font_in_family_probes
+        PASS [  16.219s] ( 9/11) yiyin-platform::platform macos::glyph_mask_and_outline_from_system_and_file_fonts
+        PASS [  18.097s] (10/11) yiyin-platform::platform macos::lookup_and_tables
+        PASS [  20.262s] (11/11) yiyin-platform::platform macos::fallback_font_probes
+────────────
+     Summary [  20.303s] 11 tests run: 11 passed, 0 skipped

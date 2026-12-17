@@ -1,0 +1,952 @@
+{
+  "schema_version": "mimosa-task-review/v2",
+  "run_id": "20261216T111223636Z-43667-c65d33670f53",
+  "run_status": "inconclusive",
+  "errors": [
+    {
+      "stage": "candidate-select",
+      "target": "dist-electron/preload/index.js",
+      "reason": "candidate_limit_exceeded: 57 changed reviewable file(s) were not scanned because the limit is 20"
+    },
+    {
+      "stage": "baseline-read",
+      "target": "scripts/legacy-batch/bootstrap.ts",
+      "reason": "baseline_snapshot_unreadable: file is missing from task baseline"
+    },
+    {
+      "stage": "baseline-read",
+      "target": "scripts/legacy-batch/cli.ts",
+      "reason": "baseline_snapshot_unreadable: file is missing from task baseline"
+    },
+    {
+      "stage": "baseline-read",
+      "target": "scripts/legacy-batch/fixtures.ts",
+      "reason": "baseline_snapshot_unreadable: file is missing from task baseline"
+    },
+    {
+      "stage": "baseline-read",
+      "target": "scripts/legacy-batch/main.ts",
+      "reason": "baseline_snapshot_unreadable: file is missing from task baseline"
+    },
+    {
+      "stage": "baseline-read",
+      "target": "scripts/legacy-batch/runtime.ts",
+      "reason": "baseline_snapshot_unreadable: file is missing from task baseline"
+    },
+    {
+      "stage": "baseline-read",
+      "target": "dist-electron/web/assets/main-D6deRXoo.js",
+      "reason": "baseline_snapshot_unreadable: file is missing from task baseline"
+    },
+    {
+      "stage": "scan",
+      "target": ".work/rust-migration/tools/telemetry_ts.py",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": ".work/rust-migration/tools/dispatch-omp.sh",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": "web/util/util.ts",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": "web/store/config.ts",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": "web/modules/text-tool/index.ts",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": "web/modules/image-tool/index.ts",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": "scripts/legacy-batch/bootstrap.ts",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": "scripts/legacy-batch/cli.ts",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": "scripts/legacy-batch/fixtures.ts",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": "scripts/legacy-batch/main.ts",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": "scripts/legacy-batch/runtime.ts",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": "electron/src/modules/image-tool/index.ts",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": "electron/src/modules/image-tool/interface.ts",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": "electron/src/common/queue.ts",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": "electron/preload/index.ts",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": "electron/main/app.ts",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": "electron/main/index.ts",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "scan",
+      "target": "dist-electron/web/assets/main-D6deRXoo.js",
+      "reason": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+    },
+    {
+      "stage": "supply-chain-check",
+      "target": ".",
+      "reason": "stop_budget_exhausted: focused supply-chain check was not run before the gate budget"
+    }
+  ],
+  "coverage": {
+    "schema_version": "mimosa-hook-coverage/v1",
+    "status": "partial",
+    "scope": "hook_observed_diff",
+    "baseline": {
+      "complete": true,
+      "captured_files": 107,
+      "candidate_limit": 5000,
+      "truncated": false,
+      "enumeration_error_count": 0,
+      "snapshot_error_count": 0,
+      "compensated_target_count": 16
+    },
+    "change_tracking": {
+      "touched_observed": 2,
+      "touched_retained": 2,
+      "truncated": false,
+      "bash_mutation": true,
+      "bash_discovered": 77,
+      "bash_discovery_limit": 80,
+      "bash_discovery_truncated": false
+    },
+    "candidates": {
+      "eligible_files": 77,
+      "selected_files": 20,
+      "limit": 20,
+      "truncated": true
+    },
+    "scanning": {
+      "required_files": 18,
+      "scanned_files": 0,
+      "skipped_files": 0,
+      "failed_files": 18,
+      "project_checks_required": 1,
+      "project_checks_completed": 0
+    },
+    "notification": {
+      "eligible_findings": 0,
+      "detailed_findings": 0,
+      "detail_limit": 3,
+      "truncated": false
+    },
+    "reason_counts": {
+      "candidate_limit_exceeded": 1,
+      "baseline_snapshot_unreadable": 6,
+      "scanner_failed": 18,
+      "stop_budget_exhausted": 1,
+      "project_check_failed": 26
+    },
+    "reasons": [
+      {
+        "code": "candidate_limit_exceeded",
+        "stage": "candidate-select",
+        "target": "dist-electron/preload/index.js",
+        "detail": "57 changed reviewable file(s) were not scanned because the limit is 20",
+        "affects_completion": true
+      },
+      {
+        "code": "baseline_snapshot_unreadable",
+        "stage": "baseline-read",
+        "target": "scripts/legacy-batch/bootstrap.ts",
+        "detail": "file is missing from task baseline",
+        "affects_completion": true
+      },
+      {
+        "code": "baseline_snapshot_unreadable",
+        "stage": "baseline-read",
+        "target": "scripts/legacy-batch/cli.ts",
+        "detail": "file is missing from task baseline",
+        "affects_completion": true
+      },
+      {
+        "code": "baseline_snapshot_unreadable",
+        "stage": "baseline-read",
+        "target": "scripts/legacy-batch/fixtures.ts",
+        "detail": "file is missing from task baseline",
+        "affects_completion": true
+      },
+      {
+        "code": "baseline_snapshot_unreadable",
+        "stage": "baseline-read",
+        "target": "scripts/legacy-batch/main.ts",
+        "detail": "file is missing from task baseline",
+        "affects_completion": true
+      },
+      {
+        "code": "baseline_snapshot_unreadable",
+        "stage": "baseline-read",
+        "target": "scripts/legacy-batch/runtime.ts",
+        "detail": "file is missing from task baseline",
+        "affects_completion": true
+      },
+      {
+        "code": "baseline_snapshot_unreadable",
+        "stage": "baseline-read",
+        "target": "dist-electron/web/assets/main-D6deRXoo.js",
+        "detail": "file is missing from task baseline",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/telemetry_ts.py",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/dispatch-omp.sh",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "web/util/util.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "web/store/config.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "web/modules/text-tool/index.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "web/modules/image-tool/index.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "scripts/legacy-batch/bootstrap.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "scripts/legacy-batch/cli.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "scripts/legacy-batch/fixtures.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "scripts/legacy-batch/main.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "scripts/legacy-batch/runtime.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "electron/src/modules/image-tool/index.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "electron/src/modules/image-tool/interface.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "electron/src/common/queue.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "electron/preload/index.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "electron/main/app.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "electron/main/index.ts",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "scanner_failed",
+        "stage": "scan",
+        "target": "dist-electron/web/assets/main-D6deRXoo.js",
+        "detail": "spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "stop_budget_exhausted",
+        "stage": "supply-chain-check",
+        "target": ".",
+        "detail": "focused supply-chain check was not run before the gate budget",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "candidate-select",
+        "target": "dist-electron/preload/index.js",
+        "detail": "candidate_limit_exceeded: 57 changed reviewable file(s) were not scanned because the limit is 20",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "baseline-read",
+        "target": "scripts/legacy-batch/bootstrap.ts",
+        "detail": "baseline_snapshot_unreadable: file is missing from task baseline",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "baseline-read",
+        "target": "scripts/legacy-batch/cli.ts",
+        "detail": "baseline_snapshot_unreadable: file is missing from task baseline",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "baseline-read",
+        "target": "scripts/legacy-batch/fixtures.ts",
+        "detail": "baseline_snapshot_unreadable: file is missing from task baseline",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "baseline-read",
+        "target": "scripts/legacy-batch/main.ts",
+        "detail": "baseline_snapshot_unreadable: file is missing from task baseline",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "baseline-read",
+        "target": "scripts/legacy-batch/runtime.ts",
+        "detail": "baseline_snapshot_unreadable: file is missing from task baseline",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "baseline-read",
+        "target": "dist-electron/web/assets/main-D6deRXoo.js",
+        "detail": "baseline_snapshot_unreadable: file is missing from task baseline",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/telemetry_ts.py",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": ".work/rust-migration/tools/dispatch-omp.sh",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "web/util/util.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "web/store/config.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "web/modules/text-tool/index.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "web/modules/image-tool/index.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "scripts/legacy-batch/bootstrap.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "scripts/legacy-batch/cli.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "scripts/legacy-batch/fixtures.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "scripts/legacy-batch/main.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "scripts/legacy-batch/runtime.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "electron/src/modules/image-tool/index.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "electron/src/modules/image-tool/interface.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "electron/src/common/queue.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "electron/preload/index.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "electron/main/app.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "electron/main/index.ts",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "scan",
+        "target": "dist-electron/web/assets/main-D6deRXoo.js",
+        "detail": "scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+        "affects_completion": true
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "supply-chain-check",
+        "target": ".",
+        "detail": "stop_budget_exhausted: focused supply-chain check was not run before the gate budget",
+        "affects_completion": true
+      }
+    ],
+    "reasons_truncated": false
+  },
+  "generated_at": "2026-12-16T11:12:23.636Z",
+  "session_id": "sess_cd4a18ed-595b-47d3-a639-2d7284f922ec",
+  "target": ".",
+  "revision": "f8de57a9b04885c3619d18843a89bd504b3e585a",
+  "rules_version": "unavailable",
+  "diff_hash": "31d05858e15770a66b09437f3549f6b2e84e90b227cabd1110f87c58da5d1f55",
+  "diff": {
+    "algorithm": "sha256",
+    "changed_file_count": 20,
+    "changed_files": [
+      {
+        "file": ".work/rust-migration/tools/dispatch-omp.sh",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 38
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "8d77d7ea197874f23c0b5bcfa667e290397aab48e928d3c8d8bc6aa6f89699f4"
+      },
+      {
+        "file": ".work/rust-migration/tools/telemetry_ts.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 54
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "a59ceafe68706149512cfd40a1b4dcc2fcb998dd9450c373f9392e000001850d"
+      },
+      {
+        "file": "dist-electron/package.json",
+        "ranges": [
+          {
+            "start": 4,
+            "end": 4
+          },
+          {
+            "start": 22,
+            "end": 23
+          }
+        ],
+        "before_hash": "f69f4fa7eb48cfbc89fe6d42004e993bacb951efdcfad96a93bfde5298c21115",
+        "after_hash": "488a80c7cff90a25c7e7c7029065df7999fd2b42f8d5ec207e8bf30b46785b60"
+      },
+      {
+        "file": "dist-electron/web/assets/main-D6deRXoo.js",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 97
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "87229bc4615d91b72e0bec6809fad06d626d86479f1ce042d6b6170f90e2b461"
+      },
+      {
+        "file": "electron/main/app.ts",
+        "ranges": [
+          {
+            "start": 12,
+            "end": 13
+          },
+          {
+            "start": 32,
+            "end": 33
+          },
+          {
+            "start": 90,
+            "end": 95
+          },
+          {
+            "start": 99,
+            "end": 110
+          },
+          {
+            "start": 173,
+            "end": 177
+          }
+        ],
+        "before_hash": "ad1d908c89da39ef5c2e86240e24393c615cbc9770cd0422638f107640df53a5",
+        "after_hash": "976c79e729b3b1b983bc7536714326e8c8eb02ec3f4ba4240265179e4691aebb"
+      },
+      {
+        "file": "electron/main/index.ts",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 3
+          },
+          {
+            "start": 35,
+            "end": 46
+          }
+        ],
+        "before_hash": "9ab382b167bbd83ff33ff7ef37745c6250c41623f60b8660ebf5351127ac45b3",
+        "after_hash": "bc72078e8bd463e6543b49e37530e4e2834f5315056d59c64e9b3ea0395dc3cd"
+      },
+      {
+        "file": "electron/preload/index.ts",
+        "ranges": [
+          {
+            "start": 41,
+            "end": 47
+          }
+        ],
+        "before_hash": "0d93d8899d7d9df68b6197a8ee0c1b31109cff2083ebac8c55820b4abc43ec6a",
+        "after_hash": "26e09cbbaec162ac1c7a1714e57b3580cc29ef6e5d7e5123cdfd8cb3a28b1187"
+      },
+      {
+        "file": "electron/src/common/queue.ts",
+        "ranges": [
+          {
+            "start": 2,
+            "end": 2
+          },
+          {
+            "start": 14,
+            "end": 15
+          }
+        ],
+        "before_hash": "ea59d5294fdfef996b310223aac0fca2108f9ce0ed19d9983a1d5c4ba4887acc",
+        "after_hash": "af03d2778a0ba165d128e13b9bad8736b9355a637e5b4eca9ebf9126408f8377"
+      },
+      {
+        "file": "electron/src/modules/image-tool/index.ts",
+        "ranges": [
+          {
+            "start": 6,
+            "end": 6
+          },
+          {
+            "start": 21,
+            "end": 22
+          },
+          {
+            "start": 66,
+            "end": 72
+          },
+          {
+            "start": 182,
+            "end": 229
+          },
+          {
+            "start": 309,
+            "end": 310
+          },
+          {
+            "start": 362,
+            "end": 362
+          },
+          {
+            "start": 378,
+            "end": 388
+          },
+          {
+            "start": 418,
+            "end": 426
+          },
+          {
+            "start": 508,
+            "end": 508
+          },
+          {
+            "start": 516,
+            "end": 519
+          }
+        ],
+        "before_hash": "f3102ec653728a64f518331990ceddd82055d8b29964c876c8bac4667acf8ee7",
+        "after_hash": "d955d583b8f400b6a49c3b8347ab23e2d2b311aa3220b0c6960aa460a7522f7b"
+      },
+      {
+        "file": "electron/src/modules/image-tool/interface.ts",
+        "ranges": [
+          {
+            "start": 2,
+            "end": 2
+          },
+          {
+            "start": 196,
+            "end": 197
+          }
+        ],
+        "before_hash": "28a6730305d0725109c3fb905e9d01b703bfdec1d42b02ad795da8049f1a38fc",
+        "after_hash": "49d75916b6cde0d797d8e582b01961370a1191aa13cd798e34a836470a58a56d"
+      },
+      {
+        "file": "package.json",
+        "ranges": [
+          {
+            "start": 22,
+            "end": 23
+          }
+        ],
+        "before_hash": "aff2479d34bb4bbead24e0cbd06b12c2dd80868fb2a2de24003b0c8b495cbce6",
+        "after_hash": "1a26199330b9c38b595e8f06a68109e87d39fed2b60fd00c02fa21de048918cf"
+      },
+      {
+        "file": "scripts/legacy-batch/bootstrap.ts",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 68
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "12607e70d8a57d8a6336a74631d3d346078938e0088d58b8c2a1138ee06551a3"
+      },
+      {
+        "file": "scripts/legacy-batch/cli.ts",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 82
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "d7a89061296ac20f777237f7147e50b91ffca96681454ec5b0677f319e1a5fec"
+      },
+      {
+        "file": "scripts/legacy-batch/fixtures.ts",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 341
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "e2863b6470c4065d9c014d02ba923345a1fa527799851a125f0126f8062b8624"
+      },
+      {
+        "file": "scripts/legacy-batch/main.ts",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 167
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "d3662d355e9924fe8810eeff84968e7f88870fa388eecb05cb896b8fef1d1a25"
+      },
+      {
+        "file": "scripts/legacy-batch/runtime.ts",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 98
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "7e437c44bd2c08e172c7752b85999698adf1e200a62cdd2472eaff287db33aa1"
+      },
+      {
+        "file": "web/modules/image-tool/index.ts",
+        "ranges": [
+          {
+            "start": 12,
+            "end": 14
+          },
+          {
+            "start": 30,
+            "end": 33
+          },
+          {
+            "start": 37,
+            "end": 37
+          },
+          {
+            "start": 41,
+            "end": 41
+          },
+          {
+            "start": 45,
+            "end": 45
+          },
+          {
+            "start": 49,
+            "end": 49
+          },
+          {
+            "start": 53,
+            "end": 53
+          },
+          {
+            "start": 104,
+            "end": 120
+          },
+          {
+            "start": 124,
+            "end": 128
+          }
+        ],
+        "before_hash": "bb59ae9b235b2bf28655d372037269fea88193cc8c183761fee119d5e1691b8e",
+        "after_hash": "c6361d2df5ba957dd8c7acd73161f72d5f47f356d774a5bd6b42cdaec98e3c79"
+      },
+      {
+        "file": "web/modules/text-tool/index.ts",
+        "ranges": [
+          {
+            "start": 251,
+            "end": 265
+          },
+          {
+            "start": 281,
+            "end": 282
+          }
+        ],
+        "before_hash": "671cf55081a09dbc3327fba3be4a5bfc1cbe2c9775e18882a0711e522faef798",
+        "after_hash": "820166f82f623dd8f9cca9e731dc296e63b6ee06fdbcc28dee0f7072ebfb1a3b"
+      },
+      {
+        "file": "web/store/config.ts",
+        "ranges": [
+          {
+            "start": 9,
+            "end": 11
+          },
+          {
+            "start": 106,
+            "end": 107
+          }
+        ],
+        "before_hash": "ac74e635a1d5030934926c5f3120dcc0edb6a0363471bf8e5f8f2f97654448b5",
+        "after_hash": "510cdf43d824a95fb303bc975afd01371b24906aa1528a216815b185e4504f47"
+      },
+      {
+        "file": "web/util/util.ts",
+        "ranges": [
+          {
+            "start": 98,
+            "end": 100
+          },
+          {
+            "start": 115,
+            "end": 118
+          },
+          {
+            "start": 130,
+            "end": 135
+          }
+        ],
+        "before_hash": "fe6450796b14c1537487b04bcf1cd0208de5bebb3f72893284b1efa1ad4f617d",
+        "after_hash": "736e8ce54c3b069cd23ab6623de2c58751eaebcaa99e27ca643e1a71922fe10f"
+      }
+    ]
+  },
+  "timing": {
+    "started_at": "2026-12-16T11:12:19.979Z",
+    "completed_at": "2026-12-16T11:12:23.636Z",
+    "duration_ms": 3657,
+    "measurement": "hook_wall_clock"
+  },
+  "tokens": {
+    "input": 0,
+    "output": 0,
+    "total": 0,
+    "model_calls": 0,
+    "measurement": "known-zero"
+  },
+  "telemetry": {
+    "schemaVersion": "mimosa-gate-telemetry/v1",
+    "profile": "gate",
+    "operation": "Stop",
+    "outcome": "partial/INCONCLUSIVE",
+    "latencyMs": 3657,
+    "peakMemoryBytes": 115965952,
+    "memoryMeasurement": "max-observed-process-rss",
+    "scannedFiles": 0,
+    "cache": {
+      "hits": 0,
+      "misses": 0,
+      "measurement": "not-applicable"
+    },
+    "denyCount": 0,
+    "tokens": {
+      "input": 0,
+      "output": 0,
+      "total": 0,
+      "modelCalls": 0,
+      "measurement": "known-zero"
+    }
+  },
+  "finding_count": 0,
+  "rewake_finding_count": 0,
+  "evidence_boundary": {
+    "scan": "candidate",
+    "static_fix_verification": "observed_static_only",
+    "runtime_verification": "not_performed"
+  },
+  "finding_events": [],
+  "findings": [],
+  "artifacts": {
+    "immutable_report": ".mimosa/reports/task-review-sess_cd4a18ed-595b-47d3-a639-2d7284f922ec-20261216T111223636Z-43667-c65d33670f53.json",
+    "latest_report": ".mimosa/reports/task-review-sess_cd4a18ed-595b-47d3-a639-2d7284f922ec.json",
+    "history_summary": ".mimosa/history/run-20261216T111223636Z-43667-c65d33670f53.json"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "mimosa-finding-ledger-batch/v1",
+  "batchId": "posttooluse-aa6a35cd76f6626b76ad0f36af79de0f",
+  "runId": null,
+  "runStatus": "completed",
+  "coverage": {
+    "status": "complete",
+    "reasons": []
+  },
+  "source": {
+    "component": "zcode-hook",
+    "operationId": "PostToolUse"
+  },
+  "revision": null,
+  "diffHash": null,
+  "rulesVersion": null,
+  "sessionHash": "4cea08b761f62e48ab454c51ff14db25cfc13cd49dc2906a064c5c7cb4d72d67",
+  "reportRef": null,
+  "events": [
+    {
+      "eventId": "hook-38d57a99a673b57efc83c77fe790efc0",
+      "findingId": "mimosa-62d640d7ac051fb351f7e4fd",
+      "type": "static_fix_verified",
+      "at": "2026-12-16T20:21:43.018Z",
+      "identity": {
+        "projectRelativeFile": ".work/rust-migration/probes/measure-probe/main.js",
+        "ruleId": "security",
+        "codeEvidenceHash": "3bb44b5510339efe7082b2f0ab97119f86371e51dd9dd4423eb49d8a67185514",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 42,
+      "endLine": 42,
+      "reasonCode": "static_rescan_passed",
+      "reportedToAgent": false,
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "observed",
+        "producer": "deterministic",
+        "evidenceHash": "3bb44b5510339efe7082b2f0ab97119f86371e51dd9dd4423eb49d8a67185514"
+      },
+      "sequence": 0
+    },
+    {
+      "eventId": "hook-bfc8764d9d395ffc38f56fdeb788b89b",
+      "findingId": "mimosa-b3b520f16da80106cdf60de9",
+      "type": "static_fix_verified",
+      "at": "2026-12-16T20:21:43.018Z",
+      "identity": {
+        "projectRelativeFile": ".work/rust-migration/probes/measure-probe/main.js",
+        "ruleId": "security",
+        "codeEvidenceHash": "3f13d892eba922e0bbe9509e4c9c556a0481f7ce13c3547913e238ee0e8ecb8c",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 46,
+      "endLine": 46,
+      "reasonCode": "static_rescan_passed",
+      "reportedToAgent": false,
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "observed",
+        "producer": "deterministic",
+        "evidenceHash": "3f13d892eba922e0bbe9509e4c9c556a0481f7ce13c3547913e238ee0e8ecb8c"
+      },
+      "sequence": 1
+    }
+  ],
+  "observedFindingIds": [],
+  "verifiedFiles": [],
+  "recordedAt": "2026-12-16T20:21:43.258Z"
+}

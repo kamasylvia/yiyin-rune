@@ -1,0 +1,30 @@
+[package]
+name = "framing-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+thiserror.workspace = true
+indexmap.workspace = true
+serde_json.workspace = true
+kamadak-exif.workspace = true
+yiyin-platform.workspace = true
+ttf-parser.workspace = true
+rustybuzz.workspace = true
+tiny-skia.workspace = true
+resvg.workspace = true
+png.workspace = true
+unicode-script.workspace = true
+unicode-general-category.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+
+[lints]
+workspace = true
+
+# kamadak-exif 的库名是 exif（代码里写的是 `use exif::…`），cargo-machete 按包名
+# `kamadak_exif` 搜索源码会误报未使用，这里显式忽略。
+[package.metadata.cargo-machete]
+ignored = ["kamadak-exif"]

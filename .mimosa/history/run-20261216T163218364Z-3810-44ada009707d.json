@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "mimosa-finding-history/v1",
+  "runId": "20261216T163218364Z-3810-44ada009707d",
+  "runStatus": "inconclusive",
+  "errors": [
+    "bash-discovery:.work/rust-migration/census-src/common/modules/exif-format/nikon.ts: bash_discovery_incomplete: project enumeration exceeded 5000 reviewable files",
+    "baseline:.: baseline_partial: baseline capture had enumeration or snapshot errors",
+    "scan:.work/rust-migration/tools/review-t3.sh: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/run-legacy-job.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/protected-files.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/cov-summary.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/compare-exif.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/review-t4.sh: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/compare-geometry.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/gates.sh: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/selftest-fake-cli.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/selftest-compare.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/review-tail.sh: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/review-t5.sh: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/compare-summary.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/review-t6.sh: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/review-t7.sh: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/review-t8.sh: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/make-exif-matrix.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT"
+  ],
+  "target": ".",
+  "revision": "f8de57a9b04885c3619d18843a89bd504b3e585a",
+  "diffHash": "049b142b3f9140b628cc65ae642f7ce29c9c9d421c6fc647c7875751cda9117f",
+  "rulesVersion": "unavailable",
+  "recordedAt": "2026-12-16T16:32:18.364Z",
+  "timing": {
+    "startedAt": "2026-12-16T16:31:50.752Z",
+    "completedAt": "2026-12-16T16:32:18.364Z",
+    "durationMs": 27612
+  },
+  "tokens": {
+    "input": 0,
+    "output": 0,
+    "total": 0,
+    "modelCalls": 0,
+    "measurement": "known-zero"
+  },
+  "findings": {
+    "total": 0,
+    "bySeverity": {},
+    "byStatus": {}
+  },
+  "coverage": {
+    "status": "partial",
+    "reasonCounts": {
+      "bash_discovery_incomplete": 1,
+      "baseline_partial": 1,
+      "scanner_failed": 17,
+      "project_check_failed": 19
+    }
+  },
+  "evidenceBoundary": "static_only",
+  "immutableReport": ".mimosa/reports/task-review-sess_cd4a18ed-595b-47d3-a639-2d7284f922ec-20261216T163218364Z-3810-44ada009707d.json"
+}

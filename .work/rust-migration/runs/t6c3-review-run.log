@@ -1,0 +1,209 @@
+toolchain: cargo 1.100.1 (3acc79c0c 2026-11-05) | active: 1.100.1-aarch64-apple-darwin (overridden by '/Volumes/UNITEK/Documents/Development/yiyin/rust-toolchain.toml')
+BUILD_LOCKED EXIT=0
+NEXTEST EXIT=0
+TEST_DOC EXIT=0
+CLIPPY EXIT=0
+FMT EXIT=0
+DENY EXIT=0
+MACHETE EXIT=0
+== 分支覆盖率 ==
+COV_EXIT=0
+== /crates/yiyin-core/src/text/raster/ ==
+  canvas.rs                                分支   12/12    行  139/149 
+  gamma.rs                                 分支   14/14    行  168/168 
+  glyph.rs                                 分支   20/22    行  246/248 
+  glyph/bold.rs                            分支   24/26    行  385/392 
+  glyph/fallback.rs                        分支    4/4     行   75/75  
+  icon.rs                                  分支  122/122   行  340/340 
+  mod.rs                                   分支    0/0     行   39/46  
+TOTAL /crates/yiyin-core/src/text/raster/ 分支 196/200 = 98.00%
+== /crates/yiyin-platform/src/ ==
+  macos.rs                                 分支   30/34    行  312/326 
+  macos_pingfang.rs                        分支   13/20    行   57/71  
+TOTAL /crates/yiyin-platform/src/ 分支 43/54 = 79.63%
+WORKSPACE branches 96.95% lines 93.47% functions 91.09%
+== release 构建（对照用）==
+BUILD_RELEASE EXIT=0
+== 根 Cargo.toml：不许变 ==
+ROOT_CARGO_SAME_EXIT=0（0 相同）
+== Cargo.lock：不许变 ==
+CARGO_LOCK_SAME_EXIT=0（0 相同）
+== 三个对照测试不许有「配置不存在就跳过」 ==
+STRICT_geometry_parity.rs_EXIT=0（0 表示没有跳过分支）
+STRICT_text_geometry_parity.rs_EXIT=0（0 表示没有跳过分支）
+STRICT_text_raster_parity.rs_EXIT=0（0 表示没有跳过分支）
+bold.rs 行数：532（要求 ≤ 600）
+描边顺序的测试名：1 处（要求 ≥ 1）；旧的 bold_stroke_runs_in_unskewed_space 还有 0 处（要求 0）
+超过 600 行的 .rs 文件数：0（要求 0）
+== crate 内的三个对照测试：各自单独再跑一遍并显示输出，确认没有走跳过分支 ==
+MEASURE_PARITY_EXIT=0
+5:        PASS [  18.299s] (1/1) yiyin-core::measure_parity measure_matches_golden
+9:    比较了 537 对：宽度逐位相同 537，其中不走系统回退的 510 对里逐位相同 510；系统回退 27 对宽度最大差 0.000e0；墨迹框最大差（非合成粗体 6.104e-5，合成粗体 228 对 1.878e-1）
+16:     Summary [  18.451s] 1 test run: 1 passed, 186 skipped
+TEXT_GEOMETRY_PARITY_EXIT=0
+7:        PASS [ 163.620s] (1/1) yiyin-core::text_geometry_parity text_geometry_parity
+12:    比较了 205 个夹具、353 个图层、1737 段：段全等 1730/1737（逐位精确 1730），图层全等 351/353（逐位精确 351）
+28:     Summary [ 163.620s] 1 test run: 1 passed (1 slow), 186 skipped
+TEXT_RASTER_PARITY_EXIT=0
+9:        PASS [ 241.040s] (1/1) yiyin-core::text_raster_parity text_raster_parity
+14:    比较了 205 个夹具、353 个图层：PingFang 纯文字 168 层（IoU 最低 1.0000，平均差最大 0.000，逐像素全同 168）；含合成粗体 15 层（IoU 最低 0.9499，平均差最大 6.902，逐像素全同 0）；含图标 153 层（IoU 最低 0.9879，平均差最大 0.759，逐像素全同 39）；混合 16 层（图标区 IoU 最低 0.9978，平均差最大 0.311；文字区 IoU 最低 0.9670，平均差最大 4.025）
+22:     Summary [ 241.041s] 1 test run: 1 passed (1 slow), 186 skipped
+== 独立对照：yiyin-cli render-text 之后逐夹具比较九个用例的全部夹具（四类各按容差；带 T6b 的已知偏差登记表）==
+TEXT_COMPARE 夹具 52/52 通过（逐夹具结果在 /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T6c3-raster/text-compare.summary）
+夹具 52/52 通过；图层 95 层，其中 95 层达标、94 层尺寸全等
+分段 440/447 全等（98.43%）；最小 IoU 0.8258；最大 MAD 12.18；分段最大 xy 偏差 0.9281
+  [bold] 15 层：15 层达标，0 层逐像素全同；最小 IoU 0.9499；最大 MAD 6.902（按非零面积归一 15.817）；颜色预乘 MAD 最大 15.817，两侧都不透明处最大差 0
+  [icon] 26 层：26 层达标，8 层逐像素全同；最小 IoU 0.9965；最大 MAD 0.171（按非零面积归一 0.681）；颜色预乘 MAD 最大 0.648，两侧都不透明处最大差 0
+  [mixed] 16 层：16 层达标，0 层逐像素全同；最小 IoU 0.9791；最大 MAD 3.399（按非零面积归一 9.303）；分区：图标区最小 IoU 0.9978、最大 MAD 0.311；文字区最小 IoU 0.9670、最大 MAD 4.025；颜色预乘 MAD 最大 9.303，两侧都不透明处最大差 0
+  [text] 37 层：37 层达标，37 层逐像素全同；最小 IoU 1.0000；最大 MAD 0.000（按非零面积归一 0.000）；颜色预乘 MAD 最大 0.061，两侧都不透明处最大差 0
+  [known] 1 层：登记了已知偏差，不计入判定；1 层没崩（整层交并比达到要求值），最低交并比 0.8258
+== 输出与第一轮逐字节相同（清单 runs/T6c-raster/render-output.sha256，147 个文件）==
+BYTE_IDENTITY_NOT_OK=0（0 表示全部相同）；核了 147 个文件
+== Q14：text-geometry 在 default/sony_a7m4_square 上的耗时（新进程 5 次取中位数）==
+五次秒数：0.020，0.020，0.020，0.020，0.020
+TEXT_GEOMETRY_MEDIAN=0.020（要求 < 1.000）
+== 改动范围 ==
+PROTECTED_CHECK PASS（受保护文件 896 个）
+PROTECTED_EXIT=0
+-- 根 Cargo.toml 相对派遣前的差异（0 相同，1 有差异，2 找不到快照）--
+ROOT_CARGO_DIFF_EXIT=0
+ M .gitignore
+ M electron/main/app.ts
+ M electron/main/index.ts
+ M electron/preload/index.ts
+ M electron/src/common/queue.ts
+ M electron/src/modules/image-tool/index.ts
+ M electron/src/modules/image-tool/interface.ts
+ M package.json
+ M web/main/app.svelte
+ M web/modules/image-tool/index.ts
+ M web/modules/text-tool/index.ts
+ M web/store/config.ts
+ M web/util/util.ts
+?? .github/workflows/rust.yml
+?? .mimosa/
+?? .ohmyrust/
+?? .work/
+?? .zcode/
+?? Cargo.lock
+?? Cargo.toml
+?? clippy.toml
+?? crates/
+?? deny.toml
+?? probes/
+?? rust-toolchain.toml
+?? rust/
+?? rustfmt.toml
+?? scripts/legacy-batch/
+== 报告与产物是否在盘上 ==
+HAVE tasks/T6c3/omp-report.md (86 行)
+== 行数上限 ==
+   18637 total
+     559 crates/yiyin-platform/src/macos.rs
+     546 crates/yiyin-core/tests/text_geometry_parity.rs
+     532 crates/yiyin-core/src/text/raster/glyph/bold.rs
+     493 crates/yiyin-core/src/font/resolve.rs
+     477 crates/yiyin-core/src/text/raster/icon.rs
+     449 crates/yiyin-core/tests/text_segment_units.rs
+     441 crates/yiyin-core/src/text/word.rs
+== 生产代码里的 unwrap / expect（供人工辨认，doctest 里的算合法）==
+crates/yiyin-core/src/text/icon.rs:256:        assert_eq!(svg_natural_size(&content).unwrap(), (3.0, 4.0));
+crates/yiyin-core/src/text/icon.rs:334:            svg_natural_size("<svg width=\"50%\" height=\"20\" viewBox=\"0 0 90 45\"/>").unwrap(),
+crates/yiyin-core/src/text/icon.rs:338:            svg_natural_size("<svg width=\"10\" height=\"bogus\" viewBox=\"0,0,30,15\"/>").unwrap(),
+crates/yiyin-core/src/text/icon.rs:342:            svg_natural_size("<svg width='7' height='8'/>").unwrap(),
+crates/yiyin-core/src/text/icon.rs:346:            svg_natural_size("<svg width=7 height=8 >").unwrap(),
+crates/yiyin-core/src/text/shape.rs:169:            .expect("Helvetica 是系统字体");
+crates/yiyin-core/src/text/shape.rs:179:            .expect("内置字体");
+crates/yiyin-core/src/text/raster/icon_tests.rs:6:        parse_aspect_ratio(None).unwrap(),
+crates/yiyin-core/src/text/raster/icon_tests.rs:10:        parse_aspect_ratio(Some("  xMidYMid   meet ")).unwrap(),
+crates/yiyin-core/src/text/raster/icon_tests.rs:14:        parse_aspect_ratio(Some("none")).unwrap(),
+crates/yiyin-core/src/text/raster/icon_tests.rs:22:        parse_view_box("0, 0, 10, 20").unwrap(),
+crates/yiyin-core/src/text/raster/icon_tests.rs:42:        find_root_tag("<svg width=\"4\" data-note=\"a>b\" height=\"2\"><rect/></svg>").un
+crates/yiyin-core/src/text/raster/icon_tests.rs:53:    let (bs, be) = find_root_tag(bool_source).unwrap();
+crates/yiyin-core/src/text/raster/icon_tests.rs:59:    let (self_start, self_end) = find_root_tag(self_closing_source).unwrap();
+crates/yiyin-core/src/text/raster/icon_tests.rs:74:    let patch = render_icon(svg, 1.5, 2.25, 4.0, 2.0).unwrap();
+crates/yiyin-core/src/text/raster/icon_tests.rs:87:    let integer = render_icon(svg, 3.0, 4.0, 4.0, 2.0).unwrap();
+crates/yiyin-core/src/text/raster/icon_tests.rs:98:    let none_patch = render_icon(none_svg, 0.0, 0.0, 4.0, 2.0).unwrap();
+crates/yiyin-core/src/text/raster/icon_tests.rs:118:    let patch = render_icon(self_closing, 0.0, 0.0, 2.0, 1.0).unwrap();
+crates/yiyin-core/src/text/raster/icon_tests.rs:122:    let quoted_patch = render_icon(single_quoted, 0.0, 0.0, 4.0, 2.0).unwrap();
+crates/yiyin-core/src/text/raster/glyph.rs:300:        let mut canvas = Canvas::new(80, 40).expect("画布");
+crates/yiyin-core/src/text/raster/glyph.rs:302:        draw_text_segment(&mut cache, &book, &both, &mut canvas).expect("合成粗体加斜体可画");
+crates/yiyin-core/src/text/raster/glyph.rs:311:        draw_text_segment(&mut cache, &book, &both, &mut canvas).expect("缓存命中可画");
+crates/yiyin-core/src/text/raster/glyph.rs:318:        let mut canvas = Canvas::new(2, 2).expect("画布");
+crates/yiyin-core/src/text/raster/glyph.rs:332:        let table = gamma::table(0).expect("表");
+crates/yiyin-core/src/text/raster/glyph.rs:350:            .expect("空字面仍可选中")
+crates/yiyin-core/src/text/raster/gamma.rs:206:            let values = table(k).expect("八档存在");
+crates/yiyin-core/src/text/raster/gamma.rs:230:        let short = parse_color("#f0a").expect("三位");
+crates/yiyin-core/src/text/raster/gamma.rs:232:        let long = parse_color("#FFCC00").expect("六位");
+crates/yiyin-core/src/text/raster/gamma.rs:234:        let alpha = parse_color("rgba(255, 255, 255, 0.5)").expect("rgba");
+crates/yiyin-core/src/text/raster/gamma.rs:239:        let transparent = parse_color("rgba(0, 0, 0, 0)").expect("透明");
+crates/yiyin-core/src/text/raster/gamma.rs:241:        let opaque = parse_color("rgba(0, 0, 0, 1)").expect("不透明");
+crates/yiyin-core/src/text/raster/canvas.rs:183:        let mut canvas = Canvas::new(2, 2).unwrap();
+crates/yiyin-core/src/text/raster/canvas.rs:194:        let mut outside = Canvas::new(2, 2).unwrap();
+crates/yiyin-core/src/text/raster/canvas.rs:216:        let png = encode_png(2, 1, &[1, 2, 3, 4, 5, 6, 7, 8]).unwrap();
+crates/yiyin-core/src/text/raster/glyph/fallback.rs:67:            .expect("内置字体")
+crates/yiyin-core/src/text/raster/glyph/fallback.rs:76:        let parsed = face.parsed().expect("可解析");
+crates/yiyin-core/src/text/raster/glyph/fallback.rs:77:        let glyph_m = parsed.glyph_index('m').expect("m 有字形").0;
+crates/yiyin-core/src/text/raster/glyph/fallback.rs:78:        let glyph_space = parsed.glyph_index(' ').expect("空格有字形").0;
+crates/yiyin-core/src/text/raster/glyph/fallback.rs:83:        let plain_mask = mask(&face, glyph_m, 20.0, plain, 0.0, 0.0).expect("直体掩码");
+crates/yiyin-core/src/text/raster/glyph/fallback.rs:89:        let bold_mask = mask(&face, glyph_m, 20.0, bold, 0.25, 0.0).expect("合成粗体掩码");
+crates/yiyin-core/src/text/raster/glyph/fallback.rs:95:        let skew_mask = mask(&face, glyph_m, 20.0, skewed, 0.0, 0.0).expect("错切掩码");
+crates/yiyin-core/src/text/raster/glyph/bold.rs:229:        let path = path_from_commands(&commands).expect("应能建成路径");
+crates/yiyin-core/src/text/raster/glyph/bold.rs:285:        let plain = mask_from_commands(&commands, 20.0, 0.0, 0.0).expect("直体应有掩码");
+crates/yiyin-core/src/text/raster/glyph/bold.rs:288:        let skewed = mask_from_commands(&skewed_cmds, 20.0, 0.25, 0.0).expect("错切应有掩码");
+crates/yiyin-core/src/text/raster/glyph/bold.rs:363:        let upright_path = path_from_commands(&upright).expect("直体轮廓");
+crates/yiyin-core/src/text/raster/glyph/bold.rs:364:        let skewed_path = path_from_commands(&skewed).expect("斜体轮廓");
+crates/yiyin-core/src/text/raster/glyph/bold.rs:367:            .expect("变换后有效")
+crates/yiyin-core/src/text/raster/glyph/bold.rs:378:        let (_, stroke_path) = bold_paths(&skewed, size).expect("错切粗体路径");
+crates/yiyin-core/src/text/raster/glyph/bold.rs:379:        let skewed_path = path_from_commands(&skewed).expect("斜体轮廓");
+crates/yiyin-core/src/text/raster/glyph/bold.rs:382:            .expect("斜体直接描边")
+crates/yiyin-core/src/text/raster/glyph/bold.rs:387:        let upright_path = path_from_commands(&upright).expect("直体轮廓");
+crates/yiyin-core/src/text/raster/glyph/bold.rs:390:            .expect("直体描边")
+crates/yiyin-core/src/text/raster/glyph/bold.rs:392:            .expect("乘错切")
+crates/yiyin-core/src/text/raster/glyph/bold.rs:405:        let (_, stroke_path) = bold_paths(&upright, size).expect("直体粗体路径");
+crates/yiyin-core/src/text/raster/glyph/bold.rs:406:        let upright_path = path_from_commands(&upright).expect("直体轮廓");
+crates/yiyin-core/src/text/raster/glyph/bold.rs:409:            .expect("直体描边")
+crates/yiyin-core/src/text/raster/glyph/bold.rs:431:            .expect("内置 FrederickatheGreat 字体")
+crates/yiyin-core/src/text/raster/glyph/bold.rs:446:            let parsed = face.parsed().expect("FrederickatheGreat 可解析");
+crates/yiyin-core/src/text/raster/glyph/bold.rs:447:            let gid = parsed.glyph_index(ch).expect("字形存在").0;
+crates/yiyin-core/src/text/raster/glyph/bold.rs:449:                GlyphFont::new(FontSource::Data(face.data.as_slice()), size).expect("创建平
+crates/yiyin-core/src/text/raster/glyph/bold.rs:450:            let commands = font.outline(gid, 0.25).expect("取斜体轮廓");
+crates/yiyin-core/src/text/raster/glyph/bold.rs:451:            let italic_bounds = path_from_commands(&commands).expect("斜体路径").bounds();
+crates/yiyin-core/src/text/raster/glyph/bold.rs:452:            let (fill, stroke) = bold_paths(&commands, size as f32).expect("合成粗体路径");
+crates/yiyin-core/src/text/raster/glyph/bold.rs:490:        let dot = builder.finish().expect("退化点路径");
+crates/yiyin-core/src/text/raster/glyph/bold.rs:500:        let line_path = path_from_commands(&horizontal).expect("水平线路径");
+crates/yiyin-core/src/font/sfnt.rs:137:        let count = u16::try_from(tags.len()).expect("测试标签数不超过 u16");
+crates/yiyin-core/src/font/sfnt.rs:161:        let count = u16::try_from(tags.len()).expect("测试标签数不超过 u16");
+crates/yiyin-core/src/font/sfnt.rs:180:        .expect("有可用表");
+crates/yiyin-core/src/font/glyph.rs:166:            .expect("内置字体");
+crates/yiyin-core/src/font/glyph.rs:167:        let parsed = face.parsed().expect("内置字体可解析");
+crates/yiyin-core/src/font/glyph.rs:168:        let m = parsed.glyph_index('m').expect("m 有字形").0;
+crates/yiyin-core/src/font/glyph.rs:207:        let space = parsed.glyph_index(' ').expect("空格有字形").0;
+crates/yiyin-core/src/font/book_tests.rs:37:    let bytes = fs::read(font_dir().join("FrederickatheGreat.ttf")).expect("读字体");
+crates/yiyin-core/src/font/book_tests.rs:71:        .expect("添加自定义字体");
+crates/yiyin-core/src/font/book_tests.rs:84:    let bytes = fs::read(font_dir().join("FrederickatheGreat.ttf")).expect("读字体");
+crates/yiyin-core/src/font/book_tests.rs:105:        .expect("粗体选中");
+crates/yiyin-core/src/font/book_tests.rs:110:        .expect("粗体选中");
+crates/yiyin-core/src/font/book_tests.rs:114:    let bytes = fs::read(font_dir().join("FrederickatheGreat.ttf")).expect("读字体");
+crates/yiyin-core/src/font/book_tests.rs:121:            .expect("回落")
+crates/yiyin-core/src/font/book_tests.rs:131:            .expect("选最重")
+crates/yiyin-core/src/font/book_tests.rs:143:    let regular = book.fallback_face("Menlo-Regular", "Menlo").expect("Menlo");
+crates/yiyin-core/src/font/book_tests.rs:144:    let regular_again = book.fallback_face("Menlo-Regular", "Menlo").expect("Menlo");
+crates/yiyin-core/src/font/book_tests.rs:150:        .expect("Menlo Bold");
+crates/yiyin-core/src/font/book_tests.rs:155:        .expect("Menlo Italic");
+crates/yiyin-core/src/font/book_tests.rs:165:            .expect("系统字体");
+crates/yiyin-core/src/font/book_tests.rs:185:        .expect("插入空数据")
+crates/yiyin-core/src/font/book_tests.rs:196:        let _guard = book.fallback.lock().expect("锁可用");
+crates/yiyin-platform/src/macos_tests.rs:60:    let tables = font_tables("Menlo-Regular").expect("Menlo 是系统字体");
+crates/yiyin-platform/src/macos_tests.rs:68:    let menlo = fallback_font("PingFangSC-Regular", "ℤ").expect("ℤ 有系统回退");
+crates/yiyin-platform/src/macos_tests.rs:73:    let korean = fallback_font("PingFangSC-Semibold", "한").expect("한 有系统回退");
+crates/yiyin-platform/src/macos_tests.rs:78:    let emoji = fallback_font("PingFangSC-Regular", "\u{1F600}").expect("emoji 回退");
+crates/yiyin-platform/src/macos_tests.rs:90:        .expect("PingFang SC 应可建字体");
+crates/yiyin-platform/src/macos_tests.rs:102:        let plain = font.outline(gid, 0.0).expect("直体轮廓");
+crates/yiyin-platform/src/macos_tests.rs:103:        let skewed = font.outline(gid, 0.25).expect("斜体轮廓");
+crates/yiyin-platform/src/macos_tests.rs:136:            .expect("PingFang SC 应可建字体");
+crates/yiyin-platform/src/macos_tests.rs:146:                        &via_descriptor.outline(gid, skew).expect("描述符轮廓"),
+crates/yiyin-platform/src/macos_tests.rs:147:                        &via_name.outline(gid, skew).expect("按名轮廓"),
+crates/yiyin-platform/src/macos_tests.rs:177:        .expect("缺面时落到系统替补");
+REVIEW_DONE
+review-t6c3.sh exit=0

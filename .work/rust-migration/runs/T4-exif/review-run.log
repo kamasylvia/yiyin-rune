@@ -1,0 +1,378 @@
+toolchain: cargo 1.100.1 (3acc79c0c 2026-11-05) | active: 1.100.1-aarch64-apple-darwin (overridden by '/Volumes/UNITEK/Documents/Development/yiyin/rust-toolchain.toml')
+   Compiling yiyin-core v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core)
+   Compiling yiyin-cli v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1m 24s
+BUILD_LOCKED EXIT=0
+   Compiling yiyin-core v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core)
+   Compiling yiyin-cli v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-cli)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1m 21s
+────────────
+ Nextest run ID 7a74f8fe-1c87-4cc3-9eb5-2353e4b2f83b with nextest profile: default
+    Starting 41 tests across 12 binaries
+        PASS [   0.290s] ( 1/41) yiyin-core::config_coerce from_value_defaults_and_fallbacks
+        PASS [   0.290s] ( 2/41) yiyin-core::exif_enum_names enum_names_match_exiftool
+        PASS [   0.290s] ( 3/41) yiyin-core::config_basic default_config_matches_legacy_shape
+        PASS [   0.290s] ( 4/41) yiyin-core::config_coerce from_value_numeric_coercion_and_output_format
+        PASS [   0.290s] ( 5/41) yiyin-core::config_basic serialization_escapes_and_nonfinite_numbers
+        PASS [   0.290s] ( 6/41) yiyin-core::config_basic default_serialization_matches_js_number_and_key_order
+        PASS [   0.290s] ( 7/41) yiyin-core::config_basic parse_config_resets_on_invalid_or_missing_version
+        PASS [   0.290s] ( 8/41) yiyin-core::config_basic parse_config_merges_and_appends_builtins
+        PASS [   0.290s] ( 9/41) yiyin-core::config_coerce parse_config_numeric_string_coercion_reports_warnings
+        PASS [   0.290s] (10/41) yiyin-core::config_basic normalization_rules_and_deep_copy
+        PASS [   0.008s] (11/41) yiyin-core::exif_field_value exif_bool_values_pass_through
+        PASS [   0.009s] (12/41) yiyin-core::exif_field_value exif_field_value_types_and_errors
+        PASS [   0.011s] (13/41) yiyin-core::exif_normalize normalize_covers_legacy_rules
+        PASS [   0.011s] (14/41) yiyin-core::exif_normalize date_parsing_and_formatting
+        PASS [   0.011s] (15/41) yiyin-core::exif_parse image_meta_rejects_invalid_jpeg_shapes
+        PASS [   0.011s] (16/41) yiyin-core::exif_field_value exif_make_and_model_error_paths
+        PASS [   0.011s] (17/41) yiyin-core::exif_normalize raw_tags_print_and_normalize
+        PASS [   0.012s] (18/41) yiyin-core::exif_normalize print_strings_match_exiftool
+        PASS [   0.012s] (19/41) yiyin-core::exif_field_value to_roman_and_nikon_model_huge_values_terminate
+        PASS [   0.007s] (20/41) yiyin-core::jsnum_naming format_ext_maps_known_formats
+        PASS [   0.008s] (21/41) yiyin-core::jsnum_naming math_round_handles_halves_and_negative_zero
+        PASS [   0.008s] (22/41) yiyin-core::jsnum_naming number_to_string_matches_js
+        PASS [   0.011s] (23/41) yiyin-core::jsnum_naming output_file_name_matches_legacy_behavior
+        PASS [   0.012s] (24/41) yiyin-core::jsnum_naming round_decimal_places_matches_js
+        PASS [   0.014s] (25/41) yiyin-core::proptest_core number_to_string_never_emits_negative_zero
+        PASS [   0.015s] (26/41) yiyin-core::jsnum_naming unary_plus_matches_js_to_number
+        PASS [   0.008s] (27/41) yiyin-core::template_exif builtin_templates_and_default_temp
+        PASS [   0.015s] (28/41) yiyin-core::proptest_core to_roman_reconstructs_nonnegative_integers
+        PASS [   0.018s] (29/41) yiyin-core::proptest_core numeric_string_coercion_roundtrip
+        PASS [   0.012s] (30/41) yiyin-core::template_exif char_to_number_char_maps_and_errors
+        PASS [   0.011s] (31/41) yiyin-core::template_exif field_temp_info_and_text_temps
+        PASS [   0.007s] (32/41) yiyin-core::template_exif match_fields_order_and_duplicates
+        PASS [   0.015s] (33/41) yiyin-core::template_exif exif_base_and_specialized_formatting
+        PASS [   0.015s] (34/41) yiyin-core::template_exif exif_nikon_and_sony_models
+        PASS [   0.024s] (35/41) yiyin-core::proptest_core output_file_name_increments_sequence
+        PASS [   0.008s] (36/41) yiyin-core::template_exif match_fields_with_custom_matchers
+        PASS [   0.009s] (37/41) yiyin-core::template_exif match_any_str_fields_unicode_and_cases
+        PASS [   0.006s] (38/41) yiyin-core::template_exif to_roman_boundaries
+        PASS [   0.036s] (39/41) yiyin-core::proptest_core match_fields_preserves_js_key_order_and_duplicate_position
+        PASS [   0.478s] (40/41) yiyin-core::exif_parse parse_reads_matrix_variants
+        PASS [   1.521s] (41/41) yiyin-core::exif_image_meta image_meta_matches_matrix_manifest
+────────────
+     Summary [   1.911s] 41 tests run: 41 passed, 0 skipped
+NEXTEST EXIT=0
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 18.70s
+   Doc-tests yiyin_core
+
+running 55 tests
+test crates/yiyin-core/src/config/model.rs - config::model::ConfigPaths::new (line 30) ... ok
+test crates/yiyin-core/src/config/normalize.rs - config::normalize::normalize (line 121) ... ok
+test crates/yiyin-core/src/exif/date.rs - exif::date::format_date (line 105) ... ok
+test crates/yiyin-core/src/config/normalize.rs - config::normalize::cp_obj (line 7) ... ok
+test crates/yiyin-core/src/exif/date.rs - exif::date::parse_strict (line 29) ... ok
+test crates/yiyin-core/src/config/serialize.rs - config::serialize::Config::to_json_value (line 271) ... ok
+test crates/yiyin-core/src/config/model.rs - config::model::Config::default_for (line 210) ... ok
+test crates/yiyin-core/src/config/typed.rs - config::typed::Config::from_value (line 147) ... ok
+test crates/yiyin-core/src/config/serialize.rs - config::serialize::Config::to_json_string (line 284) ... ok
+test crates/yiyin-core/src/config/mod.rs - config::parse_config (line 29) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat (line 117) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat::display (line 287) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat::from_exif (line 192) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat::format_field (line 232) ... ok
+test crates/yiyin-core/src/exif/model.rs - exif::model::Exif::get (line 126) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat::new (line 147) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::ExifFormat::format_all (line 265) ... ok
+test crates/yiyin-core/src/exif/format.rs - exif::format::to_roman (line 37) ... ok
+test crates/yiyin-core/src/exif/image_meta.rs - exif::image_meta::read (line 31) ... ok
+test crates/yiyin-core/src/exif/model.rs - exif::model::Exif::is_empty (line 43) ... ok
+test crates/yiyin-core/src/exif/model.rs - exif::model::Exif::to_json_string (line 77) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::metering_mode_name (line 47) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::exposure_program_name (line 24) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::print_exposure_time (line 132) ... ok
+test crates/yiyin-core/src/exif/normalize/mod.rs - exif::normalize::normalize (line 264) ... ok
+test crates/yiyin-core/src/exif/normalize/mod.rs - exif::normalize::format_record (line 154) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::print_exposure_compensation (line 165) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::print_date_time (line 258) ... ok
+test crates/yiyin-core/src/exif/normalize/mod.rs - exif::normalize::print_tags (line 100) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::print_f_number (line 69) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::print_focal_length (line 99) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::white_balance_name (line 10) ... ok
+test crates/yiyin-core/src/exif/parse.rs - exif::parse::read (line 48) ... ok
+test crates/yiyin-core/src/fields.rs - fields::FieldType::parse (line 29) ... ok
+test crates/yiyin-core/src/fields.rs - fields::CaseType::parse (line 66) ... ok
+test crates/yiyin-core/src/exif/normalize/print.rs - exif::normalize::print::print_focal_length_35mm (line 119) ... ok
+test crates/yiyin-core/src/fields.rs - fields::CaseType::as_str (line 53) ... ok
+test crates/yiyin-core/src/fields.rs - fields::FieldItem::default_option (line 147) ... ok
+test crates/yiyin-core/src/fields.rs - fields::FieldType::as_str (line 17) ... ok
+test crates/yiyin-core/src/jsnum.rs - jsnum::math_round (line 89) ... ok
+test crates/yiyin-core/src/fields.rs - fields::default_fields (line 194) ... ok
+test crates/yiyin-core/src/jsnum.rs - jsnum::round_decimal_places (line 198) ... ok
+test crates/yiyin-core/src/naming.rs - naming::format_ext (line 11) ... ok
+test crates/yiyin-core/src/jsnum.rs - jsnum::unary_plus (line 112) ... ok
+test crates/yiyin-core/src/jsnum.rs - jsnum::number_to_string (line 12) ... ok
+test crates/yiyin-core/src/template/model.rs - template::model::builtin_templates (line 135) ... ok
+test crates/yiyin-core/src/template/field_info.rs - template::field_info::get_field_temp_info (line 25) ... ok
+test crates/yiyin-core/src/template/field_info.rs - template::field_info::get_text_temp_list (line 96) ... ok
+test crates/yiyin-core/src/naming.rs - naming::output_file_name (line 49) ... ok
+test crates/yiyin-core/src/template/model.rs - template::model::get_def_temp (line 96) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::match_fields (line 91) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::match_fields_with (line 200) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::char_to_number_char (line 314) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::match_any_str_fields (line 131) ... ok
+test crates/yiyin-core/src/template/parsing.rs - template::parsing::char_to_number_char_units (line 264) ... ok
+
+test result: ok. 55 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+all doctests ran in 70.69s; merged doctests compilation took 69.63s
+TEST_DOC EXIT=0
+    Checking yiyin-core v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core)
+    Checking yiyin-cli v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 54.54s
+CLIPPY EXIT=0
+FMT EXIT=0
+warning[license-not-encountered]: license was not encountered
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/deny.toml:14:4
+   │
+14 │   "Apache-2.0 WITH LLVM-exception",
+   │    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ unmatched license allowance
+
+warning[license-not-encountered]: license was not encountered
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/deny.toml:16:4
+   │
+16 │   "BSD-3-Clause",
+   │    ━━━━━━━━━━━━ unmatched license allowance
+
+warning[license-not-encountered]: license was not encountered
+   ┌─ /Volumes/UNITEK/Documents/Development/yiyin/deny.toml:17:4
+   │
+17 │   "ISC",
+   │    ━━━ unmatched license allowance
+
+advisories ok, bans ok, licenses ok, sources ok
+DENY EXIT=0
+Analyzing dependencies of crates in this directory...
+cargo-machete found the following unused dependencies in this directory:
+yiyin-core -- ./crates/yiyin-core/Cargo.toml:
+	kamadak-exif
+
+If you believe cargo-machete has detected an unused dependency incorrectly, you can add the dependency to the list of dependencies to ignore in the `[package.metadata.cargo-machete]` section of the appropriate Cargo.toml.
+
+For example:
+
+[package.metadata.cargo-machete]
+ignored = ["prost"]
+
+You can also try running it with the `--with-metadata` flag for better accuracy, though this may modify your Cargo.lock files.
+Done!
+MACHETE EXIT=1
+== 分支覆盖率 ==
+COV_EXIT=0
+== /crates/yiyin-core/src/exif/ ==
+  date.rs                                  分支   48/48    行   96/96  
+  format.rs                                分支   21/22    行  108/114 
+  format_rules.rs                          分支   20/20    行  106/117 
+  image_meta.rs                            分支   32/38    行   85/89  
+  model.rs                                 分支    0/0     行   77/78  
+  normalize/mod.rs                         分支   25/26    行  124/124 
+  normalize/print.rs                       分支   64/64    行  163/163 
+  parse.rs                                 分支    3/4     行   56/61  
+  value.rs                                 分支    5/6     行   42/47  
+TOTAL /crates/yiyin-core/src/exif/ 分支 218/228 = 95.61%
+WORKSPACE branches 97.77% lines 97.19% functions 98.99%
+== release 构建（对照用）==
+   Compiling mutate_once v0.1.2
+   Compiling kamadak-exif v0.6.2
+   Compiling yiyin-core v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core)
+   Compiling yiyin-cli v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-cli)
+    Finished `release` profile [optimized] target(s) in 30.90s
+BUILD_RELEASE EXIT=0
+== 12 张夹具的 EXIF 对照（Rust 侧用 release 构建）==
+default          apple_iphone15pro_landscape  PASS
+default          canon_landscape_normal       PASS
+default          canon_r5_square_dark         PASS
+default          dji_fc3582_small_dark3       PASS
+default          dji_mavic3_pano              PASS
+default          fujifilm_x100vi_portrait     PASS
+default          fujifilm_xt5_pano_dark2      PASS
+default          nikon_z62_landscape          PASS
+default          nikon_z62_orientation6       PASS
+default          noexif_small_normal          PASS
+default          sony_a7m4_portrait           PASS
+default          sony_a7m4_square             PASS
+合计：12/12 张图零差异，豁免 0 项，遗留侧无转储 0 张
+RESULT: PASS
+COMPARE_FIXTURES_EXIT=0
+== 矩阵图：先跑遗留 harness，再对照 ==
+harness exit=0，117 张图，用时 114.4s，输出在 /Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/runs/T4-exif/legacy-matrix
+LEGACY_MATRIX_EXIT=0
+legacy-matrix    date-blank                   PASS
+legacy-matrix    date-dateonly                PASS
+legacy-matrix    date-subsec                  PASS
+legacy-matrix    date-tz                      PASS
+legacy-matrix    date-zero                    PASS
+legacy-matrix    dens-u1-100                  PASS
+legacy-matrix    dens-u1-2                    PASS
+legacy-matrix    dens-u1-300                  PASS
+legacy-matrix    dens-u1-x1                   PASS
+legacy-matrix    dens-u1-y1                   PASS
+legacy-matrix    dens-u2-300_4                PASS
+legacy-matrix    dens-u2-72_5                 PASS
+legacy-matrix    dens-u3-100                  PASS
+legacy-matrix    dens-u3-300                  PASS
+legacy-matrix    dens-xy                      PASS
+legacy-matrix    dens-yx                      PASS
+legacy-matrix    ec-0                         PASS
+legacy-matrix    ec-m0                        PASS
+legacy-matrix    ec-m0_3                      PASS
+legacy-matrix    ec-m1                        PASS
+legacy-matrix    ec-m1_7                      PASS
+legacy-matrix    ec-m2                        PASS
+legacy-matrix    ec-p0_3                      PASS
+legacy-matrix    ec-p1                        PASS
+legacy-matrix    ec-p1_7                      PASS
+legacy-matrix    ec-p2                        PASS
+legacy-matrix    eprog-0                      PASS
+legacy-matrix    eprog-1                      PASS
+legacy-matrix    eprog-2                      PASS
+legacy-matrix    eprog-3                      PASS
+legacy-matrix    eprog-4                      PASS
+legacy-matrix    eprog-5                      PASS
+legacy-matrix    eprog-6                      PASS
+legacy-matrix    eprog-7                      PASS
+legacy-matrix    eprog-8                      PASS
+legacy-matrix    eprog-9                      PASS
+legacy-matrix    et-0_3                       PASS
+legacy-matrix    et-1                         PASS
+legacy-matrix    et-1_250                     PASS
+legacy-matrix    et-1_60                      PASS
+legacy-matrix    et-1_8000                    PASS
+legacy-matrix    et-2_5                       PASS
+legacy-matrix    et-30                        PASS
+legacy-matrix    fl-105_5                     PASS
+legacy-matrix    fl-12                        PASS
+legacy-matrix    fl-12_5                      PASS
+legacy-matrix    fl35-0                       PASS
+legacy-matrix    fl35-36                      PASS
+legacy-matrix    fl35-absent                  PASS
+legacy-matrix    fn-11                        PASS
+legacy-matrix    fn-16                        PASS
+legacy-matrix    fn-1_2                       PASS
+legacy-matrix    fn-1_8                       PASS
+legacy-matrix    fn-2_8                       PASS
+legacy-matrix    fn-4                         PASS
+legacy-matrix    iso-100                      PASS
+legacy-matrix    iso-6400                     PASS
+legacy-matrix    iso-absent                   PASS
+legacy-matrix    lens-absent                  PASS
+legacy-matrix    lens-make-only               PASS
+legacy-matrix    lens-model-only              PASS
+legacy-matrix    make-apple                   PASS
+legacy-matrix    make-canon                   PASS
+legacy-matrix    make-dji                     PASS
+legacy-matrix    make-fuji                    PASS
+legacy-matrix    make-nikon                   PASS
+legacy-matrix    make-nikon-d850              PASS
+legacy-matrix    make-sony                    PASS
+legacy-matrix    make-sony-a9m3               PASS
+legacy-matrix    meter-canon-0                PASS
+legacy-matrix    meter-canon-1                PASS
+legacy-matrix    meter-canon-2                PASS
+    豁免 MeteringMode: 遗留 '' → Rust '中央重点测光'（遗留的 switch 少写一个分支，exiftool 打印的 Center-weighted average 被置成空串；Rust 版按代码意图译出（T4 行为规格第 10 条））
+legacy-matrix    meter-canon-3                PASS
+legacy-matrix    meter-canon-4                PASS
+legacy-matrix    meter-canon-5                PASS
+legacy-matrix    meter-canon-6                PASS
+legacy-matrix    meter-canon-7                PASS
+legacy-matrix    meter-fuji-0                 PASS
+legacy-matrix    meter-fuji-1                 PASS
+legacy-matrix    meter-fuji-2                 PASS
+    豁免 MeteringMode: 遗留 '' → Rust '中央重点测光'（遗留的 switch 少写一个分支，exiftool 打印的 Center-weighted average 被置成空串；Rust 版按代码意图译出（T4 行为规格第 10 条））
+legacy-matrix    meter-fuji-3                 PASS
+legacy-matrix    meter-fuji-4                 PASS
+legacy-matrix    meter-fuji-5                 PASS
+legacy-matrix    meter-fuji-6                 PASS
+legacy-matrix    meter-fuji-7                 PASS
+legacy-matrix    meter-nikon-0                PASS
+legacy-matrix    meter-nikon-1                PASS
+legacy-matrix    meter-nikon-2                PASS
+    豁免 MeteringMode: 遗留 '' → Rust '中央重点测光'（遗留的 switch 少写一个分支，exiftool 打印的 Center-weighted average 被置成空串；Rust 版按代码意图译出（T4 行为规格第 10 条））
+legacy-matrix    meter-nikon-3                PASS
+legacy-matrix    meter-nikon-4                PASS
+legacy-matrix    meter-nikon-5                PASS
+legacy-matrix    meter-nikon-6                PASS
+legacy-matrix    meter-nikon-7                PASS
+legacy-matrix    meter-sony-0                 PASS
+legacy-matrix    meter-sony-1                 PASS
+legacy-matrix    meter-sony-2                 PASS
+    豁免 MeteringMode: 遗留 '' → Rust '中央重点测光'（遗留的 switch 少写一个分支，exiftool 打印的 Center-weighted average 被置成空串；Rust 版按代码意图译出（T4 行为规格第 10 条））
+legacy-matrix    meter-sony-3                 PASS
+legacy-matrix    meter-sony-4                 PASS
+legacy-matrix    meter-sony-5                 PASS
+legacy-matrix    meter-sony-6                 PASS
+legacy-matrix    meter-sony-7                 PASS
+legacy-matrix    noexif                       PASS
+legacy-matrix    ori-1                        PASS
+legacy-matrix    ori-2                        PASS
+legacy-matrix    ori-3                        PASS
+legacy-matrix    ori-4                        PASS
+legacy-matrix    ori-5                        PASS
+legacy-matrix    ori-6                        PASS
+legacy-matrix    ori-7                        PASS
+legacy-matrix    ori-8                        PASS
+legacy-matrix    res-300                      PASS
+legacy-matrix    res-absent                   PASS
+legacy-matrix    unit-1                       PASS
+legacy-matrix    unit-3                       PASS
+legacy-matrix    wb-0                         PASS
+legacy-matrix    wb-1                         PASS
+legacy-matrix    wb-2                         PASS
+合计：117/117 张图零差异，豁免 4 项，遗留侧无转储 0 张
+RESULT: PASS
+COMPARE_MATRIX_EXIT=0
+-- 矩阵图、清单与参考表是否被动过（应全部未变）--
+MATRIX_UNCHANGED 119/119
+== 改动范围 ==
+内容变了    rust/exif-format-rs/src/port.rs
+PROTECTED_CHECK FAIL（受保护文件 712 个）
+PROTECTED_EXIT=1
+-- 根 Cargo.toml 相对派遣前的差异（0 相同，1 有差异，2 找不到快照）--
+17a18
+> kamadak-exif = "0.6.2"
+ROOT_CARGO_DIFF_EXIT=1
+ M .gitignore
+ M electron/main/app.ts
+ M electron/main/index.ts
+ M electron/preload/index.ts
+ M electron/src/common/queue.ts
+ M electron/src/modules/image-tool/index.ts
+ M electron/src/modules/image-tool/interface.ts
+ M package.json
+ M web/main/app.svelte
+ M web/modules/image-tool/index.ts
+ M web/modules/text-tool/index.ts
+ M web/store/config.ts
+ M web/util/util.ts
+?? .github/workflows/rust.yml
+?? .mimosa/
+?? .ohmyrust/
+?? .work/
+?? .zcode/
+?? Cargo.lock
+?? Cargo.toml
+?? clippy.toml
+?? crates/
+?? deny.toml
+?? probes/
+?? rust-toolchain.toml
+?? rust/
+?? rustfmt.toml
+?? scripts/legacy-batch/
+== 报告与产物是否在盘上 ==
+HAVE tasks/T4/omp-report.md (84 行)
+HAVE tasks/T4/exiftool-reference.md (262 行)
+HAVE tasks/T4/matrix/manifest.json (17637 行)
+== 行数上限 ==
+    6131 total
+     382 crates/yiyin-core/tests/template_exif.rs
+     369 crates/yiyin-core/tests/exif_normalize.rs
+     326 crates/yiyin-core/src/template/parsing.rs
+     309 crates/yiyin-core/src/exif/format.rs
+     305 crates/yiyin-core/tests/config_basic.rs
+     295 crates/yiyin-core/src/config/serialize.rs
+     278 crates/yiyin-core/src/exif/normalize/print.rs
+== 生产代码里的 unwrap / expect（供人工辨认，doctest 里的算合法）==
+REVIEW_DONE
+DIFF_exif-format-rs BUILD_EXIT=0 EXIT=0 474/474 cases match
+P1_DIFF 1/1 个单元通过

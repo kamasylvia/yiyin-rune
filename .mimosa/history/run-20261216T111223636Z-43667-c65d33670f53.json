@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "mimosa-finding-history/v1",
+  "runId": "20261216T111223636Z-43667-c65d33670f53",
+  "runStatus": "inconclusive",
+  "errors": [
+    "candidate-select:dist-electron/preload/index.js: candidate_limit_exceeded: 57 changed reviewable file(s) were not scanned because the limit is 20",
+    "baseline-read:scripts/legacy-batch/bootstrap.ts: baseline_snapshot_unreadable: file is missing from task baseline",
+    "baseline-read:scripts/legacy-batch/cli.ts: baseline_snapshot_unreadable: file is missing from task baseline",
+    "baseline-read:scripts/legacy-batch/fixtures.ts: baseline_snapshot_unreadable: file is missing from task baseline",
+    "baseline-read:scripts/legacy-batch/main.ts: baseline_snapshot_unreadable: file is missing from task baseline",
+    "baseline-read:scripts/legacy-batch/runtime.ts: baseline_snapshot_unreadable: file is missing from task baseline",
+    "baseline-read:dist-electron/web/assets/main-D6deRXoo.js: baseline_snapshot_unreadable: file is missing from task baseline",
+    "scan:.work/rust-migration/tools/telemetry_ts.py: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:.work/rust-migration/tools/dispatch-omp.sh: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:web/util/util.ts: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:web/store/config.ts: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:web/modules/text-tool/index.ts: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:web/modules/image-tool/index.ts: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:scripts/legacy-batch/bootstrap.ts: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:scripts/legacy-batch/cli.ts: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:scripts/legacy-batch/fixtures.ts: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:scripts/legacy-batch/main.ts: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:scripts/legacy-batch/runtime.ts: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:electron/src/modules/image-tool/index.ts: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:electron/src/modules/image-tool/interface.ts: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:electron/src/common/queue.ts: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:electron/preload/index.ts: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:electron/main/app.ts: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:electron/main/index.ts: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "scan:dist-electron/web/assets/main-D6deRXoo.js: scanner_failed: spawnSync /opt/homebrew/Cellar/node/26.12.1_1/bin/node ETIMEDOUT",
+    "supply-chain-check:.: stop_budget_exhausted: focused supply-chain check was not run before the gate budget"
+  ],
+  "target": ".",
+  "revision": "f8de57a9b04885c3619d18843a89bd504b3e585a",
+  "diffHash": "31d05858e15770a66b09437f3549f6b2e84e90b227cabd1110f87c58da5d1f55",
+  "rulesVersion": "unavailable",
+  "recordedAt": "2026-12-16T11:12:23.636Z",
+  "timing": {
+    "startedAt": "2026-12-16T11:12:19.979Z",
+    "completedAt": "2026-12-16T11:12:23.636Z",
+    "durationMs": 3657
+  },
+  "tokens": {
+    "input": 0,
+    "output": 0,
+    "total": 0,
+    "modelCalls": 0,
+    "measurement": "known-zero"
+  },
+  "findings": {
+    "total": 0,
+    "bySeverity": {},
+    "byStatus": {}
+  },
+  "coverage": {
+    "status": "partial",
+    "reasonCounts": {
+      "candidate_limit_exceeded": 1,
+      "baseline_snapshot_unreadable": 6,
+      "scanner_failed": 18,
+      "stop_budget_exhausted": 1,
+      "project_check_failed": 26
+    }
+  },
+  "evidenceBoundary": "static_only",
+  "immutableReport": ".mimosa/reports/task-review-sess_cd4a18ed-595b-47d3-a639-2d7284f922ec-20261216T111223636Z-43667-c65d33670f53.json"
+}

@@ -1,0 +1,75 @@
+== 1. 根 workspace 的清单与锁：不许变 ==
+PASS  根 Cargo.toml 与派遣前相同
+PASS  根 Cargo.lock 与派遣前相同
+== 2. crates/：不许被碰 ==
+PASS  crates/ 下 93 个文件与派遣前逐个相同
+== 3. 受保护文件（probes/rune-probe/src 下与对比屏有关的新增或改动属预期，逐个看） ==
+PROTECTED_CHECK_EXIT=1（受保护清单里有 probes/rune-probe/src，T1c 允许往里加对比屏的源码，所以不为 0 属预期）
+新增        probes/rune-probe/scripts/compare_tree.py
+新增        probes/rune-probe/src/bin/compare.rs
+PASS  受保护文件里除 probes/rune-probe/src 与新文件 scripts/compare_tree.py 外没有变化，git 状态也没变
+== 4. rune 探针：依赖锁里的 rev 与 T1b 留下的证据 ==
+Cargo.lock 里 rune 家族的来源：anomalyco/rune?rev=ef68f8bd65015466e4592123b2da3eae6c025ef7
+PASS  rune 家族只有 ef68f8bd65015466e4592123b2da3eae6c025ef7 一个 rev
+PASS  T1b 留在 probes/rune-probe/out 的 14 个证据文件原样都在
+== 5. gpui 探针：锁定版本、workspace 根、依赖数 ==
+PASS  gpui 锁在 0.3.0
+PASS  gpui_platform 锁在 0.3.0
+PASS  gpui-kit 锁在 1.0.0
+  gpui 的来源行：source = "registry+https://github.com/rust-lang/crates.io-index"
+  gpui_platform 的来源行：source = "registry+https://github.com/rust-lang/crates.io-index"
+  gpui-kit 的来源行：source = "registry+https://github.com/rust-lang/crates.io-index"
+WORKSPACE_ROOT="workspace_root":"/Volumes/UNITEK/Documents/Development/yiyin/probes/gpui-probe"（应当是 …/probes/gpui-probe 自己）
+PASS  gpui-probe 自成 workspace 根
+GPUI_PROBE_PACKAGES=853（同口径的 T1b 数字：rune 探针 119 个，见 tasks/T1b/omp-report.md §5）
+== 6. 证据文件 ==
+PASS  有 probes/gpui-probe/out/compare-1x.png（436498 字节）
+PASS  有 probes/gpui-probe/out/compare-2x.png（1426277 字节）
+PASS  有 probes/gpui-probe/out/compare-tree.json（4480 字节）
+PASS  有 probes/rune-probe/out/compare-1x.png（406186 字节）
+PASS  有 probes/rune-probe/out/compare-2x.png（1368502 字节）
+PASS  有 probes/rune-probe/out/compare-tree.json（4679 字节）
+两个探针 out/ 下的文件：
+probes/gpui-probe/out/compare-1x.png
+probes/gpui-probe/out/compare-2x.png
+probes/gpui-probe/out/compare-sizes.json
+probes/gpui-probe/out/compare-tree.json
+probes/gpui-probe/out/dark.png
+probes/gpui-probe/out/default.png
+probes/gpui-probe/out/overlays-tree.json
+probes/gpui-probe/out/overlays.png
+probes/gpui-probe/out/timing.json
+probes/gpui-probe/out/tree-after-input.json
+probes/gpui-probe/out/tree-after-script.json
+probes/gpui-probe/out/tree-dark.json
+probes/gpui-probe/out/tree.json
+probes/rune-probe/out/after-input.png
+probes/rune-probe/out/after-script.png
+probes/rune-probe/out/compare-1x.png
+probes/rune-probe/out/compare-2x.png
+probes/rune-probe/out/compare-hq-1x.png
+probes/rune-probe/out/compare-rune-raw-1x.json
+probes/rune-probe/out/compare-rune-raw-hq-1x.json
+probes/rune-probe/out/compare-tree.json
+probes/rune-probe/out/dark.png
+probes/rune-probe/out/default.png
+probes/rune-probe/out/dialog.png
+probes/rune-probe/out/overlays-dark.png
+probes/rune-probe/out/overlays.png
+probes/rune-probe/out/popover.png
+probes/rune-probe/out/tooltip.png
+probes/rune-probe/out/tree-after-input.json
+probes/rune-probe/out/tree-after-script.json
+probes/rune-probe/out/tree-dark.json
+probes/rune-probe/out/tree-overlays.json
+probes/rune-probe/out/tree.json
+PASS  有 probes/gpui-probe/REPORT.md（164 行）
+PASS  REPORT.md 与 tasks/T1c/omp-report.md 内容相同
+== 7. 探针源码：入口的 forbid(unsafe_code) 与 600 行上限 ==
+PASS  probes/gpui-probe/src/main.rs 声明了 forbid(unsafe_code)
+PASS  probes/rune-probe/src/bin/compare.rs 声明了 forbid(unsafe_code)
+PASS  probes/rune-probe/src/main.rs 声明了 forbid(unsafe_code)
+PASS  两个探针的 src 下没有超过 600 行的 .rs
+  probes/gpui-probe/src：6 个 .rs 文件，共 1662 行
+  probes/rune-probe/src：4 个 .rs 文件，共 909 行
+REVIEW_T1C_SCOPE PASS

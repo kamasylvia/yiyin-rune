@@ -1,0 +1,210 @@
+warning: --branch option is unstable
+info: cargo-llvm-cov currently setting cfg(coverage) and cfg(coverage_nightly); you can opt-out it by passing --no-cfg-coverage and --no-cfg-coverage-nightly
+   Compiling yiyin-platform v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-platform)
+   Compiling yiyin-core v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-core)
+   Compiling yiyin-cli v0.1.0 (/Volumes/UNITEK/Documents/Development/yiyin/crates/yiyin-cli)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1m 01s
+────────────
+ Nextest run ID 294f473a-d159-48ee-8a57-d1a8edb6fe2d with nextest profile: default
+    Starting 166 tests across 24 binaries
+        PASS [   0.107s] (  1/166) yiyin-core font::book::tests::empty_book_and_invalid_face_data
+        PASS [   0.195s] (  2/166) yiyin-core font::book::tests::add_font_keeps_custom_kern_and_reports_errors
+        PASS [   0.196s] (  3/166) yiyin-core font::glyph::tests::bold_stroke_ratio_has_three_regions
+        PASS [   0.009s] (  4/166) yiyin-core font::resolve::tests::choose_hint_gives_up_when_hint_already_asked
+        PASS [   0.010s] (  5/166) yiyin-core font::resolve::tests::cluster_ranges_cover_mn_mc_me
+        PASS [   0.236s] (  6/166) yiyin-core font::book::tests::weight_traits_and_helpers
+        PASS [   0.426s] (  7/166) yiyin-core font::book::tests::insert_font_replaces_same_weight_and_sorts_new_faces
+        PASS [   2.151s] (  8/166) yiyin-core font::book::tests::load_skips_missing_files_and_renames_only_neoneon_kern
+        PASS [   4.190s] (  9/166) yiyin-core font::book::tests::fallback_face_caches_and_reads_weights_and_traits
+        PASS [   0.008s] ( 10/166) yiyin-core font::resolve::tests::parse_font_edges_and_effective_sizes
+        PASS [   0.052s] ( 11/166) yiyin-core font::resolve::tests::parse_font_keeps_flags_size_and_families
+        PASS [   6.132s] ( 12/166) yiyin-core font::book::tests::poisoned_fallback_cache_still_loads
+        PASS [   0.039s] ( 13/166) yiyin-core font::sfnt::tests::build_sfnt_filters_sorts_and_pads_tables
+        PASS [   0.008s] ( 14/166) yiyin-core font::sfnt::tests::without_legacy_kern_handles_truncated_ttc_header
+        PASS [   0.057s] ( 15/166) yiyin-core font::sfnt::tests::without_legacy_kern_leaves_malformed_input_untouched
+        PASS [   0.110s] ( 16/166) yiyin-core font::sfnt::tests::without_legacy_kern_renames_single_font_and_ttc
+        PASS [   0.031s] ( 17/166) yiyin-core text::icon::tests::attribute_forms
+        PASS [   0.018s] ( 18/166) yiyin-core text::icon::tests::css_px_all_forms
+        PASS [   0.013s] ( 19/166) yiyin-core text::icon::tests::find_tag_boundary_branches
+        PASS [   0.006s] ( 20/166) yiyin-core text::icon::tests::find_tag_edges
+        PASS [   0.029s] ( 21/166) yiyin-core text::icon::tests::long_multibyte_content_still_finds_tag
+        PASS [   0.010s] ( 22/166) yiyin-core text::icon::tests::malformed_css_px_and_attribute_branches
+        PASS [   0.016s] ( 23/166) yiyin-core text::icon::tests::natural_size_fallback_and_error_branches
+        PASS [   0.017s] ( 24/166) yiyin-core text::layout::tests::canvas_dim_edges
+        PASS [   0.006s] ( 25/166) yiyin-core text::layout::tests::js_max_nan_and_order
+        PASS [   8.154s] ( 26/166) yiyin-core font::book::tests::select_face_covers_weight_fallback_branches
+        PASS [  10.187s] ( 27/166) yiyin-core font::glyph::tests::glyph_bounds_covers_synthetic_bold_skew_and_missing_outlines
+        PASS [   0.012s] ( 28/166) yiyin-core text::measure::tests::rect_union_matches_empty_and_nonempty_rules
+        PASS [   0.022s] ( 29/166) yiyin-core text::raster::canvas::tests::composite_lowp_formula_and_clipping
+        PASS [   0.007s] ( 30/166) yiyin-core text::raster::canvas::tests::png_roundtrip_size
+        PASS [   0.007s] ( 31/166) yiyin-core text::raster::canvas::tests::unpremultiply_edges
+        PASS [   0.007s] ( 32/166) yiyin-core text::raster::gamma::tests::parse_color_accepts_hex_and_rgba
+        PASS [   0.007s] ( 33/166) yiyin-core text::raster::gamma::tests::parse_color_rejects_invalid_forms
+        PASS [   0.007s] ( 34/166) yiyin-core text::raster::gamma::tests::selection_rule_covers_primary_colors
+        PASS [   0.010s] ( 35/166) yiyin-core text::raster::gamma::tests::tables_are_built_for_all_eight_levels
+        PASS [   0.007s] ( 36/166) yiyin-core text::raster::gamma::tests::to_luma_switches_at_srgb_threshold
+        PASS [   0.011s] ( 37/166) yiyin-core text::raster::glyph::bold::tests::commands_to_path_skips_duplicate_points_and_closes
+        PASS [   0.008s] ( 38/166) yiyin-core text::raster::glyph::bold::tests::mask_from_commands_plain_and_skewed
+        PASS [  12.049s] ( 39/166) yiyin-core font::resolve::tests::fallback_queue_falls_back_to_first_candidate_for_uncovered_char
+        PASS [   0.008s] ( 40/166) yiyin-core text::raster::icon::tests::aspect_ratio_and_view_box_parsing_branches
+        PASS [   0.017s] ( 41/166) yiyin-core text::raster::icon::tests::clip_coefficient_edges
+        PASS [   0.006s] ( 42/166) yiyin-core text::raster::icon::tests::mapping_none_corners
+        PASS [   0.033s] ( 43/166) yiyin-core text::raster::icon::tests::render_icon_fractional_placement_and_errors
+        PASS [   0.006s] ( 44/166) yiyin-core text::raster::icon::tests::root_tag_with_quoted_gt_and_rewrite
+        PASS [  14.425s] ( 45/166) yiyin-core font::resolve::tests::cluster_base_and_combining_mark_is_allocated_as_a_whole
+        PASS [  16.613s] ( 46/166) yiyin-core font::resolve::tests::emoji_fallback_does_not_get_synthetic_bold
+        PASS [   0.009s] ( 47/166) yiyin-core text::word::tests::normalize_space_maps_controls_and_zero_width_characters
+        PASS [   0.241s] ( 48/166) yiyin-core text::word::tests::normalize_space_preserves_length
+        PASS [   0.125s] ( 49/166) yiyin-core text::word::tests::word_end_covers_each_branch
+        PASS [   0.258s] ( 50/166) yiyin-core text::word::tests::word_ranges_tile_the_original
+        PASS [  18.002s] ( 51/166) yiyin-core font::resolve::tests::fallback_queue_finds_menlo_for_blackboard_z
+        PASS [   1.319s] ( 52/166) yiyin-core::config_basic default_config_matches_legacy_shape
+        PASS [   0.541s] ( 53/166) yiyin-core::config_basic default_serialization_matches_js_number_and_key_order
+        PASS [   0.009s] ( 54/166) yiyin-core::config_basic normalization_rules_and_deep_copy
+        PASS [   0.012s] ( 55/166) yiyin-core::config_basic parse_config_merges_and_appends_builtins
+        PASS [   0.007s] ( 56/166) yiyin-core::config_basic parse_config_resets_on_invalid_or_missing_version
+        PASS [   0.055s] ( 57/166) yiyin-core::config_basic serialization_escapes_and_nonfinite_numbers
+        PASS [   0.669s] ( 58/166) yiyin-core::config_coerce from_value_defaults_and_fallbacks
+        PASS [   0.616s] ( 59/166) yiyin-core::config_coerce from_value_numeric_coercion_and_output_format
+        PASS [   0.011s] ( 60/166) yiyin-core::config_coerce parse_config_numeric_string_coercion_reports_warnings
+        PASS [   0.271s] ( 61/166) yiyin-core::exif_field_value exif_bool_values_pass_through
+        PASS [   0.007s] ( 62/166) yiyin-core::exif_field_value exif_field_value_types_and_errors
+        PASS [   0.006s] ( 63/166) yiyin-core::exif_field_value exif_make_and_model_error_paths
+        PASS [   0.006s] ( 64/166) yiyin-core::exif_field_value to_roman_and_nikon_model_huge_values_terminate
+        PASS [   0.376s] ( 65/166) yiyin-core::exif_enum_names enum_names_match_exiftool
+        PASS [  19.762s] ( 66/166) yiyin-core font::resolve::tests::ideographic_space_skips_font_that_substitutes_space_glyph
+        PASS [   0.555s] ( 67/166) yiyin-core::exif_normalize date_parsing_and_formatting
+        PASS [   0.235s] ( 68/166) yiyin-core::exif_normalize normalize_covers_legacy_rules
+        PASS [   0.029s] ( 69/166) yiyin-core::exif_normalize print_strings_match_exiftool
+        PASS [   0.069s] ( 70/166) yiyin-core::exif_normalize raw_tags_print_and_normalize
+        PASS [   0.733s] ( 71/166) yiyin-core::exif_parse image_meta_rejects_invalid_jpeg_shapes
+        PASS [  20.072s] ( 72/166) yiyin-core font::resolve::tests::omicron_is_drawn_by_pingfang_without_system_fallback
+        PASS [   2.040s] ( 73/166) yiyin-core::exif_parse parse_reads_matrix_variants
+        PASS [   0.196s] ( 74/166) yiyin-core::font_public parse_font_public_edges
+        PASS [   3.332s] ( 75/166) yiyin-core::exif_image_meta image_meta_matches_matrix_manifest
+        PASS [  20.019s] ( 76/166) yiyin-core font::resolve::tests::single_candidate_uses_system_fallback_for_ideographic_space
+        PASS [   0.640s] ( 77/166) yiyin-core::geometry_units bg_size_none_and_zero_share_falsy_branch_and_widen_width
+        PASS [   0.037s] ( 78/166) yiyin-core::geometry_units content_height_empty_and_nonempty_text_branches
+        PASS [   0.072s] ( 79/166) yiyin-core::geometry_units floating_point_order_matches_legacy
+        PASS [   0.007s] ( 80/166) yiyin-core::geometry_units landscape_switches_portrait_image
+        PASS [   0.007s] ( 81/166) yiyin-core::geometry_units layout_sony_square_and_empty_texts
+        PASS [   0.007s] ( 82/166) yiyin-core::geometry_units mask_geometry_branches_and_shadow_defaults
+        PASS [   0.006s] ( 83/166) yiyin-core::geometry_units mask_rate_below_one_when_background_width_exceeds_10240
+        PASS [   0.006s] ( 84/166) yiyin-core::geometry_units place_main_and_place_texts_order_and_empty
+        PASS [   0.006s] ( 85/166) yiyin-core::geometry_units reset_size_bg_rate_and_truthiness_branches
+        PASS [   0.785s] ( 86/166) yiyin-core::jsnum_naming format_ext_maps_known_formats
+        PASS [   0.008s] ( 87/166) yiyin-core::jsnum_naming math_round_handles_halves_and_negative_zero
+        PASS [   0.007s] ( 88/166) yiyin-core::jsnum_naming number_to_string_matches_js
+        PASS [   0.007s] ( 89/166) yiyin-core::jsnum_naming output_file_name_matches_legacy_behavior
+        PASS [   0.007s] ( 90/166) yiyin-core::jsnum_naming round_decimal_places_matches_js
+        PASS [   0.006s] ( 91/166) yiyin-core::jsnum_naming unary_plus_matches_js_to_number
+        PASS [  19.839s] ( 92/166) yiyin-core text::measure::tests::empty_zero_width_and_unknown_family_measure_to_zero
+        PASS [  20.068s] ( 93/166) yiyin-core text::measure::tests::neoneon_av_matches_sum_of_single_glyph_advances
+        PASS [  19.969s] ( 94/166) yiyin-core text::raster::glyph::fallback::tests::fallback_masks_cover_plain_bold_skew_and_empty
+        PASS [   0.654s] ( 95/166) yiyin-core::proptest_core bg_size_respects_height_and_main_width_invariants
+        PASS [   0.011s] ( 96/166) yiyin-core::proptest_core content_height_empty_and_nonempty_relation
+        PASS [   0.031s] ( 97/166) yiyin-core::proptest_core match_fields_preserves_js_key_order_and_duplicate_position
+        PASS [   0.009s] ( 98/166) yiyin-core::proptest_core number_to_string_never_emits_negative_zero
+        PASS [   0.014s] ( 99/166) yiyin-core::proptest_core numeric_string_coercion_roundtrip
+        PASS [   0.112s] (100/166) yiyin-core::proptest_core output_file_name_increments_sequence
+        PASS [   0.017s] (101/166) yiyin-core::proptest_core reset_size_is_positive_and_landscape_output_is_wide
+        PASS [   0.062s] (102/166) yiyin-core::proptest_core to_roman_reconstructs_nonnegative_integers
+        PASS [   0.477s] (103/166) yiyin-core::template_exif builtin_templates_and_default_temp
+        PASS [   0.008s] (104/166) yiyin-core::template_exif char_to_number_char_maps_and_errors
+        PASS [   0.036s] (105/166) yiyin-core::template_exif exif_base_and_specialized_formatting
+        PASS [   0.006s] (106/166) yiyin-core::template_exif exif_nikon_and_sony_models
+        PASS [   0.113s] (107/166) yiyin-core::template_exif field_temp_info_and_text_temps
+        PASS [   0.046s] (108/166) yiyin-core::template_exif match_any_str_fields_unicode_and_cases
+        PASS [   0.006s] (109/166) yiyin-core::template_exif match_fields_order_and_duplicates
+        PASS [   0.006s] (110/166) yiyin-core::template_exif match_fields_with_custom_matchers
+        PASS [   0.006s] (111/166) yiyin-core::template_exif to_roman_boundaries
+        PASS [  19.911s] (112/166) yiyin-core text::shape::tests::helvetica_av_is_narrower_than_single_glyphs_when_available
+        PASS [   0.535s] (113/166) yiyin-core::text_geometry_props get_font_spelling_matches_reference
+        PASS [   0.043s] (114/166) yiyin-core::text_geometry_props get_max_font_param_reference
+        PASS [   0.016s] (115/166) yiyin-core::text_geometry_props js_trim_differs_only_on_feff_and_0085
+        PASS [   0.024s] (116/166) yiyin-core::text_geometry_props merge_font_param_truth_table
+        PASS [  19.633s] (117/166) yiyin-core text::shape::tests::invalid_or_empty_text_never_renders_or_shapes
+        PASS [   0.037s] (118/166) yiyin-core::text_geometry_props svg_natural_size_units
+        PASS [   0.013s] (119/166) yiyin-core::text_geometry_props svg_natural_size_view_box
+        PASS [   0.290s] (120/166) yiyin-core::text_geometry_props template_height_parse_and_serialize
+        PASS [   0.581s] (121/166) yiyin-core::text_geometry_units font_spelling_edge_cases
+        PASS [  15.227s] (122/166) yiyin-core::font_public load_handles_crafted_and_malformed_neoneon_files
+        PASS [   0.035s] (123/166) yiyin-core::text_geometry_units layout_colors_and_case_and_alignment
+        PASS [  14.486s] (124/166) yiyin-core::geometry_parity geometry_parity
+        PASS [   0.008s] (125/166) yiyin-core::text_geometry_units layout_icon_paths_and_errors
+        PASS [   0.032s] (126/166) yiyin-core::text_geometry_units layout_template_height_truncation_and_defaults
+        PASS [   0.007s] (127/166) yiyin-core::text_geometry_units merge_and_max_edges
+        PASS [   0.007s] (128/166) yiyin-core::text_geometry_units segment_image_field_solid_bg_selection
+        PASS [   0.062s] (129/166) yiyin-core::text_geometry_units segment_no_field_plain_text
+        PASS [   0.011s] (130/166) yiyin-core::text_geometry_units segment_same_field_twice_only_replaces_first
+        PASS [   0.009s] (131/166) yiyin-core::text_geometry_units segment_shown_false_and_empty_values_keep_alignment
+        PASS [   0.045s] (132/166) yiyin-core::text_geometry_units segment_single_part_without_marker_survives
+        PASS [   0.008s] (133/166) yiyin-core::text_geometry_units segment_skips_empty_and_undefined_field_errors
+        PASS [   0.008s] (134/166) yiyin-core::text_geometry_units segment_template_case_transforms_common_text_only
+        PASS [   0.024s] (135/166) yiyin-core::text_geometry_units svg_units_percent_and_attribute_forms
+        PASS [  16.776s] (136/166) yiyin-core::font_public measure_public_branches_stay_finite
+        PASS [   0.638s] (137/166) yiyin-core::text_raster_props baseline_is_floor_plus_half
+        PASS [   0.010s] (138/166) yiyin-core::text_raster_props clip_fractions_sum_matches_quarter_rounding
+        PASS [   0.011s] (139/166) yiyin-core::text_raster_props color_hex_and_rgba_roundtrip
+        PASS [   0.007s] (140/166) yiyin-core::text_raster_props color_invalid_strings_error
+        PASS [   0.009s] (141/166) yiyin-core::text_raster_props lowp_composite_opaque_source_replaces_canvas
+        PASS [   0.009s] (142/166) yiyin-core::text_raster_props lowp_composite_result_alpha_at_least_source_alpha
+        PASS [   0.074s] (143/166) yiyin-core::text_raster_props lowp_composite_transparent_source_keeps_canvas
+        PASS [   0.013s] (144/166) yiyin-core::text_raster_props meet_mapping_centers_view_box
+        PASS [   0.026s] (145/166) yiyin-core::text_raster_props phase_rounds_to_quarter_and_carries
+        PASS [   0.012s] (146/166) yiyin-core::text_raster_props preblend_tables_endpoints_and_monotonic
+        PASS [   0.011s] (147/166) yiyin-core::text_raster_props select_table_specific_colors_and_alpha_independence
+        PASS [   0.011s] (148/166) yiyin-core::text_raster_props select_table_stays_in_first_four_and_ignores_quadrant_inner_values
+        PASS [   0.077s] (149/166) yiyin-core::text_raster_props stretch_mapping_corners
+        PASS [   0.011s] (150/166) yiyin-core::text_raster_props unpremultiply_roundtrip_at_full_alpha
+        PASS [  17.563s] (151/166) yiyin-core::font_public public_font_book_paths_and_measure_edges
+        PASS [  18.105s] (152/166) yiyin-core::measure_props empty_text_is_all_zero
+        PASS [  22.320s] (153/166) yiyin-core::measure_props arbitrary_text_measurement_is_nonnegative_and_finite
+        PASS [  17.560s] (154/166) yiyin-core::text_geometry_units layers_end_to_end_and_empty
+        PASS [  18.111s] (155/166) yiyin-core::text_geometry_units layout_empty_and_whitespace_items
+        PASS [  18.115s] (156/166) yiyin-platform macos::tests::font_in_family_matches_traits_and_coverage
+        PASS [  32.551s] (157/166) yiyin-core::measure_parity measure_matches_golden
+        PASS [  20.565s] (158/166) yiyin-platform macos::tests::fallback_font_returns_traits_and_handles_no_coverage
+        PASS [  16.074s] (159/166) yiyin-platform macos::tests::font_lookup_and_tables
+        PASS [  15.898s] (160/166) yiyin-platform::platform macos::fallback_font_probes
+        PASS [  13.675s] (161/166) yiyin-platform::platform macos::font_in_family_probes
+        PASS [  14.027s] (162/166) yiyin-platform::platform macos::glyph_mask_and_outline_from_system_and_file_fonts
+        PASS [  12.055s] (163/166) yiyin-platform::platform macos::lookup_and_tables
+        SLOW [> 60.000s] (───────) yiyin-core::text_geometry_parity text_geometry_parity
+        SLOW [> 60.000s] (───────) yiyin-core::text_geometry_props segment_x_chain_and_canvas_width
+        SLOW [> 60.000s] (───────) yiyin-core::text_raster_parity text_raster_parity
+        PASS [  72.396s] (164/166) yiyin-core::text_geometry_props segment_x_chain_and_canvas_width
+        SLOW [>120.000s] (───────) yiyin-core::text_geometry_parity text_geometry_parity
+        SLOW [>120.000s] (───────) yiyin-core::text_raster_parity text_raster_parity
+        PASS [ 175.101s] (165/166) yiyin-core::text_geometry_parity text_geometry_parity
+        SLOW [>180.000s] (───────) yiyin-core::text_raster_parity text_raster_parity
+        SLOW [>240.000s] (───────) yiyin-core::text_raster_parity text_raster_parity
+        FAIL [ 261.024s] (166/166) yiyin-core::text_raster_parity text_raster_parity
+  stdout ───
+
+    running 1 test
+    test text_raster_parity has been running for over 60 seconds
+    比较了 205 个夹具、353 个图层：PingFang 纯文字 168 层（IoU 最低 1.0000，平均差最大 0.000，逐像素全同 168）；含合成粗体 15 层（IoU 最低 0.9499，平均差最大 6.902，逐像素全同 0）；含图标 169 层（IoU 最低 0.9791，平均差最大 3.399，逐像素全同 39）
+    T6b 已知偏差层单独报告：font-fredericka/dji_fc3582_small_dark3 text_1 尺寸：黄金 323×27（geometry w=323），Rust 324×27，IoU 0.8258，平均差 12.179
+    test text_raster_parity ... FAILED
+
+    failures:
+
+    failures:
+        text_raster_parity
+
+    test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 260.27s
+
+  stderr ───
+
+    thread 'text_raster_parity' (77111380) panicked at crates/yiyin-core/tests/text_raster_parity.rs:476:5:
+    文字图层栅格对照失败，共 1 处，前 20 处：
+    font-neoneon/dji_fc3582_small_dark3 text_0 [含图标] IoU 0.9791 < 0.985 或平均差 3.399 > 2
+    note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+  Cancelling due to test failure
+────────────
+     Summary [ 299.599s] 166 tests run: 165 passed (2 slow), 1 failed, 0 skipped
+        FAIL [ 261.024s] (166/166) yiyin-core::text_raster_parity text_raster_parity
+error: test run failed
+error: process didn't exit successfully: `/Volumes/UNITEK/.rustup/toolchains/1.100.1-aarch64-apple-darwin/bin/cargo nextest run --manifest-path /Volumes/UNITEK/Documents/Development/yiyin/Cargo.toml --target-dir /Volumes/UNITEK/Documents/Development/yiyin/target/llvm-cov-target` (exit status: 100)

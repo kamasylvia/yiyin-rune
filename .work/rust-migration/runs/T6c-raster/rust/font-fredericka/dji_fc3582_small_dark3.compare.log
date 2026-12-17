@@ -1,0 +1,5 @@
+layer 0 [icon]: size 201x40 vs 201x40 | IoU=0.9967 MAD=1.60 (nonzero 5.684) | rgb pm MAD=5.684 opaque max=31 | segments exact=3/3 worstXY=0.0000 worstWH=0.0000 | FAIL
+layer 1 [bold]（登记的已知偏差，不计入判定）: size 323x54.027 vs 324x54.027 | IoU=0.8258 MAD=12.18 (nonzero 30.284) | rgb pm MAD=30.284 opaque max=138 | segments exact=3/7 worstXY=0.9281 worstWH=1.0000 | KNOWN
+icon: 1 层，逐像素全同 0，交并比最低 0.9967，平均差最大 1.597（按非零面积归一 5.684），要求 交并比 ≥ 0.985、平均差 ≤ 2.0
+known: 1 层（登记的已知偏差，不计入判定），交并比最低 0.8258，要求 ≥ 0.8
+RESULT: FAIL

@@ -1,0 +1,44 @@
+comparison: exact
+0/224 cases match
+1 distinct difference in 224 cases:
+   224  c52d6161  formatDate: return vs throw (type)
+- formatDate("ΣΊΣΥΦΟΣ", {"$date":"1969-07-20T20:17:40.000Z"}): expected {"ok":"ΣΊΣΥΦΟΣ"}, got {"error":"Rust panic: not implemented: port `formatDate` from electron/src/utils/date.ts","error_type":"Error"}
+  at return vs throw (type), expected return, got throw
+- formatDate("﻿bomsrc/a/b.ts", {}): expected {"ok":"﻿boNaNNaNrc/a/b.ts"}, got {"error":"Rust panic: not implemented: port `formatDate` from electron/src/utils/date.ts","error_type":"Error"}
+  at return vs throw (type), expected return, got throw
+- formatDate("abc", "abc"): expected {"ok":"abc"}, got {"error":"Rust panic: not implemented: port `formatDate` from electron/src/utils/date.ts","error_type":"Error"}
+  at return vs throw (type), expected return, got throw
+- formatDate("😀", -1): expected {"ok":"😀"}, got {"error":"Rust panic: not implemented: port `formatDate` from electron/src/utils/date.ts","error_type":"Error"}
+  at return vs throw (type), expected return, got throw
+- formatDate("line1\nline2tab\tseparated", 2): expected {"ok":"line1\nline2tab\t0eparate1"}, got {"error":"Rust panic: not implemented: port `formatDate` from electron/src/utils/date.ts","error_type":"Error"}
+  at return vs throw (type), expected return, got throw
+- formatDate({"$undefined":true}, {"$date":"2021-03-04T05:06:07.089Z"}): expected {"ok":"2021-03-04 5:06:07 AM"}, got {"error":"Rust panic: not implemented: port `formatDate` from electron/src/utils/date.ts","error_type":"Error"}
+  at return vs throw (type), expected return, got throw
+- formatDate(): expected {"ok":"2023-11-14 10:13:20 PM"}, got {"error":"Rust panic: not implemented: port `formatDate` from electron/src/utils/date.ts","error_type":"Error"}
+  at return vs throw (type), expected return, got throw
+- formatDate("́.", "é.leading"): expected {"ok":"́."}, got {"error":"Rust panic: not implemented: port `formatDate` from electron/src/utils/date.ts","error_type":"Error"}
+  at return vs throw (type), expected return, got throw
+- formatDate("straße", 3): expected {"ok":"0traße"}, got {"error":"Rust panic: not implemented: port `formatDate` from electron/src/utils/date.ts","error_type":"Error"}
+  at return vs throw (type), expected return, got throw
+- formatDate(":", 9007199254740992): expected {"ok":":"}, got {"error":"Rust panic: not implemented: port `formatDate` from electron/src/utils/date.ts","error_type":"Error"}
+  at return vs throw (type), expected return, got throw
+- formatDate("ünïcödé", "﻿bom"): expected {"ok":"ünïcöNaNé"}, got {"error":"Rust panic: not implemented: port `formatDate` from electron/src/utils/date.ts","error_type":"Error"}
+  at return vs throw (type), expected return, got throw
+- formatDate("line1\nline2", {"$undefined":true}): expected {"ok":"line1\nline2"}, got {"error":"Rust panic: not implemented: port `formatDate` from electron/src/utils/date.ts","error_type":"Error"}
+  at return vs throw (type), expected return, got throw
+- formatDate({"$undefined":true}): expected {"ok":"2023-11-14 10:13:20 PM"}, got {"error":"Rust panic: not implemented: port `formatDate` from electron/src/utils/date.ts","error_type":"Error"}
+  at return vs throw (type), expected return, got throw
+- formatDate("line1\nline2", "line1\nline2"): expected {"ok":"line1\nline2"}, got {"error":"Rust panic: not implemented: port `formatDate` from electron/src/utils/date.ts","error_type":"Error"}
+  at return vs throw (type), expected return, got throw
+- formatDate("  padded  ", {"$date":"1969-07-20T20:17:40.000Z"}): expected {"ok":"  pa20ed  "}, got {"error":"Rust panic: not implemented: port `formatDate` from electron/src/utils/date.ts","error_type":"Error"}
+  at return vs throw (type), expected return, got throw
+- formatDate("😀", "  padded  "): expected {"ok":"😀"}, got {"error":"Rust panic: not implemented: port `formatDate` from electron/src/utils/date.ts","error_type":"Error"}
+  at return vs throw (type), expected return, got throw
+- formatDate("o ", "Hello World"): expected {"ok":"o "}, got {"error":"Rust panic: not implemented: port `formatDate` from electron/src/utils/date.ts","error_type":"Error"}
+  at return vs throw (type), expected return, got throw
+- formatDate({"$undefined":true}, {"$undefined":true}): expected {"ok":"2023-11-14 10:13:20 PM"}, got {"error":"Rust panic: not implemented: port `formatDate` from electron/src/utils/date.ts","error_type":"Error"}
+  at return vs throw (type), expected return, got throw
+- formatDate("hello world", "ns:key.pathabc"): expected {"ok":"NaNello worlNaN"}, got {"error":"Rust panic: not implemented: port `formatDate` from electron/src/utils/date.ts","error_type":"Error"}
+  at return vs throw (type), expected return, got throw
+- formatDate("a😀b😀c"): expected {"ok":"a😀b😀c"}, got {"error":"Rust panic: not implemented: port `formatDate` from electron/src/utils/date.ts","error_type":"Error"}
+  at return vs throw (type), expected return, got throw

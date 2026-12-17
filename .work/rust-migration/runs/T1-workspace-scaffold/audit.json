@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "exit_code": 0,
+  "score": 100,
+  "cwd": "/Volumes/UNITEK/Documents/Development/yiyin",
+  "files_scanned": 3,
+  "errors": 0,
+  "warnings": 0,
+  "waived_count": 0,
+  "findings": []
+}

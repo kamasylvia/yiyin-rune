@@ -1,0 +1,49 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 34.80s
+────────────
+ Nextest run ID 4633f5f6-b758-4611-bd62-8effc6a18c02 with nextest profile: default
+    Starting 1 test across 1 binary (16 binaries skipped)
+        FAIL [   7.699s] (1/1) yiyin-core::measure_parity measure_matches_golden
+  stdout ───
+
+    running 1 test
+    比较了 327 对：宽度逐位相同 321，其中不走系统回退的 321 对里逐位相同 321；墨迹框最大差 1.063e1（系统回退宽度最大差 1.585e0）
+      #35 "bold 100.02px FrederickatheGreat, PingFang SC" "κόσμε" width 黄金 290.05792236328125 测量 291.23980712890625 差 1.181884765625
+      #35 "bold 100.02px FrederickatheGreat, PingFang SC" "κόσμε" right 黄金 286.05712890625 测量 287.239013671875 差 1.181884765625
+      #35 "bold 100.02px FrederickatheGreat, PingFang SC" "κόσμε" ascent 黄金 72.21443939208984 测量 80.14297485351563 差 7.928535461425781
+      #64 "bold 100.02px Neoneon, PingFang SC" "κόσμε" width 黄金 290.05792236328125 测量 291.23980712890625 差 1.181884765625
+      #64 "bold 100.02px Neoneon, PingFang SC" "κόσμε" right 黄金 286.05712890625 测量 287.239013671875 差 1.181884765625
+      #64 "bold 100.02px Neoneon, PingFang SC" "κόσμε" ascent 黄金 72.21443939208984 测量 80.14297485351563 差 7.928535461425781
+      #94 "bold 100.02px 千图小兔, PingFang SC" "κόσμε" width 黄金 290.05792236328125 测量 291.23980712890625 差 1.181884765625
+      #94 "bold 100.02px 千图小兔, PingFang SC" "κόσμε" right 黄金 286.05712890625 测量 287.239013671875 差 1.181884765625
+      #94 "bold 100.02px 千图小兔, PingFang SC" "κόσμε" ascent 黄金 72.21443939208984 测量 80.14297485351563 差 7.928535461425781
+      #123 "bold 100.02px 春风楷, PingFang SC" "κόσμε" width 黄金 290.05792236328125 测量 291.23980712890625 差 1.181884765625
+      #123 "bold 100.02px 春风楷, PingFang SC" "κόσμε" right 黄金 286.05712890625 测量 287.239013671875 差 1.181884765625
+      #123 "bold 100.02px 春风楷, PingFang SC" "κόσμε" ascent 黄金 72.21443939208984 测量 80.14297485351563 差 7.928535461425781
+      #165 "bold 134.16px PingFang SC, PingFang SC" "κόσμε" width 黄金 389.0639953613281 测量 390.6492919921875 差 1.585296630859375
+      #165 "bold 134.16px PingFang SC, PingFang SC" "κόσμε" right 黄金 383.69757080078125 测量 385.28289794921875 差 1.5853271484375
+      #165 "bold 134.16px PingFang SC, PingFang SC" "κόσμε" ascent 黄金 96.863525390625 测量 107.49832153320313 差 10.634796142578125
+      #189 "bold 22.022000000000002px FrederickatheGreat, PingFang SC" "mm f/" left 黄金 0.3178260326385498 测量 0.3912377655506134 差 0.0734117329120636
+      #189 "bold 22.022000000000002px FrederickatheGreat, PingFang SC" "mm f/" right 黄金 60.17995071411133 测量 60.24140930175781 差 0.061458587646484375
+      #189 "bold 22.022000000000002px FrederickatheGreat, PingFang SC" "mm f/" ascent 黄金 17.216562271118164 测量 17.27826499938965 差 0.061702728271484375
+      #189 "bold 22.022000000000002px FrederickatheGreat, PingFang SC" "mm f/" descent 黄金 0.9246692657470703 测量 0.9840507507324219 差 0.05938148498535156
+      #190 "bold 22.022000000000002px FrederickatheGreat, PingFang SC" "s ISO" left 黄金 -0.3957483768463135 测量 -0.20796465873718262 差 0.18778371810913086
+    test measure_matches_golden ... FAILED
+
+    failures:
+
+    failures:
+        measure_matches_golden
+
+    test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.60s
+
+  stderr ───
+
+    thread 'measure_matches_golden' (75952811) panicked at crates/yiyin-core/tests/measure_parity.rs:109:5:
+    测量对照不达标：50 处，前 20 处见上
+    note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+  Cancelling due to test failure
+────────────
+     Summary [   7.992s] 1 test run: 0 passed, 1 failed, 0 skipped
+        FAIL [   7.699s] (1/1) yiyin-core::measure_parity measure_matches_golden
+error: test run failed

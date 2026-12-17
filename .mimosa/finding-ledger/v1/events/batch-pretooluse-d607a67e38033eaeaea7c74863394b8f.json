@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "mimosa-finding-ledger-batch/v1",
+  "batchId": "pretooluse-d607a67e38033eaeaea7c74863394b8f",
+  "runId": null,
+  "runStatus": "completed",
+  "coverage": {
+    "status": "complete",
+    "reasons": []
+  },
+  "source": {
+    "component": "zcode-hook",
+    "operationId": "PreToolUse"
+  },
+  "revision": null,
+  "diffHash": null,
+  "rulesVersion": null,
+  "sessionHash": "4cea08b761f62e48ab454c51ff14db25cfc13cd49dc2906a064c5c7cb4d72d67",
+  "reportRef": null,
+  "events": [
+    {
+      "eventId": "hook-8b7e5e6a45829890ba556b2f63e0b771",
+      "findingId": "mimosa-62d640d7ac051fb351f7e4fd",
+      "type": "finding_blocked",
+      "at": "2026-12-16T20:20:37.201Z",
+      "identity": {
+        "projectRelativeFile": ".work/rust-migration/probes/measure-probe/main.js",
+        "ruleId": "security",
+        "codeEvidenceHash": "3bb44b5510339efe7082b2f0ab97119f86371e51dd9dd4423eb49d8a67185514",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 40,
+      "endLine": 40,
+      "reasonCode": "deny",
+      "reportedToAgent": true,
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "evidenceHash": "3bb44b5510339efe7082b2f0ab97119f86371e51dd9dd4423eb49d8a67185514"
+      },
+      "sequence": 0
+    }
+  ],
+  "observedFindingIds": [],
+  "verifiedFiles": [],
+  "recordedAt": "2026-12-16T20:20:37.472Z"
+}

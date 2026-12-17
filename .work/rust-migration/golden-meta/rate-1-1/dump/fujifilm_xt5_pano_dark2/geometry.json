@@ -1,0 +1,179 @@
+{
+  "input": {
+    "width": 8000,
+    "height": 2000,
+    "orientation": 1,
+    "density": 72,
+    "orientedWidth": 8000,
+    "orientedHeight": 2000
+  },
+  "reset": {
+    "resetW": 8000,
+    "resetH": 8000
+  },
+  "bg": {
+    "w": 8889,
+    "h": 8889
+  },
+  "contentHeight": 2992,
+  "main": {
+    "left": 445,
+    "top": 3069,
+    "w": 8000,
+    "h": 2000
+  },
+  "texts": [
+    {
+      "left": 3507,
+      "top": 8078,
+      "w": 1876,
+      "h": 319,
+      "segments": [
+        {
+          "type": "img",
+          "value": "",
+          "src": "file:///Volumes/UNITEK/Documents/Development/yiyin/dist-electron/web/logo/fujifilm-w.svg",
+          "x": 30,
+          "y": 67.85,
+          "w": 1167,
+          "h": 195,
+          "font": "bold 266.67px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": " ",
+          "x": 1197,
+          "y": 257,
+          "w": 88.80110168457031,
+          "h": 0,
+          "font": "bold 266.67px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "x-t5",
+          "x": 1285.8011016845703,
+          "y": 257,
+          "w": 561.0736694335938,
+          "h": 195,
+          "font": "bold 266.67px PingFang SC, PingFang SC",
+          "color": "#fff"
+        }
+      ]
+    },
+    {
+      "left": 3159,
+      "top": 8397,
+      "w": 2572,
+      "h": 492.003,
+      "segments": [
+        {
+          "type": "text",
+          "value": "50",
+          "x": 30,
+          "y": 206.5,
+          "w": 234.66000366210938,
+          "h": 146,
+          "font": "bold 195.55800000000002px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "mm f/",
+          "x": 264.6600036621094,
+          "y": 206.5,
+          "w": 582.5433959960938,
+          "h": 180,
+          "font": "bold 195.55800000000002px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "2.8",
+          "x": 847.2033996582031,
+          "y": 206.5,
+          "w": 288.4362487792969,
+          "h": 146,
+          "font": "bold 195.55800000000002px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": " ",
+          "x": 1135.6396484375,
+          "y": 206.5,
+          "w": 65.11814880371094,
+          "h": 0,
+          "font": "bold 195.55800000000002px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "1/125",
+          "x": 1200.757797241211,
+          "y": 206.5,
+          "w": 492.7860107421875,
+          "h": 180,
+          "font": "bold 195.55800000000002px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "s ISO",
+          "x": 1693.5438079833984,
+          "y": 206.5,
+          "w": 496.89251708984375,
+          "h": 146,
+          "font": "bold 195.55800000000002px PingFang SC, PingFang SC",
+          "color": "#fff"
+        },
+        {
+          "type": "text",
+          "value": "400",
+          "x": 2190.436325073242,
+          "y": 206.5,
+          "w": 351.989990234375,
+          "h": 146,
+          "font": "bold 195.55800000000002px PingFang SC, PingFang SC",
+          "color": "#fff"
+        }
+      ]
+    }
+  ],
+  "mask": {
+    "canvasWidth": 8889,
+    "canvasHeight": 8889,
+    "rate": 1,
+    "rectX": 446,
+    "rectY": 3069,
+    "rectWidth": 7998,
+    "rectHeight": 1998,
+    "cornerRadius": 42,
+    "blur": 120,
+    "overlayColor": "rgba(158, 158, 158, 0.2)",
+    "averageBrightness": 16.767874294585155
+  },
+  "exif": {
+    "Make": "FUJIFILM",
+    "Model": "X-T5",
+    "LensMake": "FUJIFILM",
+    "LensModel": "XF33mmF1.4 R LM WR",
+    "FNumber": "2.8",
+    "ISO": "400",
+    "FocalLength": "50",
+    "FocalLengthIn35mmFormat": "50",
+    "ExposureTime": "1/125",
+    "DateTimeOriginal": "2024/01/02 03:04:05",
+    "ExposureCompensation": "0",
+    "WhiteBalance": "Auto",
+    "ExposureProgram": "M",
+    "MeteringMode": "评价测光"
+  },
+  "composite": {
+    "width": 8889,
+    "height": 8889,
+    "format": "jpeg",
+    "quality": 100
+  }
+}

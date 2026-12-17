@@ -1,0 +1,207 @@
+# L204.message.details.changes[0].inner.diff
+# 8567 字
+
+ 414|#[path = "book_tests.rs"]
+ 415|mod tests;
+-416|    use std::path::Path;
+-417|
+-418|    use super::*;
+-419|
+-420|    fn font_dir() -> std::path::PathBuf {
+-421|        std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font")
+-422|    }
+-423|
+-424|    fn book() -> FontBook {
+-425|        FontBook::load(&font_dir())
+-426|    }
+-427|
+-428|    fn has_table(data: &[u8], tag: &[u8; 4]) -> bool {
+-429|        let count = usize::from(read_u16(data, 4).unwrap_or(0));
+-430|        (0..count).any(|i| data.get(12 + i * 16..12 + i * 16 + 4) == Some(tag.as_slice()))
+-431|    }
+-432|
+-433|    #[test]
+-434|    fn weight_traits_and_helpers() {
+-435|        assert_eq!(weight_trait(100), -0.8);
+-436|        assert_eq!(weight_trait(200), -0.6);
+-437|        assert_eq!(weight_trait(300), -0.4);
+-438|        assert_eq!(weight_trait(400), 0.0);
+-439|        assert_eq!(weight_trait(500), 0.23);
+-440|        assert_eq!(weight_trait(600), 0.3);
+-441|        assert_eq!(weight_trait(700), 0.4);
+-442|        assert_eq!(weight_trait(800), 0.56);
+-443|        assert_eq!(weight_trait(900), 0.62);
+-444|        assert_eq!(weight_trait(123), 0.0);
+-445|        assert_eq!(fallback_weight("Foo-SemiBold"), 600);
+-446|        assert_eq!(fallback_weight("Foo-Demibold"), 600);
+-447|        assert_eq!(fallback_weight("Foo-Bold"), 700);
+-448|        assert_eq!(fallback_weight("Foo-Regular"), 400);
+-449|        assert_eq!(read_u16(&[1, 2], 0), Some(0x0102));
+-450|        assert_eq!(read_u16(&[1], 0), None);
+-451|        assert_eq!(postscript_from_names(&[], 0, "Fallback"), "Fallback");
+-452|        let bytes = fs::read(font_dir().join("FrederickatheGreat.ttf")).expect("读字体");
+-453|        assert_eq!(
+-454|            postscript_from_names(&bytes, 0, "Fallback"),
+-455|            "FrederickatheGreat-Regular"
+-456|        );
+-457|        assert_eq!(head_style(&[], 0), (false, false));
+-458|    }
+-459|
+-460|    #[test]
+-461|    fn load_skips_missing_files_and_renames_only_neoneon_kern() {
+-462|        let missing = FontBook::load(Path::new("/definitely/missing/font-dir"));
+-463|        assert!(!missing.families.contains_key("Neoneon"));
+-464|        let book = book();
+-465|        assert!(book.families.contains_key("Neoneon"));
+-466|        let neoneon = book.families["Neoneon"][0].clone();
+-467|        assert!(has_table(&neoneon.data, b"krnX"));
+-468|        assert!(!has_table(&neoneon.data, b"kern"));
+-469|        assert!(!neoneon.bold_trait);
+-470|        assert!(!neoneon.italic_trait);
+-471|        let fred = &book.families["FrederickatheGreat"][0];
+-472|        assert!(!fred.uses_trak_path());
+-473|        let pingfang = &book.families["PingFang SC"];
+-474|        assert_eq!(pingfang.len(), 2);
+-475|        assert!(pingfang.iter().all(|face| face.uses_trak_path()));
+-476|    }
+-477|
+-478|    #[test]
+-479|    fn add_font_keeps_custom_kern_and_reports_errors() {
+-480|        let mut book = FontBook::empty();
+-481|        assert!(
+-482|            book.add_font("Missing", Path::new("/no/such/font.ttf"))
+-483|                .is_err()
+-484|        );
+-485|        book.add_font("CustomNeoneon", &font_dir().join("Neoneon.otf"))
+-486|            .expect("添加自定义字体");
+-487|        let face = &book.families["CustomNeoneon"][0];
+-488|        assert!(has_table(&face.data, b"kern"), "自定义字体不改名 kern");
+-489|        assert_eq!(face.postscript_name, "Neoneon");
+-490|        assert!(
+-491|            !book
+-492|                .select_face("CustomNeoneon", WeightRequest::Regular)
+-493|                .is_some_and(|(f, _)| f.known)
+-494|        );
+-495|    }
+-496|
+-497|    #[test]
+-498|    fn insert_font_replaces_same_weight_and_sorts_new_faces() {
+-499|        let bytes = fs::read(font_dir().join("FrederickatheGreat.ttf")).expect("读字体");
+-500|        let data = FontData { bytes, index: 0 };
+-501|        let mut book = FontBook::empty();
+-502|        book.insert_font("Fam", 400, data.clone());
+-503|        book.insert_font("Fam", 800, data.clone());
+-504|        assert_eq!(book.families["Fam"].len(), 2);
+-505|        assert_eq!(book.families["Fam"][0].weight, 400);
+-506|        assert_eq!(book.families["Fam"][1].weight, 800);
+-507|        book.insert_font("Fam", 400, data);
+-508|        assert_eq!(book.families["Fam"].len(), 2);
+-509|        assert!(
+-510|            book.select_face("Missing", WeightRequest::Regular)
+-511|                .is_none()
+-512|        );
+-513|    }
+-514|
+-515|    #[test]
+-516|    fn select_face_covers_weight_fallback_branches() {
+-517|        let book = book();
+-518|        let (bold_face, synthetic) = book
+-519|            .select_face("FrederickatheGreat", WeightRequest::Bold)
+-520|            .expect("粗体选中");
+-521|        assert!(synthetic);
+-522|        assert_eq!(bold_face.weight, 400);
+-523|        let (pf_bold, synthetic) = book
+-524|            .select_face("PingFang SC", WeightRequest::Bold)
+-525|            .expect("粗体选中");
+-526|        assert!(!synthetic);
+-527|        assert_eq!(pf_bold.postscript_name, "PingFangSC-Semibold");
+-528|
+-529|        let bytes = fs::read(font_dir().join("FrederickatheGreat.ttf")).expect("读字体");
+-530|        let data = FontData { bytes, index: 0 };
+-531|        let mut custom = FontBook::empty();
+-532|        custom.insert_font("Only700", 700, data.clone());
+-533|        assert_eq!(
+-534|            custom
+-535|                .select_face("Only700", WeightRequest::Regular)
+-536|                .expect("回落")
+-537|                .0
+-538|                .weight,
+-539|            700
+-540|        );
+-541|        custom.insert_font("Heavy", 800, data.clone());
+-542|        custom.insert_font("Heavy", 400, data);
+-543|        assert_eq!(
+-544|            custom
+-545|                .select_face("Heavy", WeightRequest::Bold)
+-546|                .expect("选最重")
+-547|                .0
+-548|                .weight,
+-549|            800
+-550|        );
+-551|    }
+-552|
+-553|    #[test]
+-554|    fn fallback_face_caches_and_reads_weights_and_traits() {
+-555|        let book = book();
+-556|        assert!(book.fallback_face("NoSuchFont-XYZ", "None").is_none());
+-557|        assert!(book.fallback_face("NoSuchFont-XYZ", "None").is_none());
+-558|        let regular = book.fallback_face("Menlo-Regular", "Menlo").expect("Menlo");
+-559|        let regular_again = book.fallback_face("Menlo-Regular", "Menlo").expect("Menlo");
+-560|        assert!(Arc::ptr_eq(&regular, &regular_again));
+-561|        assert_eq!(regular.weight, 400);
+-562|        assert!(!regular.bold_trait);
+-563|        let bold = book
+-564|            .fallback_face("Menlo-Bold", "Menlo")
+-565|            .expect("Menlo Bold");
+-566|        assert_eq!(bold.weight, 700);
+-567|        assert!(bold.bold_trait);
+-568|        let italic = book
+-569|            .fallback_face("Menlo-Italic", "Menlo")
+-570|            .expect("Menlo Italic");
+-571|        assert!(italic.italic_trait);
+-572|        for (name, expected) in [
+-573|            ("AppleSDGothicNeo-SemiBold", 600),
+-574|            ("AppleSDGothicNeo-Light", 400),
+-575|            ("AppleSDGothicNeo-Medium", 400),
+-576|            ("AppleSDGothicNeo-Thin", 400),
+-577|        ] {
+-578|            let face = book
+-579|                .fallback_face(name, "Apple SD Gothic Neo")
+-580|                .expect("系统字体");
+-581|            assert_eq!(face.weight, expected, "{name}");
+-582|        }
+-583|    }
+-584|
+-585|    #[test]
+-586|    fn empty_book_and_invalid_face_data() {
+-587|        let default_book = FontBook::default();
+-588|        assert!(default_book.families.is_empty());
+-589|        let mut book = FontBook::empty();
+-590|        book.insert_font(
+-591|            "Bad",
+-592|            400,
+-593|            FontData {
+-594|                bytes: vec![],
+-595|                index: 0,
+-596|            },
+-597|        );
+-598|        let face = book
+-599|            .select_face("Bad", WeightRequest::Regular)
+-600|            .expect("插入空数据")
+-601|            .0;
+-602|        assert!(face.parsed().is_none());
+-603|        assert!(!face.uses_trak_path());
+-604|    }
+-605|
+-606|    #[test]
+-607|    #[expect(clippy::panic, reason = "测试要靠 panic 毒化缓存锁")]
+-608|    fn poisoned_fallback_cache_still_loads() {
+-609|        let book = book();
+-610|        let result = std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| {
+-611|            let _guard = book.fallback.lock().expect("锁可用");
+-612|            panic!("毒化缓存锁");
+-613|        }));
+-614|        assert!(result.is_err());
+-615|        assert!(book.fallback_face("NoSuchFont-XYZ", "None").is_none());
+-616|    }
+-617|}

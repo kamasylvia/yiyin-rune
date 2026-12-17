@@ -1,0 +1,4 @@
+22a23,25
+> resvg = { version = "0.45", default-features = false }
+> png = "0.17"
+> objc2-core-graphics = { version = "0.3", default-features = false, features = ["CGAffineTransform", "CGBitmapContext", "CGColorSpace", "CGContext", "CGFont", "CGGeometry", "CGPath", "CGDataProvider", "CGImage", "CGColor"] }

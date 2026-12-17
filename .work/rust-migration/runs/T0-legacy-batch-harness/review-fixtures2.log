@@ -1,0 +1,4 @@
+yarn run v1.22.22
+$ node scripts/legacy-batch/cli.ts --make-fixtures /tmp/yiyin-review-fixtures-2
+fixtures 已生成: /tmp/yiyin-review-fixtures-2/manifest.json
+Done in 5.93s.

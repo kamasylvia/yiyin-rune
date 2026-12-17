@@ -1,0 +1,6 @@
+{"fn":"cpObj","args":[{"a":1,"b":{"c":[1,2,3]}}]}
+{"fn":"cpObj","args":[[1,2,null]]}
+{"fn":"cpObj","args":["string"]}
+{"fn":"cpObj","args":[""]}
+{"fn":"cpObj","args":[{"中文":"值","n":1.25,"bool":true}]}
+{"fn":"cpObj","args":[null]}

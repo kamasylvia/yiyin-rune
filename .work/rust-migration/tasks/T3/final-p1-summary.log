@@ -1,0 +1,33 @@
+=== temp-rs build
+build temp-rs exit=0
+diff temp-rs exit=0 comparison: exact 468/468 cases match 
+fuzz temp-rs exit=1 270/271 fresh cases match (1 round) - matchFields("{name} has {count} items", null): expected {"ok":null}, got {"ok":{"name":{"temp":"{name}","field":"name"},"count":{"temp":"{count}","field":"count"}}} 
+=== translate-rs build
+build translate-rs exit=0
+diff translate-rs exit=0 comparison: exact 36/36 cases match 
+fuzz translate-rs exit=2 error: no fresh cases were compared: 2 generated inputs could not be recorded (the original timed out, its result could not be encoded, or it ended the run). Check the original on those inputs, raise RUST_ANYTHING_CASE_TIMEOUT, or try another --seed 
+=== util-rs build
+build util-rs exit=0
+diff util-rs exit=0 comparison: exact error messages not compared: 73 recorded errors checked by class only (`record --messages` compares the text too) 261/261 cases match 
+fuzz util-rs exit=2  Node.js v26.12.1 
+=== calc-rs build
+build calc-rs exit=0
+diff calc-rs exit=0 comparison loosened: float tolerance 0.000000001 Note: float tolerance 0.000000001 is on (saved by `record --float-tolerance`): 0 cases matched only within it 226/226 cases match 
+fuzz calc-rs exit=0 Seed 1 (replay with --seed 1) 84/84 fresh cases match (1 round) 
+=== object-rs build
+build object-rs exit=0
+diff object-rs exit=0 comparison: exact 18/18 cases match 
+fuzz object-rs exit=0 Seed 1 (replay with --seed 1) No fresh cases (1 round): every case it generated is already in the recording. Try a larger --cases or another --seed. 
+=== common-rs build
+build common-rs exit=0
+diff common-rs exit=0 comparison: exact error messages not compared: 252 recorded errors checked by class only (`record --messages` compares the text too) 472/472 cases match 
+fuzz common-rs exit=0 Seed 1 (replay with --seed 1) 332/332 fresh cases match (1 round) 
+=== exif-format-rs build
+build exif-format-rs exit=0
+diff exif-format-rs exit=1   at return $.FocalLength (type), expected number, got string - formatAll({"Make":"Canon","Model":"M11","LensMake":"SONY","LensModel":"FE 24-70mm F2.8 GM II","FNumber":"2.8","ISO":"400","FocalLength":"50","FocalLengthIn35mmFormat":"50","ExposureTime":"1/125","DateTimeOriginal":"2024/01/02 03:04:05","ExposureCompensation":"0","WhiteBalance":"Auto","ExposureProgram":"M","MeteringMode":"评价测光"}): expected {"ok":{"Make":"Canon","Model":"m11","LensMake":"SONY","LensModel":"FE 24-70mm F2.8 GM II","FNumber":"2.8","ISO":"400","FocalLength":50,"FocalLengthIn35mmFormat":50,"ExposureTime":"1/125","DateTimeOriginal":"2024/01/02 03:04:05","ExposureCompensation":"0","WhiteBalance":"Auto","ExposureProgram":"M","MeteringMode":"评价测光"}}, got {"ok":{"Make":"Canon","Model":"m11","LensMake":"SONY","LensModel":"FE 24-70mm F2.8 GM II","FNumber":"2.8","ISO":"400","FocalLength":"50","FocalLengthIn35mmFormat":"50","ExposureTime":"1/125","DateTimeOriginal":"2024/01/02 03:04:05","ExposureCompensation":"0","WhiteBalance":"Auto","ExposureProgram":"M","MeteringMode":"评价测光"}}   at return $.FocalLength (type), expected number, got string 
+fuzz exif-format-rs exit=2  Node.js v26.12.1 
+=== normalize-rs build
+build normalize-rs exit=0
+diff normalize-rs exit=0 comparison: exact 90/90 cases match 
+fuzz normalize-rs exit=2  Node.js v26.12.1 
+ALL_DONE

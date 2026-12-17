@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "mimosa-finding-ledger-batch/v1",
+  "batchId": "stop-20261216T172135540Z-9052-2a7b9f8eaf22",
+  "runId": "20261216T172135540Z-9052-2a7b9f8eaf22",
+  "runStatus": "completed",
+  "coverage": {
+    "status": "complete",
+    "reasons": [
+      {
+        "code": "baseline_partial",
+        "stage": "baseline",
+        "target": ".",
+        "detail": "baseline capture had enumeration or snapshot errors",
+        "affectsCompletion": false
+      }
+    ]
+  },
+  "source": {
+    "component": "zcode-hook",
+    "operationId": "Stop"
+  },
+  "revision": "f8de57a9b04885c3619d18843a89bd504b3e585a",
+  "diffHash": "1febae7d9beb9ed00cce3f52361f60eeccb6fee3be0f3aa762bc5464b02d6878",
+  "rulesVersion": "unavailable",
+  "sessionHash": "4cea08b761f62e48ab454c51ff14db25cfc13cd49dc2906a064c5c7cb4d72d67",
+  "reportRef": ".mimosa/reports/task-review-sess_cd4a18ed-595b-47d3-a639-2d7284f922ec-20261216T172135540Z-9052-2a7b9f8eaf22.json",
+  "events": [],
+  "observedFindingIds": [
+    "mimosa-a81ae249e7bcf6df2e5951de"
+  ],
+  "verifiedFiles": [
+    {
+      "file": ".work/rust-migration/tools/make-exif-matrix.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    }
+  ],
+  "recordedAt": "2026-12-16T17:21:37.769Z"
+}

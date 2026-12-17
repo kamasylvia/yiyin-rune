@@ -1,0 +1,3 @@
+yarn run v1.22.22
+$ node scripts/legacy-batch/cli.ts --job /Volumes/UNITEK/Documents/Development/yiyin/scripts/legacy-batch/example-job.json
+Done in 20.55s.

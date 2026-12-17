@@ -6,8 +6,9 @@
   import { Message } from '@ggchivalrous/db-ui'
   import { ImageTool } from '@web/modules/image-tool'
   import { TextTool } from '@web/modules/text-tool'
-  import { config, pathInfo } from '@web/store/config'
-  import { importFont } from '@web/util/util'
+  import { config, configReady, pathInfo } from '@web/store/config'
+  import { importFont, waitBatchFonts } from '@web/util/util'
+  import { onMount } from 'svelte'
 
   import { Actions, Footer, Header, ParamSetting, TempSetting } from './components'
   import './index.scss'
@@ -40,6 +41,15 @@
   window.api['on:genMainImgShadow'](async (data: ImageToolOption & { id: string }) => {
     const tool = new ImageTool(data)
     const _data = await tool.genMainImgShadow()
+    // 批量模式专用：附加遮罩几何参数；默认模式消息形状不变。
+    if (typeof window !== 'undefined' && (window as any).batchApi) {
+      window.api.genMainImgShadow({
+        id: data.id,
+        data: _data,
+        maskMeta: tool.getMaskMeta(),
+      })
+      return
+    }
     window.api.genMainImgShadow({
       id: data.id,
       data: _data,
@@ -124,6 +134,14 @@
       startTask()
     }
   }
+
+  // 批量模式专用：等待配置加载与打包字体注册完成后再通知主进程开工。
+  onMount(async () => {
+    if (typeof window === 'undefined' || !(window as any).batchApi) return
+    await configReady
+    await waitBatchFonts()
+    ;(window as any).batchApi.ready()
+  })
 
   async function onFontMap(fontMap: Record<string, string>) {
     if (fontMap) {

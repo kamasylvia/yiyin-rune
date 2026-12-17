@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "mimosa-hook-status/v1",
+  "recordedAt": "2026-12-17T11:44:19.563Z",
+  "sessionId": "sess_cd4a18ed-595b-47d3-a639-2d7284f922ec",
+  "event": "PostToolUse",
+  "toolName": "Write",
+  "file": "runs/t6p-prep/raster-ctpath.py",
+  "outcome": "clear",
+  "coverage": "complete",
+  "findingCount": 0,
+  "durationMs": 192,
+  "hostState": "hook_complete",
+  "reportHint": ".mimosa/reports/"
+}

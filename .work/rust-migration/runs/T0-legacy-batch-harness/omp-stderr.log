@@ -1,0 +1,4 @@
+Working...
+Session persistence failed: Session lease daemon connection was lost. Writes are retried; unsaved entries stay in memory until the store accepts them again.
+2026-12-16T19:09:23.592 [info] [v=0.1.219] bili: proxy runtime resolved: /opt/homebrew/bin/node
+exit=0

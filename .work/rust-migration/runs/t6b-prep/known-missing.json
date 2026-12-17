@@ -1,0 +1,65 @@
+{
+ "说明": "T6b 文字几何对照的已知偏差登记表。compare-text-geometry.py --known 读它：登记过的差异算「已知」，其余任何差异都判失败；登记了却不再出现的条目算「过期」，同样判失败（修好后必须回来销账）。",
+ "根因": "T6a 的合成粗体墨迹框与 Chromium 最多差 0.19 像素（四个内置字族没有粗字面，粗体靠描边合成；tiny-skia 的描边器与 Skia 的输出控制点不同）。真值离整数边界不到这个距离时，T6b 的 ceil 跳一格，连带把后面段的 x 和图层宽度推过整数。根因在测量（font/glyph.rs 的描边），不在 T6b 的分段与排版。",
+ "范围": "黄金语料 1568 个文本段里有 144 个是内置字族粗体，其中 5 个的 h 或 w 差 1 像素（3.5%），连带 2 个段的 x 与 1 个图层宽度。PingFang SC 与系统字体有现成粗字面，不受影响。",
+ "何时复查": "T6c 做合成粗体的轮廓与描边时一并看；或者另立任务把描边器对齐 Skia 的 SkStroke。无论哪条路，修好后这 8 条都应当消失，脚本会报「过期」。T8 的整管线对照对段的 x 只给 0.01 的容差，T8 之前必须二选一：修掉，或者在 parity-allowlist.json 里给 font-fredericka 的这个夹具登记用例级豁免。",
+ "登记日期": "2026-12-17",
+ "entries": [
+  {
+   "case": "font-chunfeng",
+   "fixture": "dji_fc3582_small_dark3",
+   "layer": 1,
+   "segment": 2,
+   "field": "h",
+   "max_delta": 1.0
+  },
+  {
+   "case": "font-chunfeng",
+   "fixture": "dji_fc3582_small_dark3",
+   "layer": 1,
+   "segment": 6,
+   "field": "h",
+   "max_delta": 1.0
+  },
+  {
+   "case": "font-fredericka",
+   "fixture": "dji_fc3582_small_dark3",
+   "layer": 1,
+   "segment": null,
+   "field": "w",
+   "max_delta": 1.0
+  },
+  {
+   "case": "font-fredericka",
+   "fixture": "dji_fc3582_small_dark3",
+   "layer": 1,
+   "segment": 2,
+   "field": "h",
+   "max_delta": 1.0
+  },
+  {
+   "case": "font-fredericka",
+   "fixture": "dji_fc3582_small_dark3",
+   "layer": 1,
+   "segment": 4,
+   "field": "w",
+   "max_delta": 1.0
+  },
+  {
+   "case": "font-fredericka",
+   "fixture": "dji_fc3582_small_dark3",
+   "layer": 1,
+   "segment": 5,
+   "field": "x",
+   "max_delta": 1.0
+  },
+  {
+   "case": "font-fredericka",
+   "fixture": "dji_fc3582_small_dark3",
+   "layer": 1,
+   "segment": 6,
+   "field": "x",
+   "max_delta": 1.0
+  }
+ ]
+}

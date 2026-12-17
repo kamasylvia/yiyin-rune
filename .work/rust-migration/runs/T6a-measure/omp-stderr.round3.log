@@ -1,0 +1,4 @@
+2026-12-17T09:08:26.429 [info] [v=0.1.219] bili: proxy runtime resolved: /opt/homebrew/bin/node
+Working...
+401 OpenCode Go: Invalid credential (type=authentication_error) retry-after-ms=79570000
+exit=1

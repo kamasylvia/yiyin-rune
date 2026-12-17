@@ -1,0 +1,10 @@
+{"fn":"getFormatExt","args":["jpeg"]}
+{"fn":"getFormatExt","args":["png"]}
+{"fn":"getFormatExt","args":["webp"]}
+{"fn":"getFormatExt","args":["gif"]}
+{"fn":"getFormatExt","args":[""]}
+{"fn":"getFormatExt","args":[]}
+{"fn":"getFileName","args":["/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T2/fixtures/getfilename","photo.jpg"]}
+{"fn":"getFileName","args":["/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T2/fixtures/getfilename","photo.png"]}
+{"fn":"getFileName","args":["/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T2/fixtures/getfilename","new.jpg"]}
+{"fn":"getFileName","args":["/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T2/no-such-dir","a.jpg"]}

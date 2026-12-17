@@ -1,0 +1,16 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 10.64s
+────────────
+ Nextest run ID 6bc463f1-539c-4880-89c6-4b5b0672f241 with nextest profile: default
+    Starting 1 test across 14 binaries (53 tests skipped)
+        PASS [   7.740s] (1/1) yiyin-core::geometry_parity geometry_parity
+  stdout ───
+
+    running 1 test
+    比较了 205 个文件、5102 个字段、0 差异
+    test geometry_parity ... ok
+
+    test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.64s
+
+
+────────────
+     Summary [   8.003s] 1 test run: 1 passed, 53 skipped

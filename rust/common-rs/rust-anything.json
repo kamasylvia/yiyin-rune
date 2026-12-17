@@ -1,0 +1,67 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "electron/src/utils/common.ts",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "common-rs",
+  "exports": [
+    {
+      "name": "getFormatExt",
+      "file": "electron/src/utils/common.ts",
+      "line": 23,
+      "params": [
+        {
+          "name": "fmt",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "getFileName",
+      "file": "electron/src/utils/common.ts",
+      "line": 27,
+      "params": [
+        {
+          "name": "dir",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "fileName",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "ext",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "hasNewVersion",
+      "file": "electron/src/utils/common.ts",
+      "line": 65,
+      "reason": "uses `INewVersionRes`, a type the bridge cannot see through: a class or library type crosses as a plain JSON object"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "source": "default",
+    "fixture": "apple_iphone15pro_landscape",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/fixtures/apple_iphone15pro_landscape.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "default",
+    "fixture": "canon_landscape_normal",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/fixtures/canon_landscape_normal.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "default",
+    "fixture": "canon_r5_square_dark",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/fixtures/canon_r5_square_dark.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "default",
+    "fixture": "dji_fc3582_small_dark3",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/fixtures/dji_fc3582_small_dark3.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "default",
+    "fixture": "dji_mavic3_pano",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/fixtures/dji_mavic3_pano.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "default",
+    "fixture": "fujifilm_x100vi_portrait",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/fixtures/fujifilm_x100vi_portrait.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "default",
+    "fixture": "fujifilm_xt5_pano_dark2",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/fixtures/fujifilm_xt5_pano_dark2.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "default",
+    "fixture": "nikon_z62_landscape",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/fixtures/nikon_z62_landscape.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "default",
+    "fixture": "nikon_z62_orientation6",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/fixtures/nikon_z62_orientation6.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "default",
+    "fixture": "noexif_small_normal",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/fixtures/noexif_small_normal.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "default",
+    "fixture": "sony_a7m4_portrait",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/fixtures/sony_a7m4_portrait.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  },
+  {
+    "source": "default",
+    "fixture": "sony_a7m4_square",
+    "image": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/fixtures/sony_a7m4_square.jpg",
+    "passed": true,
+    "diffs": [],
+    "waived": []
+  }
+]
