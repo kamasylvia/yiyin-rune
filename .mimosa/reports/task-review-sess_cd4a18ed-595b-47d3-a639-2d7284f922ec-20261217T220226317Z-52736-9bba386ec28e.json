@@ -1,0 +1,200 @@
+{
+  "schema_version": "mimosa-task-review/v2",
+  "run_id": "20261217T220226317Z-52736-9bba386ec28e",
+  "run_status": "completed",
+  "errors": [],
+  "coverage": {
+    "schema_version": "mimosa-hook-coverage/v1",
+    "status": "complete",
+    "scope": "hook_observed_diff",
+    "baseline": {
+      "complete": false,
+      "captured_files": 1,
+      "candidate_limit": 5000,
+      "truncated": false,
+      "enumeration_error_count": 0,
+      "snapshot_error_count": 0,
+      "compensated_target_count": 1
+    },
+    "change_tracking": {
+      "touched_observed": 1,
+      "touched_retained": 1,
+      "truncated": false,
+      "bash_mutation": false,
+      "bash_discovered": 0,
+      "bash_discovery_limit": 80,
+      "bash_discovery_truncated": false
+    },
+    "candidates": {
+      "eligible_files": 1,
+      "selected_files": 1,
+      "limit": 20,
+      "truncated": false
+    },
+    "scanning": {
+      "required_files": 1,
+      "scanned_files": 1,
+      "skipped_files": 0,
+      "failed_files": 0,
+      "project_checks_required": 0,
+      "project_checks_completed": 0
+    },
+    "notification": {
+      "eligible_findings": 1,
+      "detailed_findings": 0,
+      "detail_limit": 3,
+      "truncated": true
+    },
+    "reason_counts": {
+      "baseline_partial": 1
+    },
+    "reasons": [
+      {
+        "code": "baseline_partial",
+        "stage": "baseline",
+        "target": ".",
+        "detail": "baseline capture had enumeration or snapshot errors",
+        "affects_completion": false
+      }
+    ],
+    "reasons_truncated": false
+  },
+  "generated_at": "2026-12-17T22:02:26.317Z",
+  "session_id": "sess_cd4a18ed-595b-47d3-a639-2d7284f922ec",
+  "target": ".",
+  "revision": "f8de57a9b04885c3619d18843a89bd504b3e585a",
+  "rules_version": "unavailable",
+  "diff_hash": "a458e19ebc09a55e5e020c5f779239af3917fb784d8efd1d310ad2faffa27de6",
+  "diff": {
+    "algorithm": "sha256",
+    "changed_file_count": 1,
+    "changed_files": [
+      {
+        "file": ".work/rust-migration/tools/review-t6r.sh",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 108
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "e9dbc5f46a92aa37da6b1b1d2362944bb2651dd53600c26bd6eeb2d08937ae68"
+      }
+    ]
+  },
+  "timing": {
+    "started_at": "2026-12-17T22:02:19.136Z",
+    "completed_at": "2026-12-17T22:02:26.317Z",
+    "duration_ms": 7181,
+    "measurement": "hook_wall_clock"
+  },
+  "tokens": {
+    "input": 0,
+    "output": 0,
+    "total": 0,
+    "model_calls": 0,
+    "measurement": "known-zero"
+  },
+  "telemetry": {
+    "schemaVersion": "mimosa-gate-telemetry/v1",
+    "profile": "gate",
+    "operation": "Stop",
+    "outcome": "complete",
+    "latencyMs": 7181,
+    "peakMemoryBytes": 180109312,
+    "memoryMeasurement": "max-observed-process-rss",
+    "scannedFiles": 1,
+    "cache": {
+      "hits": 0,
+      "misses": 0,
+      "measurement": "not-applicable"
+    },
+    "denyCount": 0,
+    "tokens": {
+      "input": 0,
+      "output": 0,
+      "total": 0,
+      "modelCalls": 0,
+      "measurement": "known-zero"
+    }
+  },
+  "finding_count": 1,
+  "rewake_finding_count": 0,
+  "evidence_boundary": {
+    "scan": "candidate",
+    "static_fix_verification": "observed_static_only",
+    "runtime_verification": "not_performed"
+  },
+  "finding_events": [
+    {
+      "finding_id": "mimosa-958b5a1321029c665970d890",
+      "file": ".work/rust-migration/tools/review-t6r.sh",
+      "line": 75,
+      "rule_id": "security",
+      "severity": "medium",
+      "category": "命令注入",
+      "status": "candidate",
+      "decision": "advisory",
+      "at": "2026-12-17T21:55:51.101Z",
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "b4228879aebf43115361cefc3f386325e8ae1c5251b709f5a733863a375c1bd1",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-958b5a1321029c665970d890",
+      "file": ".work/rust-migration/tools/review-t6r.sh",
+      "line": 75,
+      "severity": "medium",
+      "category": "命令注入",
+      "status": "candidate",
+      "decision": "observe",
+      "at": "2026-12-17T22:02:26.317Z",
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "b4228879aebf43115361cefc3f386325e8ae1c5251b709f5a733863a375c1bd1",
+        "runtime_oracle": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "finding_id": "mimosa-958b5a1321029c665970d890",
+      "file": ".work/rust-migration/tools/review-t6r.sh",
+      "line": 75,
+      "end_line": 75,
+      "severity": "medium",
+      "category": "命令注入",
+      "kind": "semgrep",
+      "advisory": true,
+      "status": "candidate",
+      "evidence_boundary": "candidate",
+      "evidence": [
+        {
+          "kind": "static_scan",
+          "boundary": "candidate",
+          "producer": "deterministic",
+          "source": "semgrep",
+          "file": ".work/rust-migration/tools/review-t6r.sh",
+          "line": 75,
+          "evidence_hash": "b4228879aebf43115361cefc3f386325e8ae1c5251b709f5a733863a375c1bd1",
+          "runtime_oracle": false
+        }
+      ],
+      "already_reported_to_agent": false,
+      "selected_for_rewake": false
+    }
+  ],
+  "artifacts": {
+    "immutable_report": ".mimosa/reports/task-review-sess_cd4a18ed-595b-47d3-a639-2d7284f922ec-20261217T220226317Z-52736-9bba386ec28e.json",
+    "latest_report": ".mimosa/reports/task-review-sess_cd4a18ed-595b-47d3-a639-2d7284f922ec.json",
+    "history_summary": ".mimosa/history/run-20261217T220226317Z-52736-9bba386ec28e.json"
+  }
+}

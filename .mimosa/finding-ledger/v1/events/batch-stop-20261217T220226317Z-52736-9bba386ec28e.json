@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "mimosa-finding-ledger-batch/v1",
+  "batchId": "stop-20261217T220226317Z-52736-9bba386ec28e",
+  "runId": "20261217T220226317Z-52736-9bba386ec28e",
+  "runStatus": "completed",
+  "coverage": {
+    "status": "complete",
+    "reasons": [
+      {
+        "code": "baseline_partial",
+        "stage": "baseline",
+        "target": ".",
+        "detail": "baseline capture had enumeration or snapshot errors",
+        "affectsCompletion": false
+      }
+    ]
+  },
+  "source": {
+    "component": "zcode-hook",
+    "operationId": "Stop"
+  },
+  "revision": "f8de57a9b04885c3619d18843a89bd504b3e585a",
+  "diffHash": "a458e19ebc09a55e5e020c5f779239af3917fb784d8efd1d310ad2faffa27de6",
+  "rulesVersion": "unavailable",
+  "sessionHash": "4cea08b761f62e48ab454c51ff14db25cfc13cd49dc2906a064c5c7cb4d72d67",
+  "reportRef": ".mimosa/reports/task-review-sess_cd4a18ed-595b-47d3-a639-2d7284f922ec-20261217T220226317Z-52736-9bba386ec28e.json",
+  "events": [
+    {
+      "eventId": "hook-5456b6e1d4fecf4ebb6073cd9da5605d",
+      "findingId": "mimosa-958b5a1321029c665970d890",
+      "type": "finding_observed",
+      "at": "2026-12-17T21:55:51.101Z",
+      "identity": {
+        "projectRelativeFile": ".work/rust-migration/tools/review-t6r.sh",
+        "ruleId": "security",
+        "codeEvidenceHash": "b4228879aebf43115361cefc3f386325e8ae1c5251b709f5a733863a375c1bd1",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 75,
+      "endLine": 75,
+      "reasonCode": "advisory",
+      "reportedToAgent": true,
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "evidenceHash": "b4228879aebf43115361cefc3f386325e8ae1c5251b709f5a733863a375c1bd1"
+      },
+      "sequence": 0
+    },
+    {
+      "eventId": "hook-53592adb123990f89e461dea2cd9cbae",
+      "findingId": "mimosa-958b5a1321029c665970d890",
+      "type": "finding_observed",
+      "at": "2026-12-17T22:02:26.317Z",
+      "identity": {
+        "projectRelativeFile": ".work/rust-migration/tools/review-t6r.sh",
+        "ruleId": "security",
+        "codeEvidenceHash": "b4228879aebf43115361cefc3f386325e8ae1c5251b709f5a733863a375c1bd1",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 75,
+      "endLine": 75,
+      "reasonCode": "observe",
+      "reportedToAgent": false,
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "evidenceHash": "b4228879aebf43115361cefc3f386325e8ae1c5251b709f5a733863a375c1bd1"
+      },
+      "sequence": 1
+    }
+  ],
+  "observedFindingIds": [
+    "mimosa-958b5a1321029c665970d890"
+  ],
+  "verifiedFiles": [
+    {
+      "file": ".work/rust-migration/tools/review-t6r.sh",
+      "direct": "complete",
+      "projectContext": "partial"
+    }
+  ],
+  "recordedAt": "2026-12-17T22:02:29.567Z"
+}
