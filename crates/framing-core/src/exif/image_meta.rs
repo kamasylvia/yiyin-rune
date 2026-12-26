@@ -34,11 +34,56 @@ pub struct ImageMeta {
 /// ```
 pub fn read(image: &[u8]) -> Result<ImageMeta, ExifError> {
     let (width, height) = jpeg_dimensions(image)?;
-    let container = parse::read_container(image)?;
-    let (orientation, density) = match &container {
-        Some(exif) => (orientation_of(exif), density_of(exif)),
-        None => (1, Some(72)),
+    match jpeg_exif_tiff(image)? {
+        Some(tiff) => read_tiff(tiff, width, height),
+        None => Ok(ImageMeta {
+            width,
+            height,
+            orientation: 1,
+            density: Some(72),
+            oriented_width: width,
+            oriented_height: height,
+        }),
+    }
+}
+
+/// 从原始 TIFF/EXIF 字节（从 `II*\0` 或 `MM\0*` 开始，可带 `Exif\0\0` 前缀）读取
+/// 方向、密度与转正后的尺寸。
+///
+/// `width` 与 `height` 是解码前文件头里的宽高（像素）。EXIF 数据损坏时返回
+/// [`ExifError`]；数据里没有任何可读标签时按方向 1、密度 `None` 处理。
+///
+/// ```
+/// use framing_core::exif::image_meta::read_tiff;
+/// assert!(read_tiff(b"not tiff", 4, 2).is_err());
+/// ```
+pub fn read_tiff(tiff: &[u8], width: u32, height: u32) -> Result<ImageMeta, ExifError> {
+    let raw = tiff.strip_prefix(b"Exif\0\0").unwrap_or(tiff);
+    if raw.len() < 8 {
+        return Err(ExifError::Jpeg("EXIF 数据过短"));
+    }
+    let mut reader = exif::Reader::new();
+    reader.continue_on_error(true);
+    let parsed = match reader.read_raw(raw.to_vec()) {
+        Ok(exif) => exif,
+        Err(exif::Error::NotFound(_)) => {
+            return Ok(ImageMeta {
+                width,
+                height,
+                orientation: 1,
+                density: None,
+                oriented_width: width,
+                oriented_height: height,
+            });
+        }
+        Err(exif::Error::PartialResult(partial)) => {
+            let (exif, _errors) = partial.into_inner();
+            exif
+        }
+        Err(error) => return Err(ExifError::Parse(error)),
     };
+    let orientation = orientation_of(&parsed);
+    let density = density_of(&parsed);
     let swapped = (5..=8).contains(&orientation);
     let (oriented_width, oriented_height) = if swapped {
         (height, width)
@@ -53,6 +98,49 @@ pub fn read(image: &[u8]) -> Result<ImageMeta, ExifError> {
         oriented_width,
         oriented_height,
     })
+}
+
+/// 在 JPEG 标记段中查找 APP1 的 EXIF 负载（不含 `Exif\0\0` 前缀）。
+fn jpeg_exif_tiff(image: &[u8]) -> Result<Option<&[u8]>, ExifError> {
+    let mut pos = 2usize;
+    while pos + 2 <= image.len() {
+        if image[pos] != 0xFF {
+            return Err(ExifError::Jpeg("标记段前缺少 0xFF"));
+        }
+        while pos < image.len() && image[pos] == 0xFF {
+            pos += 1;
+        }
+        if pos >= image.len() {
+            return Err(ExifError::Jpeg("标记被截断"));
+        }
+        let marker = image[pos];
+        pos += 1;
+        if marker == 0xDA || marker == 0xD9 {
+            return Ok(None);
+        }
+        if marker == 0x01 || (0xD0..=0xD7).contains(&marker) || marker == 0xD8 {
+            continue;
+        }
+        let length_bytes = image
+            .get(pos..pos + 2)
+            .ok_or(ExifError::Jpeg("段长度被截断"))?;
+        let length = usize::from(u16::from_be_bytes([length_bytes[0], length_bytes[1]]));
+        if length < 2 {
+            return Err(ExifError::Jpeg("段长度无效"));
+        }
+        let end = pos.saturating_add(length);
+        if end > image.len() {
+            return Err(ExifError::Jpeg("段内容被截断"));
+        }
+        let payload = &image[pos + 2..end];
+        if marker == 0xE1
+            && let Some(tiff) = payload.strip_prefix(b"Exif\0\0")
+        {
+            return Ok(Some(tiff));
+        }
+        pos = end;
+    }
+    Ok(None)
 }
 
 fn orientation_of(exif: &exif::Exif) -> u16 {

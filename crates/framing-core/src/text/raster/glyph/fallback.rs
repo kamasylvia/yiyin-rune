@@ -1,9 +1,9 @@
-//! 非 macOS 或平台 crate 返回 `None` 时的纯 Rust 降级路线。
+//! 字形字体路线没有墨迹（或建字体失败）时的纯 Rust 降级路线。
 
 use tiny_skia::{LineCap, LineJoin, PathBuilder, PathStroker, Stroke, Transform};
 use ttf_parser::GlyphId;
 
-use yiyin_platform::GlyphMask;
+use crate::font::GlyphMask;
 
 use crate::font::book::Face;
 use crate::font::glyph::{GlyphStyle, OutlineSink, bold_stroke_ratio};
@@ -71,7 +71,7 @@ mod tests {
     #[test]
     fn fallback_masks_cover_plain_bold_skew_and_empty() {
         let dir = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font");
-        let book = FontBook::load(&dir);
+        let book = FontBook::load(&dir, &crate::font::SystemFonts::empty());
         let face = fredericka(&book);
         let parsed = face.parsed().expect("可解析");
         let glyph_m = parsed.glyph_index('m').expect("m 有字形").0;

@@ -9,7 +9,8 @@ thiserror.workspace = true
 indexmap.workspace = true
 serde_json.workspace = true
 kamadak-exif.workspace = true
-yiyin-platform.workspace = true
+fontdb.workspace = true
+zeno.workspace = true
 ttf-parser.workspace = true
 rustybuzz.workspace = true
 tiny-skia.workspace = true
@@ -17,9 +18,18 @@ resvg.workspace = true
 png.workspace = true
 unicode-script.workspace = true
 unicode-general-category.workspace = true
+zune-jpeg.workspace = true
+tiff.workspace = true
+image-webp.workspace = true
+moxcms.workspace = true
+jpeg-encoder.workspace = true
+little_exif.workspace = true
+fast_image_resize.workspace = true
+csscolorparser.workspace = true
 
 [dev-dependencies]
 proptest.workspace = true
+sha2.workspace = true
 
 [lints]
 workspace = true

@@ -207,7 +207,10 @@ mod tests {
     use crate::font::FontBook;
 
     fn book() -> FontBook {
-        FontBook::load(&PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font"))
+        FontBook::load(
+            &PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font"),
+            &crate::font::system::SystemFonts::scan(),
+        )
     }
 
     #[test]

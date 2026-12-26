@@ -139,7 +139,8 @@ struct ResolvedChar {
     skew: bool,
 }
 
-/// 按族列表逐个选字面；族名不在字体簿里就跳过。
+/// 按族列表逐个选字面；族名不在内置字体簿里时再向系统字体索引要该族的字面
+/// （宿主只内置 PingFang SC，用户装的其它字体族靠这一步生效）。
 pub(crate) fn candidates(book: &FontBook, css: &CssFont, style: Style) -> Vec<Candidate> {
     css.families
         .iter()
@@ -149,11 +150,21 @@ pub(crate) fn candidates(book: &FontBook, css: &CssFont, style: Style) -> Vec<Ca
             } else {
                 WeightRequest::Regular
             };
-            book.select_face(family, request)
-        })
-        .map(|(face, synthetic_bold)| Candidate {
-            face,
-            synthetic_bold,
+            if let Some((face, synthetic_bold)) = book.select_face(family, request) {
+                return Some(Candidate {
+                    face,
+                    synthetic_bold,
+                });
+            }
+            let postscript = book
+                .system_fonts()
+                .postscript_in_family(family, style.bold, style.italic)?;
+            let face = book.fallback_face(&postscript, family)?;
+            let synthetic_bold = style.bold && face.weight < 600;
+            Some(Candidate {
+                face,
+                synthetic_bold,
+            })
         })
         .collect()
 }
@@ -315,11 +326,13 @@ fn resolve_fallback_queue(
         };
         asked.push(hint);
         let hint_text = hint.to_string();
-        let Some(fallback) = yiyin_platform::fallback_font(&base.face.postscript_name, &hint_text)
+        let Some(fallback) = book
+            .system_fonts()
+            .fallback(&base.face.postscript_name, &hint_text)
         else {
             continue;
         };
-        let variant = yiyin_platform::font_in_family(
+        let variant = book.system_fonts().in_family(
             &fallback.family,
             style.bold,
             style.italic,
@@ -357,17 +370,19 @@ fn resolve_fallback_queue(
     }
     // 没有任何系统字面能画时，先试 Times New Roman（`font_in_family` 传空文本不做覆盖检查）；
     // 它仍画不了的簇按 Blink FontFallbackIterator 的最后一步退回队列首个候选字面并用其 .notdef。
-    let last_resort = yiyin_platform::font_in_family(
-        "Times New Roman",
-        style.bold,
-        style.italic,
-        base.face.weight_trait,
-        "",
-    )
-    .and_then(|name| {
-        let face = book.fallback_face(&name, "Times New Roman")?;
-        Some((name, face))
-    });
+    let last_resort = book
+        .system_fonts()
+        .in_family(
+            "Times New Roman",
+            style.bold,
+            style.italic,
+            base.face.weight_trait,
+            "",
+        )
+        .and_then(|name| {
+            let face = book.fallback_face(&name, "Times New Roman")?;
+            Some((name, face))
+        });
     for cluster_index in pending {
         let (start, end) = clusters[cluster_index];
         let text = cluster_text(word, start, end);

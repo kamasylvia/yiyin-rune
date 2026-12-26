@@ -37,8 +37,8 @@ fn mask_rate_below_one_when_background_width_exceeds_10240() {
     assert_eq!(mask.rate, 0.64);
     assert_eq!(mask.canvas_width, 10240);
     assert_eq!(mask.canvas_height, 2560);
-    assert_eq!(mask.rect_x, 2561);
-    assert_eq!(mask.rect_y, 542);
+    assert_eq!(mask.rect_x, 2561.0);
+    assert_eq!(mask.rect_y, 542.0);
     assert_eq!(mask.rect_width, 5118);
     assert_eq!(mask.rect_height, 1278);
     assert!((mask.corner_radius - 26.880_000_000_000_003).abs() < 1e-9);
@@ -279,7 +279,7 @@ fn mask_geometry_branches_and_shadow_defaults() {
     let normal = mask_geometry(BgSize { w: 7209, h: 4796 }, 6048, 4024, 242, &options);
     assert_eq!(normal.canvas_width, 7209);
     assert_eq!(normal.canvas_height, 4796);
-    assert_eq!((normal.rect_x, normal.rect_y), (582, 242));
+    assert_eq!((normal.rect_x, normal.rect_y), (582.0, 242.0));
     assert_eq!((normal.rect_width, normal.rect_height), (6046, 4022));
     assert_eq!(normal.blur, (4024.0f64 * 0.06));
     assert!((normal.corner_radius - (4024.0f64 * 0.021)).abs() < 1e-9);
@@ -317,10 +317,10 @@ fn mask_geometry_branches_and_shadow_defaults() {
     // 主图宽出画布 2 像素时 contentOffsetX 为 0，主图 top 为 0 时 contentOffsetY 为 0，
     // 两者都退回 ctx.shadowBlur（这里 blur = ceil(100 * 6%) = 6）。
     let fallback = mask_geometry(BgSize { w: 100, h: 100 }, 102, 100, 0, &options);
-    assert_eq!((fallback.rect_x, fallback.rect_y), (6, 6));
+    assert_eq!((fallback.rect_x, fallback.rect_y), (6.0, 6.0));
 
     let fallback_off = mask_geometry(BgSize { w: 100, h: 100 }, 102, 100, 0, &shadow_off);
-    assert_eq!((fallback_off.rect_x, fallback_off.rect_y), (0, 0));
+    assert_eq!((fallback_off.rect_x, fallback_off.rect_y), (0.0, 0.0));
 }
 
 #[test]
@@ -347,7 +347,7 @@ fn layout_sony_square_and_empty_texts() {
     assert_eq!((result.texts[1].left, result.texts[1].top), (1287, 3391));
     assert_eq!(result.texts[1].h, 95.0 + 3334.0 * 0.027);
     assert_eq!(result.mask.rate, 1.0);
-    assert_eq!((result.mask.rect_x, result.mask.rect_y), (289, 180));
+    assert_eq!((result.mask.rect_x, result.mask.rect_y), (289.0, 180.0));
 
     let empty = layout(1200, 900, &options, &[]);
     assert!(empty.texts.is_empty());

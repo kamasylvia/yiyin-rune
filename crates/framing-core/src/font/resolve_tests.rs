@@ -8,7 +8,10 @@ use unicode_script::Script;
 use super::*;
 
 fn book() -> FontBook {
-    FontBook::load(&PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font"))
+    FontBook::load(
+        &PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font"),
+        &crate::font::SystemFonts::scan(),
+    )
 }
 
 fn runs_for(font: &str, text: &str) -> Vec<Run> {
@@ -60,7 +63,7 @@ fn omicron_is_drawn_by_pingfang_without_system_fallback() {
     let metrics = crate::text::measure::measure(&book, font, "ό");
     // 宽度是纯公式，必须逐位相同。
     assert_eq!(metrics.width, 60.011_993_f32);
-    // 墨迹框按任务书第 8 节：路径由 CoreText 生成、这里按比例缩放，
+    // 墨迹框按任务书第 8 节：路径由系统字体生成、这里按比例缩放，
     // 差 1e-5 像素量级（这里最多约 4e-6），按 1e-4 钉住五个验证值。
     let expected = [
         ("left", -4.000799655914307_f64, f64::from(metrics.left)),
@@ -105,16 +108,27 @@ fn ideographic_space_skips_font_that_substitutes_space_glyph() {
     assert_eq!(runs[0].face.postscript_name, "PingFangSC-Regular");
 }
 
+#[cfg(target_os = "macos")]
 #[test]
 fn fallback_queue_finds_menlo_for_blackboard_z() {
+    // 其它文字系统先试平台候选字族（Helvetica Neue 不覆盖 ℤ），随后落到 Menlo；
+    // 旧平台经 CoreText 回退选到的也是 Menlo。
     let runs = runs_for("bold 100.02px PingFang SC, PingFang SC", "ℤ");
     assert_eq!(runs.len(), 1);
+    assert_eq!(runs[0].text, "ℤ");
     assert!(
         runs[0].face.postscript_name.starts_with("Menlo"),
-        "{}",
+        "回退字面应以 Menlo 开头：{}",
         runs[0].face.postscript_name
     );
-    assert_eq!(runs[0].text, "ℤ");
+    assert!(
+        runs[0]
+            .face
+            .parsed()
+            .is_some_and(|face| face.glyph_index('ℤ').is_some_and(|gid| gid.0 != 0)),
+        "回退字面 {} 应覆盖 ℤ",
+        runs[0].face.postscript_name
+    );
 }
 
 #[test]
@@ -195,4 +209,29 @@ fn cluster_ranges_cover_mn_mc_me() {
         vec![Some(Script::Latin), Some(Script::Latin)]
     );
     assert_eq!(resolve_scripts(&['!']), vec![None]);
+}
+
+/// 字体簿只有内置族与系统 PingFang SC：用户装的其它族（菜单里能选到的）
+/// 必须经系统字体索引成为候选字面，而不是静默退回 PingFang SC。
+#[cfg(target_os = "macos")]
+#[test]
+fn installed_system_family_outside_the_book_is_a_candidate() {
+    let book = book();
+    // menlo ships with macOS; skip on a machine whose scan cannot see it
+    if !book.system_fonts().has("Menlo-Bold") {
+        return;
+    }
+    let css = parse_font("bold 40px Menlo, PingFang SC");
+    let style = Style {
+        bold: true,
+        italic: false,
+    };
+    let cands = candidates(&book, &css, style);
+    assert!(!cands.is_empty());
+    assert_eq!(cands[0].face.postscript_name, "Menlo-Bold");
+    assert!(!cands[0].synthetic_bold);
+
+    let runs = runs_for("bold 40px Menlo, PingFang SC", "SONY");
+    assert_eq!(runs.len(), 1);
+    assert_eq!(runs[0].face.postscript_name, "Menlo-Bold");
 }

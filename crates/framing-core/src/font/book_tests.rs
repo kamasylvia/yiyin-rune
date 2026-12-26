@@ -7,7 +7,7 @@ fn font_dir() -> std::path::PathBuf {
 }
 
 fn book() -> FontBook {
-    FontBook::load(&font_dir())
+    FontBook::load(&font_dir(), &SystemFonts::scan())
 }
 
 fn has_table(data: &[u8], tag: &[u8; 4]) -> bool {
@@ -44,7 +44,10 @@ fn weight_traits_and_helpers() {
 
 #[test]
 fn load_skips_missing_files_and_renames_only_neoneon_kern() {
-    let missing = FontBook::load(Path::new("/definitely/missing/font-dir"));
+    let missing = FontBook::load(
+        Path::new("/definitely/missing/font-dir"),
+        &SystemFonts::scan(),
+    );
     assert!(!missing.families.contains_key("Neoneon"));
     let book = book();
     assert!(book.families.contains_key("Neoneon"));

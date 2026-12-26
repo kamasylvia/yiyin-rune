@@ -4,7 +4,7 @@ use indexmap::IndexMap;
 use serde_json::Value;
 
 use super::coerce::{ConfigWarning, bool_value, map_get, number_value, string_value};
-use super::model::{BgRate, Config, FontConfig, Options, VersionUpdateInfo};
+use super::model::{AutoImportConfig, BgRate, Config, FontConfig, Options, VersionUpdateInfo};
 use super::typed_models::{field_list_from, template_list_from};
 
 fn font_map_from(value: Option<&Value>) -> IndexMap<String, String> {
@@ -28,6 +28,73 @@ fn read_number(
 ) -> f64 {
     let field = format!("{prefix}.{key}");
     number_value(map_get(map, key), fallback, &field, warnings)
+}
+
+fn auto_import_warning(warnings: &mut Vec<ConfigWarning>, field: &str, message: String) {
+    warnings.push(ConfigWarning {
+        field: field.to_string(),
+        message,
+    });
+}
+
+fn string_list(
+    value: Option<&Value>,
+    field: &str,
+    warnings: &mut Vec<ConfigWarning>,
+) -> Vec<String> {
+    let Some(value) = value else {
+        return Vec::new();
+    };
+    let Value::Array(items) = value else {
+        auto_import_warning(
+            warnings,
+            field,
+            format!("字段 {field} 不是字符串数组，已忽略"),
+        );
+        return Vec::new();
+    };
+    let mut out = Vec::with_capacity(items.len());
+    let mut dropped = 0usize;
+    for item in items {
+        match item.as_str() {
+            Some(text) => out.push(text.to_string()),
+            None => dropped += 1,
+        }
+    }
+    if dropped > 0 {
+        auto_import_warning(
+            warnings,
+            field,
+            format!("字段 {field} 含 {dropped} 个非字符串项，已丢弃"),
+        );
+    }
+    out
+}
+
+fn auto_import_from(
+    value: Option<&Value>,
+    warnings: &mut Vec<ConfigWarning>,
+) -> Option<AutoImportConfig> {
+    let map = value?.as_object()?;
+    let since = match map_get(Some(map), "since") {
+        None | Some(Value::Null) => None,
+        Some(Value::Number(number)) => number.as_f64(),
+        Some(_) => {
+            auto_import_warning(
+                warnings,
+                "autoImport.since",
+                "字段 autoImport.since 不是数值或 null，已忽略".to_string(),
+            );
+            None
+        }
+    };
+    Some(AutoImportConfig {
+        enabled: bool_value(map_get(Some(map), "enabled"), false),
+        root: string_value(map_get(Some(map), "root"), ""),
+        includes: string_list(map.get("includes"), "autoImport.includes", warnings),
+        since,
+        excludes: string_list(map.get("excludes"), "autoImport.excludes", warnings),
+    })
 }
 
 fn options_from(value: Option<&Value>, warnings: &mut Vec<ConfigWarning>) -> Options {
@@ -71,6 +138,17 @@ fn options_from(value: Option<&Value>, warnings: &mut Vec<ConfigWarning>) -> Opt
             warnings,
         ),
         bg_blur: read_number(map, "bg_blur", default.bg_blur, "options", warnings),
+        text_bottom_offset: read_number(
+            map,
+            "text_bottom_offset",
+            default.text_bottom_offset,
+            "options",
+            warnings,
+        ),
+        dim_blurred_backdrop: bool_value(
+            map_get(map, "dim_blurred_backdrop"),
+            default.dim_blurred_backdrop,
+        ),
         preview_show: bool_value(map_get(map, "preview_show"), default.preview_show),
         preview_pane_width_ratio: read_number(
             map,
@@ -135,6 +213,7 @@ pub(crate) fn config_from_value(root: &Value, warnings: &mut Vec<ConfigWarning>)
         ),
         temps: template_list_from(map_get(map, "temps"), "temps", warnings),
         version_update_info: version_update_from(map_get(map, "versionUpdateInfo"), warnings),
+        auto_import: auto_import_from(map_get(map, "autoImport"), warnings),
     }
 }
 

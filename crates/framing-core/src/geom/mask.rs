@@ -14,12 +14,14 @@ use super::{to_u32, truthy};
 /// `rate` 在背景宽超过 10240 时为 `10240 / bg.w`，否则为 1。画布宽高为
 /// `floor(bg * rate)`；`contentOffsetX = ceil((canvas.width - main.w * rate) / 2) + 1`，
 /// `contentOffsetY = floor(main.top * rate)`；矩形宽高为 `floor(main * rate) - 2`。
-/// `rect_x`/`rect_y` 的偏移量为假值（0）时退回阴影模糊量（未设置时为 0）。
+/// `rect_x`/`rect_y` 的偏移量为假值（0）时退回阴影模糊量（未设置时为 0）；退回值保留
+/// `f64` 精度，可以是小数。
 /// `blur` 在 `shadow_show` 为真时为
 /// `ceil(main.h * rate) * ((shadow || 6) / 100)`，否则为 0；`corner_radius` 在
 /// `radius_show` 为真时为 `ceil(main.h * rate) * ((radius || 2.1) / 100)`，否则为 0。
 ///
-/// 画布与矩形坐标为 `u32`；`rate`、`corner_radius`、`blur` 保留 `f64` 结果。
+/// 画布尺寸与矩形宽高为 `u32`；`rect_x`/`rect_y`、`rate`、`corner_radius`、`blur`
+/// 保留 `f64` 结果。
 ///
 /// ```
 /// use framing_core::config::Options;
@@ -28,7 +30,7 @@ use super::{to_u32, truthy};
 /// let options = Options::default();
 /// let mask = mask_geometry(BgSize { w: 7209, h: 4796 }, 6048, 4024, 242, &options);
 /// assert_eq!((mask.canvas_width, mask.canvas_height), (7209, 4796));
-/// assert_eq!((mask.rect_x, mask.rect_y), (582, 242));
+/// assert_eq!((mask.rect_x, mask.rect_y), (582.0, 242.0));
 /// assert_eq!((mask.rect_width, mask.rect_height), (6046, 4022));
 /// assert_eq!(mask.rate, 1.0);
 /// ```
@@ -90,8 +92,8 @@ pub fn mask_geometry(
         canvas_width: to_u32(canvas_width),
         canvas_height: to_u32(canvas_height),
         rate,
-        rect_x: to_u32(rect_x),
-        rect_y: to_u32(rect_y),
+        rect_x,
+        rect_y,
         rect_width: to_u32(rect_width),
         rect_height: to_u32(rect_height),
         corner_radius,

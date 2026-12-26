@@ -16,7 +16,9 @@ use crate::fields::{BUILTIN_FIELDS, FieldItem};
 use crate::template::{builtin_templates, get_def_temp};
 
 pub use coerce::ConfigWarning;
-pub use model::{BgRate, Config, ConfigPaths, FontConfig, Options, VersionUpdateInfo};
+pub use model::{
+    AutoImportConfig, BgRate, Config, ConfigPaths, FontConfig, Options, VersionUpdateInfo,
+};
 pub use normalize::{cp_obj, normalize};
 
 /// 从配置文件文本生成配置（对应 `getConfig` 的纯逻辑部分）。
@@ -70,7 +72,14 @@ pub fn parse_config(content: Option<&str>, defaults: &Config) -> (Config, Vec<Co
     append_missing_fields(&mut merged, "tempFields");
     append_missing_templates(&mut merged);
     let model = config_model_value(defaults);
-    let normalized = normalize::normalize(&Value::Object(merged), &model);
+    let mut normalized = normalize::normalize(&Value::Object(merged), &model);
+    // `autoImport` 是宿主侧扩展节，默认模型里没有它；归一化会按模型丢掉未知键，
+    // 所以从原始文件对象里取出来，再交给类型化转换读取。
+    if let Some(value) = file_map.get("autoImport")
+        && let Value::Object(map) = &mut normalized
+    {
+        map.insert("autoImport".to_string(), value.clone());
+    }
     let mut warnings = Vec::new();
     let config = typed::config_from_value(&normalized, &mut warnings);
     (config, warnings)

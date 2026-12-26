@@ -1,11 +1,11 @@
-use proptest::prelude::*;
-use serde_json::json;
 use framing_core::config::{BgRate, Config, Options};
 use framing_core::exif::format::to_roman;
 use framing_core::geom::{ResetSize, bg_size, content_height, reset_size};
 use framing_core::jsnum::number_to_string;
 use framing_core::naming::output_file_name;
 use framing_core::template::match_fields;
+use proptest::prelude::*;
+use serde_json::json;
 
 proptest! {
     #[test]

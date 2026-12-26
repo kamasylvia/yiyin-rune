@@ -1,6 +1,6 @@
-use serde_json::json;
 use framing_core::config::{Config, ConfigPaths, parse_config};
 use framing_core::fields::{CaseType, FieldType};
+use serde_json::json;
 
 #[test]
 fn from_value_defaults_and_fallbacks() {

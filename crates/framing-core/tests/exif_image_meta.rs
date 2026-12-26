@@ -1,7 +1,7 @@
 use std::path::PathBuf;
 
-use serde_json::Value;
 use framing_core::exif::image_meta;
+use serde_json::Value;
 
 #[test]
 fn image_meta_matches_matrix_manifest() {

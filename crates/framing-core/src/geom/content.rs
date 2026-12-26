@@ -39,7 +39,7 @@ pub fn content_height(
     let bg_height = f64::from(bg_height);
     let main_height = f64::from(main_height);
     let main_img_top_offset = bg_height * (options.mini_top_bottom_margin / 100.0);
-    let text_bottom_offset = bg_height * 0.027;
+    let text_bottom_offset = bg_height * options.text_bottom_offset;
 
     let mut content_top = main_img_top_offset.ceil();
     let mut main_img_offset = content_top * 2.0;

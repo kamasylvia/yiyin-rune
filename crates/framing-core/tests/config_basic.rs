@@ -1,6 +1,8 @@
-use serde_json::json;
-use framing_core::config::{Config, ConfigPaths, cp_obj, normalize, parse_config};
+use framing_core::config::{
+    AutoImportConfig, Config, ConfigPaths, cp_obj, normalize, parse_config,
+};
 use framing_core::fields::FieldType;
+use serde_json::json;
 
 fn defaults() -> Config {
     Config::default_for(
@@ -302,4 +304,138 @@ fn serialization_escapes_and_nonfinite_numbers() {
     assert!(empty_text.contains("\"tempFields\": []"));
     assert!(empty_text.contains("\"temps\": []"));
     assert!(empty_text.contains("\"map\": {}"));
+}
+
+#[test]
+fn auto_import_is_absent_from_default_config() {
+    let config = defaults();
+    assert_eq!(config.auto_import, None);
+    let text = config.to_json_string();
+    assert!(!text.contains("autoImport"));
+    let value = config.to_json_value();
+    assert!(value.get("autoImport").is_none());
+    let minimal = parse_config(Some("{\"version\":\"1.7.1\"}"), &config).0;
+    assert_eq!(minimal.auto_import, None);
+    assert!(!minimal.to_json_string().contains("autoImport"));
+}
+
+#[test]
+fn auto_import_round_trips_with_fixed_key_order() {
+    let base = defaults();
+    let file = json!({
+        "version": "1.7.1",
+        "autoImport": {
+            "enabled": true,
+            "root": "/data/inbox",
+            "includes": ["TIFF-PC/*.tif", "*.jpg"],
+            "since": 1_765_000_000_000.0,
+            "excludes": ["TIFF-PC/skip", "TIFF-PC/a.tif"]
+        }
+    });
+    let (config, warnings) = parse_config(Some(&file.to_string()), &base);
+    assert!(warnings.is_empty());
+    let expected = AutoImportConfig {
+        enabled: true,
+        root: "/data/inbox".to_string(),
+        includes: vec!["TIFF-PC/*.tif".to_string(), "*.jpg".to_string()],
+        since: Some(1_765_000_000_000.0),
+        excludes: vec!["TIFF-PC/skip".to_string(), "TIFF-PC/a.tif".to_string()],
+    };
+    assert_eq!(config.auto_import, Some(expected.clone()));
+
+    let text = config.to_json_string();
+    let section = text
+        .split("\"autoImport\": ")
+        .nth(1)
+        .expect("输出应包含 autoImport");
+    let positions: Vec<usize> = [
+        "\"enabled\":",
+        "\"root\":",
+        "\"includes\":",
+        "\"since\":",
+        "\"excludes\":",
+    ]
+    .iter()
+    .map(|key| section.find(key).expect("键应存在"))
+    .collect();
+    assert!(
+        positions.windows(2).all(|pair| pair[0] < pair[1]),
+        "{positions:?}"
+    );
+    assert!(section.contains("\"since\": 1765000000000"));
+
+    let reparsed = parse_config(Some(&text), &base).0;
+    assert_eq!(reparsed, config);
+    assert_eq!(reparsed.auto_import, Some(expected));
+
+    let value = config.to_json_value();
+    assert_eq!(value["autoImport"]["enabled"], json!(true));
+    assert_eq!(value["autoImport"]["root"], json!("/data/inbox"));
+}
+
+#[test]
+fn auto_import_keeps_explicit_disabled_section() {
+    let base = defaults();
+    let file = json!({
+        "version": "1.7.1",
+        "autoImport": {
+            "enabled": false,
+            "root": "/data/inbox",
+            "includes": ["TIFF-PC/*.tif"],
+            "excludes": ["TIFF-PC/skip"]
+        }
+    });
+    let (config, warnings) = parse_config(Some(&file.to_string()), &base);
+    assert!(warnings.is_empty());
+    let section = config.auto_import.as_ref().expect("显式关闭的节要保留");
+    assert!(!section.enabled);
+    assert_eq!(section.root, "/data/inbox");
+    assert_eq!(section.includes, ["TIFF-PC/*.tif"]);
+    assert_eq!(section.since, None);
+    assert_eq!(section.excludes, ["TIFF-PC/skip"]);
+    assert!(config.to_json_string().contains("\"autoImport\""));
+    assert!(config.to_json_string().contains("\"since\": null"));
+
+    // 缺失字段按默认值补齐。
+    let (empty, warnings) = parse_config(Some("{\"version\":\"1.7.1\",\"autoImport\":{}}"), &base);
+    assert!(warnings.is_empty());
+    assert_eq!(empty.auto_import, Some(AutoImportConfig::default()));
+}
+
+#[test]
+fn auto_import_drops_non_string_items_with_warnings() {
+    let base = defaults();
+    let file = json!({
+        "version": "1.7.1",
+        "autoImport": {
+            "enabled": true,
+            "root": "/data/inbox",
+            "includes": ["*.tif", 5, true, null, {"x": 1}],
+            "since": null,
+            "excludes": ["skip", 7]
+        }
+    });
+    let (config, warnings) = parse_config(Some(&file.to_string()), &base);
+    let section = config.auto_import.expect("应有 autoImport");
+    assert_eq!(section.includes, ["*.tif"]);
+    assert_eq!(section.excludes, ["skip"]);
+    assert_eq!(section.since, None);
+    assert_eq!(warnings.len(), 2);
+    assert_eq!(warnings[0].field, "autoImport.includes");
+    assert_eq!(warnings[1].field, "autoImport.excludes");
+    assert!(warnings[0].message.contains("非字符串项"));
+    assert!(warnings[1].message.contains("非字符串项"));
+}
+
+#[test]
+fn auto_import_enable_sets_since_to_now() {
+    let mut section = AutoImportConfig {
+        root: "/data/inbox".to_string(),
+        includes: vec!["*.tif".to_string()],
+        ..AutoImportConfig::default()
+    };
+    assert!(!section.enabled);
+    section.enable(1_765_000_000_000.0);
+    assert!(section.enabled);
+    assert_eq!(section.since, Some(1_765_000_000_000.0));
 }

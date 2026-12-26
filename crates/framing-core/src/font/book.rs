@@ -6,6 +6,7 @@ use std::path::Path;
 use std::sync::{Arc, Mutex};
 
 use super::sfnt;
+use super::system::SystemFonts;
 
 /// 一个字面的字体文件字节与集合内的序号。
 #[derive(Debug, Clone, PartialEq, Eq)]
@@ -28,7 +29,7 @@ pub(crate) struct Face {
     pub(crate) known: bool,
     pub(crate) bold_trait: bool,
     pub(crate) italic_trait: bool,
-    /// 是否来自系统字体（用 PostScript 名建平台字体），而不是字体文件字节。
+    /// 是否来自系统字体（用 PostScript 名走系统字体路径），而不是字体文件字节。
     pub(crate) system: bool,
 }
 
@@ -83,7 +84,7 @@ const BUILTINS: [(&str, &str, &str); 4] = [
 const PINGFANG_FACES: [(u16, &str); 2] =
     [(400, "PingFangSC-Regular"), (600, "PingFangSC-Semibold")];
 
-/// 字重到 CoreText 归一化字重特征（`kCTFontWeightTrait`）的换算。
+/// 字重到归一化字重特征的换算（公开对应见 `font::system` 的换算说明）。
 fn weight_trait(weight: u16) -> f64 {
     match weight {
         100 => -0.8,
@@ -207,6 +208,7 @@ impl Face {
 pub struct FontBook {
     families: HashMap<String, Vec<Arc<Face>>>,
     fallback: Mutex<HashMap<String, Option<Arc<Face>>>>,
+    system: Arc<SystemFonts>,
 }
 
 impl Default for FontBook {
@@ -221,14 +223,22 @@ impl FontBook {
         Self {
             families: HashMap::new(),
             fallback: Mutex::new(HashMap::new()),
+            system: Arc::new(SystemFonts::empty()),
         }
     }
 
-    /// 从字体目录加载四个内置字体族，并经平台 crate 加载系统 PingFang SC。
+    /// 系统字体索引（缺字回退与系统字面表数据都走它）。
+    pub(crate) fn system_fonts(&self) -> &Arc<SystemFonts> {
+        &self.system
+    }
+
+    /// 从字体目录加载四个内置字体族，并经系统字体索引加载系统 PingFang SC。
     ///
-    /// 字体目录里缺少某个内置文件时跳过那个族；平台不提供 PingFang SC 时也跳过。
-    pub fn load(font_dir: &Path) -> Self {
+    /// 字体目录里缺少某个内置文件时跳过那个族；系统索引没有 PingFang SC 时也跳过。
+    /// `system` 在这里克隆一份（共享同一内存索引），之后只读库存活。
+    pub fn load(font_dir: &Path, system: &SystemFonts) -> Self {
         let mut book = Self::empty();
+        book.system = Arc::new(system.clone());
         for (family, file, postscript) in BUILTINS {
             let path = font_dir.join(file);
             if let Ok(bytes) = fs::read(path) {
@@ -251,8 +261,9 @@ impl FontBook {
         let pingfang = PINGFANG_FACES
             .into_iter()
             .filter_map(|(weight, postscript)| {
-                yiyin_platform::has_font(postscript)
-                    .then(|| yiyin_platform::font_tables(postscript))
+                system
+                    .has(postscript)
+                    .then(|| system.tables(postscript))
                     .flatten()
                     .and_then(sfnt::build_sfnt)
                     .map(|sfnt_bytes| (weight, postscript, sfnt_bytes))
@@ -372,7 +383,7 @@ impl FontBook {
         Some((picked, synthetic))
     }
 
-    /// 经平台 crate 取系统字面表数据并拼成 sfnt，按 PostScript 名缓存。
+    /// 经系统字体索引取系统字面表数据并拼成 sfnt，按 PostScript 名缓存。
     pub(crate) fn fallback_face(&self, postscript_name: &str, family: &str) -> Option<Arc<Face>> {
         if let Ok(cache) = self.fallback.lock()
             && let Some(entry) = cache.get(postscript_name)
@@ -387,10 +398,10 @@ impl FontBook {
     }
 
     fn load_fallback(&self, postscript_name: &str, family: &str) -> Option<Arc<Face>> {
-        if !yiyin_platform::has_font(postscript_name) {
+        if !self.system.has(postscript_name) {
             return None;
         }
-        let tables = yiyin_platform::font_tables(postscript_name)?;
+        let tables = self.system.tables(postscript_name)?;
         let bytes = sfnt::build_sfnt(tables)?;
         let known = if is_known_postscript(postscript_name) {
             KnownFace::Known

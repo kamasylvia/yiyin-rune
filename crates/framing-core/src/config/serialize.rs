@@ -6,7 +6,7 @@ use crate::fields::FieldItem;
 use crate::jsnum::number_to_string;
 use crate::template::{Position, Template, TemplateFont};
 
-use super::model::{Config, FontConfig, Options, VersionUpdateInfo};
+use super::model::{AutoImportConfig, Config, FontConfig, Options, VersionUpdateInfo};
 
 fn number(value: f64) -> Value {
     match Number::from_f64(value) {
@@ -147,6 +147,14 @@ fn options_value(options: &Options) -> Value {
     );
     map.insert("bg_blur".to_string(), number(options.bg_blur));
     map.insert(
+        "text_bottom_offset".to_string(),
+        number(options.text_bottom_offset),
+    );
+    map.insert(
+        "dim_blurred_backdrop".to_string(),
+        Value::Bool(options.dim_blurred_backdrop),
+    );
+    map.insert(
         "preview_show".to_string(),
         Value::Bool(options.preview_show),
     );
@@ -169,6 +177,34 @@ fn version_update_value(info: &VersionUpdateInfo) -> Value {
         Value::String(info.download_link.clone()),
     );
     map.insert("checkDate".to_string(), number(info.check_date));
+    Value::Object(map)
+}
+
+fn auto_import_value(auto_import: &AutoImportConfig) -> Value {
+    let mut map = Map::new();
+    map.insert("enabled".to_string(), Value::Bool(auto_import.enabled));
+    map.insert("root".to_string(), Value::String(auto_import.root.clone()));
+    map.insert(
+        "includes".to_string(),
+        Value::Array(
+            auto_import
+                .includes
+                .iter()
+                .map(|item| Value::String(item.clone()))
+                .collect(),
+        ),
+    );
+    map.insert("since".to_string(), opt_number(auto_import.since));
+    map.insert(
+        "excludes".to_string(),
+        Value::Array(
+            auto_import
+                .excludes
+                .iter()
+                .map(|item| Value::String(item.clone()))
+                .collect(),
+        ),
+    );
     Value::Object(map)
 }
 
@@ -209,6 +245,9 @@ fn config_value(config: &Config) -> Value {
         "versionUpdateInfo".to_string(),
         version_update_value(&config.version_update_info),
     );
+    if let Some(auto_import) = &config.auto_import {
+        map.insert("autoImport".to_string(), auto_import_value(auto_import));
+    }
     Value::Object(map)
 }
 

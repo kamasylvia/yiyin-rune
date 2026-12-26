@@ -2,11 +2,11 @@
 
 use std::path::Path;
 
-use serde_json::{Value, json};
 use framing_core::config::{Config, ConfigPaths, parse_config};
-use framing_core::font::FontBook;
+use framing_core::font::{FontBook, SystemFonts};
 use framing_core::text::layers::build_layers_with_canvas;
 use framing_core::text::raster::Rasterizer;
+use serde_json::{Value, json};
 
 use super::text_geometry::{layer_json, read_exif};
 use super::{data_error, object_u32, read_json};
@@ -36,7 +36,8 @@ pub(crate) fn run(
     let defaults = Config::default_for("1.7.1", ConfigPaths::default());
     let (config, _warnings) = parse_config(Some(&config_text), &defaults);
     let exif = read_exif(exif_path)?;
-    let book = FontBook::load(font_dir);
+    let system = SystemFonts::scan();
+    let book = FontBook::load(font_dir, &system);
 
     let logo_path = logo_dir.to_string_lossy().into_owned();
     let logo_exists = |url: &str| {

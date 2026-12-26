@@ -1,8 +1,8 @@
 use std::path::{Path, PathBuf};
 
-use serde_json::Value;
 use framing_core::config::{Config, ConfigPaths, parse_config};
 use framing_core::geom::{TextLayer, bg_size, layout, reset_size};
+use serde_json::Value;
 
 const TOLERANCE: f64 = 0.01;
 const RATE_TOLERANCE: f64 = 1e-9;
@@ -180,8 +180,8 @@ fn geometry_parity() {
                 f64::from(result.mask.canvas_height),
             );
             check("mask.rate", "/mask/rate", result.mask.rate);
-            check("mask.rectX", "/mask/rectX", f64::from(result.mask.rect_x));
-            check("mask.rectY", "/mask/rectY", f64::from(result.mask.rect_y));
+            check("mask.rectX", "/mask/rectX", result.mask.rect_x);
+            check("mask.rectY", "/mask/rectY", result.mask.rect_y);
             check(
                 "mask.rectWidth",
                 "/mask/rectWidth",

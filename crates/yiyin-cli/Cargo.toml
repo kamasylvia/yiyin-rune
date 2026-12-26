@@ -8,6 +8,7 @@ license.workspace = true
 framing-core.workspace = true
 clap.workspace = true
 serde_json.workspace = true
+yiyin-inbox = { path = "../yiyin-inbox" }
 
 [lints]
 workspace = true

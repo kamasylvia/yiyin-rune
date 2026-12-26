@@ -163,6 +163,7 @@ mod tests {
         assert!(!renders(&bad, "A"));
         let book = FontBook::load(
             &PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font"),
+            &crate::font::system::SystemFonts::scan(),
         );
         let face = book
             .fallback_face("Helvetica", "Helvetica")
@@ -173,6 +174,7 @@ mod tests {
         assert!(renders_last_resort(&face, "A"));
         let builtin = FontBook::load(
             &PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font"),
+            &crate::font::system::SystemFonts::scan(),
         );
         let (fred, _) = builtin
             .select_face("FrederickatheGreat", WeightRequest::Regular)
@@ -185,6 +187,7 @@ mod tests {
     fn helvetica_av_is_narrower_than_single_glyphs_when_available() {
         let book = FontBook::load(
             &PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font"),
+            &crate::font::system::SystemFonts::scan(),
         );
         let Some(face) = book.fallback_face("Helvetica", "Helvetica") else {
             return;

@@ -98,6 +98,10 @@ pub struct Options {
     pub mini_top_bottom_margin: f64,
     /// 背景模糊程度。
     pub bg_blur: f64,
+    /// 底部信息行给画布底边留的比例（占画布高度）。
+    pub text_bottom_offset: f64,
+    /// 模糊背景是否按亮度分档叠加提亮/压暗层；关掉后背景保持原样。
+    pub dim_blurred_backdrop: bool,
     /// 是否显示预览。
     pub preview_show: bool,
     /// 预览面板宽度比例。
@@ -127,6 +131,8 @@ impl Default for Options {
             output_format: "jpeg".to_string(),
             mini_top_bottom_margin: 0.0,
             bg_blur: 100.0,
+            text_bottom_offset: 0.027,
+            dim_blurred_backdrop: true,
             preview_show: false,
             preview_pane_width_ratio: 0.5,
             preview_pane_height_ratio: 0.85,
@@ -166,6 +172,36 @@ impl Default for VersionUpdateInfo {
     }
 }
 
+/// 自动导入配置（`autoImport`）。
+///
+/// 默认配置不包含该节；只有用户在界面里保存过规则时才出现。`root` 是绝对目录，
+/// `includes` 是相对 `root` 的 glob，`excludes` 是相对 `root` 的文件或目录路径，
+/// `since` 是 Unix epoch 毫秒（JavaScript `Date.now()` 口径）。
+#[derive(Debug, Clone, PartialEq, Default)]
+pub struct AutoImportConfig {
+    /// 是否启用自动导入。
+    pub enabled: bool,
+    /// 监视的根目录；空串表示未设置。
+    pub root: String,
+    /// 相对 `root` 的 glob 规则。
+    pub includes: Vec<String>,
+    /// 只处理修改时间不早于该时刻的文件；`None` 表示未设置。
+    pub since: Option<f64>,
+    /// 相对 `root` 的文件或目录路径，不是 glob。
+    pub excludes: Vec<String>,
+}
+
+impl AutoImportConfig {
+    /// 把自动导入标记为「从 `now_ms` 起生效」。
+    ///
+    /// `now_ms` 是 Unix epoch 毫秒。保存规则时调用，扫描时间就是开启的那一刻，
+    /// 不会把此前已经存在的导出文件补导入。
+    pub fn enable(&mut self, now_ms: f64) {
+        self.enabled = true;
+        self.since = Some(now_ms);
+    }
+}
+
 /// 完整配置模型（对应遗留 `IConfig`）。
 ///
 /// JSON 键序与 `DefaultConfig` 一致；`tempFields` 默认包含 15 个内置字段，
@@ -194,6 +230,8 @@ pub struct Config {
     pub temps: Vec<Template>,
     /// 版本更新信息。
     pub version_update_info: VersionUpdateInfo,
+    /// 自动导入规则；`None` 表示配置里没有这一节。
+    pub auto_import: Option<AutoImportConfig>,
 }
 
 impl Default for Config {
@@ -235,6 +273,7 @@ impl Config {
                 version: version.to_string(),
                 ..VersionUpdateInfo::default()
             },
+            auto_import: None,
         }
     }
 }

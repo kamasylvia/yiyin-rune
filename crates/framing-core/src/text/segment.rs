@@ -91,7 +91,9 @@ pub fn gen_text_img(
         let mut items: Vec<TextItem> = Vec::new();
         let mut slots: Vec<Option<SlotItem>> = Vec::new();
 
-        if let Some(matched) = match_fields(&text) {
+        if template.type_ == "literal" {
+            items.push(TextItem::Text(text));
+        } else if let Some(matched) = match_fields(&text) {
             for (field_key, field_match) in &matched {
                 let Some(field_temp) = field_temps.get(field_key) else {
                     return Err(Error::invalid_data("模板引用了未定义的字段"));

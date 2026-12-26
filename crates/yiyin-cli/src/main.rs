@@ -5,14 +5,21 @@
 use std::path::{Path, PathBuf};
 
 use clap::{Parser, Subcommand};
-use serde_json::{Value, json};
 use framing_core::config::{Config, ConfigPaths, Options, parse_config};
-use framing_core::font::FontBook;
+use framing_core::font::{FontBook, SystemFonts};
 use framing_core::geom::{Layout as GeometryLayout, TextLayer, bg_size, layout, reset_size};
 use framing_core::text::measure::measure;
+use serde_json::{Value, json};
 
+mod bench;
+mod codec;
+mod inbox;
+mod job;
+mod render_steps;
 mod render_text;
+mod run;
 mod text_geometry;
+mod watch;
 
 /// yiyin 命令行入口。
 #[derive(Debug, Parser)]
@@ -94,6 +101,87 @@ enum Command {
         /// 输出目录（不存在时创建）。
         #[arg(long)]
         out: PathBuf,
+    },
+    /// 按阶段跑背景、遮罩、文字与合成并写出中间图（开发用）。
+    RenderSteps {
+        /// 黄金用例目录（含 effective-config.json 与 dump/<夹具>/）。
+        #[arg(long)]
+        golden: PathBuf,
+        /// 夹具名（dump 下的目录名，也是缺省照片文件名）。
+        #[arg(long)]
+        fixture: String,
+        /// 输出目录（不存在时创建）。
+        #[arg(long)]
+        out: PathBuf,
+        /// 照片路径；缺省是 .work/rust-migration/fixtures/<夹具名>.jpg。
+        #[arg(long)]
+        image: Option<PathBuf>,
+    },
+    /// 探测图片文件头，可选解码成 PNG（开发用）。
+    Probe {
+        /// 输入图片文件路径。
+        #[arg(long = "in", value_name = "文件")]
+        input: PathBuf,
+        /// 读到文件头后再解码像素并输出耗时。
+        #[arg(long)]
+        decode: bool,
+        /// JPEG 缩小解码比例：half、quarter 或 eighth。
+        #[arg(long)]
+        scale: Option<String>,
+        /// 把转正后的 RGB8 像素存成 PNG。
+        #[arg(long = "save-png")]
+        save_png: Option<PathBuf>,
+        /// 像素上限（百万像素）；缺省 512。
+        #[arg(long = "max-megapixels")]
+        max_megapixels: Option<u64>,
+    },
+    /// 按任务文件批量渲染、编码并写出输出与转储。
+    Run {
+        /// `run` 子命令参数。
+        #[command(flatten)]
+        args: run::RunArgs,
+    },
+    /// 对单张照片测量预览、刷新与导出的耗时。
+    Bench {
+        /// `bench` 子命令参数。
+        #[command(flatten)]
+        args: bench::BenchArgs,
+    },
+    /// 按 `autoImport` 规则试运行、写入待入队台账或列出台账。
+    Inbox {
+        /// `inbox` 子命令参数。
+        #[command(flatten)]
+        args: inbox::InboxArgs,
+    },
+    /// 按 `autoImport` 规则循环扫描，把稳定文件登记为待入队。
+    Watch {
+        /// `watch` 子命令参数。
+        #[command(flatten)]
+        args: watch::WatchArgs,
+    },
+    /// 把图片解码成 RGB8 后编码为 JPEG 或 WebP（开发用）。
+    Encode {
+        /// 输入图片文件路径。
+        #[arg(long = "in", value_name = "文件")]
+        input: PathBuf,
+        /// 输出格式：jpeg 或 webp。
+        #[arg(long)]
+        format: String,
+        /// 质量 1 到 100。
+        #[arg(long)]
+        quality: u8,
+        /// JPEG 色度采样：420（缺省）或 444。
+        #[arg(long)]
+        chroma: Option<String>,
+        /// 输出文件路径。
+        #[arg(long)]
+        out: PathBuf,
+        /// 提供元数据的原图路径。
+        #[arg(long)]
+        source: Option<PathBuf>,
+        /// 像素上限（百万像素）；缺省 512。
+        #[arg(long = "max-megapixels")]
+        max_megapixels: Option<u64>,
     },
 }
 
@@ -220,8 +308,8 @@ fn layout_json(result: &GeometryLayout) -> Value {
             "canvasWidth": result.mask.canvas_width,
             "canvasHeight": result.mask.canvas_height,
             "rate": result.mask.rate,
-            "rectX": result.mask.rect_x,
-            "rectY": result.mask.rect_y,
+            "rectX": text_geometry::json_number(result.mask.rect_x),
+            "rectY": text_geometry::json_number(result.mask.rect_y),
             "rectWidth": result.mask.rect_width,
             "rectHeight": result.mask.rect_height,
             "cornerRadius": result.mask.corner_radius,
@@ -235,7 +323,8 @@ fn measure_json(font_dir: &Path, inputs_path: &Path) -> Result<Value, framing_co
     let pairs = inputs
         .as_array()
         .ok_or_else(|| data_error("measure 输入不是数组"))?;
-    let book = FontBook::load(font_dir);
+    let system = SystemFonts::scan();
+    let book = FontBook::load(font_dir, &system);
     let mut out = Vec::with_capacity(pairs.len());
     for (index, pair) in pairs.iter().enumerate() {
         let context = format!("输入[{index}]");
@@ -263,6 +352,14 @@ fn measure_json(font_dir: &Path, inputs_path: &Path) -> Result<Value, framing_co
 fn main() -> Result<(), framing_core::Error> {
     let cli = Cli::parse();
     match cli.command {
+        Command::Run { args } => {
+            if !run::run(&args)? {
+                return Err(data_error("有输入文件处理失败"));
+            }
+        }
+        Command::Bench { args } => {
+            bench::run(&args)?;
+        }
         Command::Config {
             action: ConfigAction::Default { version },
         } => {
@@ -311,6 +408,54 @@ fn main() -> Result<(), framing_core::Error> {
         } => {
             render_text::run(&geometry, &config, &exif, &font_dir, &logo_dir, &out)?;
         }
+        Command::RenderSteps {
+            golden,
+            fixture,
+            out,
+            image,
+        } => {
+            render_steps::run(&golden, &fixture, &out, image.as_deref())?;
+        }
+        Command::Probe {
+            input,
+            decode,
+            scale,
+            save_png,
+            max_megapixels,
+        } => {
+            codec::run_probe(
+                &input,
+                if decode {
+                    codec::ProbeMode::Decode
+                } else {
+                    codec::ProbeMode::HeaderOnly
+                },
+                scale.as_deref(),
+                save_png.as_deref(),
+                max_megapixels,
+            )?;
+        }
+        Command::Encode {
+            input,
+            format,
+            quality,
+            chroma,
+            out,
+            source,
+            max_megapixels,
+        } => {
+            codec::run_encode(
+                &input,
+                &format,
+                quality,
+                chroma.as_deref(),
+                &out,
+                source.as_deref(),
+                max_megapixels,
+            )?;
+        }
+        Command::Inbox { args } => inbox::run(&args)?,
+        Command::Watch { args } => watch::run(&args)?,
     }
     Ok(())
 }

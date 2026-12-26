@@ -1,10 +1,10 @@
 use std::path::{Path, PathBuf};
 
-use serde_json::Value;
 use framing_core::config::{Config, ConfigPaths, parse_config};
 use framing_core::exif::model::Exif;
-use framing_core::font::FontBook;
+use framing_core::font::{FontBook, SystemFonts};
 use framing_core::text::layers::{LayerGeometry, build_layers};
+use serde_json::Value;
 
 const TOLERANCE: f64 = 1e-9;
 
@@ -363,7 +363,7 @@ fn text_geometry_parity() {
     }
     let font_dir = repo_root().join("web/assets/font");
     let logo_dir = repo_root().join("web/public/logo");
-    let book = FontBook::load(&font_dir);
+    let book = FontBook::load(&font_dir, &SystemFonts::scan());
     let logo_path = logo_dir.to_string_lossy().into_owned();
     let logo_exists = |url: &str| {
         url.strip_prefix("file://")

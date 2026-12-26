@@ -1,10 +1,10 @@
 //! T6c 栅格模块的性质测试：预混合表、选档、位置取整、裁剪、低精度合成与映射。
 
-use proptest::prelude::*;
 use framing_core::text::raster::canvas::Canvas;
 use framing_core::text::raster::gamma::{parse_color, select_table, table};
 use framing_core::text::raster::glyph::{baseline, phase};
 use framing_core::text::raster::icon::{Mapping, clip_fractions};
+use proptest::prelude::*;
 
 fn premultiplied_pixel() -> impl Strategy<Value = [u8; 4]> {
     (any::<u8>(), any::<u8>(), any::<u8>(), any::<u8>())

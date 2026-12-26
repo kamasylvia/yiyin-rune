@@ -1,0 +1,577 @@
+//! 整图管线：按遗留 `genWatermark()` 的顺序把版面、文字、背景、遮罩、合成与编码串起来。
+//!
+//! 版面与文字几何始终按整图坐标（`full_width × full_height`）计算；传给管线的
+//! [`RgbImage`] 可以是整图，也可以是按比例缩小的预览图。渲染时各尺寸、落点与字号
+//! 乘 `scale = image.width / full_width`，[`Rendered::geometry`] 永远保持整图坐标。
+//!
+//! 本模块是纯函数：不读文件、不起线程，图标内容通过调用方的 `read_logo` 回调取得。
+
+mod geometry;
+#[allow(unsafe_code, reason = "OpenCL C API calls use raw dlopen symbols")]
+mod opencl;
+mod region;
+
+pub use geometry::{Geometry, GeometryComposite, GeometryInput, GeometryMask, GeometryText};
+pub use region::{
+    PreparedText, Region, RegionInput, RegionOutput, prepare_text, render_region, render_region_with_backdrop,
+};
+
+/// 预热可选的 OpenCL 后端；未启用或设备不可用返回 `false`。
+pub fn warmup_opencl() -> bool {
+    opencl::warmup()
+}
+
+use crate::codec::{
+    ChromaSubsampling, DecodedImage, JpegOptions, OutputMetadata, WebpOptions, encode_jpeg,
+    encode_webp,
+};
+use crate::config::Config;
+use crate::error::Error;
+use crate::exif::model::Exif;
+use crate::font::FontBook;
+use crate::geom::{
+    BgSize, MainPlacement, MaskGeometry, Position, TextLayer, TextPlacement, bg_size,
+    content_height, mask_geometry, place_main, place_texts, reset_size,
+};
+use crate::render::bg::{background_blur, background_solid};
+use crate::render::composite::{TextOverlay, composite};
+use crate::render::image::RgbImage;
+use crate::render::mask::{
+    ShadowMask, apply_overlay, average_brightness, overlay_gray, shadow_mask_over,
+};
+use crate::render::resize::resize_rgb;
+use crate::text::layers::build_layers_with_canvas;
+use crate::text::raster::{RasterImage, Rasterizer};
+
+/// 输出格式（编码管线只支持 JPEG 与 WebP）。
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Default)]
+pub enum OutputFormat {
+    /// JPEG。
+    #[default]
+    Jpeg,
+    /// WebP。
+    Webp,
+}
+
+impl OutputFormat {
+    /// 返回小写格式名（`"jpeg"` 或 `"webp"`）。
+    ///
+    /// ```
+    /// assert_eq!(framing_core::pipeline::OutputFormat::Jpeg.as_str(), "jpeg");
+    /// assert_eq!(framing_core::pipeline::OutputFormat::Webp.as_str(), "webp");
+    /// ```
+    pub fn as_str(self) -> &'static str {
+        match self {
+            Self::Jpeg => "jpeg",
+            Self::Webp => "webp",
+        }
+    }
+}
+
+/// 管线输入。
+pub struct RenderInput<'a> {
+    /// 主图像素，已转正、已在 sRGB；可以是整图，也可以是按比例缩小的预览。
+    pub image: &'a RgbImage,
+    /// 原图转正后的完整宽度（像素）。
+    pub full_width: u32,
+    /// 原图转正后的完整高度（像素）。
+    pub full_height: u32,
+    /// 14 个字段的 EXIF；没有或全空时为 `None`。
+    pub exif: Option<Exif>,
+    /// 生效配置。
+    pub config: &'a Config,
+    /// 字体簿。
+    pub book: &'a FontBook,
+    /// 按图标地址或文件名读取 SVG 文本的回调；读不到返回 `None`。
+    pub read_logo: &'a dyn Fn(&str) -> Option<String>,
+}
+
+impl std::fmt::Debug for RenderInput<'_> {
+    fn fmt(&self, formatter: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        formatter
+            .debug_struct("RenderInput")
+            .field("image", &(self.image.width, self.image.height))
+            .field("full_width", &self.full_width)
+            .field("full_height", &self.full_height)
+            .field("exif", &self.exif)
+            .field("config", &self.config)
+            .field("book", &self.book)
+            .field("read_logo", &"<callback>")
+            .finish()
+    }
+}
+
+/// 管线控制回调。
+pub struct RenderOptions<'a> {
+    /// 进度回调，里程碑为 1、10、20、30、50、60、70、90、100。
+    pub progress: &'a dyn Fn(u8),
+    /// 取消标志；每个里程碑之间检查，返回真时以 [`Error::Cancelled`] 结束。
+    pub cancelled: &'a dyn Fn() -> bool,
+}
+
+impl std::fmt::Debug for RenderOptions<'_> {
+    fn fmt(&self, formatter: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        formatter
+            .debug_struct("RenderOptions")
+            .field("progress", &"<callback>")
+            .field("cancelled", &"<callback>")
+            .finish()
+    }
+}
+
+/// 一次渲染的产出；各图像与 `texts` 的栅格图都是当前比例的尺寸。
+#[derive(Debug)]
+pub struct Rendered {
+    /// 成品相对整图的比例：`image.width / full_width`。
+    pub scale: f64,
+    /// 当前比例的背景图。
+    pub bg: RgbImage,
+    /// 当前比例的阴影遮罩。
+    pub mask: Option<ShadowMask>,
+    /// 每个文字图层的当前比例落点与栅格图，顺序与 `geometry.texts` 一致。
+    pub texts: Vec<(TextPlacement, RasterImage)>,
+    /// 当前比例的合成结果（编码前）。
+    pub composite: RgbImage,
+    /// 整图坐标的版面数据，与遗留 `geometry.json` 同形。
+    pub geometry: Geometry,
+    /// 14 个字段的 EXIF；原始输入为空或全空时为 `None`。
+    pub exif: Option<Exif>,
+    metadata: Option<OutputMetadata>,
+}
+
+/// 编码参数。
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub struct EncodeOptions {
+    /// 输出格式。
+    pub format: OutputFormat,
+    /// 编码质量（1 到 100）。
+    pub quality: u8,
+    /// JPEG 色度采样；WebP 忽略此字段。
+    pub chroma: ChromaSubsampling,
+}
+
+impl Default for EncodeOptions {
+    fn default() -> Self {
+        Self {
+            format: OutputFormat::Jpeg,
+            quality: 100,
+            chroma: ChromaSubsampling::F420,
+        }
+    }
+}
+
+/// 把输入错误包上步骤名；取消错误保持原样。
+fn at_step(step: &'static str, error: Error) -> Error {
+    Error::Pipeline {
+        step,
+        source: Box::new(error),
+    }
+}
+
+fn checkpoint(progress: &dyn Fn(u8), cancelled: &dyn Fn() -> bool, value: u8) -> Result<(), Error> {
+    progress(value);
+    if cancelled() {
+        Err(Error::Cancelled)
+    } else {
+        Ok(())
+    }
+}
+
+fn validate_input(input: &RenderInput<'_>) -> Result<(), Error> {
+    if input.full_width == 0 || input.full_height == 0 {
+        return Err(Error::invalid_data("整图宽高不能为零"));
+    }
+    input.image.validate().map(|_| ())
+}
+
+/// 把尺寸乘比例后四舍五入为像素数；缩放比例已在入口校验为正的有限数。
+#[expect(
+    clippy::cast_possible_truncation,
+    clippy::cast_sign_loss,
+    reason = "比例为正有限数，结果转为像素数时按 Rust 浮点转整数规则饱和"
+)]
+fn scaled_dim(value: u32, scale: f64) -> u32 {
+    (f64::from(value) * scale).round() as u32
+}
+
+/// 把整图坐标的遮罩几何乘比例：整数尺寸取整，浮点字段按比例缩放。
+fn scale_mask_geometry(geometry: &MaskGeometry, scale: f64) -> MaskGeometry {
+    MaskGeometry {
+        canvas_width: scaled_dim(geometry.canvas_width, scale),
+        canvas_height: scaled_dim(geometry.canvas_height, scale),
+        rate: geometry.rate,
+        rect_x: geometry.rect_x * scale,
+        rect_y: geometry.rect_y * scale,
+        rect_width: scaled_dim(geometry.rect_width, scale),
+        rect_height: scaled_dim(geometry.rect_height, scale),
+        corner_radius: geometry.corner_radius * scale,
+        blur: geometry.blur * scale,
+    }
+}
+
+/// 用原图解码结果与整图成品尺寸生成写进成品的元数据。
+fn metadata_for(source: &DecodedImage, size: BgSize) -> OutputMetadata {
+    let patched = DecodedImage {
+        format: source.format,
+        width: size.w,
+        height: size.h,
+        pixels: Vec::new(),
+        orientation: source.orientation,
+        density: source.density,
+        icc: None,
+        icc_applied: source.icc_applied,
+        exif: source.exif.clone(),
+        xmp: source.xmp.clone(),
+        iptc: source.iptc.clone(),
+    };
+    OutputMetadata::from_decoded(&patched)
+}
+
+/// 按遗留管线顺序渲染一次。
+///
+/// 进度依次回调 1、10、20、30、50、60、70、90、100；每两个里程碑之间检查一次
+/// `cancelled()`，取消时返回 [`Error::Cancelled`]。任何步骤的错误都带步骤名包成
+/// [`Error::Pipeline`]。`geometry` 始终是整图坐标；背景、遮罩、文字图层、合成图是
+/// `image.width / full_width` 比例的尺寸。
+///
+/// 没有原图解码结果时用 [`render_with_decoded`] 以保留原图 EXIF/XMP/IPTC 并改写
+/// 成品像素尺寸；本函数等价于传入 `None`（编码时只写 sRGB 配置）。
+///
+/// ```
+/// use framing_core::config::Config;
+/// use framing_core::font::FontBook;
+/// use framing_core::pipeline::{RenderInput, RenderOptions, render};
+/// use framing_core::render::image::RgbImage;
+/// let config = Config::default();
+/// let book = FontBook::empty();
+/// let image = RgbImage::new(4, 4, [10, 20, 30]).unwrap();
+/// let progress = |_| {};
+/// let cancelled = || false;
+/// let input = RenderInput {
+///     image: &image,
+///     full_width: 4,
+///     full_height: 4,
+///     exif: None,
+///     config: &config,
+///     book: &book,
+///     read_logo: &|_| None,
+/// };
+/// let rendered = render(&input, &RenderOptions { progress: &progress, cancelled: &cancelled }).unwrap();
+/// assert_eq!(rendered.scale, 1.0);
+/// assert_eq!(rendered.composite.width, rendered.geometry.bg.w);
+/// ```
+pub fn render(input: &RenderInput<'_>, options: &RenderOptions<'_>) -> Result<Rendered, Error> {
+    render_with_decoded(input, options, None)
+}
+
+/// 与 [`render`] 相同，同时接收原图的解码结果以构建写进成品的元数据。
+///
+/// 成品元数据用 `OutputMetadata::from_decoded` 改写，写入的像素宽高取整图背景尺寸
+/// （`geometry.bg`）。`decoded` 为 `None` 时与 [`render`] 相同。
+///
+/// ```
+/// use framing_core::config::Config;
+/// use framing_core::font::FontBook;
+/// use framing_core::pipeline::{RenderInput, RenderOptions, render_with_decoded};
+/// use framing_core::render::image::RgbImage;
+/// let config = Config::default();
+/// let book = FontBook::empty();
+/// let image = RgbImage::new(4, 4, [10, 20, 30]).unwrap();
+/// let progress = |_| {};
+/// let cancelled = || false;
+/// let input = RenderInput {
+///     image: &image,
+///     full_width: 4,
+///     full_height: 4,
+///     exif: None,
+///     config: &config,
+///     book: &book,
+///     read_logo: &|_| None,
+/// };
+/// let rendered = render_with_decoded(&input, &RenderOptions { progress: &progress, cancelled: &cancelled }, None).unwrap();
+/// assert_eq!(rendered.composite.height, rendered.geometry.bg.h);
+/// ```
+pub fn render_with_decoded(
+    input: &RenderInput<'_>,
+    options: &RenderOptions<'_>,
+    decoded: Option<&DecodedImage>,
+) -> Result<Rendered, Error> {
+    validate_input(input).map_err(|error| at_step("输入校验", error))?;
+    let config = input.config;
+    let settings = &config.options;
+    let full_width = input.full_width;
+    let full_height = input.full_height;
+    let scale = f64::from(input.image.width) / f64::from(full_width);
+    let exif = input.exif.clone().filter(|exif| !exif.is_empty());
+    let template_exif = exif.clone().unwrap_or_default();
+    let progress = options.progress;
+    let cancelled = options.cancelled;
+
+    let reset = reset_size(full_width, full_height, settings);
+    checkpoint(progress, cancelled, 1)?;
+
+    checkpoint(progress, cancelled, 10)?;
+    let first_bg = bg_size(full_width, full_height, reset, Some(full_height), settings);
+    checkpoint(progress, cancelled, 20)?;
+
+    let logo_exists = |url: &str| (input.read_logo)(url).is_some();
+    let layered = build_layers_with_canvas(
+        config,
+        &template_exif,
+        full_width,
+        full_height,
+        input.book,
+        "",
+        &logo_exists,
+        input.read_logo,
+    )
+    .map_err(|error| at_step("文字图层", error))?;
+
+    let mut rasterizer = Rasterizer::new(input.book);
+    let mut texts: Vec<(TextPlacement, RasterImage)> = Vec::with_capacity(layered.len());
+    for (layer, canvas_height) in &layered {
+        let placement = TextPlacement {
+            left: scaled_dim(layer.left, scale),
+            top: scaled_dim(layer.top, scale),
+            w: scaled_dim(layer.w, scale),
+            h: layer.h * scale,
+        };
+        let image = rasterizer
+            .render_layer_scaled(layer, *canvas_height, input.read_logo, scale)
+            .map_err(|error| at_step("文字图层", error))?;
+        texts.push((placement, image));
+    }
+    checkpoint(progress, cancelled, 30)?;
+
+    checkpoint(progress, cancelled, 50)?;
+
+    let measured: Vec<TextLayer> = layered
+        .iter()
+        .map(|(layer, canvas_height)| TextLayer {
+            w: layer.w,
+            h: f64::from(*canvas_height),
+        })
+        .collect();
+    let heights: Vec<f64> = measured.iter().map(|layer| layer.h).collect();
+    let metrics = content_height(first_bg.h, full_height, &heights, settings);
+    checkpoint(progress, cancelled, 60)?;
+
+    let final_bg = bg_size(
+        full_width,
+        full_height,
+        reset,
+        Some(metrics.content_height),
+        settings,
+    );
+    let main_position = place_main(
+        final_bg,
+        full_width,
+        metrics.content_height,
+        metrics.main_top,
+    );
+    let mut final_layers = measured;
+    if let Some(last) = final_layers.last_mut() {
+        last.h += metrics.text_bottom_offset;
+    }
+    let placed_texts = place_texts(final_bg, &final_layers);
+    let mask_full = mask_geometry(
+        final_bg,
+        full_width,
+        full_height,
+        main_position.top,
+        settings,
+    );
+
+    let scaled_bg = BgSize {
+        w: scaled_dim(final_bg.w, scale),
+        h: scaled_dim(final_bg.h, scale),
+    };
+    let bg = if settings.solid_bg {
+        let color = if settings.solid_color.is_empty() {
+            "#fff"
+        } else {
+            settings.solid_color.as_str()
+        };
+        background_solid(scaled_bg, color).map_err(|e| at_step("背景", e))?
+    } else {
+        background_blur(input.image, scaled_bg, settings.bg_blur).map_err(|e| at_step("背景", e))?
+    };
+    checkpoint(progress, cancelled, 70)?;
+
+    let scaled_mask = scale_mask_geometry(&mask_full, scale);
+    let resized_bg;
+    let mask_size_differs =
+        ((scaled_bg.w ^ scaled_mask.canvas_width) | (scaled_bg.h ^ scaled_mask.canvas_height)) != 0;
+    let canvas_bg = if mask_size_differs {
+        resized_bg = resize_rgb(&bg, scaled_mask.canvas_width, scaled_mask.canvas_height)
+            .map_err(|e| at_step("阴影遮罩", e))?;
+        &resized_bg
+    } else {
+        &bg
+    };
+    let average = average_brightness(canvas_bg);
+    let dim = !settings.solid_bg && settings.dim_blurred_backdrop;
+    let gray = if dim { overlay_gray(average) } else { 0 };
+    let overlaid;
+    let mask_canvas = if dim {
+        overlaid = apply_overlay(canvas_bg, gray);
+        &overlaid
+    } else {
+        canvas_bg
+    };
+    let mask = shadow_mask_over(mask_canvas, &scaled_mask, average, gray)
+        .map_err(|e| at_step("阴影遮罩", e))?;
+    checkpoint(progress, cancelled, 90)?;
+
+    let main_at = Position {
+        left: scaled_dim(main_position.left, scale),
+        top: scaled_dim(main_position.top, scale),
+    };
+    let overlays: Vec<TextOverlay<'_>> = texts
+        .iter()
+        .map(|(placement, image)| TextOverlay {
+            image,
+            at: Position {
+                left: placement.left,
+                top: placement.top,
+            },
+        })
+        .collect();
+    let composite_image = composite(&bg, input.image, main_at, Some(&mask.image), &overlays)
+        .map_err(|e| at_step("合成", e))?;
+    progress(100);
+
+    let geometry_texts: Vec<GeometryText> = placed_texts
+        .iter()
+        .zip(layered.iter())
+        .map(|(placement, (layer, _))| GeometryText {
+            left: placement.left,
+            top: placement.top,
+            w: placement.w,
+            h: placement.h,
+            segments: layer.segments.clone(),
+        })
+        .collect();
+    let mut geometry_mask = GeometryMask::from_geometry(&mask_full);
+    if dim {
+        geometry_mask.overlay_color = Some(format!("rgba({gray}, {gray}, {gray}, 0.2)"));
+        geometry_mask.average_brightness = Some(average);
+    }
+    let quality = if settings.quality != 0.0 && !settings.quality.is_nan() {
+        settings.quality
+    } else {
+        100.0
+    };
+    let geometry = Geometry {
+        input: GeometryInput {
+            width: full_width,
+            height: full_height,
+            orientation: 1,
+            density: None,
+            oriented_width: full_width,
+            oriented_height: full_height,
+        },
+        reset,
+        bg: final_bg,
+        content_height: metrics.content_height,
+        main: MainPlacement {
+            left: main_position.left,
+            top: main_position.top,
+            w: full_width,
+            h: full_height,
+        },
+        texts: geometry_texts,
+        mask: geometry_mask,
+        exif: exif.clone(),
+        composite: GeometryComposite {
+            width: final_bg.w,
+            height: final_bg.h,
+            format: if settings.output_format == "webp" {
+                "webp"
+            } else {
+                "jpeg"
+            }
+            .to_string(),
+            quality,
+        },
+    };
+    let metadata = decoded.map(|source| metadata_for(source, final_bg));
+    Ok(Rendered {
+        scale,
+        bg,
+        mask: Some(mask),
+        texts,
+        composite: composite_image,
+        geometry,
+        exif,
+        metadata,
+    })
+}
+
+/// 把渲染结果编码成 JPEG 或 WebP。
+///
+/// 只接受比例 1 的渲染结果；预览（比例小于 1）不落盘，调用时返回 [`Error::Encode`]。
+/// 元数据来自 [`render_with_decoded`]：用 `OutputMetadata::from_decoded` 改写原图
+/// 元数据并把像素宽高写成整图成品尺寸；未经 `render_with_decoded` 的渲染只写 sRGB
+/// 配置。质量越界、尺寸超限等编码错误原样返回。
+///
+/// ```
+/// use framing_core::config::Config;
+/// use framing_core::font::FontBook;
+/// use framing_core::pipeline::{EncodeOptions, RenderInput, RenderOptions, encode, render};
+/// use framing_core::render::image::RgbImage;
+/// let config = Config::default();
+/// let book = FontBook::empty();
+/// let image = RgbImage::new(4, 4, [10, 20, 30]).unwrap();
+/// let progress = |_| {};
+/// let cancelled = || false;
+/// let input = RenderInput {
+///     image: &image,
+///     full_width: 4,
+///     full_height: 4,
+///     exif: None,
+///     config: &config,
+///     book: &book,
+///     read_logo: &|_| None,
+/// };
+/// let rendered = render(&input, &RenderOptions { progress: &progress, cancelled: &cancelled }).unwrap();
+/// let jpeg = encode(&rendered, &EncodeOptions::default()).unwrap();
+/// assert_eq!(&jpeg[..2], &[0xff, 0xd8]);
+/// ```
+pub fn encode(rendered: &Rendered, options: &EncodeOptions) -> Result<Vec<u8>, Error> {
+    if rendered.scale != 1.0 {
+        return Err(Error::Encode(format!(
+            "预览（比例 {}）不能编码为成品",
+            rendered.scale
+        )));
+    }
+    let bare;
+    let metadata = match &rendered.metadata {
+        Some(metadata) => metadata,
+        None => {
+            bare = OutputMetadata::bare();
+            &bare
+        }
+    };
+    match options.format {
+        OutputFormat::Jpeg => encode_jpeg(
+            &rendered.composite.pixels,
+            rendered.composite.width,
+            rendered.composite.height,
+            JpegOptions {
+                quality: options.quality,
+                chroma: options.chroma,
+            },
+            Some(metadata),
+        ),
+        OutputFormat::Webp => encode_webp(
+            &rendered.composite.pixels,
+            rendered.composite.width,
+            rendered.composite.height,
+            WebpOptions {
+                quality: options.quality,
+            },
+            Some(metadata),
+        ),
+    }
+}

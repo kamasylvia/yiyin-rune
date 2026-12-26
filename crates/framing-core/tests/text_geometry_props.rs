@@ -1,11 +1,9 @@
 use std::path::PathBuf;
 use std::sync::LazyLock;
 
-use proptest::prelude::*;
-use serde_json::Value;
 use framing_core::config::{Config, ConfigPaths, parse_config};
 use framing_core::fields::{CaseType, FontParam};
-use framing_core::font::FontBook;
+use framing_core::font::{FontBook, SystemFonts};
 use framing_core::jsnum::{math_round, number_to_string};
 use framing_core::template::{Template, TemplateFont};
 use framing_core::text::js_trim;
@@ -13,11 +11,13 @@ use framing_core::text::layout::{
     create_text_img, get_font, get_max_font_param, merge_font_param, svg_natural_size,
 };
 use framing_core::text::segment::TextItem;
+use proptest::prelude::*;
+use serde_json::Value;
 
 fn book() -> &'static FontBook {
     static BOOK: LazyLock<FontBook> = LazyLock::new(|| {
         let dir = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font");
-        FontBook::load(&dir)
+        FontBook::load(&dir, &SystemFonts::scan())
     });
     &BOOK
 }

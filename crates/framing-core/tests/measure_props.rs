@@ -3,12 +3,15 @@
 use std::path::PathBuf;
 use std::sync::LazyLock;
 
-use proptest::prelude::*;
-use framing_core::font::FontBook;
+use framing_core::font::{FontBook, SystemFonts};
 use framing_core::text::measure::measure;
+use proptest::prelude::*;
 
 static BOOK: LazyLock<FontBook> = LazyLock::new(|| {
-    FontBook::load(&PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font"))
+    FontBook::load(
+        &PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font"),
+        &SystemFonts::scan(),
+    )
 });
 
 fn book() -> &'static FontBook {

@@ -1,4 +1,3 @@
-use serde_json::json;
 use framing_core::exif::format::{ExifFormat, FieldValue, to_roman};
 use framing_core::exif::model::Exif;
 use framing_core::fields::{CaseType, FieldItem, FieldType, FontParam};
@@ -7,6 +6,7 @@ use framing_core::template::{
     char_to_number_char_units, get_def_temp, get_field_temp_info, get_text_temp_list,
     match_any_str_fields, match_fields, match_fields_with,
 };
+use serde_json::json;
 
 #[test]
 fn match_fields_order_and_duplicates() {

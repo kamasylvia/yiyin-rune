@@ -2,9 +2,9 @@
 
 use std::path::PathBuf;
 
-use serde_json::Value;
-use framing_core::font::FontBook;
+use framing_core::font::{FontBook, SystemFonts};
 use framing_core::text::measure::measure;
+use serde_json::Value;
 
 const TOLERANCE: f64 = 0.01;
 const SYNTHETIC_BOLD_TOLERANCE: f64 = 0.25;
@@ -61,7 +61,7 @@ fn measure_matches_golden() {
         .expect("黄金表有 out 数组");
     assert_eq!(inputs.len(), golden.len(), "输入与黄金表条数不一致");
 
-    let book = FontBook::load(&font_dir());
+    let book = FontBook::load(&font_dir(), &SystemFonts::scan());
     let mut plain_total = 0usize;
     let mut exact_plain = 0usize;
     let mut exact_total = 0usize;

@@ -3,7 +3,7 @@ use std::sync::LazyLock;
 use framing_core::config::{Config, Options};
 use framing_core::exif::model::Exif;
 use framing_core::fields::{CaseType, FieldItem, FontParam};
-use framing_core::font::FontBook;
+use framing_core::font::{FontBook, SystemFonts};
 use framing_core::template::{Template, TemplateFont};
 use framing_core::text::layers::build_layers;
 use framing_core::text::layout::{SegmentType, create_text_img, svg_natural_size};
@@ -13,7 +13,7 @@ fn book() -> &'static FontBook {
     static BOOK: LazyLock<FontBook> = LazyLock::new(|| {
         let dir =
             std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font");
-        FontBook::load(&dir)
+        FontBook::load(&dir, &SystemFonts::scan())
     });
     &BOOK
 }

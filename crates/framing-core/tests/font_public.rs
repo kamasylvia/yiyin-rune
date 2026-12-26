@@ -3,7 +3,7 @@
 use std::fs;
 use std::path::{Path, PathBuf};
 
-use framing_core::font::{FontBook, FontData, parse_font};
+use framing_core::font::{FontBook, FontData, SystemFonts, parse_font};
 use framing_core::text::measure::measure;
 
 fn font_dir() -> PathBuf {
@@ -117,7 +117,10 @@ fn public_font_book_paths_and_measure_edges() {
         measure(&default_book, "12px UnknownFamily", "abc"),
         Default::default()
     );
-    let missing = FontBook::load(Path::new("/definitely/missing/font-dir"));
+    let missing = FontBook::load(
+        Path::new("/definitely/missing/font-dir"),
+        &SystemFonts::empty(),
+    );
     assert!(measure(&missing, "12px UnknownFamily", "abc") == Default::default());
 }
 
@@ -138,7 +141,7 @@ fn load_handles_crafted_and_malformed_neoneon_files() {
     for (index, content) in cases.into_iter().enumerate() {
         let dir = temp_dir(&format!("ttc-{index}"));
         fs::write(dir.join("Neoneon.otf"), content).expect("写伪造字体");
-        let book = FontBook::load(&dir);
+        let book = FontBook::load(&dir, &SystemFonts::scan());
         assert!(measure(&book, "12px PingFang SC", "A").width.is_finite());
         let _ = fs::remove_dir_all(&dir);
     }
@@ -146,7 +149,7 @@ fn load_handles_crafted_and_malformed_neoneon_files() {
 
 #[test]
 fn measure_public_branches_stay_finite() {
-    let book = FontBook::load(&font_dir());
+    let book = FontBook::load(&font_dir(), &SystemFonts::scan());
     assert_eq!(measure(&book, "12px PingFang SC", ""), Default::default());
     assert_eq!(
         measure(&book, "12px PingFang SC", "\u{200B}\u{FEFF}\u{00AD}"),

@@ -1,4 +1,6 @@
-use framing_core::exif::normalize::{exposure_program_name, metering_mode_name, white_balance_name};
+use framing_core::exif::normalize::{
+    exposure_program_name, metering_mode_name, white_balance_name,
+};
 
 #[test]
 fn enum_names_match_exiftool() {

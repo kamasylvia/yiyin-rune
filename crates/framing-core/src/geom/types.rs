@@ -80,8 +80,9 @@ pub struct TextPlacement {
 
 /// 阴影遮罩的几何参数（对应 `geometry.json` 的 `mask` 的九个几何字段）。
 ///
-/// `canvas_width`/`canvas_height`、`rect_x`/`rect_y`、`rect_width`/`rect_height`
-/// 是画布坐标与尺寸；`rate`、`corner_radius`、`blur` 保留浮点结果。
+/// `canvas_width`/`canvas_height`、`rect_width`/`rect_height` 是整数画布尺寸；
+/// `rect_x`/`rect_y`、`rate`、`corner_radius`、`blur` 保留浮点结果（偏移量为 0 时
+/// 退回的阴影模糊量可以是小数）。
 #[derive(Debug, Clone, Copy, PartialEq, Default)]
 pub struct MaskGeometry {
     /// 遮罩画布宽度（像素，`floor(bg.w * rate)`）。
@@ -90,10 +91,10 @@ pub struct MaskGeometry {
     pub canvas_height: u32,
     /// 缩放比例：背景宽超过 10240 时为 `10240 / bg.w`，否则为 1。
     pub rate: f64,
-    /// 阴影矩形左上角 X（像素）。
-    pub rect_x: u32,
-    /// 阴影矩形左上角 Y（像素）。
-    pub rect_y: u32,
+    /// 阴影矩形左上角 X（像素，可能为小数）。
+    pub rect_x: f64,
+    /// 阴影矩形左上角 Y（像素，可能为小数）。
+    pub rect_y: f64,
     /// 阴影矩形宽度（像素，`floor(main.w * rate) - 2`）。
     pub rect_width: u32,
     /// 阴影矩形高度（像素，`floor(main.h * rate) - 2`）。

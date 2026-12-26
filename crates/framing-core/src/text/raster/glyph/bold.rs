@@ -1,34 +1,45 @@
-//! 合成粗体：CoreText 轮廓命令 → tiny-skia 路径 → 描边加填充 → 小位图掩码。
+//! 合成粗体：字形轮廓命令 → tiny-skia 路径（描边仍由 tiny-skia 生成）→ zeno 填充出覆盖率 → 小位图掩码。
 
-use tiny_skia::{
-    FillRule, LineCap, LineJoin, Paint, Path, PathBuilder, PathStroker, Stroke, Transform,
-};
-
-use yiyin_platform::{GlyphMask, OutlineCommand};
+use tiny_skia::{LineCap, LineJoin, Path, PathBuilder, PathSegment, PathStroker, Stroke};
+use zeno::PathBuilder as ZenoPathBuilder;
 
 use crate::font::glyph::bold_stroke_ratio;
+use crate::font::{GlyphMask, OutlineCommand};
 
-/// 把超采样位图的 alpha 按块面积平均下采样到目标尺寸（四舍五入）。
-fn downsample_alpha(data: &[u8], width: u32, height: u32) -> Vec<u8> {
-    const SUPERSAMPLE: usize = 4;
-    let width_usize = usize::try_from(width).unwrap_or(0);
-    let height_usize = usize::try_from(height).unwrap_or(0);
-    let big_width = width_usize * SUPERSAMPLE;
-    let mut out = Vec::with_capacity(width_usize * height_usize);
-    for y in 0..height_usize {
-        for x in 0..width_usize {
-            let mut sum = 0_u32;
-            for sy in 0..SUPERSAMPLE {
-                let row = (y * SUPERSAMPLE + sy) * big_width + x * SUPERSAMPLE;
-                for sx in 0..SUPERSAMPLE {
-                    sum += u32::from(data[(row + sx) * 4 + 3]);
-                }
+/// 把 tiny-skia 路径转成 zeno 命令表（坐标不变，仍是 y 向下）。
+fn zeno_commands(path: &Path) -> Vec<zeno::Command> {
+    let mut commands: Vec<zeno::Command> = Vec::new();
+    for segment in path.segments() {
+        match segment {
+            PathSegment::MoveTo(point) => {
+                commands.move_to([point.x, point.y]);
             }
-            let block = u32::try_from(SUPERSAMPLE * SUPERSAMPLE).unwrap_or(16);
-            out.push(u8::try_from((sum + block / 2) / block).unwrap_or(255));
+            PathSegment::LineTo(point) => {
+                commands.line_to([point.x, point.y]);
+            }
+            PathSegment::QuadTo(control, end) => {
+                commands.quad_to([control.x, control.y], [end.x, end.y]);
+            }
+            PathSegment::CubicTo(first, second, end) => {
+                commands.curve_to([first.x, first.y], [second.x, second.y], [end.x, end.y]);
+            }
+            PathSegment::Close => {
+                commands.close();
+            }
         }
     }
-    out
+    commands
+}
+
+/// 覆盖率的 src-over 合成（白色填充叠在已有覆盖率上，与两次填充同一画面的合成约定一致）。
+#[expect(
+    clippy::cast_possible_truncation,
+    reason = "合成公式结果落在 0..=255，+127 后整除 255 不越界"
+)]
+fn over_alpha(dst: u8, src: u8) -> u8 {
+    let src = u32::from(src);
+    let dst = u32::from(dst);
+    ((src * 255 + dst * (255 - src) + 127) / 255) as u8
 }
 
 /// 图标/字形路径光栅化的通用尺寸与偏移辅助。
@@ -69,36 +80,41 @@ pub(super) fn rasterize_paths(
     let top_i = shifted_top.floor() as i32;
     let right_i = shifted_right.ceil() as i32;
     let bottom_i = shifted_bottom.ceil() as i32;
-    let left = left_i - 1;
-    let top = top_i - 1;
-    let width_i = right_i - left_i + 2;
-    let height_i = bottom_i - top_i + 2;
+    let left = left_i.checked_sub(1)?;
+    let top = top_i.checked_sub(1)?;
+    let width_i = right_i.checked_sub(left_i)?.checked_add(2)?;
+    let height_i = bottom_i.checked_sub(top_i)?.checked_add(2)?;
     let width = u32::try_from(width_i).ok()?;
     let height = u32::try_from(height_i).ok()?;
-    let paint = Paint {
-        shader: tiny_skia::Shader::SolidColor(tiny_skia::Color::WHITE),
-        anti_alias: true,
-        ..Paint::default()
-    };
-    // tiny-skia 的抗锯齿是 4×4 超采样，覆盖率只有 1/16 档；Chromium 用解析
-    // 抗锯齿。先按 4 倍尺寸绘制再面积下采样，得到更细的覆盖率近似解析值。
-    const SUPERSAMPLE: u32 = 4;
-    let big_width = width.checked_mul(SUPERSAMPLE)?;
-    let big_height = height.checked_mul(SUPERSAMPLE)?;
-    let translate = Transform::from_row(
-        SUPERSAMPLE as f32,
-        0.0,
-        0.0,
-        SUPERSAMPLE as f32,
-        (sub_x as f32 - left as f32) * SUPERSAMPLE as f32,
-        (sub_y as f32 - top as f32) * SUPERSAMPLE as f32,
-    );
-    let mut pixmap = tiny_skia::Pixmap::new(big_width, big_height)?;
-    pixmap.fill_path(original, &paint, FillRule::Winding, translate, None);
-    if let Some(stroke_path) = stroke {
-        pixmap.fill_path(stroke_path, &paint, FillRule::Winding, translate, None);
+    let width_usize = usize::try_from(width).ok()?;
+    let height_usize = usize::try_from(height).ok()?;
+    let pixel_count = width_usize.checked_mul(height_usize)?;
+    // 病态坐标（如 1e9 量级）会在分配前拒绝：字形小位图远小于此上限。
+    const MAX_PIXELS: usize = 64_000_000;
+    if pixel_count > MAX_PIXELS {
+        return None;
     }
-    let luma = downsample_alpha(pixmap.data(), width, height);
+    // zeno 解析面积抗锯齿出 8 位覆盖率；填充路径与描边路径各渲染一遍按 src-over 合成
+    //（两条路径分开填，避免重叠区 winding 互相抵消）。平移把路径落点对到小位图坐标。
+    let mut luma = vec![0_u8; pixel_count];
+    for path in std::iter::once(original).chain(stroke) {
+        let commands = zeno_commands(path);
+        let mut coverage = vec![0_u8; pixel_count];
+        let mut mask = zeno::Mask::new(&commands);
+        mask.size(width, height);
+        mask.transform(Some(zeno::Transform::new(
+            1.0,
+            0.0,
+            0.0,
+            1.0,
+            sub_x as f32 - left as f32,
+            sub_y as f32 - top as f32,
+        )));
+        mask.render_into(&mut coverage, None);
+        for (dst, src) in luma.iter_mut().zip(&coverage) {
+            *dst = over_alpha(*dst, *src);
+        }
+    }
     if !luma.iter().any(|&value| value > 0) {
         return None;
     }
@@ -111,9 +127,9 @@ pub(super) fn rasterize_paths(
     })
 }
 
-/// 把 CoreText 轮廓命令转成 tiny-skia 路径，按 Skia 的 sink 规则跳过重复点。
+/// 把轮廓命令转成 tiny-skia 路径，按 Skia 的 sink 规则跳过重复点。
 ///
-/// 坐标取 `(x, −y)`，最后乘 `scale(1/4, 1)` 去掉横向 hint、保留纵向。
+/// 坐标取 `(x, −y)`（y 向下）；命令坐标已按字号缩放（见 `GlyphFont::outline`）。
 #[expect(
     clippy::cast_possible_truncation,
     reason = "轮廓坐标是 f64，tiny-skia 路径只支持 f32；转换后由 tiny-skia 做光栅化"
@@ -170,18 +186,17 @@ pub(super) fn path_from_commands(commands: &[OutlineCommand]) -> Option<Path> {
             }
         }
     }
-    let path = builder.finish()?;
-    path.transform(Transform::from_row(0.25, 0.0, 0.0, 1.0, 0.0, 0.0))
+    builder.finish()
 }
 
-/// 从 CoreText 轮廓命令生成合成粗体的填充路径与描边路径。
+/// 从轮廓命令生成合成粗体的填充路径与描边路径。
 ///
 /// 填充路径就是 `path_from_commands` 的结果（y 向下坐标里带 −0.25 错切）；描边路径是
 /// 对这条带错切的轮廓本身按 `size × bold_stroke_ratio(size)` 描边，斜接上限 4、平头、
 /// 斜接连接。
 ///
 /// 顺序依据 Skia m112：`SkScalerContext_mac_ct.cpp` 第 131–134 行 `computeMatrices`
-/// 把含 `fPreSkewX` 的 `skTransform` 交给 CoreText，第 648–676 行 `generatePath` 用它
+/// 把含 `fPreSkewX` 的 `skTransform` 交给系统文字框架，第 648–676 行 `generatePath` 用它
 /// 调 `CTFontCreatePathForGlyph`，所以交出的路径已经带错切；`SkScalerContext.cpp`
 /// 第 746–797 行 `internalGetPath` 在描边时先乘 `getMatrixFrom2x2` 的逆矩阵转到只含字号
 /// 的用户空间、描边、再乘回去，而第 801–805 行 `getMatrixFrom2x2` 只含设备矩阵
@@ -199,7 +214,7 @@ fn bold_paths(commands: &[OutlineCommand], size: f32) -> Option<(Path, Path)> {
     Some((path, stroked))
 }
 
-/// 用字形的 CoreText 轮廓命令生成合成粗体掩码：描边加填充。
+/// 用字形轮廓命令生成合成粗体掩码：描边加填充。
 pub(super) fn mask_from_commands(
     commands: &[OutlineCommand],
     size: f32,
@@ -212,6 +227,8 @@ pub(super) fn mask_from_commands(
 
 #[cfg(test)]
 mod tests {
+    use tiny_skia::Transform;
+
     use super::*;
 
     #[test]
@@ -290,20 +307,20 @@ mod tests {
         assert!(mask_from_commands(&[], 20.0, 0.0, 0.0).is_none());
     }
 
-    /// 平台会给出的直立矩形轮廓：x 已乘 4、y 向上。
+    /// 直立矩形轮廓：坐标已按字号缩放、y 向上（如 `GlyphFont::outline` 给出的约定）。
     fn upright_commands() -> Vec<OutlineCommand> {
         vec![
             OutlineCommand::MoveTo(0.0, 0.0),
-            OutlineCommand::LineTo(80.0, 0.0),
-            OutlineCommand::LineTo(80.0, 40.0),
+            OutlineCommand::LineTo(20.0, 0.0),
+            OutlineCommand::LineTo(20.0, 40.0),
             OutlineCommand::LineTo(0.0, 40.0),
             OutlineCommand::Close,
         ]
     }
 
-    /// 按平台错切关系造出的斜体轮廓：每个点的 x 换成 x + y，y 不变。
+    /// 按错切关系造出的斜体轮廓：每个点的 x 换成 x + 0.25×y，y 不变。
     fn skewed_commands(commands: &[OutlineCommand]) -> Vec<OutlineCommand> {
-        let map = |x: f64, y: f64| (x + y, y);
+        let map = |x: f64, y: f64| (x + 0.25 * y, y);
         commands
             .iter()
             .map(|command| match *command {
@@ -411,21 +428,21 @@ mod tests {
         assert_bounds_close(stroke_path.bounds(), expected, "直体粗体描边");
     }
 
-    #[cfg(target_os = "macos")]
     #[test]
     #[expect(
         clippy::cast_possible_truncation,
-        reason = "测试字号来自固定的探针表，传给 bold_paths 的 f32 与平台字体的 f64 同值"
+        reason = "测试字号来自固定的探针表，传给 bold_paths 的 f32 与字形字体的 f64 同值"
     )]
     fn bold_italic_expansion_matches_electron_probe() {
         use std::path::PathBuf;
+        use std::sync::Arc;
 
-        use crate::font::FontBook;
         use crate::font::book::WeightRequest;
-        use yiyin_platform::{FontSource, GlyphFont};
+        use crate::font::{FontBook, FontSource, SystemFonts};
+        use crate::text::raster::glyph::GlyphFont;
 
         let font_dir = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font");
-        let book = FontBook::load(&font_dir);
+        let book = FontBook::load(&font_dir, &crate::font::SystemFonts::empty());
         let face = book
             .select_face("FrederickatheGreat", WeightRequest::Regular)
             .expect("内置 FrederickatheGreat 字体")
@@ -445,8 +462,12 @@ mod tests {
         for (size, ch, expected_row) in expected {
             let parsed = face.parsed().expect("FrederickatheGreat 可解析");
             let gid = parsed.glyph_index(ch).expect("字形存在").0;
-            let font =
-                GlyphFont::new(FontSource::Data(face.data.as_slice()), size).expect("创建平台字体");
+            let font = GlyphFont::new(
+                FontSource::Data(face.data.as_slice()),
+                size,
+                &Arc::new(SystemFonts::empty()),
+            )
+            .expect("创建字形字体");
             let commands = font.outline(gid, 0.25).expect("取斜体轮廓");
             let italic_bounds = path_from_commands(&commands).expect("斜体路径").bounds();
             let (fill, stroke) = bold_paths(&commands, size as f32).expect("合成粗体路径");
