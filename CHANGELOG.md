@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.8.1
+
+### 🩹 Fixes
+
+- 保留 JPEG/PNG/WebP/TIFF 输入到 JPEG/WebP/HEIC 输出的 EXIF 与 XMP（含 MakerNote 原始偏移安全改写）。
+- HEIC 成品同时写入 sRGB ICC 与 nclx 色彩标记，提升兼容性。
+
+### 📖 Documentation
+
+- README 补充：JPEG/HEIC 质量刻度不等价，切换输出格式后需重新调整质量值。
+- 补充 iPhone iMessage 预览偏红/过饱和为 iOS 预览链路已知现象（点开大图正常），非成品色彩错误。
+
 ## v1.8.0
 
 ### 🚀 Enhancements
