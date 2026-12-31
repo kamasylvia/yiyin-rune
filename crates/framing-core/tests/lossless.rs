@@ -6,7 +6,9 @@
 
 //! 无损输出：WebP / HEIC 往返、位深检测、配置 `lossless` 往返。
 
-use framing_core::codec::{HeicOptions, Limits, WebpOptions, decode, encode_heic, encode_webp};
+use framing_core::codec::{
+    HeicOptions, Limits, OutputMetadata, WebpOptions, decode, encode_heic, encode_webp,
+};
 use framing_core::config::{Config, ConfigPaths, parse_config};
 use framing_core::pipeline::OutputFormat;
 
@@ -105,6 +107,45 @@ fn heic_lossless_encodes_and_is_not_smaller_than_lossy() {
     )
     .expect("无损 HEIC 再编码失败");
     assert_eq!(lossless, again, "无损 HEIC 应可复现");
+}
+
+#[test]
+fn heic_writes_srgb_nclx_and_icc() {
+    let (width, height) = (16, 12);
+    let pixels = gradient(width, height);
+    let metadata = OutputMetadata::bare();
+    let bytes = encode_heic(
+        &pixels,
+        width,
+        height,
+        HeicOptions {
+            quality: 90,
+            lossless: false,
+        },
+        Some(&metadata),
+    )
+    .expect("HEIC 编码失败");
+    assert!(
+        bytes.windows(8).any(|window| window == b"colrnclx"),
+        "HEIC 应写入 nclx 色彩配置"
+    );
+    assert!(
+        bytes.windows(8).any(|window| window == b"colrprof"),
+        "HEIC 应保留 ICC 色彩配置"
+    );
+    let pos = bytes
+        .windows(8)
+        .position(|window| window == b"colrnclx")
+        .expect("应存在 nclx colr box");
+    let nclx = &bytes[pos + 8..];
+    assert_eq!(
+        u16::from_be_bytes([nclx[0], nclx[1]]),
+        1,
+        "primaries BT.709"
+    );
+    assert_eq!(u16::from_be_bytes([nclx[2], nclx[3]]), 13, "transfer sRGB");
+    assert_eq!(u16::from_be_bytes([nclx[4], nclx[5]]), 6, "matrix BT.601");
+    assert_eq!(nclx[6], 0x80, "full range flag");
 }
 
 fn sixteen_bit_png() -> Vec<u8> {

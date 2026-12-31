@@ -2,6 +2,7 @@
 //!
 //! 与 darktable 的 HEIF 导出口径一致：色度采样按质量分档（>90 用 4:4:4、>80 用 4:2:2、
 //! 其余 4:2:0），编码器不支持的档位保持其默认值；ICC 作为原始 `prof` 配置写入。
+//! 同时写入 sRGB nclx 色彩标记，供只识别 nclx 的缩略图/预览路径使用。
 //! IPTC 在 HEIF 里没有对应项，不写。
 #![allow(unsafe_code, reason = "libheif 是 C 库，这里直接声明并调用它的 C API")]
 
@@ -57,6 +58,23 @@ struct HeifEncodingOptions {
     _private: [u8; 0],
 }
 
+#[repr(C)]
+struct HeifColorProfileNclx {
+    _private: [u8; 0],
+}
+
+/// libheif `heif_encoding_options` 的前缀，字段与头文件中的 v1–v4 布局一致。
+/// `output_nclx_profile` 与 `save_two_colr_boxes_when_ICC_and_nclx_available`
+/// 分别从 v4、v3 起存在；调用前会用 `version` 字段确认。
+#[repr(C)]
+struct HeifEncodingOptionsPrefix {
+    version: u8,
+    save_alpha_channel: u8,
+    macos_compatibility_workaround: u8,
+    save_two_colr_boxes_when_icc_and_nclx_available: u8,
+    output_nclx_profile: *mut HeifColorProfileNclx,
+}
+
 type WriteCallback =
     unsafe extern "C" fn(*mut HeifContext, *const c_void, usize, *mut c_void) -> HeifError;
 
@@ -84,6 +102,8 @@ unsafe extern "C" {
     fn heif_encoder_set_lossless(encoder: *mut HeifEncoder, enable: c_int) -> HeifError;
     fn heif_encoding_options_alloc() -> *mut HeifEncodingOptions;
     fn heif_encoding_options_free(options: *mut HeifEncodingOptions);
+    fn heif_nclx_color_profile_alloc() -> *mut HeifColorProfileNclx;
+    fn heif_nclx_color_profile_free(nclx_profile: *mut HeifColorProfileNclx);
     fn heif_image_create(
         width: c_int,
         height: c_int,
@@ -348,11 +368,31 @@ unsafe fn fill_and_encode(
     if options.is_null() {
         return Err(Error::Encode("分配 libheif 编码选项失败".to_string()));
     }
+    // SAFETY: 返回的 nclx 配置带 libheif 的 sRGB 默认值（BT.709 primaries、
+    // sRGB transfer、BT.601 matrix、full range），调用方在编码结束后释放。
+    let nclx = heif_nclx_color_profile_alloc();
+    if nclx.is_null() {
+        // SAFETY: options 由 alloc 返回且尚未释放。
+        heif_encoding_options_free(options);
+        return Err(Error::Encode("分配 HEIC NCLX 色彩配置失败".to_string()));
+    }
+    // SAFETY: options 由 heif_encoding_options_alloc 分配；libheif 1.23 的
+    // version 为 8，前缀布局与 HeifEncodingOptionsPrefix 一致。v4 以下不支持
+    // output_nclx_profile，此时保持旧的 ICC-only 行为。
+    unsafe {
+        let prefix = options.cast::<HeifEncodingOptionsPrefix>();
+        if (*prefix).version >= 4 {
+            (*prefix).save_two_colr_boxes_when_icc_and_nclx_available = 1;
+            (*prefix).output_nclx_profile = nclx;
+        }
+    }
     let mut handle = ptr::null_mut();
     // SAFETY: 全部指针有效，handle 是有效的输出参数。
     let error = heif_context_encode_image(context, image, encoder, options, &mut handle);
     // SAFETY: options 由 alloc 返回且尚未释放。
     heif_encoding_options_free(options);
+    // SAFETY: nclx 由 alloc 返回，编码调用已同步复制所需字段。
+    heif_nclx_color_profile_free(nclx);
     check(error, "HEVC 编码")?;
     let result = attach_metadata_and_write(context, handle, metadata);
     // SAFETY: handle 由上一步 encode_image 输出。
