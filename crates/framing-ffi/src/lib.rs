@@ -21,8 +21,8 @@ use framing_core::pipeline::{
 };
 use framing_core::render::image::RgbImage;
 use framing_core::template::{Position, Template, TemplateFont};
-use framing_core::text::layout::create_text_img;
 use framing_core::text::layers::build_layers_with_canvas;
+use framing_core::text::layout::create_text_img;
 use framing_core::text::segment::TextItem;
 
 /// 信息行上限（与 darktable borders 的 FRAMING_MAX_ROWS 一致）。
@@ -254,8 +254,11 @@ fn read_params(params: *const FramingParams) -> Result<RawParams, String> {
     }
     // SAFETY: 上面判过空；调用方按 FramingParams 的布局传入只读结构，调用期间不释放。
     let p = unsafe { &*params };
-    let rows_count = usize::try_from(p.text_rows.clamp(0, i32::try_from(FRAMING_FFI_MAX_ROWS).unwrap_or(0)))
-        .unwrap_or(0);
+    let rows_count = usize::try_from(
+        p.text_rows
+            .clamp(0, i32::try_from(FRAMING_FFI_MAX_ROWS).unwrap_or(0)),
+    )
+    .unwrap_or(0);
     let mut rows = Vec::with_capacity(rows_count);
     for row in p.rows.iter().take(rows_count) {
         let text = read_c_string(row.text, "信息行文本")?;
@@ -293,7 +296,12 @@ fn linear_to_hex(rgb: [f32; 3]) -> String {
         };
         (encoded * 255.0).round().clamp(0.0, 255.0) as u8
     }
-    format!("#{:02x}{:02x}{:02x}", encode(rgb[0]), encode(rgb[1]), encode(rgb[2]))
+    format!(
+        "#{:02x}{:02x}{:02x}",
+        encode(rgb[0]),
+        encode(rgb[1]),
+        encode(rgb[2])
+    )
 }
 
 fn build_options(raw: &RawParams) -> Options {
@@ -357,7 +365,10 @@ fn parse_font_spec(spec: &str) -> FontSpec {
         if !is_number && !is_style {
             break;
         }
-        if matches!(lower.as_str(), "bold" | "semibold" | "demibold" | "heavy" | "extrabold" | "ultrabold" | "black") {
+        if matches!(
+            lower.as_str(),
+            "bold" | "semibold" | "demibold" | "heavy" | "extrabold" | "ultrabold" | "black"
+        ) {
             bold = true;
         }
         if matches!(lower.as_str(), "italic" | "oblique") {
@@ -368,7 +379,13 @@ fn parse_font_spec(spec: &str) -> FontSpec {
     let family = tokens.join(" ");
     let generic = matches!(
         family.to_ascii_lowercase().as_str(),
-        "" | "sans" | "sans-serif" | "sans serif" | "sansserif" | "system-ui" | "serif" | "monospace"
+        "" | "sans"
+            | "sans-serif"
+            | "sans serif"
+            | "sansserif"
+            | "system-ui"
+            | "serif"
+            | "monospace"
     );
     FontSpec {
         family: if generic { String::new() } else { family },
@@ -381,7 +398,13 @@ fn parse_font_spec(spec: &str) -> FontSpec {
 fn build_config(raw: &RawParams, book: &FontBook) -> Result<Config, String> {
     let options = build_options(raw);
     let reset = reset_size(raw.full_width, raw.full_height, &options);
-    let first_bg = bg_size(raw.full_width, raw.full_height, reset, Some(raw.full_height), &options);
+    let first_bg = bg_size(
+        raw.full_width,
+        raw.full_height,
+        reset,
+        Some(raw.full_height),
+        &options,
+    );
     if first_bg.w == 0 || first_bg.h == 0 {
         return Err("第一遍画布尺寸为零".to_string());
     }
@@ -464,7 +487,10 @@ fn logo_missing(_: &str) -> bool {
 ///
 /// 与 [`framing_ffi_render`] 用同一套版面：宿主拿它定 ROI、做坐标系变换。
 #[unsafe(no_mangle)]
-pub extern "C" fn framing_ffi_layout(params: *const FramingParams, out: *mut FramingLayout) -> c_int {
+pub extern "C" fn framing_ffi_layout(
+    params: *const FramingParams,
+    out: *mut FramingLayout,
+) -> c_int {
     clear_error();
     match layout_inner(params, out) {
         Ok(()) => 0,
@@ -501,7 +527,12 @@ fn layout_inner(params: *const FramingParams, out: *mut FramingLayout) -> Result
             h: f64::from(*canvas_height),
         })
         .collect();
-    let result = layout(raw.full_width, raw.full_height, &config.options, &text_layers);
+    let result = layout(
+        raw.full_width,
+        raw.full_height,
+        &config.options,
+        &text_layers,
+    );
     let to_i32 = |value: u32, what: &str| -> Result<i32, String> {
         i32::try_from(value).map_err(|_| format!("{what}超出范围"))
     };
@@ -568,7 +599,6 @@ pub extern "C" fn framing_ffi_render(
     }
 }
 
-
 /// whole scaled pictures seen so far (most recent last), keyed by full dimensions:
 /// a windowed render takes the entry of its own full dimensions as its backdrop source
 struct BackdropSource {
@@ -588,9 +618,10 @@ fn backdrop_for(
     image: &RgbImage,
 ) -> Option<(RgbImage, f64)> {
     let cache = BACKDROP_SOURCES.get_or_init(|| Mutex::new(Vec::new()));
-    let mut entries = cache.lock().unwrap_or_else(|poisoned| poisoned.into_inner());
-    if whole
-    {
+    let mut entries = cache
+        .lock()
+        .unwrap_or_else(|poisoned| poisoned.into_inner());
+    if whole {
         let entry = BackdropSource {
             full_width,
             full_height,
@@ -604,14 +635,11 @@ fn backdrop_for(
             entries.remove(pos);
         }
         entries.push(entry);
-        if entries.len() > 4
-        {
+        if entries.len() > 4 {
             entries.remove(0);
         }
         None
-    }
-    else
-    {
+    } else {
         entries
             .iter()
             .find(|e| e.full_width == full_width && e.full_height == full_height)
@@ -679,7 +707,9 @@ fn render_inner(
     let whole_h = (f64::from(raw.full_height) * scale).round() as u32;
     let is_whole = main_left == 0 && main_top == 0 && img_w >= whole_w && img_h >= whole_h;
     let backdrop = backdrop_for(raw.full_width, raw.full_height, scale, is_whole, &image);
-    let backdrop_ref = backdrop.as_ref().map(|(image, bg_scale)| (image, *bg_scale));
+    let backdrop_ref = backdrop
+        .as_ref()
+        .map(|(image, bg_scale)| (image, *bg_scale));
     let scaled_pixels = f64::from(raw.full_width) * scale * f64::from(raw.full_height) * scale;
     let rendered = if scaled_pixels < 24_000_000.0 {
         TEXT_CACHE.with(|cell| {
@@ -720,7 +750,8 @@ fn render_inner(
                 read_logo: &no_logo,
                 prepared_text: Some(prepared),
             };
-            render_region_with_backdrop(&input, &region, backdrop_ref).map_err(|error| error.to_string())
+            render_region_with_backdrop(&input, &region, backdrop_ref)
+                .map_err(|error| error.to_string())
         })
     } else {
         let input = RegionInput {
@@ -736,13 +767,18 @@ fn render_inner(
             read_logo: &no_logo,
             prepared_text: None,
         };
-        render_region_with_backdrop(&input, &region, backdrop_ref).map_err(|error| error.to_string())
+        render_region_with_backdrop(&input, &region, backdrop_ref)
+            .map_err(|error| error.to_string())
     };
     let rendered = rendered?;
-    let width = i32::try_from(rendered.composite.width).map_err(|_| "区域宽超出范围".to_string())?;
-    let height = i32::try_from(rendered.composite.height).map_err(|_| "区域高超出范围".to_string())?;
-    let main_left = i32::try_from(rendered.main_left).map_err(|_| "主图横坐标超出范围".to_string())?;
-    let main_top = i32::try_from(rendered.main_top).map_err(|_| "主图纵坐标超出范围".to_string())?;
+    let width =
+        i32::try_from(rendered.composite.width).map_err(|_| "区域宽超出范围".to_string())?;
+    let height =
+        i32::try_from(rendered.composite.height).map_err(|_| "区域高超出范围".to_string())?;
+    let main_left =
+        i32::try_from(rendered.main_left).map_err(|_| "主图横坐标超出范围".to_string())?;
+    let main_top =
+        i32::try_from(rendered.main_top).map_err(|_| "主图纵坐标超出范围".to_string())?;
     let picture_width =
         i32::try_from(rendered.picture_width).map_err(|_| "主图宽超出范围".to_string())?;
     let picture_height =
@@ -842,7 +878,11 @@ mod tests {
                 pixels.push(base / 2 + wave / 5);
             }
         }
-        RgbImage { width: w, height: h, pixels }
+        RgbImage {
+            width: w,
+            height: h,
+            pixels,
+        }
     }
 
     fn whole_vs_region(w: u32, h: u32, dark: bool, blur: f64, solid: bool, adaptive: bool) {
@@ -851,7 +891,10 @@ mod tests {
         let config = build_config(&raw, book).expect("config");
         let picture = image(w, h, dark);
         let exif = Exif::default();
-        let options = RenderOptions { progress: &|_| {}, cancelled: &|| false };
+        let options = RenderOptions {
+            progress: &|_| {},
+            cancelled: &|| false,
+        };
         let input = RenderInput {
             image: &picture,
             full_width: w,
@@ -883,7 +926,10 @@ mod tests {
             height: whole.height,
         };
         let out = render_region(&region_input, &whole_region).expect("region whole");
-        assert_eq!((out.composite.width, out.composite.height), (whole.width, whole.height));
+        assert_eq!(
+            (out.composite.width, out.composite.height),
+            (whole.width, whole.height)
+        );
         let mut total = 0u64;
         let mut large = 0u64;
         let mut max = 0i32;
@@ -918,7 +964,8 @@ mod tests {
         for y in 0..part.composite.height {
             for x in 0..part.composite.width {
                 for c in 0..3 {
-                    let a = part.composite.pixels[((y * part.composite.width + x) * 3 + c) as usize];
+                    let a =
+                        part.composite.pixels[((y * part.composite.width + x) * 3 + c) as usize];
                     let b = out.composite.pixels
                         [(((y + win.top) * out.composite.width + x + win.left) * 3 + c) as usize];
                     assert!(
@@ -961,10 +1008,17 @@ mod tests {
                     pixels.extend_from_slice(&full.pixels[si..si + 3]);
                 }
             }
-            RgbImage { width: w, height: h, pixels }
+            RgbImage {
+                width: w,
+                height: h,
+                pixels,
+            }
         };
         eprintln!("fixture build: {:?}", started.elapsed());
-        let options = RenderOptions { progress: &|_| {}, cancelled: &|| false };
+        let options = RenderOptions {
+            progress: &|_| {},
+            cancelled: &|| false,
+        };
         let input = RenderInput {
             image: &preview,
             full_width: 6000,
@@ -976,10 +1030,18 @@ mod tests {
         };
         let t = std::time::Instant::now();
         let rendered = render(&input, &options).expect("preview render");
-        eprintln!("whole preview 1280x853: {:?} -> {}x{}", t.elapsed(), rendered.composite.width, rendered.composite.height);
+        eprintln!(
+            "whole preview 1280x853: {:?} -> {}x{}",
+            t.elapsed(),
+            rendered.composite.width,
+            rendered.composite.height
+        );
 
         let layout_out = rendered.geometry.bg;
-        eprintln!("layout: {}x{} main {}x{}", layout_out.w, layout_out.h, rendered.geometry.main.left, rendered.geometry.main.top);
+        eprintln!(
+            "layout: {}x{} main {}x{}",
+            layout_out.w, layout_out.h, rendered.geometry.main.left, rendered.geometry.main.top
+        );
         let region_input = RegionInput {
             image: &preview,
             main_left: 0,
@@ -996,10 +1058,20 @@ mod tests {
         let t = std::time::Instant::now();
         let out = render_region(
             &region_input,
-            &Region { left: 0, top: 0, width: layout_out.w, height: layout_out.h },
+            &Region {
+                left: 0,
+                top: 0,
+                width: layout_out.w,
+                height: layout_out.h,
+            },
         )
         .expect("region preview");
-        eprintln!("region preview: {:?} -> {}x{}", t.elapsed(), out.composite.width, out.composite.height);
+        eprintln!(
+            "region preview: {:?} -> {}x{}",
+            t.elapsed(),
+            out.composite.width,
+            out.composite.height
+        );
 
         // full-scale windowed render: 1600x1000 viewport at 100% zoom, input window 1400x700
         let win_w = 1400u32;
@@ -1013,7 +1085,11 @@ mod tests {
                 pixels.extend_from_slice(&full.pixels[si..si + 3]);
             }
         }
-        let window = RgbImage { width: win_w, height: win_h, pixels };
+        let window = RgbImage {
+            width: win_w,
+            height: win_h,
+            pixels,
+        };
         let region_input = RegionInput {
             image: &window,
             main_left: win_left,
@@ -1030,16 +1106,36 @@ mod tests {
         let t = std::time::Instant::now();
         let out = render_region(
             &region_input,
-            &Region { left: 3000, top: 1700, width: 1600, height: 1000 },
+            &Region {
+                left: 3000,
+                top: 1700,
+                width: 1600,
+                height: 1000,
+            },
         )
         .expect("region zoom");
-        eprintln!("region zoom 1600x1000: {:?} -> {}x{}", t.elapsed(), out.composite.width, out.composite.height);
+        eprintln!(
+            "region zoom 1600x1000: {:?} -> {}x{}",
+            t.elapsed(),
+            out.composite.width,
+            out.composite.height
+        );
         let t = std::time::Instant::now();
         let out = render_region(
             &region_input,
-            &Region { left: 0, top: 0, width: 1600, height: 1000 },
+            &Region {
+                left: 0,
+                top: 0,
+                width: 1600,
+                height: 1000,
+            },
         )
         .expect("region zoom again");
-        eprintln!("region zoom again: {:?} -> {}x{}", t.elapsed(), out.composite.width, out.composite.height);
+        eprintln!(
+            "region zoom again: {:?} -> {}x{}",
+            t.elapsed(),
+            out.composite.width,
+            out.composite.height
+        );
     }
 }
