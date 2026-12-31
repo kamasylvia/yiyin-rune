@@ -3,12 +3,12 @@ name: Publish Release Assets to Quark Drive
 # GitHub Release 发布后，把该 Release 的附件同步上传到夸克网盘。
 #
 # 需要配置两个仓库 Secrets：
-# - QUARK_AUTH_TOKEN：夸克网盘 CLI 的登录授权码（`login --token`）。
-# - QUARK_PARENT_FID：夸克网盘目标目录的 FID。
+# - QUARK_CONFIG_JSON_B64：本机 quarkclouddrive deepseek/config.json 的 base64（单行）。
+# - QUARK_PARENT_FID：夸克网盘目标目录的 FID（根目录填 0）。
 #
-# 说明：夸克 CLI 当前文档只提供 `login --token <agent_auth_code>` 的非交互登录方式，
-# 授权码可能是一次/短期凭据；失效后需要更新 Secret 再重跑。
-# 不要把授权码写进仓库或 workflow。
+# 说明：login --token 需要授权码，通常不适合长期 CI。这里恢复已登录配置文件，
+# 由 CLI 使用其中的 access/refresh token 继续访问；若授权被撤销/失效，需要本机重新登录后更新 Secret。
+# 不要把配置明文写进仓库或 workflow。
 
 on:
   release:
@@ -35,12 +35,12 @@ jobs:
     steps:
       - name: 检查 Secrets
         env:
-          QUARK_AUTH_TOKEN: ${{ secrets.QUARK_AUTH_TOKEN }}
+          QUARK_CONFIG_JSON_B64: ${{ secrets.QUARK_CONFIG_JSON_B64 }}
           QUARK_PARENT_FID: ${{ secrets.QUARK_PARENT_FID }}
         run: |
           set -euo pipefail
-          if [ -z "${QUARK_AUTH_TOKEN}" ] || [ -z "${QUARK_PARENT_FID}" ]; then
-            echo "::error::缺少 QUARK_AUTH_TOKEN 或 QUARK_PARENT_FID，请在仓库 Settings → Secrets and variables → Actions 配置。"
+          if [ -z "${QUARK_CONFIG_JSON_B64}" ] || [ -z "${QUARK_PARENT_FID}" ]; then
+            echo "::error::缺少 QUARK_CONFIG_JSON_B64 或 QUARK_PARENT_FID，请在仓库 Settings → Secrets and variables → Actions 配置。"
             exit 1
           fi
 
@@ -65,22 +65,15 @@ jobs:
           gh release download "${RELEASE_TAG}" --dir "${RUNNER_TEMP}/assets" --pattern '*'
           find "${RUNNER_TEMP}/assets" -maxdepth 1 -type f -exec ls -lh {} \;
 
-      - name: 登录夸克网盘
+      - name: 恢复夸克网盘登录配置
         env:
-          QUARK_AUTH_TOKEN: ${{ secrets.QUARK_AUTH_TOKEN }}
-          SESSION_ID: ${{ github.run_id }}-${{ github.run_attempt }}
+          QUARK_CONFIG_JSON_B64: ${{ secrets.QUARK_CONFIG_JSON_B64 }}
         run: |
           set -euo pipefail
-          node "${QUARK_SKILL_DIR}/scripts/quark-drive.cjs" login \
-            --token "${QUARK_AUTH_TOKEN}" \
-            --session-input "同步 GitHub Release ${RELEASE_TAG} 到夸克网盘" \
-            --session-id "${SESSION_ID}" \
-            | tee "${RUNNER_TEMP}/quark-login.log"
-          code=$(grep '"type":"result"' "${RUNNER_TEMP}/quark-login.log" | tail -1 | sed -n 's/.*"code":\(-\{0,1\}[0-9]\+\).*/\1/p')
-          if [ "${code}" != "0" ]; then
-            echo "::error::夸克网盘登录失败（code=${code}），请检查 QUARK_AUTH_TOKEN。"
-            exit 1
-          fi
+          mkdir -p "${QUARK_SKILL_DIR}/deepseek"
+          printf '%s' "${QUARK_CONFIG_JSON_B64}" | base64 --decode > "${QUARK_SKILL_DIR}/deepseek/config.json"
+          chmod 600 "${QUARK_SKILL_DIR}/deepseek/config.json"
+          node -e "const fs=require('fs');const p=process.argv[1];const d=JSON.parse(fs.readFileSync(p,'utf8'));const ok=d && d.currentUserId && d[d.currentUserId] && d[d.currentUserId].accessToken && d[d.currentUserId].refreshToken; if(!ok){console.error('配置缺少必要字段'); process.exit(1);}" "${QUARK_SKILL_DIR}/deepseek/config.json"
 
       - name: 上传到夸克网盘
         env:
