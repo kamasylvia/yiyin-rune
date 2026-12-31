@@ -33,11 +33,12 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: 检出代码（用于安装脚本）
+      - name: 检出代码（用于 Quark CLI）
         uses: actions/checkout@v4
         with:
           sparse-checkout: |
-            .github/quark/install.sh
+            .github/quark/scripts/quark-drive.cjs
+            .github/quark/scripts/hash-worker.cjs
           sparse-checkout-cone-mode: false
 
       - name: 检查 Secrets
@@ -56,12 +57,12 @@ jobs:
         with:
           node-version: 22
 
-      - name: 安装夸克网盘 CLI
+      - name: 准备夸克网盘 CLI
         run: |
           set -euo pipefail
           mkdir -p "${QUARK_SKILL_DIR}/scripts"
-          cp .github/quark/install.sh "${QUARK_SKILL_DIR}/scripts/install.sh"
-          bash "${QUARK_SKILL_DIR}/scripts/install.sh" | tee "${RUNNER_TEMP}/quark-install.log"
+          cp .github/quark/scripts/quark-drive.cjs .github/quark/scripts/hash-worker.cjs "${QUARK_SKILL_DIR}/scripts/"
+          node "${QUARK_SKILL_DIR}/scripts/quark-drive.cjs" --version
 
       - name: 下载 Release 附件
         env:
