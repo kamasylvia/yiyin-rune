@@ -80,9 +80,19 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p "${QUARK_SKILL_DIR}/deepseek"
-          printf '%s' "${QUARK_CONFIG_JSON_B64}" | base64 --decode > "${QUARK_SKILL_DIR}/deepseek/config.json"
+          # Secret 应为 config.json 的单行 base64；兼容误存为原始 JSON 的情况（不回显内容）。
+          tmp="${RUNNER_TEMP}/quark-config.b64"
+          printf '%s' "${QUARK_CONFIG_JSON_B64}" | tr -d '\r\n[:space:]' > "$tmp"
+          if ! base64 --decode "$tmp" > "${QUARK_SKILL_DIR}/deepseek/config.json" 2>/dev/null; then
+            if printf '%s' "${QUARK_CONFIG_JSON_B64}" | tr -d '\r\n[:space:]' | grep -q '^{'; then
+              printf '%s' "${QUARK_CONFIG_JSON_B64}" > "${QUARK_SKILL_DIR}/deepseek/config.json"
+            else
+              echo "::error::QUARK_CONFIG_JSON_B64 不是有效的 base64（也不是可识别的 JSON）。请用: base64 < ~/.dsh/skills/quarkclouddrive/deepseek/config.json | tr -d '\\n'"
+              exit 1
+            fi
+          fi
           chmod 600 "${QUARK_SKILL_DIR}/deepseek/config.json"
-          node -e "const fs=require('fs');const p=process.argv[1];const d=JSON.parse(fs.readFileSync(p,'utf8'));const ok=d && d.currentUserId && d[d.currentUserId] && d[d.currentUserId].accessToken && d[d.currentUserId].refreshToken; if(!ok){console.error('配置缺少必要字段'); process.exit(1);}" "${QUARK_SKILL_DIR}/deepseek/config.json"
+          node -e "const fs=require('fs');const p=process.argv[1];const d=JSON.parse(fs.readFileSync(p,'utf8'));const ok=d && d.currentUserId && d[d.currentUserId] && d[d.currentUserId].accessToken && d[d.currentUserId].refreshToken; if(!ok){console.error('配置缺少必要字段(currentUserId/accessToken/refreshToken)'); process.exit(1);}" "${QUARK_SKILL_DIR}/deepseek/config.json"
 
       - name: 上传到夸克网盘
         env:
