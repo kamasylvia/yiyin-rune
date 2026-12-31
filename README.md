@@ -34,7 +34,7 @@
 ## 元数据
 
 - 输出会保留原图的 EXIF 字段（相机厂商、机型、镜头、曝光时间、ISO、闪光灯、白平衡及厂商 MakerNote 等）与 XMP（若原图带有）。
-- 仅将 Orientation 归一并将 ExifImageWidth/ExifImageHeight 改为成品尺寸；原图没有 EXIF 时不伪造。
+- 仅将 Orientation 归一；原图已有 ExifImageWidth/ExifImageHeight 时更新为成品尺寸；原图没有 EXIF 时不伪造。
 - JPEG、PNG、WebP、TIFF 输入都会带出这些元数据到 JPEG、WebP、HEIC 成品。
 
 ## 批处理与并行
