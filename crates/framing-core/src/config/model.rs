@@ -59,6 +59,47 @@ pub struct BgRate {
     pub h: f64,
 }
 
+/// 输出目录中已存在同名输出文件时的行为（`options.output_conflict`）。
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Default)]
+pub enum OutputConflict {
+    /// 跳过，不写出新文件。
+    Skip,
+    /// 在文件名后追加 `-1`、`-2` 等序号，避免覆盖（默认，保持原有行为）。
+    #[default]
+    Rename,
+    /// 直接覆盖已有文件。
+    Overwrite,
+}
+
+impl OutputConflict {
+    /// 配置 JSON 中的取值：`skip`、`rename` 或 `overwrite`；未知值回退 `rename`。
+    pub fn from_config(value: &str) -> Self {
+        match value {
+            "skip" => Self::Skip,
+            "overwrite" => Self::Overwrite,
+            _ => Self::Rename,
+        }
+    }
+
+    /// 写入配置 JSON 的取值。
+    pub fn as_str(self) -> &'static str {
+        match self {
+            Self::Skip => "skip",
+            Self::Rename => "rename",
+            Self::Overwrite => "overwrite",
+        }
+    }
+
+    /// 界面下拉框文案。
+    pub fn label(self) -> &'static str {
+        match self {
+            Self::Skip => "跳过",
+            Self::Rename => "重命名",
+            Self::Overwrite => "覆盖",
+        }
+    }
+}
+
 /// 输出参数配置（`options`），键名保持遗留下划线命名。
 #[derive(Debug, Clone, PartialEq)]
 pub struct Options {
@@ -92,8 +133,16 @@ pub struct Options {
     pub text_margin: f64,
     /// 输出质量。
     pub quality: f64,
-    /// 输出格式：只接受 `jpeg` 或 `webp`。
+    /// 输出大小上限（MB，1 MB = 1 000 000 字节；0 表示不启用）。
+    /// 大于 0 时按大小目标选质量，`quality` 不再生效。
+    pub max_size_mb: f64,
+    /// 无损输出（仅 WebP / HEIC 支持；开启时忽略 `quality` 与 `max_size_mb`）。
+    /// 非无损输出一律 8 位色深；无损输出位深跟输入一致（管线目前只处理 8 位输入）。
+    pub lossless: bool,
+    /// 输出格式：只接受 `jpeg`、`webp` 或 `heic`。
     pub output_format: String,
+    /// 输出目录中已存在同名输出文件时的行为。
+    pub output_conflict: OutputConflict,
     /// 迷你图上下边距。
     pub mini_top_bottom_margin: f64,
     /// 背景模糊程度。
@@ -128,7 +177,10 @@ impl Default for Options {
             main_img_w_rate: 90.0,
             text_margin: 0.4,
             quality: 100.0,
+            max_size_mb: 0.0,
+            lossless: false,
             output_format: "jpeg".to_string(),
+            output_conflict: OutputConflict::Rename,
             mini_top_bottom_margin: 0.0,
             bg_blur: 100.0,
             text_bottom_offset: 0.027,

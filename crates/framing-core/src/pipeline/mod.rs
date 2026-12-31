@@ -13,7 +13,8 @@ mod region;
 
 pub use geometry::{Geometry, GeometryComposite, GeometryInput, GeometryMask, GeometryText};
 pub use region::{
-    PreparedText, Region, RegionInput, RegionOutput, prepare_text, render_region, render_region_with_backdrop,
+    PreparedText, Region, RegionInput, RegionOutput, prepare_text, render_region,
+    render_region_with_backdrop,
 };
 
 /// 预热可选的 OpenCL 后端；未启用或设备不可用返回 `false`。
@@ -22,8 +23,8 @@ pub fn warmup_opencl() -> bool {
 }
 
 use crate::codec::{
-    ChromaSubsampling, DecodedImage, JpegOptions, OutputMetadata, WebpOptions, encode_jpeg,
-    encode_webp,
+    ChromaSubsampling, DecodedImage, HeicOptions, JpegOptions, OutputMetadata, WebpOptions,
+    encode_heic, encode_jpeg, encode_webp,
 };
 use crate::config::Config;
 use crate::error::Error;
@@ -43,7 +44,7 @@ use crate::render::resize::resize_rgb;
 use crate::text::layers::build_layers_with_canvas;
 use crate::text::raster::{RasterImage, Rasterizer};
 
-/// 输出格式（编码管线只支持 JPEG 与 WebP）。
+/// 输出格式（编码管线支持 JPEG、WebP 与 HEIC）。
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Default)]
 pub enum OutputFormat {
     /// JPEG。
@@ -51,19 +52,44 @@ pub enum OutputFormat {
     Jpeg,
     /// WebP。
     Webp,
+    /// HEIC（HEIF 容器 + HEVC，由 libheif 编码）。
+    Heic,
 }
 
 impl OutputFormat {
-    /// 返回小写格式名（`"jpeg"` 或 `"webp"`）。
+    /// 该格式是否能无损编码：WebP（VP8L）与 HEIC（x265 lossless）可以，JPEG 不行。
+    pub fn supports_lossless(self) -> bool {
+        matches!(self, OutputFormat::Webp | OutputFormat::Heic)
+    }
+
+    /// 返回小写格式名（`"jpeg"`、`"webp"` 或 `"heic"`）。
     ///
     /// ```
     /// assert_eq!(framing_core::pipeline::OutputFormat::Jpeg.as_str(), "jpeg");
     /// assert_eq!(framing_core::pipeline::OutputFormat::Webp.as_str(), "webp");
+    /// assert_eq!(framing_core::pipeline::OutputFormat::Heic.as_str(), "heic");
     /// ```
     pub fn as_str(self) -> &'static str {
         match self {
             Self::Jpeg => "jpeg",
             Self::Webp => "webp",
+            Self::Heic => "heic",
+        }
+    }
+
+    /// 按配置里的 `options.output_format` 取格式；`heif` 视为 `heic`，其余归一化为 JPEG。
+    ///
+    /// ```
+    /// use framing_core::pipeline::OutputFormat;
+    /// assert_eq!(OutputFormat::from_config("webp"), OutputFormat::Webp);
+    /// assert_eq!(OutputFormat::from_config("heif"), OutputFormat::Heic);
+    /// assert_eq!(OutputFormat::from_config("png"), OutputFormat::Jpeg);
+    /// ```
+    pub fn from_config(value: &str) -> Self {
+        match value {
+            "webp" => Self::Webp,
+            "heic" | "heif" => Self::Heic,
+            _ => Self::Jpeg,
         }
     }
 }
@@ -144,10 +170,15 @@ pub struct Rendered {
 pub struct EncodeOptions {
     /// 输出格式。
     pub format: OutputFormat,
-    /// 编码质量（1 到 100）。
+    /// 编码质量（1 到 100）；`max_size_bytes` 为 `Some` 时忽略。
     pub quality: u8,
     /// JPEG 色度采样；WebP 忽略此字段。
     pub chroma: ChromaSubsampling,
+    /// 输出大小上限（字节）。`Some` 时忽略 `quality`，在 1 到 100 里二分取
+    /// 满足上限的最高质量；最低质量仍超限时输出最低质量结果并标记未达标。
+    pub max_size_bytes: Option<u64>,
+    /// 无损编码：忽略 `quality` 与 `max_size_bytes`；JPEG 不支持（返回错误）。
+    pub lossless: bool,
 }
 
 impl Default for EncodeOptions {
@@ -156,8 +187,35 @@ impl Default for EncodeOptions {
             format: OutputFormat::Jpeg,
             quality: 100,
             chroma: ChromaSubsampling::F420,
+            max_size_bytes: None,
+            lossless: false,
         }
     }
+}
+
+/// 把 MB 上限换算成字节数（1 MB = 1 000 000 字节）；非正数或非有限值返回 `None`。
+pub fn size_limit_bytes(max_size_mb: f64) -> Option<u64> {
+    if !max_size_mb.is_finite() || max_size_mb <= 0.0 {
+        return None;
+    }
+    #[expect(
+        clippy::cast_possible_truncation,
+        clippy::cast_sign_loss,
+        reason = "上限已钳制在正的 u64 可表示范围内"
+    )]
+    let bytes = (max_size_mb * 1_000_000.0).round().clamp(1.0, 1.0e15) as u64;
+    Some(bytes)
+}
+
+/// 一次编码的产出与结果说明。
+#[derive(Debug)]
+pub struct EncodedImage {
+    /// 成品字节。
+    pub bytes: Vec<u8>,
+    /// 实际使用的质量（1 到 100）。
+    pub quality: u8,
+    /// 未设大小上限时恒为 `true`；设了上限表示成品是否真的不大于上限。
+    pub limit_met: bool,
 }
 
 /// 把输入错误包上步骤名；取消错误保持原样。
@@ -216,6 +274,7 @@ fn metadata_for(source: &DecodedImage, size: BgSize) -> OutputMetadata {
         width: size.w,
         height: size.h,
         pixels: Vec::new(),
+        bit_depth: source.bit_depth,
         orientation: source.orientation,
         density: source.density,
         icc: None,
@@ -539,6 +598,18 @@ pub fn render_with_decoded(
 /// assert_eq!(&jpeg[..2], &[0xff, 0xd8]);
 /// ```
 pub fn encode(rendered: &Rendered, options: &EncodeOptions) -> Result<Vec<u8>, Error> {
+    encode_with_report(rendered, options).map(|encoded| encoded.bytes)
+}
+
+/// 按 `options` 编码，并返回实际质量与大小上限是否达成。
+///
+/// 设了 `max_size_bytes` 时忽略 `quality`：先试质量 100，超限则在 1 到 99 里
+/// 二分找满足上限的最高质量。最低质量仍超限时照常输出最低质量结果并把
+/// `limit_met` 置为 `false`，由调用方决定怎么提示。
+pub fn encode_with_report(
+    rendered: &Rendered,
+    options: &EncodeOptions,
+) -> Result<EncodedImage, Error> {
     if rendered.scale != 1.0 {
         return Err(Error::Encode(format!(
             "预览（比例 {}）不能编码为成品",
@@ -553,25 +624,188 @@ pub fn encode(rendered: &Rendered, options: &EncodeOptions) -> Result<Vec<u8>, E
             &bare
         }
     };
-    match options.format {
-        OutputFormat::Jpeg => encode_jpeg(
-            &rendered.composite.pixels,
-            rendered.composite.width,
-            rendered.composite.height,
-            JpegOptions {
-                quality: options.quality,
-                chroma: options.chroma,
-            },
-            Some(metadata),
-        ),
+    if options.lossless {
+        return encode_lossless(rendered, options.format, metadata);
+    }
+    let encode_at = |quality: u8| -> Result<Vec<u8>, Error> {
+        match options.format {
+            OutputFormat::Jpeg => encode_jpeg(
+                &rendered.composite.pixels,
+                rendered.composite.width,
+                rendered.composite.height,
+                JpegOptions {
+                    quality,
+                    chroma: options.chroma,
+                },
+                Some(metadata),
+            ),
+            OutputFormat::Webp => encode_webp(
+                &rendered.composite.pixels,
+                rendered.composite.width,
+                rendered.composite.height,
+                WebpOptions {
+                    quality,
+                    lossless: false,
+                },
+                Some(metadata),
+            ),
+            OutputFormat::Heic => encode_heic(
+                &rendered.composite.pixels,
+                rendered.composite.width,
+                rendered.composite.height,
+                HeicOptions {
+                    quality,
+                    lossless: false,
+                },
+                Some(metadata),
+            ),
+        }
+    };
+    match options.max_size_bytes {
+        None => Ok(EncodedImage {
+            bytes: encode_at(options.quality)?,
+            quality: options.quality,
+            limit_met: true,
+        }),
+        Some(limit) => fit_to_limit(limit, &encode_at),
+    }
+}
+
+/// 无损编码：忽略质量与大小上限；JPEG 不支持无损，直接报错。
+fn encode_lossless(
+    rendered: &Rendered,
+    format: OutputFormat,
+    metadata: &OutputMetadata,
+) -> Result<EncodedImage, Error> {
+    let composite = &rendered.composite;
+    let bytes = match format {
+        OutputFormat::Jpeg => {
+            return Err(Error::Encode(
+                "JPEG 不支持无损输出，请改用 WebP 或 HEIC".to_string(),
+            ));
+        }
         OutputFormat::Webp => encode_webp(
-            &rendered.composite.pixels,
-            rendered.composite.width,
-            rendered.composite.height,
+            &composite.pixels,
+            composite.width,
+            composite.height,
             WebpOptions {
-                quality: options.quality,
+                quality: 100,
+                lossless: true,
             },
             Some(metadata),
-        ),
+        )?,
+        OutputFormat::Heic => encode_heic(
+            &composite.pixels,
+            composite.width,
+            composite.height,
+            HeicOptions {
+                quality: 100,
+                lossless: true,
+            },
+            Some(metadata),
+        )?,
+    };
+    Ok(EncodedImage {
+        bytes,
+        quality: 100,
+        limit_met: true,
+    })
+}
+
+/// 在 1..=100 里找满足 `limit` 的最高质量：先试 100，超限则在 1..=99 二分。
+/// 全都不满足时返回质量 1 的结果并标记 `limit_met = false`。
+fn fit_to_limit(
+    limit: u64,
+    encode_at: &dyn Fn(u8) -> Result<Vec<u8>, Error>,
+) -> Result<EncodedImage, Error> {
+    let top = encode_at(100)?;
+    if top.len() as u64 <= limit {
+        return Ok(EncodedImage {
+            bytes: top,
+            quality: 100,
+            limit_met: true,
+        });
+    }
+    let mut best: Option<(u8, Vec<u8>)> = None;
+    let (mut low, mut high) = (1u8, 99u8);
+    while low <= high {
+        let mid = low + (high - low) / 2;
+        let bytes = encode_at(mid)?;
+        if bytes.len() as u64 <= limit {
+            best = Some((mid, bytes));
+            low = mid + 1;
+        } else {
+            high = mid - 1;
+        }
+    }
+    match best {
+        Some((quality, bytes)) => Ok(EncodedImage {
+            bytes,
+            quality,
+            limit_met: true,
+        }),
+        None => {
+            let bytes = encode_at(1)?;
+            let met = bytes.len() as u64 <= limit;
+            Ok(EncodedImage {
+                bytes,
+                quality: 1,
+                limit_met: met,
+            })
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn fit(limit: u64, size_of: impl Fn(u8) -> usize + 'static) -> EncodedImage {
+        let encode_at = move |q: u8| -> Result<Vec<u8>, Error> { Ok(vec![7u8; size_of(q)]) };
+        match fit_to_limit(limit, &encode_at) {
+            Ok(image) => image,
+            Err(error) => panic!("fit_to_limit 失败：{error}"),
+        }
+    }
+
+    #[test]
+    fn fit_picks_highest_quality_that_fits() {
+        let out = fit(45_500, |q| q as usize * 1000);
+        assert_eq!(out.quality, 45);
+        assert!(out.limit_met);
+        assert_eq!(out.bytes.len(), 45_000);
+    }
+
+    #[test]
+    fn fit_keeps_quality_100_when_it_already_fits() {
+        let out = fit(100_000, |q| q as usize * 1000);
+        assert_eq!(out.quality, 100);
+        assert!(out.limit_met);
+        assert_eq!(out.bytes.len(), 100_000);
+    }
+
+    #[test]
+    fn fit_accepts_exact_limit() {
+        let out = fit(45_000, |q| q as usize * 1000);
+        assert_eq!(out.quality, 45);
+        assert!(out.limit_met);
+    }
+
+    #[test]
+    fn fit_reports_unmet_limit_at_quality_one() {
+        let out = fit(500, |q| q as usize * 1000);
+        assert_eq!(out.quality, 1);
+        assert!(!out.limit_met);
+        assert_eq!(out.bytes.len(), 1000);
+    }
+
+    #[test]
+    fn size_limit_bytes_converts_mb_to_decimal_bytes() {
+        assert_eq!(size_limit_bytes(2.0), Some(2_000_000));
+        assert_eq!(size_limit_bytes(0.1), Some(100_000));
+        assert_eq!(size_limit_bytes(2.5), Some(2_500_000));
+        assert_eq!(size_limit_bytes(0.0), None);
+        assert_eq!(size_limit_bytes(-1.0), None);
+        assert_eq!(size_limit_bytes(f64::NAN), None);
     }
 }

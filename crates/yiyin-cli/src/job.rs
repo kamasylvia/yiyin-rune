@@ -2,10 +2,10 @@
 
 use std::path::{Path, PathBuf};
 
-use framing_core::config::{Config, ConfigPaths};
+use framing_core::config::{Config, ConfigPaths, OutputConflict};
 use framing_core::error::Error;
 use framing_core::font::{FontBook, SystemFonts};
-use framing_core::naming::{format_ext, output_file_name};
+use framing_core::naming::{format_ext, output_file_name, output_target_name};
 use serde_json::Value;
 use yiyin_cli::task::input_stem;
 
@@ -150,13 +150,17 @@ pub(crate) fn prepare_output_names(
         }
     }
     existing.sort();
+    let conflict = config.options.output_conflict;
     let mut names = Vec::with_capacity(inputs.len());
     for input in inputs {
         let file_name = input
             .file_name()
             .map(|name| name.to_string_lossy().into_owned())
             .unwrap_or_default();
-        let name = output_file_name(&existing, &file_name, ext);
+        let name = match conflict {
+            OutputConflict::Rename => output_file_name(&existing, &file_name, ext),
+            OutputConflict::Skip | OutputConflict::Overwrite => output_target_name(&file_name, ext),
+        };
         existing.push(name.clone());
         names.push(name);
     }

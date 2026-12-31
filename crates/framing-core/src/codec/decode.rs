@@ -67,6 +67,8 @@ pub struct DecodedImage {
     pub height: u32,
     /// RGB8 行主序像素，长度 `width × height × 3`。
     pub pixels: Vec<u8>,
+    /// 输入位深（每通道位数，8 或 16）；像素始终已转成 RGB8。
+    pub bit_depth: u8,
     /// 原图的 EXIF 方向值。
     pub orientation: u16,
     /// 每英寸像素数。
@@ -122,6 +124,8 @@ pub(crate) struct Header {
     pub format: Format,
     pub width: u32,
     pub height: u32,
+    /// 输入位深（每通道位数）：PNG/TIFF 可为 16，其余格式按 8。
+    pub bit_depth: u8,
     pub orientation: u16,
     pub density: Option<u32>,
     pub icc: Option<Vec<u8>>,
@@ -230,6 +234,7 @@ fn decode_inner(
             width,
             height,
             pixels,
+            bit_depth: header.bit_depth,
             orientation: header.orientation,
             density: header.density,
             icc: header.icc,
@@ -265,6 +270,7 @@ pub(crate) fn read_header(bytes: &[u8]) -> Result<Header, Error> {
                 format,
                 width: meta.width,
                 height: meta.height,
+                bit_depth: 8,
                 orientation: meta.orientation,
                 density: meta.density,
                 icc,
@@ -274,12 +280,13 @@ pub(crate) fn read_header(bytes: &[u8]) -> Result<Header, Error> {
             })
         }
         Format::Png => {
-            let (width, height, icc, exif) = pixels::png_header(bytes)?;
+            let (width, height, icc, exif, bit_depth) = pixels::png_header(bytes)?;
             let (orientation, density) = meta_from_exif(&exif, width, height)?;
             Ok(Header {
                 format,
                 width,
                 height,
+                bit_depth,
                 orientation,
                 density,
                 icc,
@@ -295,6 +302,7 @@ pub(crate) fn read_header(bytes: &[u8]) -> Result<Header, Error> {
                 format,
                 width,
                 height,
+                bit_depth: 8,
                 orientation,
                 density,
                 icc,
@@ -304,12 +312,13 @@ pub(crate) fn read_header(bytes: &[u8]) -> Result<Header, Error> {
             })
         }
         Format::Tiff => {
-            let (width, height, orientation, icc) = pixels::tiff_header(bytes)?;
+            let (width, height, orientation, icc, bit_depth) = pixels::tiff_header(bytes)?;
             // TIFF 的 EXIF 是它自己的 IFD，第一版不保留；方向已从标签 274 读出。
             Ok(Header {
                 format,
                 width,
                 height,
+                bit_depth,
                 orientation,
                 density: None,
                 icc,

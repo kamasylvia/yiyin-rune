@@ -1,0 +1,6 @@
+[
+  {"t": 0.10, "drop_files": {"key": "home-right", "paths": [
+    ".work/rust-migration/fixtures-synth/jpg_base.jpg"
+  ]}},
+  {"t": 0.35, "type": "tap", "key": "generate-button"}
+]

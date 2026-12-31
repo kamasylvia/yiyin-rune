@@ -16,13 +16,15 @@ use super::limits::Limits;
 use crate::error::Error;
 
 /// PNG 文件头：(宽, 高, ICC, EXIF TIFF)。
-pub(crate) type PngHeader = (u32, u32, Option<Vec<u8>>, Option<Vec<u8>>);
+/// (宽, 高, ICC, EXIF, 位深)：位深 16 表示 16 位/通道，其余按 8 位处理。
+pub(crate) type PngHeader = (u32, u32, Option<Vec<u8>>, Option<Vec<u8>>, u8);
 
 /// WebP 文件头：(宽, 高, ICC, EXIF TIFF, XMP)。
 pub(crate) type WebpHeader = (u32, u32, Option<Vec<u8>>, Option<Vec<u8>>, Option<Vec<u8>>);
 
 /// TIFF 文件头：(宽, 高, 方向, ICC)。
-pub(crate) type TiffHeader = (u32, u32, u16, Option<Vec<u8>>);
+/// (宽, 高, 方向, ICC, 每样本位数)。
+pub(crate) type TiffHeader = (u32, u32, u16, Option<Vec<u8>>, u8);
 
 /// 从原始 EXIF 负载剥掉可选的 `Exif\0\0` 前缀。
 pub(crate) fn normalize_exif(mut bytes: Vec<u8>) -> Vec<u8> {
@@ -42,7 +44,12 @@ pub(crate) fn png_header(bytes: &[u8]) -> Result<PngHeader, Error> {
     let exif = scan_png_exif(bytes)?
         .or_else(|| info.exif_metadata.as_deref().map(<[u8]>::to_vec))
         .map(normalize_exif);
-    Ok((info.width, info.height, icc, exif))
+    let bit_depth = if matches!(info.bit_depth, png::BitDepth::Sixteen) {
+        16
+    } else {
+        8
+    };
+    Ok((info.width, info.height, icc, exif, bit_depth))
 }
 
 fn scan_png_exif(bytes: &[u8]) -> Result<Option<Vec<u8>>, Error> {
@@ -109,7 +116,11 @@ pub(crate) fn tiff_header(bytes: &[u8]) -> Result<TiffHeader, Error> {
         .filter(|value| (1..=8).contains(value))
         .unwrap_or(1);
     let icc = decoder.get_tag_u8_vec(TiffTag::IccProfile).ok();
-    Ok((width, height, orientation, icc))
+    let bits_per_sample = decoder
+        .colortype()
+        .map(|color| color.bit_depth())
+        .unwrap_or(8);
+    Ok((width, height, orientation, icc, bits_per_sample))
 }
 
 /// 解码 JPEG 像素为 RGB8（已按可选比例缩小）。

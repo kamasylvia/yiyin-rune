@@ -8,12 +8,12 @@ use std::path::{Path, PathBuf};
 use std::sync::atomic::{AtomicU64, Ordering};
 
 use framing_core::codec::{ChromaSubsampling, Limits, decode, probe};
-use framing_core::config::Config;
+use framing_core::config::{Config, OutputConflict};
 use framing_core::error::Error;
 use framing_core::font::FontBook;
 use framing_core::pipeline::{
-    EncodeOptions, GeometryInput, OutputFormat, RenderInput, RenderOptions, encode,
-    render_with_decoded,
+    EncodeOptions, GeometryInput, OutputFormat, RenderInput, RenderOptions, encode_with_report,
+    render_with_decoded, size_limit_bytes,
 };
 use framing_core::render::image::RgbImage;
 
@@ -50,6 +50,8 @@ pub struct TaskContext<'a> {
 pub enum TaskStatus {
     /// 成功。
     Ok,
+    /// 输出目录已有同名文件，按「跳过」策略未处理。
+    Skipped,
     /// 处理失败（输入、管线或写入错误）。
     Error,
     /// 任务体 panic，已被隔离。
@@ -57,7 +59,7 @@ pub enum TaskStatus {
 }
 
 impl TaskStatus {
-    /// 返回 JSON 里的状态字符串：`"ok"`、`"error"` 或 `"panic"`。
+    /// 返回 JSON 里的状态字符串：`"ok"`、`"skipped"`、`"error"` 或 `"panic"`。
     ///
     /// ```
     /// use yiyin_cli::task::TaskStatus;
@@ -66,10 +68,20 @@ impl TaskStatus {
     pub fn as_str(self) -> &'static str {
         match self {
             Self::Ok => "ok",
+            Self::Skipped => "skipped",
             Self::Error => "error",
             Self::Panic => "panic",
         }
     }
+}
+
+/// 单个文件处理完后的去向。
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum TaskDisposition {
+    /// 已渲染并写出成品。
+    Done,
+    /// 输出目录已有同名文件，按「跳过」策略未处理。
+    Skipped,
 }
 
 /// 一个文件的处理结果（写进 `timing.json` 的任务数组）。
@@ -181,11 +193,13 @@ pub fn read_logo_file(logo_dir: &Path, reference: &str) -> Option<String> {
 /// assert_eq!(options.quality, 100);
 /// ```
 pub fn encode_options_for(config: &Config) -> Result<EncodeOptions, Error> {
-    let format = if config.options.output_format == "webp" {
-        OutputFormat::Webp
-    } else {
-        OutputFormat::Jpeg
-    };
+    let format = OutputFormat::from_config(&config.options.output_format);
+    let lossless = config.options.lossless;
+    if lossless && !format.supports_lossless() {
+        return Err(data_error(
+            "JPEG 不支持无损输出，请改用 WebP 或 HEIC".to_string(),
+        ));
+    }
     let raw_quality = config.options.quality;
     let quality_value = if raw_quality != 0.0 && !raw_quality.is_nan() {
         raw_quality
@@ -207,6 +221,12 @@ pub fn encode_options_for(config: &Config) -> Result<EncodeOptions, Error> {
         format,
         quality,
         chroma: ChromaSubsampling::F420,
+        max_size_bytes: if lossless {
+            None
+        } else {
+            size_limit_bytes(config.options.max_size_mb)
+        },
+        lossless,
     })
 }
 
@@ -256,7 +276,8 @@ fn pretty_json(value: &serde_json::Value) -> Result<String, Error> {
 
 /// 处理一个输入文件：解码、整图画管线、编码并写出 `output/` 与 `dump/`。
 ///
-/// 任一阶段失败都返回错误；只有全部渲染与编码成功后才开始写文件，成品经临时
+/// 输出目录已有同名文件且配置为「跳过」时直接返回 [`TaskDisposition::Skipped`]，不读输入、
+/// 不写成品和 dump。其余情况任一阶段失败都返回错误；只有全部渲染与编码成功后才开始写文件，成品经临时
 /// 文件改名落盘，`dump/<输入文件名去扩展名>/` 下写 `geometry.json`、`exif.json`
 /// （全空为 `null`）、`text_N.png`、`mask.png` 与 `composite.png`。
 ///
@@ -280,7 +301,12 @@ fn pretty_json(value: &serde_json::Value) -> Result<String, Error> {
 /// };
 /// assert!(process_task(&spec, &context).is_err());
 /// ```
-pub fn process_task(spec: &TaskSpec, context: &TaskContext<'_>) -> Result<(), Error> {
+pub fn process_task(spec: &TaskSpec, context: &TaskContext<'_>) -> Result<TaskDisposition, Error> {
+    let output_dir = context.out_dir.join("output");
+    let output_path = output_dir.join(&spec.output_name);
+    if context.config.options.output_conflict == OutputConflict::Skip && output_path.exists() {
+        return Ok(TaskDisposition::Skipped);
+    }
     let bytes = std::fs::read(&spec.input)?;
     let decoded = decode(&bytes, context.limits)?;
     let header = probe(&bytes)?;
@@ -313,11 +339,19 @@ pub fn process_task(spec: &TaskSpec, context: &TaskContext<'_>) -> Result<(), Er
         oriented_height: decoded.height,
     };
     let encode_options = encode_options_for(context.config)?;
-    let encoded = encode(&rendered, &encode_options)?;
+    let encoded = encode_with_report(&rendered, &encode_options)?;
+    if !encoded.limit_met {
+        eprintln!(
+            "警告：{} 无法压到 {} MB 以内，已按最低质量输出（{:.2} MB）",
+            spec.input.display(),
+            context.config.options.max_size_mb,
+            encoded.bytes.len() as f64 / 1_000_000.0
+        );
+    }
+    let encoded = encoded.bytes;
 
     let stem = input_stem(&spec.input);
     let dump_dir = context.out_dir.join("dump").join(stem);
-    let output_dir = context.out_dir.join("output");
     std::fs::create_dir_all(&dump_dir)?;
     std::fs::create_dir_all(&output_dir)?;
 
@@ -345,7 +379,6 @@ pub fn process_task(spec: &TaskSpec, context: &TaskContext<'_>) -> Result<(), Er
     let composite_png = rendered.composite.encode_png()?;
     write_file_atomic(&dump_dir.join("composite.png"), &composite_png)?;
 
-    let output_path = output_dir.join(&spec.output_name);
     write_file_atomic(&output_path, &encoded)?;
-    Ok(())
+    Ok(TaskDisposition::Done)
 }

@@ -1,0 +1,13 @@
+[
+  {"t": 0.10, "type": "tap", "key": "header-settings-button"},
+  {"t": 0.25, "type": "tap", "key": "settings-nav-auto"},
+  {"t": 0.45, "type": "tap", "key": "auto-enabled"},
+  {"t": 0.55, "type": "tap", "key": "auto-preview-button"},
+  {"t": 1.05, "type": "tap", "key": "auto-root-input/value/input"},
+  {"t": 1.15, "type": "key", "name": "a", "cmd": true},
+  {"t": 1.25, "type": "type", "text": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T9b/tmp/settings-invalid/root", "every": 0.004},
+  {"t": 1.95, "type": "tap", "key": "auto-include-input/value/input"},
+  {"t": 2.05, "type": "type", "text": "[", "every": 0.05},
+  {"t": 2.35, "type": "tap", "key": "auto-include-add"},
+  {"t": 2.60, "type": "tap", "key": "auto-preview-button"}
+]

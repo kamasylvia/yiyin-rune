@@ -1,0 +1,19 @@
+[
+  {"t": 0.10, "drop_files": {"key": "home-right", "paths": [
+    ".work/rust-migration/fixtures-synth/jpg_base.jpg"
+  ]}},
+  {"t": 0.30, "type": "tap", "key": "generate-button"},
+  {"t": 1.20, "drop_files": {"key": "home-right", "paths": [
+    ".work/rust-migration/fixtures-synth/png_rgb8.png"
+  ]}},
+  {"t": 1.85, "type": "tap", "key": "format-select-trigger"},
+  {"t": 2.00, "type": "tap", "key": "option1"},
+  {"t": 2.20, "type": "tap", "key": "quality-input/value/input"},
+  {"t": 2.30, "type": "key", "name": "a", "cmd": true},
+  {"t": 2.40, "type": "type", "text": "77", "every": 0.04},
+  {"t": 2.60, "type": "key", "name": "Enter"},
+  {"t": 2.85, "type": "tap", "key": "radius-slider"},
+  {"t": 3.00, "type": "key", "name": "Right"},
+  {"t": 3.30, "type": "tap", "key": "param-settings-button"},
+  {"t": 3.65, "type": "tap", "key": "settings-back-button"}
+]

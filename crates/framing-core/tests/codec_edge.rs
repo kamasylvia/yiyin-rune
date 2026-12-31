@@ -244,7 +244,19 @@ fn encode_dimension_and_metadata_limits() {
         )
         .is_ok()
     );
-    assert!(encode_webp(&rgb, 4, 2, WebpOptions { quality: 80 }, None).is_ok());
+    assert!(
+        encode_webp(
+            &rgb,
+            4,
+            2,
+            WebpOptions {
+                quality: 80,
+                lossless: false
+            },
+            None
+        )
+        .is_ok()
+    );
     assert!(encode_png(&rgb, 4, 2).is_ok());
     assert!(encode_png(&[], 0, 1).is_err());
     assert!(encode_png(&[0; 3], 1, 0).is_err());
@@ -280,12 +292,30 @@ fn encode_dimension_and_metadata_limits() {
 
     let wide_webp = vec![0u8; 16384 * 3];
     assert!(matches!(
-        encode_webp(&wide_webp, 16384, 1, WebpOptions { quality: 80 }, None),
+        encode_webp(
+            &wide_webp,
+            16384,
+            1,
+            WebpOptions {
+                quality: 80,
+                lossless: false
+            },
+            None
+        ),
         Err(Error::Unsupported(_))
     ));
     let tall_webp = vec![0u8; 16384 * 3];
     assert!(matches!(
-        encode_webp(&tall_webp, 1, 16384, WebpOptions { quality: 80 }, None),
+        encode_webp(
+            &tall_webp,
+            1,
+            16384,
+            WebpOptions {
+                quality: 80,
+                lossless: false
+            },
+            None
+        ),
         Err(Error::Unsupported(_))
     ));
 
@@ -333,14 +363,38 @@ fn encode_dimension_and_metadata_limits() {
         xmp: Some(b"<x/>".to_vec()),
         iptc: None,
     };
-    assert!(encode_webp(&rgb, 4, 2, WebpOptions { quality: 80 }, Some(&xmp_only)).is_ok());
+    assert!(
+        encode_webp(
+            &rgb,
+            4,
+            2,
+            WebpOptions {
+                quality: 80,
+                lossless: false
+            },
+            Some(&xmp_only)
+        )
+        .is_ok()
+    );
     let icc_only = OutputMetadata {
         exif: None,
         icc: Some(SRGB_ICC.to_vec()),
         xmp: None,
         iptc: None,
     };
-    assert!(encode_webp(&rgb, 4, 2, WebpOptions { quality: 80 }, Some(&icc_only)).is_ok());
+    assert!(
+        encode_webp(
+            &rgb,
+            4,
+            2,
+            WebpOptions {
+                quality: 80,
+                lossless: false
+            },
+            Some(&icc_only)
+        )
+        .is_ok()
+    );
     let no_icc = OutputMetadata {
         exif: None,
         icc: None,

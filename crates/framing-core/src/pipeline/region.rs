@@ -21,7 +21,6 @@ use crate::render::mask::{
 use crate::text::layers::{LayerGeometry, build_layers_with_canvas};
 use crate::text::raster::{RasterImage, Rasterizer};
 
-
 /// 要绘制的画布区域（缩放后的画布像素坐标）。
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub struct Region {
@@ -281,7 +280,13 @@ pub fn render_region_with_backdrop(
         .collect();
     let heights: Vec<f64> = measured.iter().map(|layer| layer.h).collect();
     let metrics = content_height(first_bg.h, full_h, &heights, settings);
-    let final_bg = bg_size(full_w, full_h, reset, Some(metrics.content_height), settings);
+    let final_bg = bg_size(
+        full_w,
+        full_h,
+        reset,
+        Some(metrics.content_height),
+        settings,
+    );
     let main_position = place_main(final_bg, full_w, metrics.content_height, metrics.main_top);
     let mask_full = mask_geometry(final_bg, full_w, full_h, main_position.top, settings);
     let scaled_bg = BgSize {
@@ -394,7 +399,9 @@ pub fn render_region_with_backdrop(
         .min(main_at_left + pic_w)
         .min(main_at_left + img_left + img_w)
         .min(i64::from(region.left) + i64::from(out_w));
-    if fx1 < fx0 { fx1 = fx0; }
+    if fx1 < fx0 {
+        fx1 = fx0;
+    }
     let fy0 = ((inner_y0 / mask_fy - 0.5).ceil() as i64)
         .max(main_at_top)
         .max(main_at_top + img_top)
@@ -403,7 +410,9 @@ pub fn render_region_with_backdrop(
         .min(main_at_top + pic_h)
         .min(main_at_top + img_top + img_h)
         .min(i64::from(region.top) + i64::from(out_h));
-    if fy1 < fy0 { fy1 = fy0; }
+    if fy1 < fy0 {
+        fy1 = fy0;
+    }
     let fast_i0 = (fx0 - i64::from(region.left)).max(0) as usize;
     let fast_i1 = (fx1 - i64::from(region.left)).min(i64::from(out_w)) as usize;
     let fast_src_x0 = fx0 - main_at_left - img_left;
@@ -452,92 +461,98 @@ pub fn render_region_with_backdrop(
         false
     };
     if !gpu_done {
-    std::thread::scope(|scope| {
-        for (chunk_idx, (pix_chunk, cov_chunk)) in pixels
-            .chunks_mut(rows_per * row_stride * 3)
-            .zip(cover.chunks_mut(rows_per * row_stride))
-            .enumerate()
-        {
-            let first_row = (chunk_idx * rows_per) as u32;
-            let rows = (cov_chunk.len() / row_stride) as u32;
-            scope.spawn(move || {
-                for jj in 0..rows {
-                    let j = first_row + jj;
-                    let y_canvas = region.top + j;
-                    let row_pix = &mut pix_chunk
-                        [(jj as usize) * row_stride * 3..(jj as usize + 1) * row_stride * 3];
-                    let row_cov = &mut cov_chunk
-                        [(jj as usize) * row_stride..(jj as usize + 1) * row_stride];
-                    let y_i64 = i64::from(y_canvas);
-                    let fast_row = fast_i1 > fast_i0 && y_i64 >= fy0 && y_i64 < fy1;
-                    let fast_src_y = y_i64 - main_at_top - img_top;
-                    let fast_src = if fast_row {
-                        ((fast_src_y as usize) * (img_w as usize)) * 3
-                    } else {
-                        0
-                    };
-                    for i in 0..row_stride {
-                        if fast_row && i >= fast_i0 && i < fast_i1 {
-                            let ix = fast_src_x0 as usize + (i - fast_i0);
-                            let src = fast_src + ix * 3;
-                            row_pix[i * 3..i * 3 + 3]
-                                .copy_from_slice(&img_pixels[src..src + 3]);
-                            row_cov[i] = 255;
-                            continue;
-                        }
-                        let x_canvas = region.left + i as u32;
-                        let dst = i * 3;
-                        let mut rgb: [u8; 3] = match (solid_ref, bg_ref) {
-                            (Some(color), _) => color,
-                            (None, Some(proxy)) => {
-                                sample_rgb(proxy, scaled_bg_ref.w, scaled_bg_ref.h, x_canvas, y_canvas)
-                            }
-                            (None, None) => [255, 255, 255],
+        std::thread::scope(|scope| {
+            for (chunk_idx, (pix_chunk, cov_chunk)) in pixels
+                .chunks_mut(rows_per * row_stride * 3)
+                .zip(cover.chunks_mut(rows_per * row_stride))
+                .enumerate()
+            {
+                let first_row = (chunk_idx * rows_per) as u32;
+                let rows = (cov_chunk.len() / row_stride) as u32;
+                scope.spawn(move || {
+                    for jj in 0..rows {
+                        let j = first_row + jj;
+                        let y_canvas = region.top + j;
+                        let row_pix = &mut pix_chunk
+                            [(jj as usize) * row_stride * 3..(jj as usize + 1) * row_stride * 3];
+                        let row_cov = &mut cov_chunk
+                            [(jj as usize) * row_stride..(jj as usize + 1) * row_stride];
+                        let y_i64 = i64::from(y_canvas);
+                        let fast_row = fast_i1 > fast_i0 && y_i64 >= fy0 && y_i64 < fy1;
+                        let fast_src_y = y_i64 - main_at_top - img_top;
+                        let fast_src = if fast_row {
+                            ((fast_src_y as usize) * (img_w as usize)) * 3
+                        } else {
+                            0
                         };
-                        if dim {
-                            for channel in &mut rgb {
-                                *channel = round_to_u8(
-                                    f64::from(*channel) * 0.8 + f64::from(gray) * 0.2,
+                        for i in 0..row_stride {
+                            if fast_row && i >= fast_i0 && i < fast_i1 {
+                                let ix = fast_src_x0 as usize + (i - fast_i0);
+                                let src = fast_src + ix * 3;
+                                row_pix[i * 3..i * 3 + 3]
+                                    .copy_from_slice(&img_pixels[src..src + 3]);
+                                row_cov[i] = 255;
+                                continue;
+                            }
+                            let x_canvas = region.left + i as u32;
+                            let dst = i * 3;
+                            let mut rgb: [u8; 3] = match (solid_ref, bg_ref) {
+                                (Some(color), _) => color,
+                                (None, Some(proxy)) => sample_rgb(
+                                    proxy,
+                                    scaled_bg_ref.w,
+                                    scaled_bg_ref.h,
+                                    x_canvas,
+                                    y_canvas,
+                                ),
+                                (None, None) => [255, 255, 255],
+                            };
+                            if dim {
+                                for channel in &mut rgb {
+                                    *channel = round_to_u8(
+                                        f64::from(*channel) * 0.8 + f64::from(gray) * 0.2,
+                                    );
+                                }
+                            }
+                            let mx = (f64::from(x_canvas) + 0.5) * mask_fx;
+                            let my = (f64::from(y_canvas) + 0.5) * mask_fy;
+                            let inside = rounded_rect_coverage(mx, my, scaled_mask_ref, 1.0);
+                            let alpha = round_to_u8((1.0 - inside) * 255.0);
+                            let mut mask_rgb = [0u8; 3];
+                            if alpha > 0 {
+                                let opacity = match indicator_ref {
+                                    Some(ind) => {
+                                        sample_gray_at(ind, mask_w, mask_h, mx, my) / 255.0
+                                    }
+                                    None => 0.0,
+                                };
+                                for (slot, channel) in mask_rgb.iter_mut().zip(rgb.iter()) {
+                                    *slot = round_to_u8(f64::from(*channel) * (1.0 - opacity));
+                                }
+                            }
+                            let px = i64::from(x_canvas) - main_at_left;
+                            let py = i64::from(y_canvas) - main_at_top;
+                            let mut under = [255u8; 3];
+                            if px >= 0 && px < pic_w && py >= 0 && py < pic_h {
+                                let ix = px - img_left;
+                                let iy = py - img_top;
+                                if ix >= 0 && iy >= 0 && ix < img_w && iy < img_h {
+                                    let src = ((iy as usize) * (img_w as usize) + ix as usize) * 3;
+                                    under.copy_from_slice(&img_pixels[src..src + 3]);
+                                }
+                            }
+                            let a = f64::from(alpha) / 255.0;
+                            for c in 0..3 {
+                                row_pix[dst + c] = round_to_u8(
+                                    f64::from(mask_rgb[c]) * a + f64::from(under[c]) * (1.0 - a),
                                 );
                             }
+                            row_cov[i] = round_to_u8(inside.clamp(0.0, 1.0) * 255.0);
                         }
-                        let mx = (f64::from(x_canvas) + 0.5) * mask_fx;
-                        let my = (f64::from(y_canvas) + 0.5) * mask_fy;
-                        let inside = rounded_rect_coverage(mx, my, scaled_mask_ref, 1.0);
-                        let alpha = round_to_u8((1.0 - inside) * 255.0);
-                        let mut mask_rgb = [0u8; 3];
-                        if alpha > 0 {
-                            let opacity = match indicator_ref {
-                                Some(ind) => sample_gray_at(ind, mask_w, mask_h, mx, my) / 255.0,
-                                None => 0.0,
-                            };
-                            for (slot, channel) in mask_rgb.iter_mut().zip(rgb.iter()) {
-                                *slot = round_to_u8(f64::from(*channel) * (1.0 - opacity));
-                            }
-                        }
-                        let px = i64::from(x_canvas) - main_at_left;
-                        let py = i64::from(y_canvas) - main_at_top;
-                        let mut under = [255u8; 3];
-                        if px >= 0 && px < pic_w && py >= 0 && py < pic_h {
-                            let ix = px - img_left;
-                            let iy = py - img_top;
-                            if ix >= 0 && iy >= 0 && ix < img_w && iy < img_h {
-                                let src = ((iy as usize) * (img_w as usize) + ix as usize) * 3;
-                                under.copy_from_slice(&img_pixels[src..src + 3]);
-                            }
-                        }
-                        let a = f64::from(alpha) / 255.0;
-                        for c in 0..3 {
-                            row_pix[dst + c] = round_to_u8(
-                                f64::from(mask_rgb[c]) * a + f64::from(under[c]) * (1.0 - a),
-                            );
-                        }
-                        row_cov[i] = round_to_u8(inside.clamp(0.0, 1.0) * 255.0);
                     }
-                }
-            });
-        }
-    });
+                });
+            }
+        });
     }
 
     // 文字图层：与整图合成同样的“预乘 + 覆盖”混合，只在落进区域的部分上做
@@ -590,4 +605,3 @@ pub fn render_region_with_backdrop(
         picture_height: scaled_dim(full_h, scale),
     })
 }
-

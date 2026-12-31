@@ -110,6 +110,20 @@ impl SystemFonts {
         self.len() == 0
     }
 
+    /// 全部字族名（去重，按不区分大小写排序），给字体选择器用；索引为空时返回空。
+    pub fn families(&self) -> Vec<String> {
+        let Ok(db) = self.db.lock() else {
+            return Vec::new();
+        };
+        let mut names: Vec<String> = db
+            .faces()
+            .flat_map(|face| face.families.iter().map(|(name, _)| name.clone()))
+            .collect();
+        names.sort_by_key(|name| name.to_lowercase());
+        names.dedup();
+        names
+    }
+
     /// 按 PostScript 名查这个字面在不在系统里。
     pub fn has(&self, postscript_name: &str) -> bool {
         self.face_id(postscript_name).is_some()
@@ -556,6 +570,19 @@ mod tests {
         assert_eq!(bucket_of('한'), Bucket::Hangul);
         assert_eq!(bucket_of('Ж'), Bucket::Other);
         assert_eq!(bucket_of('Ω'), Bucket::Other);
+    }
+
+    #[test]
+    fn families_from_index_are_deduped_and_sorted() {
+        assert!(SystemFonts::empty().families().is_empty());
+
+        let system = system_from_specs(&[
+            face(&["Beta Serif"], "BetaSerif-Regular", 400),
+            face(&["Beta Serif"], "BetaSerif-Bold", 700),
+            face(&["Alpha Sans"], "AlphaSans-Bold", 700),
+            face(&["Alpha Sans"], "AlphaSans-Regular", 400),
+        ]);
+        assert_eq!(system.families(), ["Alpha Sans", "Beta Serif"]);
     }
 
     #[test]

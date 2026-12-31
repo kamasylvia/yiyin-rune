@@ -1,5 +1,5 @@
 use framing_core::config::{
-    AutoImportConfig, Config, ConfigPaths, cp_obj, normalize, parse_config,
+    AutoImportConfig, Config, ConfigPaths, OutputConflict, cp_obj, normalize, parse_config,
 };
 use framing_core::fields::FieldType;
 use serde_json::json;
@@ -438,4 +438,30 @@ fn auto_import_enable_sets_since_to_now() {
     section.enable(1_765_000_000_000.0);
     assert!(section.enabled);
     assert_eq!(section.since, Some(1_765_000_000_000.0));
+}
+
+#[test]
+fn output_conflict_defaults_roundtrips_and_normalizes() {
+    let base = defaults();
+    assert_eq!(base.options.output_conflict, OutputConflict::Rename);
+    assert!(
+        base.to_json_string()
+            .contains("\"output_conflict\": \"rename\"")
+    );
+    for (raw, expected) in [
+        ("skip", OutputConflict::Skip),
+        ("rename", OutputConflict::Rename),
+        ("overwrite", OutputConflict::Overwrite),
+        ("unknown", OutputConflict::Rename),
+    ] {
+        let file = json!({
+            "version": "1.7.1",
+            "options": {"output_conflict": raw}
+        });
+        let (config, warnings) = parse_config(Some(&file.to_string()), &base);
+        assert!(warnings.is_empty());
+        assert_eq!(config.options.output_conflict, expected, "raw={raw}");
+    }
+    let (config, _) = parse_config(Some("{\"version\":\"1.7.1\"}"), &base);
+    assert_eq!(config.options.output_conflict, OutputConflict::Rename);
 }

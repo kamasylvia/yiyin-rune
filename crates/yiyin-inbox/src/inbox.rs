@@ -6,7 +6,7 @@ use thiserror::Error;
 
 use crate::ledger::{Ledger, LedgerError, Status};
 use crate::rules::Rules;
-use crate::scan::{Candidate, ScanError, ScanStats, Scanner, file_mtime_ms};
+use crate::scan::{Candidate, ScanError, ScanProgress, ScanStats, Scanner, file_mtime_ms};
 
 /// 自动导入编排器。
 ///
@@ -81,7 +81,24 @@ impl Inbox {
         now_ms: i64,
         full_refresh: bool,
     ) -> Result<ScanOutcome, InboxError> {
-        let (stats, candidates, skipped) = self.scan_filtered(ledger, now_ms, full_refresh)?;
+        self.preview_with_progress(ledger, now_ms, full_refresh, &mut |_| {})
+    }
+
+    /// 同 [`Inbox::preview`]，并把扫描进度回调给调用方（每 256 个目录或 1024 个文件一次，结束一次）；
+    /// 给界面的进度条用。
+    #[expect(
+        clippy::fn_params_excessive_bools,
+        reason = "编排接口按任务书保留 bool 形式的 full_refresh"
+    )]
+    pub fn preview_with_progress(
+        &mut self,
+        ledger: &dyn Ledger,
+        now_ms: i64,
+        full_refresh: bool,
+        progress: &mut dyn FnMut(ScanProgress),
+    ) -> Result<ScanOutcome, InboxError> {
+        let (stats, candidates, skipped) =
+            self.scan_filtered(ledger, now_ms, full_refresh, progress)?;
         Ok(ScanOutcome {
             stats,
             candidates,
@@ -101,7 +118,8 @@ impl Inbox {
         now_ms: i64,
         full_refresh: bool,
     ) -> Result<ScanOutcome, InboxError> {
-        let (stats, candidates, skipped) = self.scan_filtered(ledger, now_ms, full_refresh)?;
+        let (stats, candidates, skipped) =
+            self.scan_filtered(ledger, now_ms, full_refresh, &mut |_| {})?;
         let total = candidates.len();
         let mut inserted = 0usize;
         let mut written = Vec::with_capacity(total);
@@ -145,10 +163,15 @@ impl Inbox {
         ledger: &dyn Ledger,
         now_ms: i64,
         full_refresh: bool,
+        progress: &mut dyn FnMut(ScanProgress),
     ) -> Result<(ScanStats, Vec<Candidate>, usize), InboxError> {
-        let report = self
-            .scanner
-            .scan(self.rules.root(), &self.rules, now_ms, full_refresh)?;
+        let report = self.scanner.scan_with_progress(
+            self.rules.root(),
+            &self.rules,
+            now_ms,
+            full_refresh,
+            progress,
+        )?;
         let mut candidates = Vec::new();
         let mut skipped = 0usize;
         for candidate in report.candidates {

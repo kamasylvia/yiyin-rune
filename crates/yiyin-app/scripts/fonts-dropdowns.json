@@ -1,0 +1,10 @@
+[
+  {"t": 0.10, "type": "tap", "key": "header-settings-button"},
+  {"t": 0.35, "type": "tap", "key": "template-0-edit"},
+  {"t": 0.65, "type": "tap", "key": "tpl-font-select-trigger"},
+  {"t": 1.15, "type": "key", "name": "Escape"},
+  {"t": 1.50, "type": "tap", "key": "template-cancel-button"},
+  {"t": 1.80, "type": "tap", "key": "settings-nav-fields"},
+  {"t": 2.10, "type": "tap", "key": "field-builtin-0-edit"},
+  {"t": 2.40, "type": "tap", "key": "field-font-select-trigger"}
+]

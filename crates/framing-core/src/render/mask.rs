@@ -258,7 +258,10 @@ fn shadow_proxy_size(width: u32, height: u32) -> (u32, u32) {
 
 /// 阴影指示器的代理图：在不超过 2048 的代理画布上按 SDF 覆盖率做高斯模糊；
 /// 整图画布由 [`build_shadow_indicator`] 再放大到遮罩画布尺寸，分块渲染直接按坐标取样。
-pub(crate) fn shadow_indicator_proxy(geometry: &MaskGeometry, sigma: f64) -> Result<GrayImage, Error> {
+pub(crate) fn shadow_indicator_proxy(
+    geometry: &MaskGeometry,
+    sigma: f64,
+) -> Result<GrayImage, Error> {
     let (proxy_w, proxy_h) = shadow_proxy_size(geometry.canvas_width, geometry.canvas_height);
     let scale_x = f64::from(proxy_w) / f64::from(geometry.canvas_width);
     let scale_y = f64::from(proxy_h) / f64::from(geometry.canvas_height);
@@ -287,7 +290,12 @@ fn build_shadow_indicator(geometry: &MaskGeometry, sigma: f64) -> Result<GrayIma
 }
 
 /// 圆角矩形的像素覆盖率（1 在矩形内，0 在矩形外，边线附近平滑过渡）。
-pub(crate) fn rounded_rect_coverage(x: f64, y: f64, geometry: &MaskGeometry, pixel_scale: f64) -> f64 {
+pub(crate) fn rounded_rect_coverage(
+    x: f64,
+    y: f64,
+    geometry: &MaskGeometry,
+    pixel_scale: f64,
+) -> f64 {
     if geometry.rect_width == 0 || geometry.rect_height == 0 {
         return 0.0;
     }
@@ -314,4 +322,3 @@ pub(crate) fn rounded_rect_coverage(x: f64, y: f64, geometry: &MaskGeometry, pix
 pub(crate) fn round_to_u8(value: f64) -> u8 {
     value.round().clamp(0.0, 255.0) as u8
 }
-

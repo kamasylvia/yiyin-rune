@@ -341,8 +341,17 @@ fn output_icc_is_srgb_and_no_exif_stays_absent() {
             .any(|(m, p)| *m == 0xE1 && p.starts_with(EXIF_PREFIX)),
         "bare 不应有 EXIF"
     );
-    let webp = encode_webp(&pixels, 32, 16, WebpOptions { quality: 80 }, Some(&bare))
-        .expect("编码 bare WebP");
+    let webp = encode_webp(
+        &pixels,
+        32,
+        16,
+        WebpOptions {
+            quality: 80,
+            lossless: false,
+        },
+        Some(&bare),
+    )
+    .expect("编码 bare WebP");
     let chunks = riff_chunks(&webp);
     let webp_icc = chunks
         .iter()
@@ -377,8 +386,17 @@ fn output_icc_is_srgb_and_no_exif_stays_absent() {
         "无 EXIF 原图不应造出 EXIF APP1"
     );
     assert!(jpeg_icc(&jpeg).is_some(), "无 EXIF 原图仍应有 ICC");
-    let webp = encode_webp(&pixels, 32, 16, WebpOptions { quality: 80 }, Some(&no_exif))
-        .expect("编码 WebP");
+    let webp = encode_webp(
+        &pixels,
+        32,
+        16,
+        WebpOptions {
+            quality: 80,
+            lossless: false,
+        },
+        Some(&no_exif),
+    )
+    .expect("编码 WebP");
     let chunks = riff_chunks(&webp);
     assert!(chunks.iter().any(|(k, _)| k == "ICCP"));
     assert!(!chunks.iter().any(|(k, _)| k == "EXIF"));
@@ -389,7 +407,10 @@ fn output_icc_is_srgb_and_no_exif_stays_absent() {
         &pixels,
         32,
         16,
-        WebpOptions { quality: 80 },
+        WebpOptions {
+            quality: 80,
+            lossless: false,
+        },
         Some(&with_exif),
     )
     .expect("编码 WebP");

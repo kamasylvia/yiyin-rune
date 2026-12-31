@@ -1,0 +1,8 @@
+[
+  {"t": 0.10, "type": "tap", "key": "header-settings-button"},
+  {"t": 0.35, "type": "tap", "key": "settings-nav-fonts"},
+  {"t": 0.65, "type": "tap", "key": "font-delete-5"},
+  {"t": 0.95, "type": "tap", "key": "font-delete-cancel"},
+  {"t": 1.25, "type": "tap", "key": "font-delete-5"},
+  {"t": 1.55, "type": "tap", "key": "font-delete-confirm"}
+]

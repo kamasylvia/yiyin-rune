@@ -62,10 +62,20 @@ fn copy_input(source: &Path, target: &Path) {
     std::fs::copy(source, target).unwrap();
 }
 
-#[expect(clippy::unwrap_used, reason = "测试写任务文件失败应直接失败")]
 fn write_job(root: &Path, name: &str, inputs: &[PathBuf], out_dir: &Path) -> PathBuf {
+    write_job_with_config(root, name, inputs, out_dir, &serde_json::json!({}))
+}
+
+#[expect(clippy::unwrap_used, reason = "测试写任务文件失败应直接失败")]
+fn write_job_with_config(
+    root: &Path,
+    name: &str,
+    inputs: &[PathBuf],
+    out_dir: &Path,
+    config: &Value,
+) -> PathBuf {
     let job = serde_json::json!({
-        "config": {},
+        "config": config,
         "inputs": inputs.iter().map(|path| path.to_string_lossy().into_owned()).collect::<Vec<_>>(),
         "outDir": out_dir.to_string_lossy().into_owned(),
     });
@@ -212,6 +222,79 @@ fn run_renames_existing_output_without_overwriting() {
         b"OLD-CONTENT"
     );
     let new_bytes = std::fs::read(output_dir.join("photo-1.jpg")).unwrap();
+    assert_ne!(new_bytes, b"OLD-CONTENT");
+    framing_core::codec::probe(&new_bytes).unwrap();
+}
+
+#[test]
+fn run_skips_existing_output_when_configured() {
+    let temp = TempDir::new("skip");
+    let source = temp.0.join("in/photo.jpg");
+    copy_input(&synth("jpg_base.jpg"), &source);
+    let out = temp.0.join("out");
+    let output_dir = out.join("output");
+    std::fs::create_dir_all(&output_dir).unwrap();
+    std::fs::write(output_dir.join("photo.jpg"), b"OLD-CONTENT").unwrap();
+    let job = write_job_with_config(
+        &temp.0,
+        "job.json",
+        &[source],
+        &out,
+        &serde_json::json!({"options": {"output_conflict": "skip"}}),
+    );
+    let fonts = fonts_dir();
+    let logos = logos_dir();
+    let result = run_cli(&[
+        "run",
+        "--job",
+        job.to_str().unwrap(),
+        "--fonts",
+        fonts.to_str().unwrap(),
+        "--logos",
+        logos.to_str().unwrap(),
+    ]);
+    assert_eq!(result.status.code(), Some(0));
+    assert_eq!(list_entries(&output_dir), vec!["photo.jpg"]);
+    assert_eq!(
+        std::fs::read(output_dir.join("photo.jpg")).unwrap(),
+        b"OLD-CONTENT"
+    );
+    let timing: Value =
+        serde_json::from_str(&std::fs::read_to_string(out.join("timing.json")).unwrap()).unwrap();
+    assert_eq!(timing["tasks"][0]["status"], "skipped");
+    assert!(timing["tasks"][0]["error"].is_null());
+}
+
+#[test]
+fn run_overwrites_existing_output_when_configured() {
+    let temp = TempDir::new("overwrite");
+    let source = temp.0.join("in/photo.jpg");
+    copy_input(&synth("jpg_base.jpg"), &source);
+    let out = temp.0.join("out");
+    let output_dir = out.join("output");
+    std::fs::create_dir_all(&output_dir).unwrap();
+    std::fs::write(output_dir.join("photo.jpg"), b"OLD-CONTENT").unwrap();
+    let job = write_job_with_config(
+        &temp.0,
+        "job.json",
+        &[source],
+        &out,
+        &serde_json::json!({"options": {"output_conflict": "overwrite"}}),
+    );
+    let fonts = fonts_dir();
+    let logos = logos_dir();
+    let result = run_cli(&[
+        "run",
+        "--job",
+        job.to_str().unwrap(),
+        "--fonts",
+        fonts.to_str().unwrap(),
+        "--logos",
+        logos.to_str().unwrap(),
+    ]);
+    assert_eq!(result.status.code(), Some(0));
+    assert_eq!(list_entries(&output_dir), vec!["photo.jpg"]);
+    let new_bytes = std::fs::read(output_dir.join("photo.jpg")).unwrap();
     assert_ne!(new_bytes, b"OLD-CONTENT");
     framing_core::codec::probe(&new_bytes).unwrap();
 }

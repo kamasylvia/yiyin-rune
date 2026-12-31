@@ -4,7 +4,9 @@ use indexmap::IndexMap;
 use serde_json::Value;
 
 use super::coerce::{ConfigWarning, bool_value, map_get, number_value, string_value};
-use super::model::{AutoImportConfig, BgRate, Config, FontConfig, Options, VersionUpdateInfo};
+use super::model::{
+    AutoImportConfig, BgRate, Config, FontConfig, Options, OutputConflict, VersionUpdateInfo,
+};
 use super::typed_models::{field_list_from, template_list_from};
 
 fn font_map_from(value: Option<&Value>) -> IndexMap<String, String> {
@@ -28,6 +30,15 @@ fn read_number(
 ) -> f64 {
     let field = format!("{prefix}.{key}");
     number_value(map_get(map, key), fallback, &field, warnings)
+}
+
+/// 输出大小上限：非正数或非有限值一律视为未启用（0）。
+fn normalize_max_size_mb(value: f64) -> f64 {
+    if value.is_finite() && value > 0.0 {
+        value
+    } else {
+        0.0
+    }
 }
 
 fn auto_import_warning(warnings: &mut Vec<ConfigWarning>, field: &str, message: String) {
@@ -103,7 +114,17 @@ fn options_from(value: Option<&Value>, warnings: &mut Vec<ConfigWarning>) -> Opt
     let bg_default = BgRate::default();
     let bg_map = map_get(map, "bg_rate").and_then(Value::as_object);
     let raw_format = string_value(map_get(map, "output_format"), &default.output_format);
-    let output_format = if raw_format == "webp" { "webp" } else { "jpeg" }.to_string();
+    let output_format = match raw_format.as_str() {
+        "webp" => "webp",
+        "heic" | "heif" => "heic",
+        _ => "jpeg",
+    }
+    .to_string();
+    let raw_conflict = string_value(
+        map_get(map, "output_conflict"),
+        default.output_conflict.as_str(),
+    );
+    let output_conflict = OutputConflict::from_config(&raw_conflict);
     Options {
         iot: bool_value(map_get(map, "iot"), default.iot),
         landscape: bool_value(map_get(map, "landscape"), default.landscape),
@@ -129,7 +150,16 @@ fn options_from(value: Option<&Value>, warnings: &mut Vec<ConfigWarning>) -> Opt
         ),
         text_margin: read_number(map, "text_margin", default.text_margin, "options", warnings),
         quality: read_number(map, "quality", default.quality, "options", warnings),
+        max_size_mb: normalize_max_size_mb(read_number(
+            map,
+            "max_size_mb",
+            default.max_size_mb,
+            "options",
+            warnings,
+        )),
+        lossless: bool_value(map_get(map, "lossless"), default.lossless),
         output_format,
+        output_conflict,
         mini_top_bottom_margin: read_number(
             map,
             "mini_top_bottom_margin",
@@ -187,7 +217,7 @@ fn version_update_from(
 
 /// 把归一化后的配置值转成类型化 [`Config`]，宽松转换数值字段并收集告警。
 ///
-/// `output_format` 只接受 `jpeg` 与 `webp`，其余归一化为 `jpeg`。缺失或类型不符的
+/// `output_format` 只接受 `jpeg`、`webp` 与 `heic`（`heif` 视为 `heic`），其余归一化为 `jpeg`。缺失或类型不符的
 /// 字符串／布尔字段取默认值；数值字段接受数字或合法数值字符串，其余取默认值并记录告警。
 pub(crate) fn config_from_value(root: &Value, warnings: &mut Vec<ConfigWarning>) -> Config {
     let default = Config::default();

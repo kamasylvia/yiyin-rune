@@ -30,6 +30,7 @@ pnpm-debug.log*
 
 # Rust 构建与 PGO 产物
 /target/
+/crates/yiyin-app/target/
 /pgo-data/
 /probes/*/target/
 /probes/.rune-src/

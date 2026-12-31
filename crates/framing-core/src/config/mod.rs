@@ -17,7 +17,8 @@ use crate::template::{builtin_templates, get_def_temp};
 
 pub use coerce::ConfigWarning;
 pub use model::{
-    AutoImportConfig, BgRate, Config, ConfigPaths, FontConfig, Options, VersionUpdateInfo,
+    AutoImportConfig, BgRate, Config, ConfigPaths, FontConfig, Options, OutputConflict,
+    VersionUpdateInfo,
 };
 pub use normalize::{cp_obj, normalize};
 

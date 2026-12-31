@@ -58,17 +58,10 @@ type FnBuildProgram = unsafe extern "C" fn(
     *mut c_void,
     *mut c_void,
 ) -> ClInt;
-type FnGetProgramBuildInfo = unsafe extern "C" fn(
-    ClHandle,
-    ClHandle,
-    ClUint,
-    usize,
-    *mut c_void,
-    *mut usize,
-) -> ClInt;
+type FnGetProgramBuildInfo =
+    unsafe extern "C" fn(ClHandle, ClHandle, ClUint, usize, *mut c_void, *mut usize) -> ClInt;
 type FnCreateKernel = unsafe extern "C" fn(ClHandle, *const c_char, *mut ClInt) -> ClHandle;
-type FnSetKernelArg =
-    unsafe extern "C" fn(ClHandle, ClUint, usize, *const c_void) -> ClInt;
+type FnSetKernelArg = unsafe extern "C" fn(ClHandle, ClUint, usize, *const c_void) -> ClInt;
 type FnCreateBuffer =
     unsafe extern "C" fn(ClHandle, ClUlong, usize, *mut c_void, *mut ClInt) -> ClHandle;
 type FnEnqueueReadBuffer = unsafe extern "C" fn(
@@ -302,7 +295,12 @@ unsafe fn load_api() -> Option<(Api, ClHandle)> {
     #[cfg(target_os = "macos")]
     {
         // SAFETY: static NUL-terminated path to the macOS OpenCL framework.
-        let lib = unsafe { dlopen(c"/System/Library/Frameworks/OpenCL.framework/OpenCL".as_ptr(), 2) };
+        let lib = unsafe {
+            dlopen(
+                c"/System/Library/Frameworks/OpenCL.framework/OpenCL".as_ptr(),
+                2,
+            )
+        };
         if lib.is_null() {
             return None;
         }
@@ -347,7 +345,8 @@ impl OpenCl {
         }
         let mut platforms = vec![std::ptr::null_mut(); count as usize];
         // SAFETY: buffer holds count platform handles.
-        if unsafe { (api.get_platform_ids)(count, platforms.as_mut_ptr(), &mut count) } != CL_SUCCESS
+        if unsafe { (api.get_platform_ids)(count, platforms.as_mut_ptr(), &mut count) }
+            != CL_SUCCESS
         {
             return None;
         }
@@ -357,13 +356,7 @@ impl OpenCl {
             let mut n: ClUint = 0;
             // SAFETY: valid platform handle and out pointers.
             let gpu = unsafe {
-                (api.get_device_ids)(
-                    platform,
-                    CL_DEVICE_TYPE_GPU,
-                    1,
-                    &mut device,
-                    &mut n,
-                )
+                (api.get_device_ids)(platform, CL_DEVICE_TYPE_GPU, 1, &mut device, &mut n)
             };
             if gpu == CL_SUCCESS && n > 0 && !device.is_null() {
                 found = true;
@@ -371,13 +364,7 @@ impl OpenCl {
             }
             // SAFETY: valid platform handle and out pointers.
             let any = unsafe {
-                (api.get_device_ids)(
-                    platform,
-                    CL_DEVICE_TYPE_ALL,
-                    1,
-                    &mut device,
-                    &mut n,
-                )
+                (api.get_device_ids)(platform, CL_DEVICE_TYPE_ALL, 1, &mut device, &mut n)
             };
             if any == CL_SUCCESS && n > 0 && !device.is_null() {
                 found = true;
@@ -406,15 +393,16 @@ impl OpenCl {
         let queue = unsafe { (api.create_command_queue)(context, device, 0, &mut err) };
         if err != CL_SUCCESS || queue.is_null() {
             // SAFETY: context was created above.
-            unsafe { let _ = (api.release_context)(context); }
+            unsafe {
+                let _ = (api.release_context)(context);
+            }
             return None;
         }
         let source = KERNEL_SOURCE.as_ptr().cast::<c_char>();
         let length = KERNEL_SOURCE.len();
         // SAFETY: source points to the string for the duration of the call.
-        let program = unsafe {
-            (api.create_program_with_source)(context, 1, &source, &length, &mut err)
-        };
+        let program =
+            unsafe { (api.create_program_with_source)(context, 1, &source, &length, &mut err) };
         if err != CL_SUCCESS || program.is_null() {
             // SAFETY: queue/context were created above.
             unsafe {
@@ -460,7 +448,10 @@ impl OpenCl {
                         &mut log_size,
                     );
                 }
-                eprintln!("[framing-opencl] build log: {}", String::from_utf8_lossy(&log));
+                eprintln!(
+                    "[framing-opencl] build log: {}",
+                    String::from_utf8_lossy(&log)
+                );
             }
             // SAFETY: program/queue/context were created above.
             unsafe {
@@ -472,9 +463,7 @@ impl OpenCl {
         }
         let mut err: ClInt = 0;
         // SAFETY: program is built and kernel name is NUL-terminated.
-        let kernel = unsafe {
-            (api.create_kernel)(program, c"framing_region".as_ptr(), &mut err)
-        };
+        let kernel = unsafe { (api.create_kernel)(program, c"framing_region".as_ptr(), &mut err) };
         if err != CL_SUCCESS || kernel.is_null() {
             // SAFETY: program/queue/context were created above.
             unsafe {
@@ -500,9 +489,8 @@ impl OpenCl {
             bytes.as_ptr().cast::<c_void>().cast_mut()
         });
         // SAFETY: context is valid and host_ptr points to `size` bytes when set.
-        let buffer = unsafe {
-            (self.api.create_buffer)(self.context, flags, size, host_ptr, &mut err)
-        };
+        let buffer =
+            unsafe { (self.api.create_buffer)(self.context, flags, size, host_ptr, &mut err) };
         if err == CL_SUCCESS && !buffer.is_null() {
             Some(buffer)
         } else {
@@ -513,14 +501,21 @@ impl OpenCl {
     fn release_mem(&self, buffer: ClHandle) {
         if !buffer.is_null() {
             // SAFETY: buffer was created by this context and released once.
-            unsafe { let _ = (self.api.release_mem_object)(buffer); }
+            unsafe {
+                let _ = (self.api.release_mem_object)(buffer);
+            }
         }
     }
 
     fn set_arg<T>(&self, kernel: ClHandle, index: ClUint, value: &T) -> bool {
         // SAFETY: value points to size_of::<T>() bytes read synchronously.
         let status = unsafe {
-            (self.api.set_kernel_arg)(kernel, index, std::mem::size_of::<T>(), std::ptr::from_ref(value).cast())
+            (self.api.set_kernel_arg)(
+                kernel,
+                index,
+                std::mem::size_of::<T>(),
+                std::ptr::from_ref(value).cast(),
+            )
         };
         status == CL_SUCCESS
     }
@@ -622,10 +617,7 @@ pub(super) fn composite(job: &Job<'_>, pixels: &mut [u8], cover: &mut [u8]) -> b
     let Some(pixel_count) = out_w.checked_mul(out_h) else {
         return false;
     };
-    if pixel_count == 0
-        || pixels.len() != pixel_count * 3
-        || cover.len() != pixel_count
-    {
+    if pixel_count == 0 || pixels.len() != pixel_count * 3 || cover.len() != pixel_count {
         return false;
     }
     let mut buffers: Vec<ClHandle> = Vec::new();
@@ -643,7 +635,9 @@ pub(super) fn composite(job: &Job<'_>, pixels: &mut [u8], cover: &mut [u8]) -> b
             proxy.pixels.len(),
             Some(&proxy.pixels),
         ) else {
-            for b in buffers { oc.release_mem(b); }
+            for b in buffers {
+                oc.release_mem(b);
+            }
             return false;
         };
         buffers.push(buf);
@@ -657,7 +651,9 @@ pub(super) fn composite(job: &Job<'_>, pixels: &mut [u8], cover: &mut [u8]) -> b
             indicator.pixels.len(),
             Some(&indicator.pixels),
         ) else {
-            for b in buffers { oc.release_mem(b); }
+            for b in buffers {
+                oc.release_mem(b);
+            }
             return false;
         };
         buffers.push(buf);
@@ -666,12 +662,16 @@ pub(super) fn composite(job: &Job<'_>, pixels: &mut [u8], cover: &mut [u8]) -> b
         img_buf
     };
     let Some(out_buf) = oc.create_buffer(CL_MEM_WRITE_ONLY, pixels.len(), None) else {
-        for b in buffers { oc.release_mem(b); }
+        for b in buffers {
+            oc.release_mem(b);
+        }
         return false;
     };
     buffers.push(out_buf);
     let Some(cov_buf) = oc.create_buffer(CL_MEM_WRITE_ONLY, cover.len(), None) else {
-        for b in buffers { oc.release_mem(b); }
+        for b in buffers {
+            oc.release_mem(b);
+        }
         return false;
     };
     buffers.push(cov_buf);
@@ -690,7 +690,11 @@ pub(super) fn composite(job: &Job<'_>, pixels: &mut [u8], cover: &mut [u8]) -> b
     let bg_dst_w = i32::try_from(job.scaled_bg_w).unwrap_or(0);
     let bg_dst_h = i32::try_from(job.scaled_bg_h).unwrap_or(0);
     let (solid_r, solid_g, solid_b) = match job.solid {
-        Some(color) => (i32::from(color[0]), i32::from(color[1]), i32::from(color[2])),
+        Some(color) => (
+            i32::from(color[0]),
+            i32::from(color[1]),
+            i32::from(color[2]),
+        ),
         None => (-1, -1, -1),
     };
     let dim = i32::from(job.dim);
@@ -765,6 +769,8 @@ pub(super) fn composite(job: &Job<'_>, pixels: &mut [u8], cover: &mut [u8]) -> b
     if ok {
         ok = oc.finish();
     }
-    for b in buffers { oc.release_mem(b); }
+    for b in buffers {
+        oc.release_mem(b);
+    }
     ok
 }

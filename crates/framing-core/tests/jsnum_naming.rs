@@ -95,6 +95,7 @@ fn round_decimal_places_matches_js() {
 fn format_ext_maps_known_formats() {
     assert_eq!(format_ext(Some("jpeg")), "jpg");
     assert_eq!(format_ext(Some("webp")), "webp");
+    assert_eq!(format_ext(Some("heic")), "heic");
     assert_eq!(format_ext(Some("png")), "png");
     assert_eq!(format_ext(Some("gif")), "jpg");
     assert_eq!(format_ext(Some("")), "jpg");

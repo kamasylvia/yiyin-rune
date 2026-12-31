@@ -1,0 +1,16 @@
+[
+  {"t": 0.10, "type": "tap", "key": "header-settings-button"},
+  {"t": 0.25, "type": "tap", "key": "settings-nav-auto"},
+  {"t": 0.45, "type": "tap", "key": "auto-enabled"},
+  {"t": 0.55, "type": "tap", "key": "auto-root-input/value/input"},
+  {"t": 0.65, "type": "key", "name": "a", "cmd": true},
+  {"t": 0.75, "type": "type", "text": "/Volumes/UNITEK/Documents/Development/yiyin/.work/rust-migration/tasks/T9b/tmp/settings-save/root", "every": 0.004},
+  {"t": 1.45, "type": "tap", "key": "auto-include-input/value/input"},
+  {"t": 1.55, "type": "type", "text": "TIFF-PC/*.tif", "every": 0.015},
+  {"t": 1.90, "type": "tap", "key": "auto-include-add"},
+  {"t": 2.10, "type": "tap", "key": "auto-exclude-input/value/input"},
+  {"t": 2.20, "type": "type", "text": "TIFF-PC/skip.tif", "every": 0.015},
+  {"t": 2.60, "type": "tap", "key": "auto-exclude-add"},
+  {"t": 2.85, "type": "tap", "key": "auto-preview-button"},
+  {"t": 3.10, "type": "tap", "key": "auto-save-button"}
+]

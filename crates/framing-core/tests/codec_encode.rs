@@ -281,7 +281,10 @@ fn webp_rates_chunks_and_determinism() {
             &master,
             w,
             h,
-            WebpOptions { quality },
+            WebpOptions {
+                quality,
+                lossless: false,
+            },
             Some(&OutputMetadata::bare()),
         )
         .expect("WebP 编码失败")
@@ -394,12 +397,57 @@ fn encode_rejects_bad_arguments() {
         )
         .is_err()
     );
-    assert!(encode_webp(&pixels, 4, 2, WebpOptions { quality: 0 }, None).is_err());
-    assert!(encode_webp(&pixels, 4, 2, WebpOptions { quality: 101 }, None).is_err());
-    assert!(encode_webp(&pixels[..23], 4, 2, WebpOptions { quality: 80 }, None).is_err());
+    assert!(
+        encode_webp(
+            &pixels,
+            4,
+            2,
+            WebpOptions {
+                quality: 0,
+                lossless: false
+            },
+            None
+        )
+        .is_err()
+    );
+    assert!(
+        encode_webp(
+            &pixels,
+            4,
+            2,
+            WebpOptions {
+                quality: 101,
+                lossless: false
+            },
+            None
+        )
+        .is_err()
+    );
+    assert!(
+        encode_webp(
+            &pixels[..23],
+            4,
+            2,
+            WebpOptions {
+                quality: 80,
+                lossless: false
+            },
+            None
+        )
+        .is_err()
+    );
     let wide = vec![0u8; 16384 * 3];
     assert!(matches!(
-        encode_webp(&wide, 16384, 1, WebpOptions { quality: 80 }, None),
+        encode_webp(
+            &wide,
+            16384,
+            1,
+            WebpOptions {
+                quality: 80,
+                lossless: false
+            },
+            None
+        ),
         Err(framing_core::error::Error::Unsupported(_))
     ));
     let _ = encode_png(&pixels, 4, 2).expect("PNG 编码");

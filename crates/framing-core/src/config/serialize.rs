@@ -137,9 +137,15 @@ fn options_value(options: &Options) -> Value {
     );
     map.insert("text_margin".to_string(), number(options.text_margin));
     map.insert("quality".to_string(), number(options.quality));
+    map.insert("max_size_mb".to_string(), number(options.max_size_mb));
+    map.insert("lossless".to_string(), Value::Bool(options.lossless));
     map.insert(
         "output_format".to_string(),
         Value::String(options.output_format.clone()),
+    );
+    map.insert(
+        "output_conflict".to_string(),
+        Value::String(options.output_conflict.as_str().to_string()),
     );
     map.insert(
         "mini_top_bottom_margin".to_string(),

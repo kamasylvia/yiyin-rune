@@ -10,8 +10,8 @@ use framing_core::codec::Limits;
 use framing_core::error::Error;
 use serde_json::{Value, json};
 use yiyin_cli::task::{
-    TaskContext, TaskFailure, TaskOutcome, TaskSpec, TaskStatus, process_task, run_guarded,
-    write_file_atomic,
+    TaskContext, TaskDisposition, TaskFailure, TaskOutcome, TaskSpec, TaskStatus, process_task,
+    run_guarded, write_file_atomic,
 };
 
 use crate::data_error;
@@ -61,11 +61,20 @@ fn execute(specs: &[TaskSpec], context: &TaskContext<'_>, workers: usize) -> Vec
                     }
                     let spec = &specs[index];
                     let started = Instant::now();
-                    let outcome =
-                        run_guarded(std::panic::AssertUnwindSafe(|| process_task(spec, context)));
+                    let mut disposition = TaskDisposition::Done;
+                    let outcome = run_guarded(std::panic::AssertUnwindSafe(|| {
+                        let result = process_task(spec, context);
+                        if let Ok(done) = &result {
+                            disposition = *done;
+                        }
+                        result.map(|_| ())
+                    }));
                     let ms = elapsed_ms(started);
                     let (status, error) = match outcome {
-                        Ok(()) => (TaskStatus::Ok, None),
+                        Ok(()) => match disposition {
+                            TaskDisposition::Done => (TaskStatus::Ok, None),
+                            TaskDisposition::Skipped => (TaskStatus::Skipped, None),
+                        },
                         Err(TaskFailure::Error(message)) => (TaskStatus::Error, Some(message)),
                         Err(TaskFailure::Panic(message)) => (TaskStatus::Panic, Some(message)),
                     };
@@ -186,7 +195,7 @@ fn run_pass(args: &RunArgs, out_override: Option<&Path>) -> Result<bool, Error> 
     write_file_atomic(&job.out_dir.join("timing.json"), timing_text.as_bytes())?;
     let all_ok = outcomes
         .iter()
-        .all(|outcome| outcome.status == TaskStatus::Ok);
+        .all(|outcome| matches!(outcome.status, TaskStatus::Ok | TaskStatus::Skipped));
     if !all_ok {
         eprintln!(
             "部分输入处理失败，详见 {}",

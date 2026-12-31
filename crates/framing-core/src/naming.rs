@@ -17,6 +17,7 @@ pub fn format_ext(fmt: Option<&str>) -> &'static str {
     match fmt {
         Some("jpeg") => "jpg",
         Some("webp") => "webp",
+        Some("heic") => "heic",
         Some("png") => "png",
         _ => "jpg",
     }
@@ -54,7 +55,7 @@ fn path_parse_name(input: &str) -> &str {
 /// ```
 pub fn output_file_name(existing: &[String], file_name: &str, ext: &str) -> String {
     let name = path_parse_name(file_name);
-    let target = format!("{name}.{ext}");
+    let target = output_target_name(file_name, ext);
     if !existing.iter().any(|item| item == &target) {
         return target;
     }
@@ -81,4 +82,18 @@ pub fn output_file_name(existing: &[String], file_name: &str, ext: &str) -> Stri
     indices.sort_by(|a, b| b.partial_cmp(a).unwrap_or(Ordering::Equal));
     let max = indices.first().copied().unwrap_or(0.0);
     format!("{name}-{}.{}", number_to_string(max + 1.0), ext)
+}
+
+/// 生成不带重命名序号的目标输出文件名。
+///
+/// 与 [`output_file_name`] 一样按 Node `path.parse` 语义去掉最后一个扩展名，再拼接 `ext`。
+///
+/// ```
+/// use framing_core::naming::output_target_name;
+/// assert_eq!(output_target_name("photo.jpg", "webp"), "photo.webp");
+/// assert_eq!(output_target_name("a.b.png", "jpg"), "a.b.jpg");
+/// ```
+pub fn output_target_name(file_name: &str, ext: &str) -> String {
+    let name = path_parse_name(file_name);
+    format!("{name}.{ext}")
 }

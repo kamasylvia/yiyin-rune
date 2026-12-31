@@ -156,9 +156,9 @@ pub(crate) fn candidates(book: &FontBook, css: &CssFont, style: Style) -> Vec<Ca
                     synthetic_bold,
                 });
             }
-            let postscript = book
-                .system_fonts()
-                .postscript_in_family(family, style.bold, style.italic)?;
+            let postscript =
+                book.system_fonts()
+                    .postscript_in_family(family, style.bold, style.italic)?;
             let face = book.fallback_face(&postscript, family)?;
             let synthetic_bold = style.bold && face.weight < 600;
             Some(Candidate {

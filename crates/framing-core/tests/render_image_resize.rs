@@ -12,6 +12,7 @@ fn decoded(width: u32, height: u32, pixels: Vec<u8>) -> DecodedImage {
         width,
         height,
         pixels,
+        bit_depth: 8,
         orientation: 1,
         density: None,
         icc: None,

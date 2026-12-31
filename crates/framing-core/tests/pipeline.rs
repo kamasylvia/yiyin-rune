@@ -98,11 +98,7 @@ fn quality_u8(value: f64) -> u8 {
 }
 
 fn encode_options_for(config: &Config) -> EncodeOptions {
-    let format = if config.options.output_format == "webp" {
-        OutputFormat::Webp
-    } else {
-        OutputFormat::Jpeg
-    };
+    let format = OutputFormat::from_config(&config.options.output_format);
     let raw = config.options.quality;
     let value = if raw != 0.0 && !raw.is_nan() {
         raw
@@ -113,6 +109,8 @@ fn encode_options_for(config: &Config) -> EncodeOptions {
         format,
         quality: quality_u8(value),
         chroma: ChromaSubsampling::F420,
+        max_size_bytes: None,
+        lossless: false,
     }
 }
 

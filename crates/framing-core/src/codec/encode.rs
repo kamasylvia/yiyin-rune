@@ -29,11 +29,13 @@ pub struct JpegOptions {
     pub chroma: ChromaSubsampling,
 }
 
-/// WebP 有损编码参数。
+/// WebP 编码参数。
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub struct WebpOptions {
-    /// 质量 1 到 100（100 最高）。
+    /// 质量 1 到 100（100 最高）；`lossless` 为真时忽略。
     pub quality: u8,
+    /// 无损（VP8L，仅 8 位 RGB/RGBA；像素与输入逐字节一致）。
+    pub lossless: bool,
 }
 
 /// 把 RGB8 像素编码成 JPEG，可选写入元数据。
@@ -145,7 +147,7 @@ pub fn encode_webp(
     options: WebpOptions,
     metadata: Option<&OutputMetadata>,
 ) -> Result<Vec<u8>, Error> {
-    if !(1..=100).contains(&options.quality) {
+    if !options.lossless && !(1..=100).contains(&options.quality) {
         return Err(Error::Encode(format!(
             "WebP 质量必须在 1 到 100 之间：{}",
             options.quality
@@ -160,10 +162,10 @@ pub fn encode_webp(
     let mut out = Vec::new();
     let mut encoder = WebPEncoder::new(&mut out);
     let mut params = EncoderParams::default();
-    params.use_lossy = true;
-    // image-webp 的内部量化索引在 100 时码率骤增（2.67 MP 母版上约 0.769 字节/像素，
-    // 超过验收上限 0.63）；内部 99 档为 0.517 字节/像素且 PSNR 反而略高。对外仍接受
-    // 1 到 100，100 映射到内部 99。
+    // 无损走 VP8L（use_lossy = false）；有损时 image-webp 的内部量化索引在 100 时码率骤增
+    // （2.67 MP 母版上约 0.769 字节/像素，超过验收上限 0.63）；内部 99 档为 0.517 字节/像素
+    // 且 PSNR 反而略高。对外仍接受 1 到 100，100 映射到内部 99。
+    params.use_lossy = !options.lossless;
     params.lossy_quality = options.quality.min(99);
     encoder.set_params(params);
     if let Some(metadata) = metadata {
@@ -203,7 +205,12 @@ pub fn encode_png(pixels: &[u8], width: u32, height: u32) -> Result<Vec<u8>, Err
     Ok(out)
 }
 
-fn validate_pixels(pixels: &[u8], width: u32, height: u32, what: &str) -> Result<(), Error> {
+pub(super) fn validate_pixels(
+    pixels: &[u8],
+    width: u32,
+    height: u32,
+    what: &str,
+) -> Result<(), Error> {
     if width == 0 || height == 0 {
         return Err(Error::Encode(format!("{what} 宽高不能为零")));
     }

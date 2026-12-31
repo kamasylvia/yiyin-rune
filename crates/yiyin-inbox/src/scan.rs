@@ -47,6 +47,11 @@ pub struct ScanProgress {
     pub done: bool,
 }
 
+/// 首轮扫描进度的目录数回调间隔。
+const PROGRESS_DIRS_EVERY: usize = 256;
+/// 扫描进度的文件数回调间隔（读目录时按文件计）。
+const PROGRESS_FILES_EVERY: usize = 1024;
+
 /// 一轮扫描的结果。
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct ScanReport {
@@ -134,7 +139,7 @@ impl Scanner {
         self.scan_with_progress(root, rules, now_ms, full_refresh, &mut |_| {})
     }
 
-    /// 扫描一轮。首轮每 256 个目录回调一次进度，结束时再回调一次。
+    /// 扫描一轮。每 256 个目录或每 1024 个文件（读目录时按文件计）回调一次进度，结束时再回调一次。
     #[expect(
         clippy::fn_params_excessive_bools,
         reason = "扫描签名按任务书保留 bool 形式的 full_refresh"
@@ -158,12 +163,12 @@ impl Scanner {
             });
         }
 
-        let first_scan = !self.scanned_once;
         let mut stats = ScanStats::default();
         let mut current: HashMap<PathBuf, FileStamp> = HashMap::new();
         let mut visited: HashSet<PathBuf> = HashSet::new();
         let mut stack = vec![root.to_path_buf()];
         let mut dirs_seen = 0usize;
+        let mut next_files_report = PROGRESS_FILES_EVERY;
 
         while let Some(dir) = stack.pop() {
             if !visited.insert(dir.clone()) {
@@ -190,7 +195,21 @@ impl Scanner {
                 cached.map(|cache| cache.entries).unwrap_or_default()
             } else {
                 stats.dirs_read += 1;
-                match read_dir_entries(&dir) {
+                // 大目录的 stat 本身就慢（云盘每文件 ~1ms），读目录过程中按文件数上报进度。
+                let mut on_file = |files_in_dir: usize| {
+                    let total = stats.files_seen + files_in_dir;
+                    if total >= next_files_report {
+                        while next_files_report <= total {
+                            next_files_report += PROGRESS_FILES_EVERY;
+                        }
+                        progress(ScanProgress {
+                            dirs_seen,
+                            files_seen: total,
+                            done: false,
+                        });
+                    }
+                };
+                match read_dir_entries_with(&dir, &mut on_file) {
                     Ok(entries) => {
                         self.dirs.insert(
                             dir.clone(),
@@ -228,7 +247,11 @@ impl Scanner {
                 }
             }
 
-            if first_scan && dirs_seen.is_multiple_of(256) {
+            // 目录数跨过阈值也回调一次（少量文件 + 海量目录的结构）。
+            if dirs_seen.is_multiple_of(PROGRESS_DIRS_EVERY) {
+                while next_files_report <= stats.files_seen {
+                    next_files_report += PROGRESS_FILES_EVERY;
+                }
                 progress(ScanProgress {
                     dirs_seen,
                     files_seen: stats.files_seen,
@@ -282,9 +305,15 @@ impl Scanner {
     }
 }
 
-fn read_dir_entries(dir: &Path) -> std::io::Result<Vec<CachedEntry>> {
+/// 读一个目录的全部条目（文件逐个 stat 取 mtime/大小）；每 stat 一个文件就以「本目录累计数」
+/// 回调一次，让上层在大目录里也能上报进度。
+fn read_dir_entries_with(
+    dir: &Path,
+    on_file: &mut dyn FnMut(usize),
+) -> std::io::Result<Vec<CachedEntry>> {
     let reader = std::fs::read_dir(dir)?;
     let mut entries = Vec::new();
+    let mut files = 0usize;
     for entry in reader {
         let Ok(entry) = entry else {
             continue;
@@ -312,6 +341,8 @@ fn read_dir_entries(dir: &Path) -> std::io::Result<Vec<CachedEntry>> {
             let Ok(meta) = entry.metadata() else {
                 continue;
             };
+            files += 1;
+            on_file(files);
             entries.push(CachedEntry {
                 path,
                 is_dir: false,

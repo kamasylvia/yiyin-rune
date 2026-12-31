@@ -2,6 +2,7 @@
 
 pub mod decode;
 pub mod encode;
+pub mod heif;
 pub mod jpeg;
 pub mod limits;
 pub mod metadata;
@@ -12,5 +13,6 @@ pub use decode::{
     decode_jpeg_scaled_with_timing, decode_with_timing, probe,
 };
 pub use encode::{ChromaSubsampling, JpegOptions, WebpOptions, encode_jpeg, encode_webp};
+pub use heif::{HeicOptions, encode_heic};
 pub use limits::Limits;
 pub use metadata::OutputMetadata;

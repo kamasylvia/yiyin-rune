@@ -161,7 +161,10 @@ pub(crate) fn run_encode(
                 &image.pixels,
                 image.width,
                 image.height,
-                WebpOptions { quality },
+                WebpOptions {
+                    quality,
+                    lossless: false,
+                },
                 Some(&metadata),
             )?
         }

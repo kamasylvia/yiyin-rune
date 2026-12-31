@@ -1,0 +1,24 @@
+[package]
+name = "yiyin-app"
+version = "1.8.0"
+edition = "2024"
+publish = false
+
+# 壹印原生 GUI 是独立 Cargo workspace：不并入仓库根 workspace，自带 Cargo.lock。
+[workspace]
+
+[dependencies]
+rune = { git = "https://github.com/anomalyco/rune", rev = "ef68f8bd65015466e4592123b2da3eae6c025ef7", features = ["tooling", "native-file-dialog"] }
+rune-kit = { git = "https://github.com/anomalyco/rune", rev = "ef68f8bd65015466e4592123b2da3eae6c025ef7", default-features = false }
+framing-core = { path = "../framing-core" }
+yiyin-inbox = { path = "../yiyin-inbox" }
+yiyin-cli = { path = "../yiyin-cli" }
+serde_json = { version = "1", features = ["preserve_order"] }
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+dbg_macro = "deny"
+todo = "warn"
+allow_attributes_without_reason = "deny"
