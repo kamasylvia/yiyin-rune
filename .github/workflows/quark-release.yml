@@ -1,0 +1,106 @@
+name: Publish Release Assets to Quark Drive
+
+# GitHub Release 发布后，把该 Release 的附件同步上传到夸克网盘。
+#
+# 需要配置两个仓库 Secrets：
+# - QUARK_AUTH_TOKEN：夸克网盘 CLI 的登录授权码（`login --token`）。
+# - QUARK_PARENT_FID：夸克网盘目标目录的 FID。
+#
+# 说明：夸克 CLI 当前文档只提供 `login --token <agent_auth_code>` 的非交互登录方式，
+# 授权码可能是一次/短期凭据；失效后需要更新 Secret 再重跑。
+# 不要把授权码写进仓库或 workflow。
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 要同步的 Release tag（如 v1.8.0）
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+env:
+  RELEASE_TAG: ${{ github.event.release.tag_name || inputs.tag }}
+  QUARK_SKILL_DIR: ${{ runner.temp }}/quarkclouddrive
+
+jobs:
+  upload:
+    name: Upload release assets
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 检查 Secrets
+        env:
+          QUARK_AUTH_TOKEN: ${{ secrets.QUARK_AUTH_TOKEN }}
+          QUARK_PARENT_FID: ${{ secrets.QUARK_PARENT_FID }}
+        run: |
+          set -euo pipefail
+          if [ -z "${QUARK_AUTH_TOKEN}" ] || [ -z "${QUARK_PARENT_FID}" ]; then
+            echo "::error::缺少 QUARK_AUTH_TOKEN 或 QUARK_PARENT_FID，请在仓库 Settings → Secrets and variables → Actions 配置。"
+            exit 1
+          fi
+
+      - name: 安装 Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: 安装夸克网盘 CLI
+        run: |
+          set -euo pipefail
+          mkdir -p "${QUARK_SKILL_DIR}/scripts"
+          cp .github/quark/install.sh "${QUARK_SKILL_DIR}/scripts/install.sh"
+          bash "${QUARK_SKILL_DIR}/scripts/install.sh" | tee "${RUNNER_TEMP}/quark-install.log"
+
+      - name: 下载 Release 附件
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          mkdir -p "${RUNNER_TEMP}/assets"
+          gh release download "${RELEASE_TAG}" --dir "${RUNNER_TEMP}/assets" --pattern '*'
+          find "${RUNNER_TEMP}/assets" -maxdepth 1 -type f -exec ls -lh {} \;
+
+      - name: 登录夸克网盘
+        env:
+          QUARK_AUTH_TOKEN: ${{ secrets.QUARK_AUTH_TOKEN }}
+          SESSION_ID: ${{ github.run_id }}-${{ github.run_attempt }}
+        run: |
+          set -euo pipefail
+          node "${QUARK_SKILL_DIR}/scripts/quark-drive.cjs" login \
+            --token "${QUARK_AUTH_TOKEN}" \
+            --session-input "同步 GitHub Release ${RELEASE_TAG} 到夸克网盘" \
+            --session-id "${SESSION_ID}" \
+            | tee "${RUNNER_TEMP}/quark-login.log"
+          code=$(grep '"type":"result"' "${RUNNER_TEMP}/quark-login.log" | tail -1 | sed -n 's/.*"code":\(-\{0,1\}[0-9]\+\).*/\1/p')
+          if [ "${code}" != "0" ]; then
+            echo "::error::夸克网盘登录失败（code=${code}），请检查 QUARK_AUTH_TOKEN。"
+            exit 1
+          fi
+
+      - name: 上传到夸克网盘
+        env:
+          QUARK_PARENT_FID: ${{ secrets.QUARK_PARENT_FID }}
+          SESSION_ID: ${{ github.run_id }}-${{ github.run_attempt }}
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          files=("${RUNNER_TEMP}/assets"/*)
+          if [ "${#files[@]}" -eq 0 ]; then
+            echo "::error::Release ${RELEASE_TAG} 没有可上传的附件。"
+            exit 1
+          fi
+          node "${QUARK_SKILL_DIR}/scripts/quark-drive.cjs" upload "${files[@]}" \
+            --parent-fid "${QUARK_PARENT_FID}" \
+            --session-input "同步 GitHub Release ${RELEASE_TAG} 到夸克网盘" \
+            --session-id "${SESSION_ID}" \
+            | tee "${RUNNER_TEMP}/quark-upload.log"
+          code=$(grep '"type":"result"' "${RUNNER_TEMP}/quark-upload.log" | tail -1 | sed -n 's/.*"code":\(-\{0,1\}[0-9]\+\).*/\1/p')
+          if [ "${code}" != "0" ]; then
+            echo "::error::夸克网盘上传失败（code=${code}）。"
+            exit 1
+          fi
