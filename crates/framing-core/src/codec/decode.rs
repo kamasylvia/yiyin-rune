@@ -280,7 +280,7 @@ pub(crate) fn read_header(bytes: &[u8]) -> Result<Header, Error> {
             })
         }
         Format::Png => {
-            let (width, height, icc, exif, bit_depth) = pixels::png_header(bytes)?;
+            let (width, height, icc, exif, xmp, bit_depth) = pixels::png_header(bytes)?;
             let (orientation, density) = meta_from_exif(&exif, width, height)?;
             Ok(Header {
                 format,
@@ -291,7 +291,7 @@ pub(crate) fn read_header(bytes: &[u8]) -> Result<Header, Error> {
                 density,
                 icc,
                 exif,
-                xmp: None,
+                xmp,
                 iptc: None,
             })
         }
@@ -312,8 +312,8 @@ pub(crate) fn read_header(bytes: &[u8]) -> Result<Header, Error> {
             })
         }
         Format::Tiff => {
-            let (width, height, orientation, icc, bit_depth) = pixels::tiff_header(bytes)?;
-            // TIFF 的 EXIF 是它自己的 IFD，第一版不保留；方向已从标签 274 读出。
+            let (width, height, orientation, icc, exif, xmp, bit_depth) =
+                pixels::tiff_header(bytes)?;
             Ok(Header {
                 format,
                 width,
@@ -322,8 +322,8 @@ pub(crate) fn read_header(bytes: &[u8]) -> Result<Header, Error> {
                 orientation,
                 density: None,
                 icc,
-                exif: None,
-                xmp: None,
+                exif,
+                xmp,
                 iptc: None,
             })
         }
