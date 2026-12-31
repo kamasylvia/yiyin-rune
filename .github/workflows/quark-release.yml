@@ -33,6 +33,13 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: 检出代码（用于安装脚本）
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            .github/quark/install.sh
+          sparse-checkout-cone-mode: false
+
       - name: 检查 Secrets
         env:
           QUARK_CONFIG_JSON_B64: ${{ secrets.QUARK_CONFIG_JSON_B64 }}
@@ -59,10 +66,11 @@ jobs:
       - name: 下载 Release 附件
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
           mkdir -p "${RUNNER_TEMP}/assets"
-          gh release download "${RELEASE_TAG}" --dir "${RUNNER_TEMP}/assets" --pattern '*'
+          gh release download "${RELEASE_TAG}" --repo "${GH_REPO}" --dir "${RUNNER_TEMP}/assets" --pattern '*'
           find "${RUNNER_TEMP}/assets" -maxdepth 1 -type f -exec ls -lh {} \;
 
       - name: 恢复夸克网盘登录配置
