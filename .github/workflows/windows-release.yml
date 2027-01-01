@@ -78,7 +78,15 @@ jobs:
           }
           $root = (Get-Location).Path
           $out = Join-Path $root "dist/Yiyin-Rune-v$version-windows-x64.exe"
-          & makensis "/DVERSION=$version" "/DSTAGE=$root\dist\windows" "/DOUTFILE=$out" "/DICON=$root\assets\icons\icon.ico" "crates\yiyin-app\packaging\windows\installer.nsi"
+          $makensis = (Get-Command makensis -ErrorAction SilentlyContinue).Source
+          if (-not $makensis) {
+            $makensis = @(
+              "${env:ProgramFiles(x86)}\NSIS\makensis.exe",
+              "$env:ProgramFiles\NSIS\makensis.exe"
+            ) | Where-Object { Test-Path $_ } | Select-Object -First 1
+          }
+          if (-not $makensis) { throw "makensis not found after installing NSIS" }
+          & $makensis "/DVERSION=$version" "/DSTAGE=$root\dist\windows" "/DOUTFILE=$out" "/DICON=$root\assets\icons\icon.ico" "crates\yiyin-app\packaging\windows\installer.nsi"
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           Get-Item $out | Format-List Name, Length
 
