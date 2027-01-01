@@ -79,6 +79,11 @@ pub fn composite(
         );
     }
 
+    draw_texts(&mut canvas, texts)?;
+    finish(canvas, bg.width, bg.height)
+}
+
+fn draw_texts(canvas: &mut Pixmap, texts: &[TextOverlay<'_>]) -> Result<(), Error> {
     for text in texts {
         let image = text.image;
         if image.width == 0 || image.height == 0 {
@@ -102,11 +107,14 @@ pub fn composite(
             None,
         );
     }
+    Ok(())
+}
 
+fn finish(canvas: Pixmap, width: u32, height: u32) -> Result<RgbImage, Error> {
     let data = canvas.take();
-    let pixel_count = usize::try_from(bg.width)
+    let pixel_count = usize::try_from(width)
         .ok()
-        .and_then(|w| w.checked_mul(usize::try_from(bg.height).ok()?))
+        .and_then(|w| w.checked_mul(usize::try_from(height).ok()?))
         .ok_or_else(|| Error::invalid_data("画布像素数溢出"))?;
     let mut pixels = Vec::new();
     pixels
@@ -116,10 +124,31 @@ pub fn composite(
         pixels.extend_from_slice(&pixel[..3]);
     }
     Ok(RgbImage {
-        width: bg.width,
-        height: bg.height,
+        width,
+        height,
         pixels,
     })
+}
+
+/// 在已有的不透明 RGB 画布上继续绘制文字图层。
+pub(crate) fn composite_texts_over_base(
+    base: RgbImage,
+    texts: &[TextOverlay<'_>],
+) -> Result<RgbImage, Error> {
+    base.validate()?;
+    let mut pixels = Vec::new();
+    pixels
+        .try_reserve_exact(base.pixels.len() / 3 * 4)
+        .map_err(|_| Error::invalid_data("文字合成缓冲区分配失败"))?;
+    for pixel in base.pixels.as_chunks::<3>().0 {
+        pixels.extend_from_slice(&[pixel[0], pixel[1], pixel[2], 255]);
+    }
+    let size = IntSize::from_wh(base.width, base.height)
+        .ok_or_else(|| Error::invalid_data("文字合成画布尺寸过大"))?;
+    let mut canvas = Pixmap::from_vec(pixels, size)
+        .ok_or_else(|| Error::invalid_data("文字合成画布缓冲区构造失败"))?;
+    draw_texts(&mut canvas, texts)?;
+    finish(canvas, base.width, base.height)
 }
 
 fn draw_rgb(canvas: &mut Pixmap, image: &RgbImage, left: u32, top: u32) -> Result<(), Error> {
@@ -148,7 +177,7 @@ fn draw_rgb(canvas: &mut Pixmap, image: &RgbImage, left: u32, top: u32) -> Resul
     Ok(())
 }
 
-fn premultiply(pixels: &[u8], width: u32, height: u32) -> Result<Vec<u8>, Error> {
+pub(crate) fn premultiply(pixels: &[u8], width: u32, height: u32) -> Result<Vec<u8>, Error> {
     let expected = usize::try_from(width)
         .ok()
         .and_then(|w| w.checked_mul(usize::try_from(height).ok()?))

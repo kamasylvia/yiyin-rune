@@ -179,6 +179,7 @@ fn options_from(value: Option<&Value>, warnings: &mut Vec<ConfigWarning>) -> Opt
             map_get(map, "dim_blurred_backdrop"),
             default.dim_blurred_backdrop,
         ),
+        gpu_accel: bool_value(map_get(map, "gpu_accel"), default.gpu_accel),
         preview_show: bool_value(map_get(map, "preview_show"), default.preview_show),
         preview_pane_width_ratio: read_number(
             map,

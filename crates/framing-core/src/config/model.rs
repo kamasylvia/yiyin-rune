@@ -151,6 +151,8 @@ pub struct Options {
     pub text_bottom_offset: f64,
     /// 模糊背景是否按亮度分档叠加提亮/压暗层；关掉后背景保持原样。
     pub dim_blurred_backdrop: bool,
+    /// 是否使用 wgpu GPU 合成；默认关闭，失败时回退 CPU。
+    pub gpu_accel: bool,
     /// 是否显示预览。
     pub preview_show: bool,
     /// 预览面板宽度比例。
@@ -185,6 +187,7 @@ impl Default for Options {
             bg_blur: 100.0,
             text_bottom_offset: 0.027,
             dim_blurred_backdrop: true,
+            gpu_accel: false,
             preview_show: false,
             preview_pane_width_ratio: 0.5,
             preview_pane_height_ratio: 0.85,

@@ -502,6 +502,22 @@ fn solid_row(s: &State, k: &Kit) -> El {
     block
 }
 
+/// wgpu GPU 合成开关。
+fn gpu_accel_row(s: &State, k: &Kit) -> El {
+    let switch = Switch::new(s.gpu_accel)
+        .label("启用 GPU 加速")
+        .hide_label()
+        .on_toggle(|s: &mut State| s.toggle_gpu_accel())
+        .build(k)
+        .key("gpu-accel-switch");
+    control_row(
+        "gpu-accel-row",
+        "gpu-accel-label",
+        "GPU 加速",
+        switch,
+    )
+}
+
 /// 字体：可搜索下拉（内置 / 用户 / 全部系统族），选中即写 `options.font` 并刷新预览。
 fn font_row(s: &State, k: &Kit, layer: &mut Vec<El>) -> El {
     let combo = font_picker::build(
@@ -589,6 +605,7 @@ pub fn params_column(s: &State, k: &Kit, layer: &mut Vec<El>) -> El {
         ))
         .child(blur_row(s, k))
         .child(solid_row(s, k))
+        .child(gpu_accel_row(s, k))
         .child(font_row(s, k, layer));
     let mut column = col()
         .key("params-column")

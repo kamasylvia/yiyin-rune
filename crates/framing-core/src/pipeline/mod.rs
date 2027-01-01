@@ -495,8 +495,21 @@ pub fn render_with_decoded(
             },
         })
         .collect();
-    let composite_image = composite(&bg, input.image, main_at, Some(&mask.image), &overlays)
-        .map_err(|e| at_step("合成", e))?;
+    let composite_image = if settings.gpu_accel
+        && let Some(base) = wgpu_compositor::compose_full(
+            input.image,
+            main_at,
+            bg.width,
+            bg.height,
+            Some(&mask.image),
+            wgpu_compositor::GpuRequest::Enabled,
+        ) {
+        crate::render::composite::composite_texts_over_base(base, &overlays)
+            .map_err(|e| at_step("合成", e))?
+    } else {
+        composite(&bg, input.image, main_at, Some(&mask.image), &overlays)
+            .map_err(|e| at_step("合成", e))?
+    };
     progress(100);
 
     let geometry_texts: Vec<GeometryText> = placed_texts

@@ -121,6 +121,8 @@ pub struct State {
     pub max_size_mb: f64,
     /// 纯色背景开关（`options.solid_bg`）。
     pub solid_bg: bool,
+    /// wgpu GPU 合成开关（`options.gpu_accel`）。
+    pub gpu_accel: bool,
     /// 纯色背景颜色输入。
     pub color_edit: TextEdit,
     /// 输出格式（JPEG / WebP / HEIC）。
@@ -249,6 +251,7 @@ impl State {
                 2.0
             },
             solid_bg: options.solid_bg,
+            gpu_accel: options.gpu_accel,
             color_edit: TextEdit::new(&options.solid_color),
             format: OutputFormat::from_config(&options.output_format),
             conflict: options.output_conflict,
@@ -344,6 +347,7 @@ impl State {
         config.options.shadow_show = self.shadow_show;
         config.options.solid_bg = self.solid_bg;
         config.options.solid_color = self.color_edit.text.trim().to_string();
+        config.options.gpu_accel = self.gpu_accel;
         config.options.bg_blur = self.bg_blur;
         config.options.quality = self.quality;
         config.options.lossless = self.lossless && self.format.supports_lossless();

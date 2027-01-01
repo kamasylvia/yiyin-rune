@@ -160,6 +160,7 @@ fn options_value(options: &Options) -> Value {
         "dim_blurred_backdrop".to_string(),
         Value::Bool(options.dim_blurred_backdrop),
     );
+    map.insert("gpu_accel".to_string(), Value::Bool(options.gpu_accel));
     map.insert(
         "preview_show".to_string(),
         Value::Bool(options.preview_show),

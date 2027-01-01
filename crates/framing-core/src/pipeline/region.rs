@@ -430,7 +430,12 @@ pub fn render_region_with_backdrop(
     let img_pixels: &[u8] = &input.image.pixels;
     let scaled_mask_ref = &scaled_mask;
     let scaled_bg_ref = &scaled_bg;
-    let gpu_done = if super::wgpu_compositor::enabled() {
+    let gpu_request = if input.config.options.gpu_accel {
+        super::wgpu_compositor::GpuRequest::Enabled
+    } else {
+        super::wgpu_compositor::GpuRequest::Disabled
+    };
+    let gpu_done = if super::wgpu_compositor::enabled(gpu_request) {
         let job = super::wgpu_compositor::Job {
             image: input.image,
             img_left,
@@ -456,7 +461,7 @@ pub fn render_region_with_backdrop(
             out_w,
             out_h,
         };
-        super::wgpu_compositor::composite(&job, &mut pixels, &mut cover)
+        super::wgpu_compositor::composite(&job, &mut pixels, &mut cover, gpu_request)
     } else {
         false
     };

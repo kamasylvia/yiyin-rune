@@ -1,8 +1,8 @@
 //! Optional wgpu main-plane compositor.
 //!
-//! The CPU path stays the reference. This module only replaces the per-pixel
-//! main loop when `FRAMING_FFI_WGPU=1` and a usable wgpu adapter exists;
-//! any failure falls back to the CPU loop.
+//! The CPU path stays the reference. The runtime switch is `options.gpu_accel`
+//! for the desktop app; `FRAMING_FFI_WGPU=1` remains an override for FFI/tests.
+//! Any missing adapter or GPU failure falls back to the CPU implementation.
 
 use std::sync::OnceLock;
 use std::sync::mpsc::channel;
@@ -10,11 +10,20 @@ use std::time::Duration;
 
 use bytemuck::{Pod, Zeroable};
 
-use crate::geom::MaskGeometry;
-use crate::render::image::{GrayImage, RgbImage};
+use crate::geom::{MaskGeometry, Position};
+use crate::render::composite::premultiply;
+use crate::render::image::{GrayImage, RgbImage, RgbaImage};
+use crate::render::resize::resize_rgba;
 
 const WORKGROUP: u32 = 8;
 const SHADER: &str = include_str!("wgpu_compositor.wgsl");
+const FULL_SHADER: &str = include_str!("wgpu_full_compositor.wgsl");
+
+#[derive(Clone, Copy, PartialEq, Eq)]
+pub(super) enum GpuRequest {
+    Disabled,
+    Enabled,
+}
 
 #[derive(Clone, Copy, Pod, Zeroable)]
 #[repr(C)]
@@ -55,12 +64,26 @@ struct Params {
     out_h: u32,
 }
 
+#[derive(Clone, Copy, Pod, Zeroable)]
+#[repr(C)]
+struct FullParams {
+    out_w: u32,
+    out_h: u32,
+    img_w: u32,
+    img_h: u32,
+    main_left: i32,
+    main_top: i32,
+    has_mask: u32,
+}
+
 struct Wgpu {
     _instance: wgpu::Instance,
     device: wgpu::Device,
     queue: wgpu::Queue,
     pipeline: wgpu::ComputePipeline,
     layout: wgpu::BindGroupLayout,
+    full_pipeline: wgpu::ComputePipeline,
+    full_layout: wgpu::BindGroupLayout,
 }
 
 impl Wgpu {
@@ -96,12 +119,27 @@ impl Wgpu {
             cache: None,
         });
         let layout = pipeline.get_bind_group_layout(0);
+        let full_shader = device.create_shader_module(wgpu::ShaderModuleDescriptor {
+            label: Some("framing-wgpu-full"),
+            source: wgpu::ShaderSource::Wgsl(FULL_SHADER.into()),
+        });
+        let full_pipeline = device.create_compute_pipeline(&wgpu::ComputePipelineDescriptor {
+            label: Some("framing-wgpu-full"),
+            layout: None,
+            module: &full_shader,
+            entry_point: Some("main_full"),
+            compilation_options: Default::default(),
+            cache: None,
+        });
+        let full_layout = full_pipeline.get_bind_group_layout(0);
         Some(Self {
             _instance: instance,
             device,
             queue,
             pipeline,
             layout,
+            full_pipeline,
+            full_layout,
         })
     }
 }
@@ -111,7 +149,10 @@ fn instance() -> Option<&'static Wgpu> {
     INSTANCE.get_or_init(Wgpu::new).as_ref()
 }
 
-pub(super) fn enabled() -> bool {
+pub(super) fn enabled(request: GpuRequest) -> bool {
+    if request == GpuRequest::Enabled {
+        return true;
+    }
     match std::env::var("FRAMING_FFI_WGPU") {
         Ok(value) => matches!(value.as_str(), "1" | "true" | "on" | "yes"),
         Err(_) => false,
@@ -119,7 +160,7 @@ pub(super) fn enabled() -> bool {
 }
 
 pub(super) fn warmup() -> bool {
-    enabled() && instance().is_some()
+    enabled(GpuRequest::Disabled) && instance().is_some()
 }
 
 pub(super) struct Job<'a> {
@@ -165,6 +206,24 @@ fn pack_rgb(bytes: &[u8]) -> Option<Vec<u32>> {
 
 fn pack_gray(bytes: &[u8]) -> Vec<u32> {
     bytes.iter().map(|&value| u32::from(value)).collect()
+}
+
+fn pack_rgba(bytes: &[u8]) -> Option<Vec<u32>> {
+    if !bytes.len().is_multiple_of(4) {
+        return None;
+    }
+    let (chunks, _) = bytes.as_chunks::<4>();
+    Some(
+        chunks
+            .iter()
+            .map(|pixel| {
+                u32::from(pixel[0])
+                    | (u32::from(pixel[1]) << 8)
+                    | (u32::from(pixel[2]) << 16)
+                    | (u32::from(pixel[3]) << 24)
+            })
+            .collect(),
+    )
 }
 
 fn pixel_count(width: u32, height: u32) -> Option<usize> {
@@ -264,8 +323,13 @@ fn params_for(job: &Job<'_>) -> Option<Params> {
     })
 }
 
-pub(super) fn composite(job: &Job<'_>, pixels: &mut [u8], cover: &mut [u8]) -> bool {
-    if !enabled() {
+pub(super) fn composite(
+    job: &Job<'_>,
+    pixels: &mut [u8],
+    cover: &mut [u8],
+    request: GpuRequest,
+) -> bool {
+    if !enabled(request) {
         return false;
     }
     let Some(wgpu) = instance() else {
@@ -450,6 +514,174 @@ fn composite_with(wgpu: &Wgpu, job: &Job<'_>, pixels: &mut [u8], cover: &mut [u8
         cover[index] = ((word >> 24) & 255) as u8;
     }
     true
+}
+
+pub(super) fn compose_full(
+    main: &RgbImage,
+    main_at: Position,
+    canvas_width: u32,
+    canvas_height: u32,
+    mask: Option<&RgbaImage>,
+    request: GpuRequest,
+) -> Option<RgbImage> {
+    if !enabled(request) {
+        return None;
+    }
+    let wgpu = instance()?;
+    let result = compose_full_with(wgpu, main, main_at, canvas_width, canvas_height, mask);
+    if std::env::var_os("FRAMING_DEBUG_WGPU").is_some() {
+        eprintln!("[framing-wgpu] full compose: {}", result.is_some());
+    }
+    result
+}
+
+fn compose_full_with(
+    wgpu: &Wgpu,
+    main: &RgbImage,
+    main_at: Position,
+    canvas_width: u32,
+    canvas_height: u32,
+    mask: Option<&RgbaImage>,
+) -> Option<RgbImage> {
+    main.validate().ok()?;
+    let out_pixels = pixel_count(canvas_width, canvas_height)?;
+    if out_pixels == 0 {
+        return None;
+    }
+    let main_pixels = pixel_count(main.width, main.height)?;
+    let main_words = pack_rgb(&main.pixels)?;
+    if main_words.len() != main_pixels {
+        return None;
+    }
+    let mask_words = match mask {
+        Some(mask) => {
+            let resized;
+            let view = if mask.width != canvas_width || mask.height != canvas_height {
+                resized = resize_rgba(mask, canvas_width, canvas_height).ok()?;
+                &resized
+            } else {
+                mask
+            };
+            let premultiplied = premultiply(&view.pixels, canvas_width, canvas_height).ok()?;
+            Some(pack_rgba(&premultiplied)?)
+        }
+        None => None,
+    };
+    let limits = wgpu.device.limits();
+    let max_words =
+        usize::try_from(limits.max_storage_buffer_binding_size / 4).unwrap_or(usize::MAX);
+    if main_words.len() > max_words || out_pixels > max_words {
+        return None;
+    }
+    if mask_words
+        .as_ref()
+        .is_some_and(|words| words.len() > max_words)
+    {
+        return None;
+    }
+    let groups_x = canvas_width.div_ceil(WORKGROUP);
+    let groups_y = canvas_height.div_ceil(WORKGROUP);
+    if groups_x > limits.max_compute_workgroups_per_dimension
+        || groups_y > limits.max_compute_workgroups_per_dimension
+    {
+        return None;
+    }
+    let main_buf = make_buffer(
+        wgpu,
+        "framing-wgpu-full-main",
+        &main_words,
+        wgpu::BufferUsages::STORAGE,
+    )?;
+    let mask_buf = match mask_words.as_ref() {
+        Some(words) => make_buffer(
+            wgpu,
+            "framing-wgpu-full-mask",
+            words,
+            wgpu::BufferUsages::STORAGE,
+        )?,
+        None => wgpu.device.create_buffer(&wgpu::BufferDescriptor {
+            label: Some("framing-wgpu-full-dummy"),
+            size: 4,
+            usage: wgpu::BufferUsages::STORAGE,
+            mapped_at_creation: false,
+        }),
+    };
+    let out_size = u64::try_from(out_pixels).ok()?.checked_mul(4)?;
+    let out_buf = wgpu.device.create_buffer(&wgpu::BufferDescriptor {
+        label: Some("framing-wgpu-full-out"),
+        size: out_size,
+        usage: wgpu::BufferUsages::STORAGE | wgpu::BufferUsages::COPY_SRC,
+        mapped_at_creation: false,
+    });
+    let params = FullParams {
+        out_w: canvas_width,
+        out_h: canvas_height,
+        img_w: main.width,
+        img_h: main.height,
+        main_left: i32::try_from(main_at.left).ok()?,
+        main_top: i32::try_from(main_at.top).ok()?,
+        has_mask: u32::from(mask_words.is_some()),
+    };
+    let params_bytes = bytemuck::bytes_of(&params);
+    let params_buf = wgpu.device.create_buffer(&wgpu::BufferDescriptor {
+        label: Some("framing-wgpu-full-params"),
+        size: u64::try_from(params_bytes.len()).ok()?,
+        usage: wgpu::BufferUsages::STORAGE | wgpu::BufferUsages::COPY_DST,
+        mapped_at_creation: false,
+    });
+    wgpu.queue.write_buffer(&params_buf, 0, params_bytes);
+    let bind_group = wgpu.device.create_bind_group(&wgpu::BindGroupDescriptor {
+        label: Some("framing-wgpu-full"),
+        layout: &wgpu.full_layout,
+        entries: &[
+            wgpu::BindGroupEntry {
+                binding: 0,
+                resource: main_buf.as_entire_binding(),
+            },
+            wgpu::BindGroupEntry {
+                binding: 1,
+                resource: mask_buf.as_entire_binding(),
+            },
+            wgpu::BindGroupEntry {
+                binding: 2,
+                resource: out_buf.as_entire_binding(),
+            },
+            wgpu::BindGroupEntry {
+                binding: 3,
+                resource: params_buf.as_entire_binding(),
+            },
+        ],
+    });
+    let mut encoder = wgpu
+        .device
+        .create_command_encoder(&wgpu::CommandEncoderDescriptor {
+            label: Some("framing-wgpu-full"),
+        });
+    {
+        let mut pass = encoder.begin_compute_pass(&wgpu::ComputePassDescriptor {
+            label: Some("framing-wgpu-full"),
+            timestamp_writes: None,
+        });
+        pass.set_pipeline(&wgpu.full_pipeline);
+        pass.set_bind_group(0, &bind_group, &[]);
+        pass.dispatch_workgroups(groups_x, groups_y, 1);
+    }
+    let _ = wgpu.queue.submit(Some(encoder.finish()));
+    let words = read_words(wgpu, &out_buf)?;
+    if words.len() < out_pixels {
+        return None;
+    }
+    let mut pixels = vec![0u8; out_pixels.checked_mul(3)?];
+    for (index, word) in words.iter().take(out_pixels).enumerate() {
+        pixels[index * 3] = (word & 255) as u8;
+        pixels[index * 3 + 1] = ((word >> 8) & 255) as u8;
+        pixels[index * 3 + 2] = ((word >> 16) & 255) as u8;
+    }
+    Some(RgbImage {
+        width: canvas_width,
+        height: canvas_height,
+        pixels,
+    })
 }
 
 #[cfg(test)]

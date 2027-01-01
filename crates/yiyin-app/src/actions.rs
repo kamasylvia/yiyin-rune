@@ -106,6 +106,7 @@ impl State {
         config.options.shadow_show = self.shadow_show;
         config.options.solid_bg = self.solid_bg;
         config.options.solid_color = self.color_edit.text.trim().to_string();
+        config.options.gpu_accel = self.gpu_accel;
         config.options.bg_blur = self.bg_blur;
         config.options.quality = self.quality;
         config.options.lossless = self.lossless && self.format.supports_lossless();
@@ -342,6 +343,12 @@ impl State {
     /// 纯色背景开关。
     pub fn toggle_solid_bg(&mut self) {
         self.solid_bg = !self.solid_bg;
+        self.home_changed();
+    }
+
+    /// wgpu GPU 合成开关。
+    pub fn toggle_gpu_accel(&mut self) {
+        self.gpu_accel = !self.gpu_accel;
         self.home_changed();
     }
 

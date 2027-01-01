@@ -40,6 +40,7 @@ fn default_config_matches_legacy_shape() {
     assert_eq!(config.options.bg_blur, 100.0);
     assert_eq!(config.options.preview_pane_width_ratio, 0.5);
     assert_eq!(config.options.preview_pane_height_ratio, 0.85);
+    assert!(!config.options.gpu_accel);
     assert_eq!(config.temp_fields.len(), 15);
     assert_eq!(config.temp_fields[0].key, "PersonalSign");
     assert_eq!(config.temp_fields[0].name, "个性签名");
