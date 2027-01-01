@@ -2,6 +2,16 @@
 
 壹印是一个本地离线运行的图片印框工具：为照片添加相机参数、文字模板、圆角、阴影与背景效果。所有图片只在本机处理，不上传网络，也没有水印。
 
+本项目是上游 [ggchivalrous/yiyin](https://github.com/ggchivalrous/yiyin) 的 Rust/Rune 重制版。
+
+## 与上游的区别
+
+- **技术栈**：从 Electron/Node 前端重写为纯 Rust；桌面界面使用 Rune（`crates/yiyin-app`），不再包含 Electron/Node/Web 前端代码。
+- **代码结构**：核心能力拆分为可复用 crate：`framing-core`（渲染/排版/编解码）、`yiyin-cli`（命令行）、`yiyin-inbox`（自动导入与台账）、`framing-ffi`（C ABI）。
+- **资源与打包**：内置字体/品牌 Logo/图标统一放在 `assets/`；运行时通过资源根目录（默认仓库根目录或 `YIYIN_RESOURCES`）查找 `assets/fonts` 与 `assets/logos`。
+- **GPU 加速（可选）**：新增基于 wgpu 的合成后端（Metal/DX12/Vulkan），默认关闭，失败自动回退 CPU；可在设置 → 高级中开启（`options.gpu_accel`）。
+- **发布**：当前仓库按 Rust/Rune 产物发布（macOS `.dmg`、Windows `.exe`）。
+
 ## 项目结构
 
 本仓库为纯 Rust 项目，旧 Electron/Node 前端代码已移除。
