@@ -186,7 +186,7 @@ pub extern "C" fn framing_ffi_last_error() -> *const c_char {
 #[unsafe(no_mangle)]
 pub extern "C" fn framing_ffi_warmup() -> c_int {
     clear_error();
-    let _ = framing_core::pipeline::warmup_opencl();
+    let _ = framing_core::pipeline::warmup_wgpu();
     match font_book() {
         Ok(_) => 0,
         Err(message) => {

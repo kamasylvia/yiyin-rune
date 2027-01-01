@@ -7,9 +7,8 @@
 //! 本模块是纯函数：不读文件、不起线程，图标内容通过调用方的 `read_logo` 回调取得。
 
 mod geometry;
-#[allow(unsafe_code, reason = "OpenCL C API calls use raw dlopen symbols")]
-mod opencl;
 mod region;
+mod wgpu_compositor;
 
 pub use geometry::{Geometry, GeometryComposite, GeometryInput, GeometryMask, GeometryText};
 pub use region::{
@@ -17,9 +16,9 @@ pub use region::{
     render_region_with_backdrop,
 };
 
-/// 预热可选的 OpenCL 后端；未启用或设备不可用返回 `false`。
-pub fn warmup_opencl() -> bool {
-    opencl::warmup()
+/// 预热可选的 wgpu 后端；未启用或设备不可用返回 `false`。
+pub fn warmup_wgpu() -> bool {
+    wgpu_compositor::warmup()
 }
 
 use crate::codec::{

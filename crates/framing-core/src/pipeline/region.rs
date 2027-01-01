@@ -430,8 +430,8 @@ pub fn render_region_with_backdrop(
     let img_pixels: &[u8] = &input.image.pixels;
     let scaled_mask_ref = &scaled_mask;
     let scaled_bg_ref = &scaled_bg;
-    let gpu_done = if super::opencl::enabled() {
-        let job = super::opencl::Job {
+    let gpu_done = if super::wgpu_compositor::enabled() {
+        let job = super::wgpu_compositor::Job {
             image: input.image,
             img_left,
             img_top,
@@ -456,7 +456,7 @@ pub fn render_region_with_backdrop(
             out_w,
             out_h,
         };
-        super::opencl::composite(&job, &mut pixels, &mut cover)
+        super::wgpu_compositor::composite(&job, &mut pixels, &mut cover)
     } else {
         false
     };

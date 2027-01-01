@@ -26,6 +26,14 @@ cargo build --release --manifest-path crates/yiyin-app/Cargo.toml
 
 桌面应用运行时需要资源根目录下存在 `assets/fonts` 与 `assets/logos`；在仓库根目录启动即可，也可用 `YIYIN_RESOURCES` 指定资源根目录。
 
+## GPU 加速（可选）
+
+`framing-ffi` 的分块 region 合成提供一个可选的 wgpu 后端（Metal / DX12 / Vulkan）。它默认关闭，CPU 路径始终是参考实现与回退路径。
+
+- 设置 `FRAMING_FFI_WGPU=1` 启用；设备不可用、初始化失败或任一步失败时自动回退 CPU。
+- 设置 `FRAMING_DEBUG_WGPU=1` 时会在 stderr 输出每次 wgpu 合成是否成功。
+- 当前不覆盖桌面应用的整图渲染路径，也不改变文字栅格化与编码流程。
+
 ## 使用方法
 
 1. 在首页右侧点击「添加图片」，或把图片、文件夹直接拖进右侧区域。支持 JPEG、PNG、WebP、TIFF 输入；HEIC 仅支持输出，不支持输入。
