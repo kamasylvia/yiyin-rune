@@ -1,6 +1,7 @@
-//! 设置页：左侧子导航（模板设置 / 参数设置）+ 右侧滚动内容 + 模态对话框。
+//! 设置页：左侧子导航（模板设置 / 参数设置 / 高级）+ 右侧滚动内容 + 模态对话框。
 
 pub mod auto;
+mod advanced;
 mod dialog_select;
 mod field_dialog;
 mod field_image;
@@ -72,6 +73,13 @@ fn nav(s: &State, k: &Kit) -> El {
             "参数设置",
             "settings-nav-fields",
         ));
+    nav = nav.child(nav_item(
+        s,
+        k,
+        SettingsTab::Advanced,
+        "高级",
+        "settings-nav-advanced",
+    ));
     if FONT_SETTINGS_ENABLED {
         nav = nav.child(nav_item(
             s,
@@ -114,7 +122,7 @@ fn top_bar(s: &State, k: &Kit) -> El {
                         .color(theme::text()),
                 )
                 .child(
-                    text("管理模板与参数；修改会保存到本机配置。")
+                    text("管理模板、参数与高级选项；修改会保存到本机配置。")
                         .key("settings-desc")
                         .font(theme::font(theme::AUX, 400.0))
                         .color(theme::text_2())
@@ -153,6 +161,7 @@ fn active_page(s: &State, k: &Kit, layer: &mut Vec<El>) -> El {
         SettingsTab::Fields => fields::fields_page(s, k),
         SettingsTab::Fonts if !FONT_SETTINGS_ENABLED => templates::templates_page(s, k),
         SettingsTab::Fonts => fonts::fonts_page(s, k, layer),
+        SettingsTab::Advanced => advanced::advanced_page(s, k),
         SettingsTab::Auto if !AUTO_IMPORT_ENABLED => templates::templates_page(s, k),
         SettingsTab::Auto => col()
             .key("settings-auto-page")

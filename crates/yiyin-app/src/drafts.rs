@@ -20,6 +20,8 @@ pub enum SettingsTab {
     Fields,
     /// 字体。
     Fonts,
+    /// 高级。
+    Advanced,
     /// 自动导入。
     Auto,
 }

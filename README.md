@@ -30,7 +30,7 @@ cargo build --release --manifest-path crates/yiyin-app/Cargo.toml
 
 桌面应用和 `framing-ffi` 的合成路径提供一个可选的 wgpu 后端（Metal / DX12 / Vulkan）。它默认关闭，CPU 路径始终是参考实现与回退路径。
 
-- 桌面应用：在首页「画面」中打开「GPU 加速」开关（保存为 `options.gpu_accel`），下次导出/预览生效。
+- 桌面应用：打开「设置」→「高级」，启用「GPU 加速」开关（保存为 `options.gpu_accel`），下次导出/预览生效。
 - `framing-ffi`：设置 `FRAMING_FFI_WGPU=1` 启用；设备不可用、初始化失败或任一步失败时自动回退 CPU。
 - 设置 `FRAMING_DEBUG_WGPU=1` 时会在 stderr 输出每次 wgpu 合成是否成功。
 - GPU 目前只接管主图/背景/遮罩合成；背景模糊、文字栅格化与编码仍在 CPU 完成。
