@@ -9,7 +9,7 @@
 - 产物命名：`Yiyin-Rune-v<version>-macos-arm64.dmg`、`Yiyin-Rune-v<version>-windows-x64.exe`。
 - 平台规则：macOS 只发布 `.dmg`；Windows 只发布 `.exe`（不发 msi/zip 除非明确要求）。
 - 打包资源：字体在 `assets/fonts/`、品牌 Logo 在 `assets/logos/`、应用图标在 `assets/icons/`；应用打包后需放在资源根的 `assets/fonts/`、`assets/logos/` 下。
-- 发布渠道：同一版本同时发布到 GitHub Release（`kamasylvia/yiyin-rune`）和夸克网盘。夸克上传只走本机 `quarkclouddrive` CLI（禁止 GitHub Actions）；上传前确认目标为本仓专用目录 FID（`{{SECRET_u1ccfml6}}`，`GitHub Release/yiyin-rune`），不要用根目录/他仓目录。
+- 发布渠道：同一版本同时发布到 GitHub Release（`kamasylvia/yiyin-rune`）和夸克网盘。夸克上传只走本机 `quarkclouddrive` CLI（禁止 GitHub Actions）；上传前确认目标为本仓专用目录 FID（`~1O2zy2ZhLQIwfyK3lSRGARo0r3zuV9aX3QVeGIYRlYLBVbRBnSZQsIH15SjB8Cx0XblbrReRoKkih9_NVOQ2DqI|LlRTNBa2ToQ`，`GitHub Release/yiyin-rune`），不要用根目录/他仓目录。
 - 发布后：`gh release view` 核对资产；`quarkclouddrive browse --parent-fid <FID>` 核对文件名/大小；回写 issue/ledger。
 
 ## 代码/验证
