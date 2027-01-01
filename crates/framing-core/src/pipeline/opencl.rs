@@ -4,7 +4,9 @@
 //! main loop when `FRAMING_FFI_OPENCL=1` and a usable OpenCL device exists;
 //! any failure falls back to the CPU loop.
 
-use std::ffi::{CString, c_char, c_int, c_void};
+#[cfg(target_os = "macos")]
+use std::ffi::{CString, c_int};
+use std::ffi::{c_char, c_void};
 use std::sync::OnceLock;
 
 use crate::geom::MaskGeometry;
@@ -269,6 +271,7 @@ __kernel void framing_region(
 }
 "#;
 
+#[cfg(target_os = "macos")]
 unsafe fn get_symbol(lib: ClHandle, name: &str) -> *mut c_void {
     let Ok(cname) = CString::new(name) else {
         return std::ptr::null_mut();
@@ -277,6 +280,7 @@ unsafe fn get_symbol(lib: ClHandle, name: &str) -> *mut c_void {
     unsafe { dlsym(lib, cname.as_ptr()) }
 }
 
+#[cfg(target_os = "macos")]
 unsafe fn sym<T: Copy>(lib: ClHandle, name: &str) -> Option<T> {
     // SAFETY: get_symbol only reads the valid library handle.
     let pointer = unsafe { get_symbol(lib, name) };
