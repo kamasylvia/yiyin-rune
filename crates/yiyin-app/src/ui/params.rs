@@ -510,12 +510,13 @@ fn gpu_accel_row(s: &State, k: &Kit) -> El {
         .on_toggle(|s: &mut State| s.toggle_gpu_accel())
         .build(k)
         .key("gpu-accel-switch");
-    control_row(
-        "gpu-accel-row",
-        "gpu-accel-label",
-        "GPU 加速",
-        switch,
-    )
+    row()
+        .key("gpu-accel-row")
+        .w_full()
+        .gap(6.0)
+        .center_y()
+        .child(label_el("gpu-accel-label", "GPU 加速"))
+        .child(switch)
 }
 
 /// 字体：可搜索下拉（内置 / 用户 / 全部系统族），选中即写 `options.font` 并刷新预览。
