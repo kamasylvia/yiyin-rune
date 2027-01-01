@@ -7,7 +7,7 @@ use framing_core::font::{FontBook, FontData, SystemFonts, parse_font};
 use framing_core::text::measure::measure;
 
 fn font_dir() -> PathBuf {
-    PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font")
+    PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../assets/fonts")
 }
 
 #[expect(

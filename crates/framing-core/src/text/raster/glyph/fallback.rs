@@ -70,7 +70,7 @@ mod tests {
 
     #[test]
     fn fallback_masks_cover_plain_bold_skew_and_empty() {
-        let dir = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font");
+        let dir = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../assets/fonts");
         let book = FontBook::load(&dir, &crate::font::SystemFonts::empty());
         let face = fredericka(&book);
         let parsed = face.parsed().expect("可解析");

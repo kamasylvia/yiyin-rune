@@ -1,4 +1,4 @@
-//! 宿主素材读取：内置 Logo（`web/public/logo`）与自定义字段 static 素材。
+//! 宿主素材读取：内置 Logo（`assets/logos`）与自定义字段 static 素材。
 //!
 //! 对应渲染管线的 `read_logo` 回调：SVG 为文本；缺失或不可读返回 `None`。
 
@@ -7,7 +7,7 @@ use std::path::PathBuf;
 /// 图标/静态素材目录。
 #[derive(Debug, Clone)]
 pub struct AssetPaths {
-    /// 内置 Logo 目录（资源根 `web/public/logo`）。
+    /// 内置 Logo 目录（资源根 `assets/logos`）。
     pub logos_dir: PathBuf,
     /// 自定义字段素材目录（`<config_dir>/static`）。
     pub static_dir: PathBuf,

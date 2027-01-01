@@ -441,7 +441,7 @@ mod tests {
         use crate::font::{FontBook, FontSource, SystemFonts};
         use crate::text::raster::glyph::GlyphFont;
 
-        let font_dir = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font");
+        let font_dir = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../assets/fonts");
         let book = FontBook::load(&font_dir, &crate::font::SystemFonts::empty());
         let face = book
             .select_face("FrederickatheGreat", WeightRequest::Regular)

@@ -11,8 +11,7 @@ use framing_core::text::segment::{SlotItem, SlotValue, TextItem};
 
 fn book() -> &'static FontBook {
     static BOOK: LazyLock<FontBook> = LazyLock::new(|| {
-        let dir =
-            std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font");
+        let dir = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../assets/fonts");
         FontBook::load(&dir, &SystemFonts::scan())
     });
     &BOOK

@@ -20,7 +20,7 @@ fn repo_root() -> PathBuf {
 }
 
 fn font_book() -> FontBook {
-    FontBook::load(&repo_root().join("web/assets/font"), &SystemFonts::scan())
+    FontBook::load(&repo_root().join("assets/fonts"), &SystemFonts::scan())
 }
 
 fn default_config() -> Config {
@@ -94,7 +94,7 @@ fn determinism_and_encoding_modes() {
     let image = RgbImage::from_decoded(&decoded).expect("转图失败");
     let config = default_config();
     let book = font_book();
-    let logo_dir = repo_root().join("web/public/logo");
+    let logo_dir = repo_root().join("assets/logos");
     let read_logo = read_logo_closure(&logo_dir);
     let exif = exif_of(&bytes);
     let input = RenderInput {
@@ -181,7 +181,7 @@ fn abs_diff_stats(full: &RgbImage, preview: &RgbImage) -> (f64, u8) {
 
 #[test]
 fn preview_scale_matches_downsampled_full() {
-    let logo_dir = repo_root().join("web/public/logo");
+    let logo_dir = repo_root().join("assets/logos");
     let book = font_book();
     let read_logo = read_logo_closure(&logo_dir);
     let fixtures = [

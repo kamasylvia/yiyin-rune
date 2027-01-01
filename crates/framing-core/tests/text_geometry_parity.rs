@@ -361,8 +361,8 @@ fn text_geometry_parity() {
         println!("跳过：无黄金语料");
         return;
     }
-    let font_dir = repo_root().join("web/assets/font");
-    let logo_dir = repo_root().join("web/public/logo");
+    let font_dir = repo_root().join("assets/fonts");
+    let logo_dir = repo_root().join("assets/logos");
     let book = FontBook::load(&font_dir, &SystemFonts::scan());
     let logo_path = logo_dir.to_string_lossy().into_owned();
     let logo_exists = |url: &str| {

@@ -3,7 +3,7 @@ use std::path::Path;
 use super::*;
 
 fn font_dir() -> std::path::PathBuf {
-    std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font")
+    std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../assets/fonts")
 }
 
 fn book() -> FontBook {

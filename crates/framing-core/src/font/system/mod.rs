@@ -519,7 +519,7 @@ mod tests {
     fn system_from_specs(specs: &[FaceSpec<'_>]) -> SystemFonts {
         let bytes: &'static [u8] = include_bytes!(concat!(
             env!("CARGO_MANIFEST_DIR"),
-            "/../../web/assets/font/千图小兔体.ttf"
+            "/../../assets/fonts/千图小兔体.ttf"
         ));
         let source = fontdb::Source::Binary(Arc::new(bytes.to_vec()));
         let mut db = fontdb::Database::new();
@@ -587,7 +587,7 @@ mod tests {
 
     #[test]
     fn load_dir_finds_builtin_faces_and_in_family() {
-        let dir = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font");
+        let dir = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../assets/fonts");
         let mut system = SystemFonts::empty();
         assert!(system.is_empty());
         system.load_dir(&dir);
@@ -693,7 +693,7 @@ mod tests {
     #[test]
     #[expect(clippy::panic, reason = "测试故意 panic 以毒化本测试独立实例的互斥锁")]
     fn poisoned_lock_degrades_defensive_paths() {
-        let dir = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font");
+        let dir = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../assets/fonts");
         let mut system = SystemFonts::empty();
         system.load_dir(&dir);
         let id = system

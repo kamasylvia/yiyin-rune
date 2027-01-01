@@ -4,6 +4,8 @@ on:
   push:
     paths:
       - "crates/**"
+      - "assets/**"
+      - "fuzz/**"
       - "Cargo.*"
       - "rust-toolchain.toml"
       - "deny.toml"
@@ -11,6 +13,8 @@ on:
   pull_request:
     paths:
       - "crates/**"
+      - "assets/**"
+      - "fuzz/**"
       - "Cargo.*"
       - "rust-toolchain.toml"
       - "deny.toml"
@@ -41,3 +45,18 @@ jobs:
       - run: cargo nextest run --all-targets
       - run: cargo test --doc
       - run: cargo deny check
+
+  fuzz-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: nightly
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo install cargo-fuzz
+      - run: |
+          for target in probe decode decode_scaled exif roundtrip; do
+            cargo fuzz run "$target" -j 2 -- -max_total_time=180 -rss_limit_mb=4096
+          done
+        working-directory: fuzz

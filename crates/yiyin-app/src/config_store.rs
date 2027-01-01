@@ -13,7 +13,7 @@ pub use crate::config_files::{
 /// 启动时解析好的路径与配置。
 #[derive(Debug)]
 pub struct Startup {
-    /// 内置字体资源目录（`web/assets/font`，加载 4 个内置字体族）。
+    /// 内置字体资源目录（`assets/fonts`，加载 4 个内置字体族）。
     pub fonts_dir: PathBuf,
     /// 用户字体目录（`<config_dir>/font`）。
     pub font_dir: PathBuf,
@@ -34,7 +34,7 @@ pub struct Startup {
 }
 
 fn valid_resources(root: &Path) -> bool {
-    root.join("web/assets/font").is_dir() && root.join("web/public/logo").is_dir()
+    root.join("assets/fonts").is_dir() && root.join("assets/logos").is_dir()
 }
 
 /// 按约定顺序解析资源根：`YIYIN_RESOURCES` → 当前目录 → 当前目录上两级 → 可执行文件逐级向上。
@@ -47,7 +47,7 @@ pub fn resolve_resources() -> Result<PathBuf, String> {
             return Ok(root);
         }
         return Err(format!(
-            "YIYIN_RESOURCES 指向的目录缺少 web/assets/font 或 web/public/logo：{}",
+            "YIYIN_RESOURCES 指向的目录缺少 assets/fonts 或 assets/logos：{}",
             root.display()
         ));
     }
@@ -72,7 +72,7 @@ pub fn resolve_resources() -> Result<PathBuf, String> {
         tried.push(format!("{} 的各级父目录", exe.display()));
     }
     Err(format!(
-        "找不到壹印资源根（需要 web/assets/font 与 web/public/logo）。已尝试：{}；可用 YIYIN_RESOURCES 指定。",
+        "找不到壹印资源根（需要 assets/fonts 与 assets/logos）。已尝试：{}；可用 YIYIN_RESOURCES 指定。",
         tried.join("；")
     ))
 }
@@ -171,8 +171,8 @@ pub fn resolved_font_map(config: &Config, font_dir: &Path) -> Vec<(String, Strin
 /// 解析完整启动上下文：资源目录、配置与台账路径、配置与字体映射。
 pub fn startup() -> Result<Startup, String> {
     let resources = resolve_resources()?;
-    let fonts_dir = resources.join("web/assets/font");
-    let logos_dir = resources.join("web/public/logo");
+    let fonts_dir = resources.join("assets/fonts");
+    let logos_dir = resources.join("assets/logos");
     let ledger_path = resolve_ledger()?;
     let config_path = resolve_config_path(&ledger_path);
     let config_dir = config_dir_for(config_path.as_deref(), &ledger_path);

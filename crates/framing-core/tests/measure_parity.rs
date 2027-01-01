@@ -15,7 +15,7 @@ fn task_dir() -> PathBuf {
 }
 
 fn font_dir() -> PathBuf {
-    PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font")
+    PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../assets/fonts")
 }
 
 fn number(value: &Value, key: &str) -> Option<f64> {

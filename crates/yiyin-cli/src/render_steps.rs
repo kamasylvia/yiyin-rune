@@ -27,8 +27,8 @@ use super::{data_error, object_u32, read_json};
 /// 输入取自 `golden/effective-config.json`、`golden/dump/<fixture>/geometry.json` 与
 /// `exif.json`；照片缺省是 `.work/rust-migration/fixtures/<fixture>.jpg`，给了
 /// `image` 就用它。`dump/<fixture>/` 缺失时（黄金语料只给部分夹具建了转储）退回用
-/// 解码后的转正尺寸与图片自带的 EXIF。字体目录固定为 `web/assets/font`，图标目录固定
-/// 为 `web/public/logo`。在 `out_dir` 下写出 `oriented.png`、`bg.png`、`mask.png`、
+/// 解码后的转正尺寸与图片自带的 EXIF。字体目录固定为 `assets/fonts`，图标目录固定
+/// 为 `assets/logos`。在 `out_dir` 下写出 `oriented.png`、`bg.png`、`mask.png`、
 /// `composite.png` 与 `steps.json`。
 pub(crate) fn run(
     golden: &Path,
@@ -72,8 +72,8 @@ pub(crate) fn run(
         framing_core::exif::parse::read(&bytes)?.unwrap_or_default()
     };
 
-    let font_dir = Path::new("web/assets/font");
-    let logo_dir = Path::new("web/public/logo");
+    let font_dir = Path::new("assets/fonts");
+    let logo_dir = Path::new("assets/logos");
     let logo_abs = std::env::current_dir()?.join(logo_dir);
     let system = SystemFonts::scan();
     let book = FontBook::load(font_dir, &system);

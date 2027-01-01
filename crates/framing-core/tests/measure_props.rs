@@ -9,7 +9,7 @@ use proptest::prelude::*;
 
 static BOOK: LazyLock<FontBook> = LazyLock::new(|| {
     FontBook::load(
-        &PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font"),
+        &PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../assets/fonts"),
         &SystemFonts::scan(),
     )
 });

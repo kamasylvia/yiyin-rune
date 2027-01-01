@@ -145,7 +145,7 @@ mod tests {
 
     fn book() -> FontBook {
         FontBook::load(
-            &PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font"),
+            &PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../assets/fonts"),
             &crate::font::SystemFonts::empty(),
         )
     }

@@ -2,6 +2,30 @@
 
 壹印是一个本地离线运行的图片印框工具：为照片添加相机参数、文字模板、圆角、阴影与背景效果。所有图片只在本机处理，不上传网络，也没有水印。
 
+## 项目结构
+
+本仓库为纯 Rust 项目，旧 Electron/Node 前端代码已移除。
+
+- `crates/framing-core`：图像处理管线、排版、渲染与编解码核心。
+- `crates/framing-ffi`：面向 C 宿主（如 darktable）的 C ABI。
+- `crates/yiyin-cli`：命令行入口。
+- `crates/yiyin-inbox`：自动导入与台账。
+- `crates/yiyin-app`：Rune 原生桌面应用，独立 Cargo workspace。
+- `assets/`：内置字体（`fonts/`）、相机品牌 Logo（`logos/`）与应用图标（`icons/`）。
+- `fuzz/`：Rust fuzz targets。
+
+## 从源码构建
+
+需要 Rust 工具链（版本见 `rust-toolchain.toml`）、`pkg-config` 与 `libheif`（macOS：`brew install libheif`）。
+
+```bash
+cargo test --workspace
+cargo build --release --workspace
+cargo build --release --manifest-path crates/yiyin-app/Cargo.toml
+```
+
+桌面应用运行时需要资源根目录下存在 `assets/fonts` 与 `assets/logos`；在仓库根目录启动即可，也可用 `YIYIN_RESOURCES` 指定资源根目录。
+
 ## 使用方法
 
 1. 在首页右侧点击「添加图片」，或把图片、文件夹直接拖进右侧区域。支持 JPEG、PNG、WebP、TIFF 输入；HEIC 仅支持输出，不支持输入。

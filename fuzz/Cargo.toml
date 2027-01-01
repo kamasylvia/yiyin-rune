@@ -1,0 +1,47 @@
+[package]
+name = "yiyin-fuzz"
+version = "0.1.0"
+publish = false
+edition = "2024"
+license = "GPL-3.0-only"
+
+[workspace]
+
+[dependencies]
+framing-core = { path = "../crates/framing-core" }
+libfuzzer-sys = "0.4"
+
+[[bin]]
+name = "probe"
+path = "fuzz_targets/probe.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "decode"
+path = "fuzz_targets/decode.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "decode_scaled"
+path = "fuzz_targets/decode_scaled.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "exif"
+path = "fuzz_targets/exif.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "roundtrip"
+path = "fuzz_targets/roundtrip.rs"
+test = false
+doc = false
+bench = false

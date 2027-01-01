@@ -460,7 +460,7 @@ mod tests {
     use crate::text::layout::SegmentType;
 
     fn test_book() -> FontBook {
-        let dir = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font");
+        let dir = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../assets/fonts");
         FontBook::load(&dir, &crate::font::SystemFonts::empty())
     }
 
@@ -568,7 +568,7 @@ mod tests {
 
     #[test]
     fn data_and_system_sources_give_same_outline() {
-        let dir = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font");
+        let dir = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../assets/fonts");
         let mut system = crate::font::SystemFonts::empty();
         system.load_dir(&dir);
         let system = std::sync::Arc::new(system);

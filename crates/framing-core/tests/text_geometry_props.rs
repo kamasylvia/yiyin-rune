@@ -16,7 +16,7 @@ use serde_json::Value;
 
 fn book() -> &'static FontBook {
     static BOOK: LazyLock<FontBook> = LazyLock::new(|| {
-        let dir = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font");
+        let dir = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../assets/fonts");
         FontBook::load(&dir, &SystemFonts::scan())
     });
     &BOOK

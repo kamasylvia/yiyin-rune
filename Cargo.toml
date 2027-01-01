@@ -1,7 +1,7 @@
 [workspace]
 resolver = "2"
 members = ["crates/*"]
-exclude = ["probes", "rust", "fuzz", "crates/yiyin-app"]
+exclude = ["fuzz", "crates/yiyin-app"]
 
 [workspace.package]
 version = "0.1.0"

@@ -42,7 +42,7 @@ fn sorted_dirs(root: &Path) -> Vec<PathBuf> {
 }
 
 fn font_book() -> FontBook {
-    FontBook::load(&repo_root().join("web/assets/font"), &SystemFonts::scan())
+    FontBook::load(&repo_root().join("assets/fonts"), &SystemFonts::scan())
 }
 
 #[expect(
@@ -280,7 +280,7 @@ fn e2e_golden_pairs() {
         return;
     }
     let fixture_root = repo_root().join(".work/rust-migration/fixtures");
-    let logo_dir = repo_root().join("web/public/logo");
+    let logo_dir = repo_root().join("assets/logos");
     let book = font_book();
     let read_logo = read_logo_closure(&logo_dir);
     let limits = Limits::default();

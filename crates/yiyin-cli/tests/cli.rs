@@ -15,11 +15,11 @@ fn repo_root() -> PathBuf {
 }
 
 fn fonts_dir() -> PathBuf {
-    repo_root().join("web/assets/font")
+    repo_root().join("assets/fonts")
 }
 
 fn logos_dir() -> PathBuf {
-    repo_root().join("web/public/logo")
+    repo_root().join("assets/logos")
 }
 
 fn synth(name: &str) -> PathBuf {

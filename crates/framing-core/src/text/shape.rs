@@ -162,7 +162,7 @@ mod tests {
         assert!(shape_run(&bad, "A", 12.0, hb_scale(12.0)).is_empty());
         assert!(!renders(&bad, "A"));
         let book = FontBook::load(
-            &PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font"),
+            &PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../assets/fonts"),
             &crate::font::system::SystemFonts::scan(),
         );
         let face = book
@@ -173,7 +173,7 @@ mod tests {
         assert!(!renders(&face, "ℤ"));
         assert!(renders_last_resort(&face, "A"));
         let builtin = FontBook::load(
-            &PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font"),
+            &PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../assets/fonts"),
             &crate::font::system::SystemFonts::scan(),
         );
         let (fred, _) = builtin
@@ -186,7 +186,7 @@ mod tests {
     #[test]
     fn helvetica_av_is_narrower_than_single_glyphs_when_available() {
         let book = FontBook::load(
-            &PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../web/assets/font"),
+            &PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../assets/fonts"),
             &crate::font::system::SystemFonts::scan(),
         );
         let Some(face) = book.fallback_face("Helvetica", "Helvetica") else {
